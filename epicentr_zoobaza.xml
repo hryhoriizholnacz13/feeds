@@ -45282,37 +45282,6 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4019008604727]]></param>
 </offer>
-<offer id="TX28254" available="false">
-<price>755.00</price>
-<availability>out_of_stock</availability>
-<category code="7372">Нашийники для тварин</category>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX28254-1.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX28254-2.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX28254-3.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX28254-4.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX28254-5.jpg</picture>
-<name lang="ua">Нашийник для собак пом&apos;якшений Wolters Professional Comfort 4 40-45 см / 30 мм Бордовий</name>
-<name lang="ru">Ошейник для собак смягченный Wolters Professional Comfort 4 40-45 см / 30 мм Бордовый</name>
-<description lang="ua"><![CDATA[<p>Нашийник Wolters Professional Comfort Dog відзначається особливою зручністю завдяки своїй екстра-товстій підкладці.</p><p>Зовнішня частина виготовлена з міцного нейлону, всередині обшита м'яким неопреном. Міцні та надійні швидкороз’ємні застібки гарантують, що нашийник легко та швидко одягається та знімається. Гнучке регулювання забезпечує ідеальну посадку. Завдяки вбудованому механізму розвантаження на застібку не діє сила натяжіння, що запобігає випадковому відкриванню застібки.</p><p><b>Порада з чистки:</b></p><p>Нашийник можна прати в мішку для білизни в делікатному режимі при температурі не вище 30 градусів C. Після прання ретельно висушіть металеву фурнітуру для запобігання іржавінню.</p><p><b>Деталі продукту:</b></p><p><b>Дуже зручно носити;</b></p><p><b>Вбудований механізм розвантаження;</b></p><p><b>Доступні нашийники для великих собак;</b></p><p><b>Міцні швидкороз'ємні застібки;</b></p><p><b>Гнучко регулюється;</b></p><p>Можна прати.</p>]]></description>
-<description lang="ru"><![CDATA[<p>Ошейник Wolters Professional Comfort Dog отличается особым удобством благодаря своей экстра-толстой подкладке.</p><p>Наружная часть изготовлена из крепкого нейлона, внутри обшита мягким неопреном. Прочные и надежные быстроразъемные застежки гарантируют, что ошейник легко и быстро одевается и снимается. Гибкая регулировка обеспечивает идеальную посадку. Благодаря встроенному механизму разгрузки на застежку не действует сила натяжения, что предотвращает случайное открытие застежки.</p><p><b>Совет по чистке:</b></p><p>Ошейник можно стирать в мешке для белья в деликатном режиме при температуре не выше 30 градусов по Цельсию. После стирки тщательно высушите металлическую фурнитуру для предотвращения ржавения.</p><p><b>Детали продукта:</b></p><p><b>Очень удобно носить;</b></p><p><b>Встроенный механизм разгрузки;</b></p><p><b>Доступны ошейники для больших собак;</b></p><p><b>Прочные быстроразъемные застежки;</b></p><p><b>Гибко регулируется;</b></p><p>Можно стирать.</p>]]></description>
-<attribute_set code="7372">Нашийники для тварин</attribute_set>
-<param paramcode="brand" name="Бренд" valuecode="96830e0adc10474891d9ec5ea3244019">Wolters</param>
-<param paramcode="country_of_origin" name="Країна-виробник" valuecode="deu">Німеччина</param>
-<param paramcode="78" name="Колір виробника" valuecode="hbac10n7">бордовий</param>
-<param paramcode="9993" name="Колір" valuecode="ffddd3d2164c9d78ffcfff6336344c94">бордовий</param>
-<param paramcode="11398" name="Призначення" valuecode="a4d6641518402653084dd5a7fc3a3c74">для собак</param>
-<param paramcode="1120" name="Призначення" valuecode="32800b8b14187e11bd4fd5d4151c7140">для собак</param>
-<param paramcode="2481" name="Матеріал" valuecode="xbo7axp2">нейлон</param>
-<param paramcode="11397" name="Вид амуніції" valuecode="37c5bdb41ff0e5cc93a9d59fc3f58792">звичайний</param>
-<param paramcode="12097" name="Базовий колір" valuecode="c0ac579117df213cfe2a942ace8f1eca">червоний</param>
-<param paramcode="width" name="Ширина"><![CDATA[170]]></param>
-<param paramcode="height" name="Висота"><![CDATA[98]]></param>
-<param paramcode="length" name="Глибина"><![CDATA[120]]></param>
-<param paramcode="weight" name="Вага"><![CDATA[200]]></param>
-<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
-<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
-<param paramcode="barcodes" name="Штрих код"><![CDATA[4019008604833]]></param>
-</offer>
 <offer id="TX28256" available="true">
 <price>803.00</price>
 <availability>in_stock</availability>
@@ -50672,38 +50641,6 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[748960282530]]></param>
 </offer>
-<offer id="TX30585" available="false">
-<price>2455.00</price>
-<availability>out_of_stock</availability>
-<category code="7366">Одяг для собак</category>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30585-1.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30585-2.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30585-3.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30585-5.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30585-6.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30585-7.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30585-8.jpg</picture>
-<name lang="ua">Черевики для собак Ruffwear Grip Trex 51 мм Чорний</name>
-<name lang="ru">Ботинки для собак Ruffwear Grip Trex 51 мм Черный</name>
-<description lang="ua"><![CDATA[<p>Черевики для собак Grip Trex встановлюють нові стандарти взуття для собак, призначених для подорожей пішки, велосипедних прогулянок, бігу або подорожей природою разом з господарями.</p><p>З черевиками Grip Trex ваші вихованці можуть легко долати далекі відстані завдяки міцній і гнучкій підошві Vibram, розробленій Ruffwear, що забезпечує виняткове зчеплення та захист на різноманітній місцевості. Дихаючий верх із сітки забезпечує хорошу вентиляцію, а система застібок поєднує в собі липучку та фурнітуру, яка охоплює найвужчу частину ноги собаки, забезпечуючи надійну посадку.</p><p>Рекомендується перевірити систему застібки та, при необхідності, відрегулювати її через 15 хвилин після початку носіння та протягом усього часу пригоди.</p><p>Черевики поставляються комплектом із двох штук. Оскільки у багатьох собак передні лапи ширші за задні, ми рекомендуємо замовляти черевики комплектами по два, щоб забезпечити відповідну посадку як для передніх, так і для задніх лап.</p>]]></description>
-<description lang="ru"><![CDATA[<p>Ботинки для собак Grip Trex устанавливают новые стандарты обуви для собак, предназначенной для путешествий пешком, велосипедных прогулок, бега или путешествий по природе вместе с хозяевами.</p><p>С ботинками Grip Trex ваши питомцы могут без труда преодолевать дальние расстояния благодаря прочной и гибкой подошве Vibram, разработанной Ruffwear, обеспечивающей исключительное сцепление и защиту на разнообразной местности. Дышащий верх из сетки обеспечивает хорошую вентиляцию, а система застежек сочетает в себе липучку и фурнитуру, которая обхватывает самую узкую часть ноги собаки, обеспечивая надежную посадку.</p><p>Рекомендуется проверить систему застежки и, при необходимости, отрегулировать ее через 15 минут после начала ношения и в течение всего времени приключения.</p><p>Ботинки поставляются комплектом из двух штук. Поскольку у многих собак передние лапы шире задних, мы рекомендуем заказывать ботинки комплектами по два, чтобы обеспечить подходящую посадку как для передних, так и для задних лап.</p>]]></description>
-<attribute_set code="7366">Одяг для собак</attribute_set>
-<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
-<param paramcode="country_of_origin" name="Країна-виробник" valuecode="vnm">В&amp;#039;єтнам</param>
-<param paramcode="12097" name="Базовий колір" valuecode="3ec160321d45b95cf3a540ad3a2bf896">чорний</param>
-<param paramcode="9993" name="Колір" valuecode="dthtgp8p">чорний</param>
-<param paramcode="5117" name="Сезон" valuecode="3f12f16d16a12b55d7d076fb6a685e33,ecc5aee1c13bf91c6bc37c77a8ed8065,bdbbe8c30d26f0313b747b35d3aade8d,9f936dee0f5373d5dfa0d21bbeff7409">зима,осінь,весна,літо</param>
-<param paramcode="78" name="Колір виробника" valuecode="ff8cwdpi">чорний</param>
-<param paramcode="4905" name="Матеріал" valuecode="ypkjca4o">поліестер</param>
-<param paramcode="51" name="Вид" valuecode="595bb1adaad02">черевики</param>
-<param paramcode="width" name="Ширина"><![CDATA[340]]></param>
-<param paramcode="height" name="Висота"><![CDATA[98]]></param>
-<param paramcode="length" name="Глибина"><![CDATA[240]]></param>
-<param paramcode="weight" name="Вага"><![CDATA[300]]></param>
-<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
-<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
-<param paramcode="barcodes" name="Штрих код"><![CDATA[748960540579]]></param>
-</offer>
 <offer id="TX30586" available="true">
 <price>2455.00</price>
 <availability>in_stock</availability>
@@ -50767,38 +50704,6 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[748960579050]]></param>
-</offer>
-<offer id="TX30592" available="false">
-<price>2455.00</price>
-<availability>out_of_stock</availability>
-<category code="7366">Одяг для собак</category>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30592-1.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30592-2.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30592-5.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30592-4.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30592-6.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30592-7.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30592-8.jpg</picture>
-<name lang="ua">Черевики для собак Ruffwear Grip Trex 44 мм Червоний</name>
-<name lang="ru">Ботинки для собак Ruffwear Grip Trex 44 мм Красный</name>
-<description lang="ua"><![CDATA[<p>Черевики для собак Grip Trex встановлюють нові стандарти взуття для собак, призначених для подорожей пішки, велосипедних прогулянок, бігу або подорожей природою разом з господарями.</p><p>З черевиками Grip Trex ваші вихованці можуть легко долати далекі відстані завдяки міцній і гнучкій підошві Vibram, розробленій Ruffwear, що забезпечує виняткове зчеплення та захист на різноманітній місцевості. Дихаючий верх із сітки забезпечує хорошу вентиляцію, а система застібок поєднує в собі липучку та фурнітуру, яка охоплює найвужчу частину ноги собаки, забезпечуючи надійну посадку.</p><p>Рекомендується перевірити систему застібки та, при необхідності, відрегулювати її через 15 хвилин після початку носіння та протягом усього часу пригоди.</p><p>Черевики поставляються комплектом із двох штук. Оскільки у багатьох собак передні лапи ширші за задні, ми рекомендуємо замовляти черевики комплектами по два, щоб забезпечити відповідну посадку як для передніх, так і для задніх лап.</p>]]></description>
-<description lang="ru"><![CDATA[<p>Ботинки для собак Grip Trex устанавливают новые стандарты обуви для собак, предназначенной для путешествий пешком, велосипедных прогулок, бега или путешествий по природе вместе с хозяевами.</p><p>С ботинками Grip Trex ваши питомцы могут без труда преодолевать дальние расстояния благодаря прочной и гибкой подошве Vibram, разработанной Ruffwear, обеспечивающей исключительное сцепление и защиту на разнообразной местности. Дышащий верх из сетки обеспечивает хорошую вентиляцию, а система застежек сочетает в себе липучку и фурнитуру, которая обхватывает самую узкую часть ноги собаки, обеспечивая надежную посадку.</p><p>Рекомендуется проверить систему застежки и, при необходимости, отрегулировать ее через 15 минут после начала ношения и в течение всего времени приключения.</p><p>Ботинки поставляются комплектом из двух штук. Поскольку у многих собак передние лапы шире задних, мы рекомендуем заказывать ботинки комплектами по два, чтобы обеспечить подходящую посадку как для передних, так и для задних лап.</p>]]></description>
-<attribute_set code="7366">Одяг для собак</attribute_set>
-<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
-<param paramcode="country_of_origin" name="Країна-виробник" valuecode="vnm">В&amp;#039;єтнам</param>
-<param paramcode="12097" name="Базовий колір" valuecode="c0ac579117df213cfe2a942ace8f1eca">червоний</param>
-<param paramcode="9993" name="Колір" valuecode="1fokcymb4ngj5yyd">червоний</param>
-<param paramcode="5117" name="Сезон" valuecode="3f12f16d16a12b55d7d076fb6a685e33,ecc5aee1c13bf91c6bc37c77a8ed8065,bdbbe8c30d26f0313b747b35d3aade8d,9f936dee0f5373d5dfa0d21bbeff7409">зима,осінь,весна,літо</param>
-<param paramcode="78" name="Колір виробника" valuecode="5uooq3p5">червоний</param>
-<param paramcode="4905" name="Матеріал" valuecode="ypkjca4o">поліестер</param>
-<param paramcode="51" name="Вид" valuecode="595bb1adaad02">черевики</param>
-<param paramcode="width" name="Ширина"><![CDATA[340]]></param>
-<param paramcode="height" name="Висота"><![CDATA[98]]></param>
-<param paramcode="length" name="Глибина"><![CDATA[240]]></param>
-<param paramcode="weight" name="Вага"><![CDATA[300]]></param>
-<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
-<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
-<param paramcode="barcodes" name="Штрих код"><![CDATA[748960416683]]></param>
 </offer>
 <offer id="TX30593" available="true">
 <price>2455.00</price>
@@ -52301,44 +52206,6 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[748960099855]]></param>
-</offer>
-<offer id="TX30762" available="false">
-<price>3417.00</price>
-<availability>out_of_stock</availability>
-<category code="7376">Шлейки для тварин</category>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30762-1.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30762-2.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30762-3.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30762-4.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30762-5.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30762-6.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30762-7.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30762-8.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30762-9.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30762-10.jpg</picture>
-<name lang="ua">Легка шлейка для собак Ruffwear Flagline XS 43-56 см Зелений</name>
-<name lang="ru">Легкая шлейка для собак Ruffwear Flagline XS 43-56 см Зеленый</name>
-<description lang="ua"><![CDATA[<p>Flagline Harness є легкою і зручною шлейкою з гнучкою конструкцією, яка дозволяє собакам зберігати активність від прогулянок сільською місцевістю до подолання повсякденних перешкод.</p><p>Ручка та панель на грудях та животі, що розподіляє навантаження, полегшують підйом, а її мінімалістичний дизайн підходить для тривалого носіння протягом усього дня. Широкі можливості регулювання та простота включення/вимикання роблять Flagline безпечною та зручною, що робить її кращою шлейкою для надання собакам додаткового імпульсу та більшої свободи, коли перед ними не найрівніший шлях.</p><p>Шлейка має легку конструкцію, широкі можливості регулювання та стійку до забруднення підкладку, яка легко очищається від бруду та шерсті. Балансований та зручний підйом забезпечується м'якою ручкою та панеллю для розподілу навантаження на грудях та животі. Три точки кріплення повідця включають алюмінієве V-подібне кільце на спині і дві посилені петлі: одну на грудях для собак, схильних до тяги, і іншу на спині.</p>]]></description>
-<description lang="ru"><![CDATA[<p>Flagline Harness представляет собой легкую и удобную шлейку с гибкой конструкцией, которая позволяет собакам сохранять активность от прогулок по сельской местности до преодоления повседневных препятствий.</p><p>Ручка и панель на груди и животе, распределяющая нагрузку, облегчают подъем, а ее минималистичный дизайн подходит для длительного ношения в течение всего дня. Широкие возможности регулировки и простота включения/выключения делают Flagline безопасной и удобной, что делает ее предпочтительной шлейкой для предоставления собакам дополнительного импульса и большей свободы, когда перед ними не самый ровный путь.</p><p>Шлейка обладает легкой конструкцией, широкими возможностями регулировки и устойчивой к загрязнению подкладкой, которая легко очищается от грязи и шерсти. Балансированный и удобный подъем обеспечивается мягкой ручкой и панелью для распределения нагрузки на груди и животе. Три точки крепления поводка включают в себя алюминиевое V-образное кольцо на спине и две усиленные петли: одну на груди для собак, склонных к тяге, и другую на спине.</p>]]></description>
-<attribute_set code="7376">Шлейки для тварин</attribute_set>
-<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
-<param paramcode="country_of_origin" name="Країна-виробник" valuecode="vnm">В&amp;#039;єтнам</param>
-<param paramcode="9993" name="Колір" valuecode="b9f6zzbllpjc75ur">зелений</param>
-<param paramcode="1120" name="Призначення" valuecode="32800b8b14187e11bd4fd5d4151c7140">для собак</param>
-<param paramcode="12097" name="Базовий колір" valuecode="4f06e3a687481542b424687ecf8d0e8e">зелений</param>
-<param paramcode="12599" name="Розмір" valuecode="f3ae92accec7bd385193fc7756c28265">XS</param>
-<param paramcode="78" name="Колір виробника" valuecode="kd4hovsb">зелений</param>
-<param paramcode="2481" name="Матеріал" valuecode="arscw9nf">поліестер</param>
-<param paramcode="11357" name="Розмір" valuecode="cd016a229dc1ba3a2f97cc2400d00f8e">для малих порід</param>
-<param paramcode="11396" name="Тип амуніції" valuecode="24604d1743099bbffec087c64f7607b8">шлея</param>
-<param paramcode="11398" name="Призначення" valuecode="a4d6641518402653084dd5a7fc3a3c74">для собак</param>
-<param paramcode="width" name="Ширина"><![CDATA[170]]></param>
-<param paramcode="height" name="Висота"><![CDATA[98]]></param>
-<param paramcode="length" name="Глибина"><![CDATA[120]]></param>
-<param paramcode="weight" name="Вага"><![CDATA[200]]></param>
-<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
-<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
-<param paramcode="barcodes" name="Штрих код"><![CDATA[748960603854]]></param>
 </offer>
 <offer id="TX30764" available="true">
 <price>3417.00</price>
@@ -53948,41 +53815,6 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[748960901493]]></param>
-</offer>
-<offer id="TX31022" available="false">
-<price>1204.00</price>
-<availability>out_of_stock</availability>
-<category code="9410">Іграшки для собак</category>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX31022-2.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX31022-3.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX31022-4.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX31022-5.jpg</picture>
-<name lang="ua">Фрісбі для собак Ruffwear Hydro Plane L Помаранчевий</name>
-<name lang="ru">Фрисби для собак Ruffwear Hydro Plane L Оранжевый</name>
-<description lang="ua"><![CDATA[<p>Для собак, які обожнюють ігри всюди, плавучий фрісбі Hydro Plane піднімається на висоту як у сніг, так і на воді, забезпечуючи можливість грати у будь-яку пору року. Відмінно підійде песикам, які тільки вчаться апортуванню: м'яка конструкція допомагає відчути себе впевненіше. Велике кільце легко хапати, і воно може надихнути на гру в перетяжки, що робить його ідеальним для тренувань, занять спортом та просто чудового проведення часу.</p><p>Іграшки Ruffwear призначені для інтерактивного використання – це робить гру веселішою. Хоча і іграшки підходять для різних стилів гри, собаки можуть бути енергійними та наполегливими у жуванні, тому рекомендується грати під наглядом. Якщо будь-яка частина іграшки відкріпиться або відірветься, заберіть іграшку та викиньте.</p><p>L: 30.5 см.</p><p>M: 23 см.</p>]]></description>
-<description lang="ru"><![CDATA[<p>Для собак, которые обожают игры везде и всюду, плавучий фрисби Hydro Plane поднимается на высоту как в снег, так и на воде, обеспечивая возможность играть в любое время года. Отлично подойдет песикам, которые только учатся апортировке: мягкая конструкция помогает почувствовать себя увереннее. Большое кольцо легко хватать, и оно может вдохновить на игру в перетяжки, что делает его идеальным для тренировок, занятий спортом и просто отличного времяпрепровождения.</p><p>Игрушки Ruffwear предназначены для интерактивного использования - это делает игру более веселой. Хоть и игрушки подходят для разных стилей игры, собаки могут быть энергичными и настойчивыми в жевании, поэтому рекомендуется играть под присмотром. Если какая-либо часть игрушки открепится или оторвется, заберите игрушку и выбросьте.</p><p>L: 30.5 см.</p><p>M: 23 см.</p>]]></description>
-<attribute_set code="9410">Іграшки для собак</attribute_set>
-<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
-<param paramcode="country_of_origin" name="Країна-виробник" valuecode="vnm">В&amp;#039;єтнам</param>
-<param paramcode="78" name="Колір виробника" valuecode="lcjfhn4e">помаранчевий</param>
-<param paramcode="10077" name="Матеріал" valuecode="e598c3b6ce4247d1e132009d1967a983">нейлон</param>
-<param paramcode="12097" name="Базовий колір" valuecode="0820c9c4601c3f21afd927638b26c101">помаранчевий</param>
-<param paramcode="10060" name="Тип іграшки" valuecode="98dad8b296831185febe045c60d75675">іграшки-апорт</param>
-<param paramcode="10067" name="Вид іграшки" valuecode="070f42b0cb8686b34ed3df6abd9c0033">фризбі</param>
-<param paramcode="10072" name="Вікова категорія" valuecode="b0e2bd8480af389ada3dd4097e196970">дорослі</param>
-<param paramcode="10095" name="Чищення зубів" valuecode="4410a7a44580581b3dfdc0e3c0696c43">ні</param>
-<param paramcode="10111" name="Ароматизована" valuecode="1135beafeed586e58a53215a119ef29a">ні</param>
-<param paramcode="10135" name="Світиться у темряві" valuecode="4347745784d80f8b8f0d11e05ee9d8c0">ні</param>
-<param paramcode="10137" name="Пищалка" valuecode="c9e0bce1627ad62a7bef9dfa2195426c">ні</param>
-<param paramcode="10148" name="З мотузкою" valuecode="52bfe5089d396b14d289e95586f0623f">ні</param>
-<param paramcode="10152" name="З шипами" valuecode="daafbb4fad4fa9c2ba42638b662b0179">ні</param>
-<param paramcode="width" name="Ширина"><![CDATA[240]]></param>
-<param paramcode="height" name="Висота"><![CDATA[98]]></param>
-<param paramcode="length" name="Глибина"><![CDATA[170]]></param>
-<param paramcode="weight" name="Вага"><![CDATA[400]]></param>
-<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
-<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
-<param paramcode="barcodes" name="Штрих код"><![CDATA[748960222871]]></param>
 </offer>
 <offer id="TX31028" available="true">
 <price>1209.00</price>
@@ -58963,32 +58795,6 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4262437741345]]></param>
-</offer>
-<offer id="TX32165" available="false">
-<price>260.00</price>
-<availability>out_of_stock</availability>
-<category code="7933">Ласощі для собак</category>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX32165-1.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX32165-2.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX32165-4.jpg</picture>
-<name lang="ua">Мʼясні натуральні ласощі для собак Chewies 100% Кролик 75 г</name>
-<name lang="ru">Мясное натуральное лакомство для собак Chewies 100% Кролик 75 г</name>
-<description lang="ua"><![CDATA[<p>Наші натуральні ласощі для собак не лише приваблюють своєю зручною формою, але й наповнені насиченим м’ясним смаком, що неодмінно сподобається вашому улюбленцю. Завдяки високому вмісту м’яса – 98% чистого м’язового м’яса – ці ласощі стануть справжнім гастрономічним відкриттям навіть для найвибагливіших хвостиків. У лінійці представлено різні види: яловичина, заєць, кенгуру та багато інших – кожен з них дарує неперевершений смак і користь.</p><p>Ласощі відзначаються не тільки чудовими смаковими якостями, а й високим вмістом білка, необхідного для підтримки здоров’я та активності собаки. Вони не містять зерна, цукру чи штучних добавок – лише натуральні інгредієнти, що приносять користь.</p><p><b>Основні переваги:</b></p><p>Понад 90% чистого м’язового м’яса.</p><p><b>Мінімальний список інгредієнтів – лише корисні складові</b></p><p><b>Високий вміст білка для енергії та витривалості</b></p><p><b>Насичений смак, що сподобається навіть вибагливим собакам</b></p><p><b>Беззернова формула – ідеально для чутливого травлення</b></p><p><b>Без цукру та штучних добавок</b></p><p>Підходить для цуценят та літніх собак.</p>]]></description>
-<description lang="ru"><![CDATA[<p>Наше натуральное лакомство для собак не только привлекает своей удобной формой, но и наполнено насыщенным мясным вкусом, что непременно понравится вашему любимцу. Благодаря высокому содержанию мяса – 98% чистого мышечного мяса – это лакомство станет настоящим гастрономическим открытием даже для самых взыскательных хвостиков. В линейке представлены разные виды: говядина, заяц, кенгуру и много других – каждый из них дарит непревзойденный вкус и пользу.</p><p>Лакомство отличается не только превосходными вкусовыми качествами, но и высоким содержанием белка, необходимого для поддержания здоровья и активности собаки. Они не содержат зерна, сахара или искусственных добавок – только натуральные ингредиенты, приносящие пользу.</p><p><b>Основные преимущества:</b></p><p>Более 90% чистого мышечного мяса.</p><p><b>Минимальный список ингредиентов – только полезные составляющие</b></p><p><b>Высокое содержание белка для энергии и выносливости</b></p><p><b>Насыщенный вкус, который понравится даже требовательным собакам</b></p><p><b>Беззерновая формула – идеально для чувствительного пищеварения</b></p><p><b>Без сахара и искусственных добавок</b></p><p>Подходит для щенков и пожилых собак.</p>]]></description>
-<attribute_set code="7933">Ласощі для собак</attribute_set>
-<param paramcode="brand" name="Бренд" valuecode="b21200d53467485180ca77628ee31775">Chewies</param>
-<param paramcode="country_of_origin" name="Країна-виробник" valuecode="deu">Німеччина</param>
-<param paramcode="12481" name="Вага" valuecode="93e135c0b08eac9f352b88af9a1bfeeb">75 г</param>
-<param paramcode="11357" name="Розмір" valuecode="58f875b9e149880d5fc48a426749888b">для усіх порід</param>
-<param paramcode="11359" name="Призначення корму" valuecode="4299537583348623545809aa315dcc11">для дресури</param>
-<param paramcode="51" name="Вид" valuecode="ytvfzulwpcn8ujek">сосиски</param>
-<param paramcode="width" name="Ширина"><![CDATA[170]]></param>
-<param paramcode="height" name="Висота"><![CDATA[98]]></param>
-<param paramcode="length" name="Глибина"><![CDATA[120]]></param>
-<param paramcode="weight" name="Вага"><![CDATA[82]]></param>
-<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
-<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
-<param paramcode="barcodes" name="Штрих код"><![CDATA[4262437741352]]></param>
 </offer>
 <offer id="TX32166" available="true">
 <price>260.00</price>
@@ -67150,36 +66956,6 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[7071652034760]]></param>
 </offer>
-<offer id="TX40397" available="false">
-<price>1319.00</price>
-<availability>out_of_stock</availability>
-<category code="7372">Нашийники для тварин</category>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX40397-1.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX40397-2.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX40397-3.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX40397-4.jpg</picture>
-<name lang="ua">Нашийник для собак Non-stop dogwear Roam Чорний 2XL</name>
-<name lang="ru">Ошейник для собак Non-stop dogwear Roam Черный 2XL</name>
-<description lang="ua"><![CDATA[<p>Roam Collar – це міцний та зручний нашийник, створений для активного повсякденного життя собак і їх власників. Завдяки ергономічній конструкції та м’якому неопреновому підкладу, він рівномірно розподіляє тиск і забезпечує комфорт навіть при натягу повідка.</p><p><b>Переваги Roam Collar:</b></p><ul><li>Регульована конструкція – ідеально підходить для собак будь-якого розміру</li><li>Надійна застібка – легко одягається та знімається</li><li>М’яка неопренова підкладка – запобігає натиранню</li><li>Світловідбивні елементи – покращують видимість у темряві</li><li>Зміцнені зони з Hypalon – для довговічності та зносостійкості</li><li>Легке та міцне алюмінієве кільце – велике D-кільце для зручного кріплення повідка</li></ul><p><b>Ідеально підходить для:</b></p><p><b>Прогулянок у місті та на природі</b></p><p><b>Активного способу життя</b></p><p><b>Безпечних вечірніх виходів завдяки світловідбивним елементам</b></p><p>З Roam Collar ваш собака отримує максимальний комфорт і безпеку, а ви – надійний аксесуар для щоденних пригод.</p>]]></description>
-<description lang="ru"><![CDATA[<p>Roam Collar – это крепкий и удобный ошейник, предназначенный для активной повседневной жизни собак и их владельцев. Благодаря эргономичной конструкции и мягкому неопреновому подкладу он равномерно распределяет давление и обеспечивает комфорт даже при натяжении поводка.</p><p><b>Преимущества Roam Collar:</b></p><ul><li>Регулируемая конструкция – идеально подходит для собак любого размера</li><li>Надежная застежка – легко одевается и снимается.</li><li>Мягкая неопреновая подкладка – предотвращает натирание</li><li>Светоотражающие элементы – улучшают видимость во тьме</li><li>Укрепленные зоны с Hypalon – для долговечности и износостойкости</li><li>Легкое и крепкое алюминиевое кольцо – большое D-кольцо для удобного крепления поводка.</li></ul><p><b>Идеально подходит для:</b></p><p><b>Прогулок в городе и на природе</b></p><p><b>Активный образ жизни</b></p><p><b>Безопасных вечерних выходов благодаря светоотражающим элементам</b></p><p>С Roam Collar ваша собака получает максимальный комфорт и безопасность, а вы – надежный аксессуар для ежедневных приключений.</p>]]></description>
-<attribute_set code="7372">Нашийники для тварин</attribute_set>
-<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
-<param paramcode="country_of_origin" name="Країна-виробник" valuecode="nor">Норвегія</param>
-<param paramcode="78" name="Колір виробника" valuecode="ff8cwdpi">чорний</param>
-<param paramcode="9993" name="Колір" valuecode="dthtgp8p">чорний</param>
-<param paramcode="11398" name="Призначення" valuecode="a4d6641518402653084dd5a7fc3a3c74">для собак</param>
-<param paramcode="12097" name="Базовий колір" valuecode="3ec160321d45b95cf3a540ad3a2bf896">чорний</param>
-<param paramcode="1120" name="Призначення" valuecode="32800b8b14187e11bd4fd5d4151c7140">для собак</param>
-<param paramcode="2481" name="Матеріал" valuecode="arscw9nf">поліестер</param>
-<param paramcode="11397" name="Вид амуніції" valuecode="37c5bdb41ff0e5cc93a9d59fc3f58792">звичайний</param>
-<param paramcode="width" name="Ширина"><![CDATA[170]]></param>
-<param paramcode="height" name="Висота"><![CDATA[98]]></param>
-<param paramcode="length" name="Глибина"><![CDATA[120]]></param>
-<param paramcode="weight" name="Вага"><![CDATA[200]]></param>
-<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
-<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
-<param paramcode="barcodes" name="Штрих код"><![CDATA[7071652034791]]></param>
-</offer>
 <offer id="TX40504" available="true">
 <price>6921.00</price>
 <availability>in_stock</availability>
@@ -68826,34 +68602,6 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[7071652045179]]></param>
 </offer>
-<offer id="TX40786" available="false">
-<price>3167.00</price>
-<availability>out_of_stock</availability>
-<category code="7376">Шлейки для тварин</category>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX40786-1.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX40786-2.jpg</picture>
-<name lang="ua">Шлейка для собак Non-stop dogwear Line harness 5.0 RP signature edition Фіолетовий/Рожевий 1</name>
-<name lang="ru">Шлея для собак Non-stop dogwear Line harness 5.0 RP signature edition Фиолетовый/Розовый 1</name>
-<description lang="ua"><![CDATA[<p>Line Harness 5.0 – це зручна та універсальна коротка шлейка, розроблена для хайкінгу, трекінгу та щоденних прогулянок. Завдяки ергономічному дизайну вона забезпечує максимальний комфорт і свободу рухів собаки.</p><p><b>Багатофункціональність</b></p><p><b>Шлейка має кілька точок кріплення повідця:</b></p><ul><li>На спині – для звичайних прогулянок.</li><li>Під грудьми – для трекінгового повідця, що запобігає заплутуванню.</li><li>На грудях (від розміру 3) – для м’якого контролю тяги.</li></ul><p><b>Зручна та безпечна</b></p><p>Y-подібний виріз у зоні шиї не обмежує рух плечей і не ускладнює дихання. М’яка внутрішня підкладка без твердих швів запобігає натиранню. Шлейка регулюється в області грудей, а міцні пряжки Duraflex дозволяють легко надягати та знімати її.</p><p><b>Міцні та функціональні матеріали</b></p><p>Виготовлена з міцного нейлону із вставками Hypalon у зонах найбільшого зносу. Закрита коміркова піна не вбирає воду, а світловідбивні елементи 3M покращують видимість у темряві.</p><p>Ідеальний вибір для собак, які цінують комфорт і свободу рухів.</p>]]></description>
-<description lang="ru"><![CDATA[<p>Line Harness 5.0 – это удобная и универсальная короткая подтяжка, разработанная для хайкинга, треккинга и ежедневных прогулок. Благодаря эргономичному дизайну, она обеспечивает максимальный комфорт и свободу движений собаки.</p><p><b>Многофункциональность</b></p><p><b>Шлейка имеет несколько точек крепления поводка:</b></p><ul><li>На спине – для обычных прогулок.</li><li>Под грудью – для трекингового поводка, предотвращающего запутывание.</li><li>На груди (от размера 3) – для мягкого контроля тяги.</li></ul><p><b>Удобная и безопасная</b></p><p>Y-образный вырез в зоне шеи не ограничивает движения плеч и не затрудняет дыхание. Мягкая внутренняя подкладка без твердых швов предотвращает натирку. Подтяжка регулируется в области груди, а прочные пряжки Duraflex позволяют легко надевать и снимать ее.</p><p><b>Прочные и функциональные материалы</b></p><p>Изготовлен из прочного нейлона со вставками Hypalon в зонах наибольшего износа. Закрытая ячеистая пена не впитывает воду, а светоотражающие элементы 3M улучшают видимость в темноте.</p><p>Идеальный выбор для собак, ценящих комфорт и свободу движений.</p>]]></description>
-<attribute_set code="7376">Шлейки для тварин</attribute_set>
-<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
-<param paramcode="country_of_origin" name="Країна-виробник" valuecode="nor">Норвегія</param>
-<param paramcode="1120" name="Призначення" valuecode="32800b8b14187e11bd4fd5d4151c7140">для собак</param>
-<param paramcode="12097" name="Базовий колір" valuecode="57d9544692d9901c663d9372664e0288,af5820f4d82201e791b5ec6b99869faf">фіолетовий,рожевий</param>
-<param paramcode="78" name="Колір виробника" valuecode="7ccb7f0a5382d9235afdf9f207c0fc8a">фіолетовий із рожевим</param>
-<param paramcode="2481" name="Матеріал" valuecode="arscw9nf">поліестер</param>
-<param paramcode="11357" name="Розмір" valuecode="cd016a229dc1ba3a2f97cc2400d00f8e">для малих порід</param>
-<param paramcode="11396" name="Тип амуніції" valuecode="24604d1743099bbffec087c64f7607b8">шлея</param>
-<param paramcode="11398" name="Призначення" valuecode="a4d6641518402653084dd5a7fc3a3c74">для собак</param>
-<param paramcode="width" name="Ширина"><![CDATA[170]]></param>
-<param paramcode="height" name="Висота"><![CDATA[98]]></param>
-<param paramcode="length" name="Глибина"><![CDATA[120]]></param>
-<param paramcode="weight" name="Вага"><![CDATA[200]]></param>
-<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
-<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
-<param paramcode="barcodes" name="Штрих код"><![CDATA[7071652016148]]></param>
-</offer>
 <offer id="TX40788" available="true">
 <price>3167.00</price>
 <availability>in_stock</availability>
@@ -69004,40 +68752,6 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[7071652326001]]></param>
-</offer>
-<offer id="TX41112" available="false">
-<price>6343.00</price>
-<availability>out_of_stock</availability>
-<category code="7366">Одяг для собак</category>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41112-1.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41112-2.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41112-3.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41112-4.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41112-5.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41112-6.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41112-7.jpg</picture>
-<name lang="ua">Зимова куртка для собак Non-stop dogwear Glacier wool jacket 3.0 Сірий 36</name>
-<name lang="ru">Зимняя куртка для собак Non-stop dogwear Glacier wool jacket 3.0 Серый 36</name>
-<description lang="ua"><![CDATA[<ul><li>Glacier wool jacket 3.0 — нове покоління зимового захисту.</li><li>Зима не має жодного шансу проти сили вовни.</li></ul><p>Ця утеплена куртка для собак виготовлена з природного функціонального волокна — мериносової вовни — у поєднанні з ECO-утеплювачем, що забезпечує виняткове тепло, комфорт і контроль вологості. Вона надійно захищає навіть у найсуворіших погодних умовах, не обмежуючи рухів вашого собаки.</p><p>Оновлена версія Glacier wool jacket 3.0 пропонує ще більше тепла, зручності й довговічності. Водовідштовхувальна та вітрозахисна зовнішня тканина ефективно протистоїть сильному снігу й легкому дощу, зберігаючи сухість і комфорт. Щільніший ECO-утеплювач у поєднанні з м’якою підкладкою з мериносової вовни дарує тепло навіть у найлютіші морози.</p><p>Мериносова вовна — це натуральний і стійкий матеріал з норвезькими традиціями, який чудово вбирає вологу, не створюючи відчуття сирості чи холоду. Вона дихає та підтримує оптимальну температуру тіла собаки як під час активності, так і під час відпочинку.</p><p>Куртка розроблена для активного використання: ергономічний крій забезпечує повну свободу рухів, навіть на високій швидкості. Завдяки 14 розмірам і 4 точкам регулювання вона ідеально підходить більшості собак.</p>]]></description>
-<description lang="ru"><![CDATA[<ul><li>Glacier wool jacket 3.0 — новое поколение зимней защиты.</li><li>Зиме не устоять перед силой шерсти.</li></ul><p>Эта утеплённая куртка для собак изготовлена из природного высокотехнологичного волокна — мериносовой шерсти — в сочетании с ECO-утеплителем, обеспечивая исключительное тепло, комфорт и контроль влаги. Куртка защищает даже в самых суровых погодных условиях, не ограничивая движений вашего питомца.</p><p>Обновлённая Glacier wool jacket 3.0 предлагает ещё больше тепла, комфорта и долговечности. Водоотталкивающая и ветрозащитная внешняя ткань выдерживает сильный снег и лёгкий дождь, сохраняя собаку сухой и уютной. Более плотный ECO-утеплитель в сочетании с мягкой подкладкой из мериносовой шерсти обеспечивает надёжное тепло даже в самые морозные дни.</p><p>Мериносовая шерсть — натуральный и экологичный материал с глубокими норвежскими традициями. Она прекрасно впитывает влагу, оставаясь сухой на ощупь, и эффективно регулирует температуру тела собаки, будь то холодная погода или восстановление после активности.</p><p>Куртка разработана для активного использования: эргономичный крой обеспечивает полную свободу движений даже при высокой скорости. Благодаря 14 размерам и 4 точкам регулировки она идеально подходит большинству собак.</p>]]></description>
-<attribute_set code="7366">Одяг для собак</attribute_set>
-<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
-<param paramcode="country_of_origin" name="Країна-виробник" valuecode="nor">Норвегія</param>
-<param paramcode="11357" name="Розмір" valuecode="cd016a229dc1ba3a2f97cc2400d00f8e,e3d045c40679e25ef2e96d724eca500b">для малих порід,для середніх порід</param>
-<param paramcode="12097" name="Базовий колір" valuecode="59474de51f852">сірий</param>
-<param paramcode="12599" name="Розмір" valuecode="3e54338903387fd18f1d5056209d7c9d">M</param>
-<param paramcode="9993" name="Колір" valuecode="olc1g9pl">сірий</param>
-<param paramcode="5117" name="Сезон" valuecode="3f12f16d16a12b55d7d076fb6a685e33">зима</param>
-<param paramcode="51" name="Вид" valuecode="59474de50c575">куртка</param>
-<param paramcode="78" name="Колір виробника" valuecode="gsyiryzw">сірий</param>
-<param paramcode="4905" name="Матеріал" valuecode="ypkjca4o">поліестер</param>
-<param paramcode="width" name="Ширина"><![CDATA[340]]></param>
-<param paramcode="height" name="Висота"><![CDATA[98]]></param>
-<param paramcode="length" name="Глибина"><![CDATA[240]]></param>
-<param paramcode="weight" name="Вага"><![CDATA[300]]></param>
-<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
-<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
-<param paramcode="barcodes" name="Штрих код"><![CDATA[7071652326131]]></param>
 </offer>
 <offer id="TX41113" available="true">
 <price>6921.00</price>
@@ -70483,39 +70197,6 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[035585459424]]></param>
-</offer>
-<offer id="TX41712" available="false">
-<price>8395.00</price>
-<availability>out_of_stock</availability>
-<category code="493">Сумки, клітки та переноски для тварин</category>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41712-1.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41712-2.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41712-3.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41712-4.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41712-5.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41712-6.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41712-7.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41712-8.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41712-9.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41712-10.jpg</picture>
-<name lang="ua">Сумка-переноска для собак Palopa Weda Сіро-коричневий</name>
-<name lang="ru">Сумка-переноска для собак Palopa Weda Серо-коричневый</name>
-<description lang="ua"><![CDATA[<p><b>Стильна та функціональна сумка-переноска Weda – комфорт і безпека для вашого улюбленця</b></p><p>Сумка Weda – ідеальне рішення для власників собак вагою до 10 кг. Вона поєднує стильний дизайн, продуману ергономіку та надійні матеріали, забезпечуючи максимальний комфорт і безпеку вашого улюбленця як у подорожах, так і в повсякденному житті.</p><p><b>Основні переваги:</b></p><ul><li>Зручність у перенесенні – регульований ремінь і м’яка ручка дозволяють носити сумку на плечі або в руці без дискомфорту.</li><li>Оптимальна вентиляція – сітчасті вставки із застібкою-блискавкою гарантують хорошу циркуляцію повітря та огляд для собаки.</li><li>Комфорт для улюбленця – двосторонній знімний матрацик: одна сторона охолоджує, інша – зігріває.</li></ul><p>Легко переться при 40°C.</p><p>Максимальна безпека – інтегрований короткий повідець із карабіном надійно фіксує собаку та запобігає випадковому вискакуванню.</p><p>Практичність у використанні – зручна зовнішня кишеня для аксесуарів та додаткове відділення з еластичними стрічками для дрібниць.</p><p>Легкість у догляді – матеріали, що відштовхують воду та бруд, забезпечують довговічність і простоту очищення.</p><p>Зручність у подорожах – спеціальне кріплення дозволяє надійно фіксувати сумку на валізі для комфортного транспортування.</p>]]></description>
-<description lang="ru"><![CDATA[<p><b>Стильная и функциональная сумка-переноска Weda – комфорт и безопасность для вашего питомца</b></p><p>Сумка Weda – идеальное решение для владельцев собак весом до 10 кг. Она сочетает стильный дизайн, продуманную эргономику и надежные материалы, обеспечивая максимальный комфорт и безопасность вашего питомца как в путешествиях, так и в повседневной жизни.</p><p><b>Основные преимущества:</b></p><ul><li>Удобство в переноске – регулируемый ремень и мягкая ручка позволяют носить сумку на плече или в руке без дискомфорта.</li><li>Оптимальная вентиляция – сетчатые вставки с застежкой-молнией гарантируют хорошую циркуляцию воздуха и обзор для собаки.</li><li>Комфорт для питомца – двусторонний съемный матрасик: одна сторона охлаждает, другая – согревает.</li></ul><p>Легко стирается при 40°C.</p><p>Максимальная безопасность – интегрированный короткий поводок с карабином надежно фиксирует собаку и предотвращает случайное выпрыгивание.</p><p>Практичность в использовании – удобный внешний карман для аксессуаров и дополнительное отделение с эластичными лентами для мелочей.</p><p>Легкость в уходе – материалы, отталкивающие воду и грязь, обеспечивают долговечность и простоту очистки.</p><p>Удобство в путешествиях – специальное крепление позволяет надежно зафиксировать сумку на чемодане для комфортной транспортировки.</p>]]></description>
-<attribute_set code="493">Сумки, клітки та переноски для тварин</attribute_set>
-<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
-<param paramcode="country_of_origin" name="Країна-виробник" valuecode="deu">Німеччина</param>
-<param paramcode="11383" name="Призначення" valuecode="e5c731a39b5b9cea0e5b85adab8d3a0d">для собак</param>
-<param paramcode="2481" name="Матеріал" valuecode="arscw9nf">поліестер</param>
-<param paramcode="78" name="Колір виробника" valuecode="bmoqgqpfb0o1bbfb">коричневий із сірим</param>
-<param paramcode="11387" name="Тип" valuecode="6afd490bd4c9b491bc398b9bb459c368">сумка переносна</param>
-<param paramcode="width" name="Ширина"><![CDATA[400]]></param>
-<param paramcode="height" name="Висота"><![CDATA[285]]></param>
-<param paramcode="length" name="Глибина"><![CDATA[340]]></param>
-<param paramcode="weight" name="Вага"><![CDATA[1500]]></param>
-<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
-<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
-<param paramcode="barcodes" name="Штрих код"><![CDATA[4066239161215]]></param>
 </offer>
 <offer id="TX41732" available="true">
 <price>150.00</price>
@@ -72007,39 +71688,6 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[748960511272]]></param>
 </offer>
-<offer id="TX41959" available="false">
-<price>1045.00</price>
-<availability>out_of_stock</availability>
-<category code="9410">Іграшки для собак</category>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41959-1.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41959-3.jpg</picture>
-<name lang="ua">Іграшка для апортування для собак Ruffwear Gnawt-a-Stick Помаранчевий</name>
-<name lang="ru">Игрушка для апартовки для собак Ruffwear Gnawt-a-Stick Оранжевый</name>
-<description lang="ua"><![CDATA[<p>Gnawt-a-Stick натхненний прибережними чагарниками штату Орегон, улюбленою знахідкою собак, що прочісують пляжі на північному заході Тихого океану. Ця іграшка з натурального каучуку міцна, стійка до жування та хаотично підстрибує, що дозволяє захоплююче грати в апортування. Для гри у воді, стратегічно розташований пінопласт на одному кінці, допомагає іграшці плавати під кутом, щоб покращити видимість та полегшити пошук у воді.</p><p>Розмір: 4 х 30 см.</p><p>Іграшки Ruffwear створені для інтерактивного використання – так веселіше. Хоча іграшки і підходять для різних стилів гри, собаки можуть бути серйозно налаштованими у жуванні, тому рекомендується грати під наглядом. Якщо будь-яка частина іграшки відкріпиться або від'єднається, заберіть іграшку та викиньте.</p>]]></description>
-<description lang="ru"><![CDATA[<p>Gnawt-a-Stick вдохновлен прибрежными корягами штата Орегон, любимой находкой собак, прочесывающих пляжи на северо-западе Тихого океана. Эта игрушка из натурального каучука прочна, устойчива к жеванию и хаотично подпрыгивает, что позволяет увлекательно играть в апортировку. Для игры в воде, стратегически расположенный пенопласт на одном конце, помогает игрушке плавать под углом, чтобы улучшить видимость и облегчить поиск в воде.</p><p>Размер: 4 х 30 см.</p><p>Игрушки Ruffwear созданы для интерактивного использования – так веселее. Хоть и игрушки подходят для разных стилей игры, собаки могут быть серьезно настроенными в жевании, поэтому рекомендуется играть под присмотром. Если какая-либо часть игрушки открепится или отсоединится, заберите игрушку и выбросьте.</p>]]></description>
-<attribute_set code="9410">Іграшки для собак</attribute_set>
-<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
-<param paramcode="country_of_origin" name="Країна-виробник" valuecode="vnm">В&amp;#039;єтнам</param>
-<param paramcode="78" name="Колір виробника" valuecode="lcjfhn4e">помаранчевий</param>
-<param paramcode="10060" name="Тип іграшки" valuecode="98dad8b296831185febe045c60d75675">іграшки-апорт</param>
-<param paramcode="10077" name="Матеріал" valuecode="ad2b53ed3c37ca51e78341bb69412959">каучук</param>
-<param paramcode="12097" name="Базовий колір" valuecode="0820c9c4601c3f21afd927638b26c101">помаранчевий</param>
-<param paramcode="10068" name="Розмір собаки" valuecode="3070cca8ae9a0486f0a3037acbb1c8c6">для всіх</param>
-<param paramcode="10072" name="Вікова категорія" valuecode="332a76167905e63acd1376bff246153e">для всіх</param>
-<param paramcode="10095" name="Чищення зубів" valuecode="4410a7a44580581b3dfdc0e3c0696c43">ні</param>
-<param paramcode="10111" name="Ароматизована" valuecode="1135beafeed586e58a53215a119ef29a">ні</param>
-<param paramcode="10135" name="Світиться у темряві" valuecode="4347745784d80f8b8f0d11e05ee9d8c0">ні</param>
-<param paramcode="10137" name="Пищалка" valuecode="c9e0bce1627ad62a7bef9dfa2195426c">ні</param>
-<param paramcode="10148" name="З мотузкою" valuecode="52bfe5089d396b14d289e95586f0623f">ні</param>
-<param paramcode="10152" name="З шипами" valuecode="daafbb4fad4fa9c2ba42638b662b0179">ні</param>
-<param paramcode="width" name="Ширина"><![CDATA[240]]></param>
-<param paramcode="height" name="Висота"><![CDATA[98]]></param>
-<param paramcode="length" name="Глибина"><![CDATA[170]]></param>
-<param paramcode="weight" name="Вага"><![CDATA[400]]></param>
-<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
-<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
-<param paramcode="barcodes" name="Штрих код"><![CDATA[748960000103]]></param>
-</offer>
 <offer id="TX41964" available="true">
 <price>1204.00</price>
 <availability>in_stock</availability>
@@ -72324,67 +71972,6 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[748960805142]]></param>
-</offer>
-<offer id="TX41980" available="false">
-<price>603.00</price>
-<availability>out_of_stock</availability>
-<category code="9410">Іграшки для собак</category>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41980-1.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41980-2.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41980-3.jpg</picture>
-<name lang="ua">Іграшка для собак Ruffwear Toadstool Зелений</name>
-<name lang="ru">Игрушка для собак Ruffwear Toadstool Зеленый</name>
-<description lang="ua"><![CDATA[<p>Пригощайте або приносьте іграшка Toadstool створена для обох.</p><ul><li>Завдяки грайливому, натхненному природою дизайну та барвистій естетиці вашому цуценяті ніколи не буде нудно з цією міцною і стійкою до жування іграшкою в їхній колекції.</li><li>Нестабільний відскок створює захоплюючу гру в принесення, тоді як дизайн роздачі ласощів ідеально підходить для інтерактивної гри.</li></ul><ul><li>Ця гумова іграшка з натурального латексу, створена для тих, хто помірно жує, поміщається в кидок для метання м яча стандартного розміру, її можна мити в посудомийній машині та схвалено FDA для контакту з їжею.</li><li>Стиль жування: помірнийСтиль гри: Fetch &amp; TreatРозміри: 6,35 см 6,35 см 7 см</li></ul>]]></description>
-<description lang="ru"><![CDATA[<p>Лакомство или апорт — игрушка Toadstool создана для обоих.</p><ul><li>Благодаря игривому, вдохновленному природой дизайну и красочной эстетике ваш щенок никогда не заскучает с этой прочной и устойчивой к жеванию игрушкой в ​​своей коллекции.</li><li>Неравномерные прыжки делают игру апорт увлекательной, а дизайн с выдачей лакомства идеально подходит для интерактивной игры.</li></ul><ul><li>Созданная для умеренных любителей жевания, эта игрушка из натурального латекса помещается в стандартный метатель мячей и безопасна для мытья в посудомоечной машине и одобрена FDA для контакта с пищевыми продуктами.</li><li>Стиль жевания: умеренныйСтиль игры: апорт и лакомствоРазмеры: 6,35 см × 6,35 см × 7 см</li></ul>]]></description>
-<attribute_set code="9410">Іграшки для собак</attribute_set>
-<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
-<param paramcode="country_of_origin" name="Країна-виробник" valuecode="vnm">В&amp;#039;єтнам</param>
-<param paramcode="78" name="Колір виробника" valuecode="kd4hovsb">зелений</param>
-<param paramcode="10060" name="Тип іграшки" valuecode="dca6a8a7401e17d8918a6646de40245d">жувальні</param>
-<param paramcode="10077" name="Матеріал" valuecode="ad2b53ed3c37ca51e78341bb69412959">каучук</param>
-<param paramcode="12097" name="Базовий колір" valuecode="4f06e3a687481542b424687ecf8d0e8e">зелений</param>
-<param paramcode="10068" name="Розмір собаки" valuecode="3070cca8ae9a0486f0a3037acbb1c8c6">для всіх</param>
-<param paramcode="10095" name="Чищення зубів" valuecode="4410a7a44580581b3dfdc0e3c0696c43">ні</param>
-<param paramcode="10111" name="Ароматизована" valuecode="1135beafeed586e58a53215a119ef29a">ні</param>
-<param paramcode="10135" name="Світиться у темряві" valuecode="4347745784d80f8b8f0d11e05ee9d8c0">ні</param>
-<param paramcode="10137" name="Пищалка" valuecode="c9e0bce1627ad62a7bef9dfa2195426c">ні</param>
-<param paramcode="10148" name="З мотузкою" valuecode="52bfe5089d396b14d289e95586f0623f">ні</param>
-<param paramcode="width" name="Ширина"><![CDATA[240]]></param>
-<param paramcode="height" name="Висота"><![CDATA[98]]></param>
-<param paramcode="length" name="Глибина"><![CDATA[170]]></param>
-<param paramcode="weight" name="Вага"><![CDATA[400]]></param>
-<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
-<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
-<param paramcode="barcodes" name="Штрих код"><![CDATA[748960713478]]></param>
-</offer>
-<offer id="TX41983" available="false">
-<price>1011.00</price>
-<availability>out_of_stock</availability>
-<category code="7366">Одяг для собак</category>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41983-1.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41983-2.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41983-3.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41983-4.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41983-5.jpg</picture>
-<name lang="ua">Шкарпетки для собак швидковисихаючі Ruffwear Bark&apos;n Boot 64/70 мм Блакитний</name>
-<name lang="ru">Носки для собак быстросохнущие Ruffwear Bark&apos;n Boot 64/70 мм Голубой</name>
-<description lang="ua"><![CDATA[<p>Ruffwear Bark'n Boot Liners — це спеціальні шкарпетки для собак, створені для покращення посадки, комфорту та ефективності використання собачого взуття. Завдяки продуманій в’язаній структурі та анатомічно сформованій конструкції шкарпетки повторюють форму лапи собаки, зменшуючи зайвий об’єм і полегшуючи процес взування.</p><p>Матеріал добре відводить вологу, швидко висихає та забезпечує комфорт навіть під час тривалих прогулянок. Звужена манжета надійно фіксує шкарпетку на лапі, запобігаючи сповзанню, у тому числі у собак із прибулим пальцем. Bark'n Boot Liners допомагають зменшити натирання та підвищують загальний комфорт під час носіння черевиків.</p><p>Для вибору розміру рекомендується орієнтуватися на розмір взуття для передніх лап собаки.</p><p><b>Особливості:</b></p><p><b>В’язана конструкція та анатомічна форма, що відповідає будові лапи собаки</b></p><p><b>Полегшують і пришвидшують взування собачих черевиків</b></p><p><b>Матеріал відводить вологу, швидко сохне та забезпечує комфорт</b></p><p><b>Звужена манжета утримує шкарпетку на лапі</b></p><p>Комплект із чотирьох шкарпеток.</p>]]></description>
-<description lang="ru"><![CDATA[<p>Ruffwear Bark'n Boot Liners — это специальные носки для собак, предназначенные для улучшения посадки, комфорта и эффективности использования собачьей обуви. Инженерная вязаная структура и анатомическая форма повторяют строение лапы собаки, уменьшая лишний объем и делая процесс надевания ботинок проще и удобнее.</p><p>Материал эффективно отводит влагу, быстро сохнет и обеспечивает комфорт даже во время длительных прогулок. Зауженная манжета надежно удерживает носок на лапе и предотвращает сползание, в том числе у собак с прибылым пальцем. Bark'n Boot Liners помогают снизить трение и повышают общий комфорт при ношении обуви.</p><p>При выборе размера рекомендуется ориентироваться на размер ботинок для передних лап собаки.</p><p><b>Особенности:</b></p><p><b>Вязаная конструкция и анатомическая форма, соответствующие строению лапы собаки</b></p><p><b>Упрощают и ускоряют надевание собачьей обуви</b></p><p><b>Материал отводит влагу, быстро сохнет и обеспечивает комфорт</b></p><p><b>Зауженная манжета надежно фиксирует носок на лапе</b></p><p>Поставляются в комплекте из четырех штук.</p>]]></description>
-<attribute_set code="7366">Одяг для собак</attribute_set>
-<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
-<param paramcode="country_of_origin" name="Країна-виробник" valuecode="vnm">В&amp;#039;єтнам</param>
-<param paramcode="12097" name="Базовий колір" valuecode="1bb311a4e0544d0fd17fe471fa81299c">блакитний</param>
-<param paramcode="9993" name="Колір" valuecode="8mk9in0ytjjov5po">блакитний</param>
-<param paramcode="5117" name="Сезон" valuecode="bdbbe8c30d26f0313b747b35d3aade8d,ecc5aee1c13bf91c6bc37c77a8ed8065">весна,осінь</param>
-<param paramcode="51" name="Вид" valuecode="59474de50f612">шкарпетки</param>
-<param paramcode="78" name="Колір виробника" valuecode="u2rqrf0q">блакитний</param>
-<param paramcode="width" name="Ширина"><![CDATA[340]]></param>
-<param paramcode="height" name="Висота"><![CDATA[98]]></param>
-<param paramcode="length" name="Глибина"><![CDATA[240]]></param>
-<param paramcode="weight" name="Вага"><![CDATA[300]]></param>
-<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
-<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
-<param paramcode="barcodes" name="Штрих код"><![CDATA[748960017576]]></param>
 </offer>
 <offer id="TX41996" available="true">
 <price>5054.00</price>
@@ -79266,38 +78853,6 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[9345719114886]]></param>
 </offer>
-<offer id="TX46375" available="false">
-<price>728.00</price>
-<availability>out_of_stock</availability>
-<category code="9410">Іграшки для собак</category>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX46375-1.jpg</picture>
-<name lang="ua">М&apos;яка іграшка для собак FuzzYard Лускунчик</name>
-<name lang="ru">Мягкая игрушка для собак FuzzYard Щелкунчик</name>
-<description lang="ua"><![CDATA[<p>Вишуканий погляд на святкову класику. Цей Лускунчик має впевнену поставу — стриманий, елегантний і безпомилково впізнаваний. Стильний акцент, що вдало поєднує традиції та сучасний дизайн.</p><p>Ваш улюбленець буде захоплений надовго завдяки м’якій текстурі іграшки та інтерактивному вбудованому пищику.</p><p>Колекція Life — це поєднання трендових палітр, тактильних текстур та високоякісних матеріалів, створених для власників, які цінують естетику у всьому — для себе і своїх тварин. Кожен матеріал FuzzYard Life ретельно відібраний із фокусом на відчуття та стиль, що дозволяє створювати витончені предмети, гармонійні у вашому просторі та надзвичайно комфортні для улюбленця.</p><p><b>Переваги:</b></p><p><b>Дизайн в Австралії</b></p><p><b>Бавовняна оболонка та поліефірний наповнювач</b></p><p><b>Вбудований пищик</b></p><p>Догляд:Делікатне машинне або ручне прання у холодній воді з подібними кольорами. Не вибілювати, не замочувати і не віддавати у хімчистку.</p><p>Розмір:14 × 6 × 36 см.</p>]]></description>
-<description lang="ru"><![CDATA[<p>Изысканное переосмысление праздничной классики. Этот Щелкунчик стоит уверенно и благородно — сдержанный, элегантный и безошибочно узнаваемый. Стильный акцент, который сочетает традиции и современность.</p><p>Ваш питомец будет увлечён игрушкой надолго благодаря её мягкой текстуре и встроенному игровому пищику.</p><p>Коллекция Life объединяет трендовые палитры, приятные текстуры и качественные материалы для владельцев, которые ценят эстетику во всем — и для себя, и для своих животных. Каждый материал FuzzYard Life тщательно отобран, чтобы достичь идеального баланса тактильности и визуальной утончённости, создавая вещи, которые гармонично вписываются в интерьер и обеспечивают максимальный комфорт питомцу.</p><p><b>Преимущества:</b></p><p><b>Дизайн в Австралии / отправка из Калифорнии</b></p><p><b>Хлопковая оболочка и наполнитель из полиэфирного волокна</b></p><p><b>Встроенный пищик</b></p><p>Размер:14 × 6 × 36 см.</p>]]></description>
-<attribute_set code="9410">Іграшки для собак</attribute_set>
-<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
-<param paramcode="country_of_origin" name="Країна-виробник" valuecode="aus">Австралія</param>
-<param paramcode="78" name="Колір виробника" valuecode="u2rqrf0q">блакитний</param>
-<param paramcode="10060" name="Тип іграшки" valuecode="373f72b659032fe55acaddbaf2c81b1c">м’які</param>
-<param paramcode="12097" name="Базовий колір" valuecode="1bb311a4e0544d0fd17fe471fa81299c">блакитний</param>
-<param paramcode="10068" name="Розмір собаки" valuecode="3070cca8ae9a0486f0a3037acbb1c8c6">для всіх</param>
-<param paramcode="10072" name="Вікова категорія" valuecode="332a76167905e63acd1376bff246153e">для всіх</param>
-<param paramcode="10077" name="Матеріал" valuecode="aeaae8cb4e2599f4bd85aa81dbcbe538">текстиль</param>
-<param paramcode="10095" name="Чищення зубів" valuecode="4410a7a44580581b3dfdc0e3c0696c43">ні</param>
-<param paramcode="10111" name="Ароматизована" valuecode="1135beafeed586e58a53215a119ef29a">ні</param>
-<param paramcode="10135" name="Світиться у темряві" valuecode="4347745784d80f8b8f0d11e05ee9d8c0">ні</param>
-<param paramcode="10137" name="Пищалка" valuecode="34f2ee6c2fc5265674c8985cb4b01f86">так</param>
-<param paramcode="10148" name="З мотузкою" valuecode="52bfe5089d396b14d289e95586f0623f">ні</param>
-<param paramcode="10152" name="З шипами" valuecode="daafbb4fad4fa9c2ba42638b662b0179">ні</param>
-<param paramcode="width" name="Ширина"><![CDATA[240]]></param>
-<param paramcode="height" name="Висота"><![CDATA[98]]></param>
-<param paramcode="length" name="Глибина"><![CDATA[170]]></param>
-<param paramcode="weight" name="Вага"><![CDATA[400]]></param>
-<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
-<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
-<param paramcode="barcodes" name="Штрих код"><![CDATA[9345719115616]]></param>
-</offer>
 <offer id="TX46378" available="true">
 <price>728.00</price>
 <availability>in_stock</availability>
@@ -83809,32 +83364,6 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[7071652041188]]></param>
-</offer>
-<offer id="TX48805" available="false">
-<price>1847.00</price>
-<availability>out_of_stock</availability>
-<category code="495">Посуд для тварин</category>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX48805-1.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX48805-2.jpg</picture>
-<name lang="ua">Набір мисок для собак Egg Back Home New Party Ø14.5 × В12 см Білий 2 шт</name>
-<name lang="ru">Набор мисок для собак Egg Back Home New Party Ø14.5 × В12 см Белый 2 шт</name>
-<description lang="ua"><![CDATA[<p>New Party Pet Bowl — набір із двох керамічних мисок для домашніх улюбленців, створений для тих, хто цінує не лише комфорт свого собаки чи кота, а й гармонію в інтер'єрі. Спокійний відтінок колекції New Party та лаконічний дизайн легко поєднуються з будь-яким стилем оселі.</p><p>Миски виготовлені з міцної кераміки (stoneware) та розроблені в Португалії. Вони чудово підходять для води, сухого або вологого корму й стануть ідеальним вибором для котів, собак малих порід або невеликих порцій корму.</p><p><b>Особливості:</b></p><p>Набір із 2 керамічних мисок;</p><p><b>виготовлені з міцної кераміки (stoneware);</b></p><p><b>підходять для води, сухого та вологого корму;</b></p><p><b>сучасний дизайн колекції New Party;</b></p><p><b>спокійний універсальний відтінок;</b></p><p><b>ручне виготовлення та глазурування;</b></p><p><b>розроблені в Португалії;</b></p><p>Кожна миска має унікальний відтінок, текстуру та фініш.</p><p><b>Характеристики:</b></p><p><b>матеріал: кераміка (stoneware);</b></p><p>Кількість у наборі: 2 шт.;</p><p>Розміри: Ø14,5 × H12 см.</p><p>Кожна миска виготовляється та покривається глазур'ю вручну. Незначні відмінності у кольорі, текстурі, тоні чи покритті є природною особливістю ручної роботи та підтверджують автентичність виробу.</p>]]></description>
-<description lang="ru"><![CDATA[<p>New Party Pet Bowl — набор из двух керамических мисок для домашних питомцев, созданный для тех, кто ценит не только комфорт своей собаки или кошки, но и гармонию в интерьере. Спокойный оттенок коллекции New Party и лаконичный дизайн легко вписываются в любой стиль дома.</p><p>Миски изготовлены из прочной керамики (stoneware) и разработаны в Португалии. Они отлично подходят для воды, сухого и влажного корма и станут идеальным выбором для кошек, собак мелких пород или небольших порций корма.</p><p><b>Особенности:</b></p><p>Набор из 2 керамических мисок;</p><p><b>изготовлены из прочной керамики (stoneware);</b></p><p><b>подходят для воды, сухого и влажного корма;</b></p><p><b>современный дизайн коллекции New Party;</b></p><p><b>спокойный универсальный оттенок;</b></p><p><b>ручная работа и ручное глазурование;</b></p><p><b>разработаны в Португалии;</b></p><p>Каждая миска имеет уникальный оттенок, текстуру и отделку.</p><p><b>Характеристики:</b></p><p><b>материал: керамика (stoneware);</b></p><p>Количество в наборе: 2 шт.;</p><p>Размеры: Ø14,5 × H12 см.</p><p>Каждая миска изготавливается и покрывается глазурью вручную. Небольшие различия в цвете, тоне, текстуре и финишном покрытии являются естественной особенностью ручной работы и подчёркивают уникальность каждого изделия.</p>]]></description>
-<attribute_set code="495">Посуд для тварин</attribute_set>
-<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
-<param paramcode="country_of_origin" name="Країна-виробник" valuecode="prt">Португалія</param>
-<param paramcode="11383" name="Призначення" valuecode="e5c731a39b5b9cea0e5b85adab8d3a0d">для собак</param>
-<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
-<param paramcode="2481" name="Матеріал" valuecode="gkzh5fcd">кераміка</param>
-<param paramcode="1120" name="Призначення" valuecode="32800b8b14187e11bd4fd5d4151c7140">для собак</param>
-<param paramcode="11350" name="Вид посуду" valuecode="f1e9887b3698a9e34bacaa27991901c4">набір</param>
-<param paramcode="width" name="Ширина"><![CDATA[240]]></param>
-<param paramcode="height" name="Висота"><![CDATA[98]]></param>
-<param paramcode="length" name="Глибина"><![CDATA[170]]></param>
-<param paramcode="weight" name="Вага"><![CDATA[400]]></param>
-<param paramcode="measure" name="Міра виміру" valuecode="measure_package">уп.</param>
-<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
-<param paramcode="barcodes" name="Штрих код"><![CDATA[5600808381575]]></param>
 </offer>
 <offer id="TX48806" available="true">
 <price>1847.00</price>
@@ -124968,6 +124497,477 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
+<offer id="TX28254" available="false">
+<price>755.00</price>
+<availability>out_of_stock</availability>
+<category code="7372">Нашийники для тварин</category>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX28254-1.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX28254-2.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX28254-3.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX28254-4.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX28254-5.jpg</picture>
+<name lang="ua">Нашийник для собак пом&apos;якшений Wolters Professional Comfort 4 40-45 см / 30 мм Бордовий</name>
+<name lang="ru">Ошейник для собак смягченный Wolters Professional Comfort 4 40-45 см / 30 мм Бордовый</name>
+<description lang="ua"><![CDATA[<p>Нашийник Wolters Professional Comfort Dog відзначається особливою зручністю завдяки своїй екстра-товстій підкладці.</p><p>Зовнішня частина виготовлена з міцного нейлону, всередині обшита м'яким неопреном. Міцні та надійні швидкороз’ємні застібки гарантують, що нашийник легко та швидко одягається та знімається. Гнучке регулювання забезпечує ідеальну посадку. Завдяки вбудованому механізму розвантаження на застібку не діє сила натяжіння, що запобігає випадковому відкриванню застібки.</p><p><b>Порада з чистки:</b></p><p>Нашийник можна прати в мішку для білизни в делікатному режимі при температурі не вище 30 градусів C. Після прання ретельно висушіть металеву фурнітуру для запобігання іржавінню.</p><p><b>Деталі продукту:</b></p><p><b>Дуже зручно носити;</b></p><p><b>Вбудований механізм розвантаження;</b></p><p><b>Доступні нашийники для великих собак;</b></p><p><b>Міцні швидкороз'ємні застібки;</b></p><p><b>Гнучко регулюється;</b></p><p>Можна прати.</p>]]></description>
+<description lang="ru"><![CDATA[<p>Ошейник Wolters Professional Comfort Dog отличается особым удобством благодаря своей экстра-толстой подкладке.</p><p>Наружная часть изготовлена из крепкого нейлона, внутри обшита мягким неопреном. Прочные и надежные быстроразъемные застежки гарантируют, что ошейник легко и быстро одевается и снимается. Гибкая регулировка обеспечивает идеальную посадку. Благодаря встроенному механизму разгрузки на застежку не действует сила натяжения, что предотвращает случайное открытие застежки.</p><p><b>Совет по чистке:</b></p><p>Ошейник можно стирать в мешке для белья в деликатном режиме при температуре не выше 30 градусов по Цельсию. После стирки тщательно высушите металлическую фурнитуру для предотвращения ржавения.</p><p><b>Детали продукта:</b></p><p><b>Очень удобно носить;</b></p><p><b>Встроенный механизм разгрузки;</b></p><p><b>Доступны ошейники для больших собак;</b></p><p><b>Прочные быстроразъемные застежки;</b></p><p><b>Гибко регулируется;</b></p><p>Можно стирать.</p>]]></description>
+<attribute_set code="7372">Нашийники для тварин</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="96830e0adc10474891d9ec5ea3244019">Wolters</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="deu">Німеччина</param>
+<param paramcode="78" name="Колір виробника" valuecode="hbac10n7">бордовий</param>
+<param paramcode="9993" name="Колір" valuecode="ffddd3d2164c9d78ffcfff6336344c94">бордовий</param>
+<param paramcode="11398" name="Призначення" valuecode="a4d6641518402653084dd5a7fc3a3c74">для собак</param>
+<param paramcode="1120" name="Призначення" valuecode="32800b8b14187e11bd4fd5d4151c7140">для собак</param>
+<param paramcode="2481" name="Матеріал" valuecode="xbo7axp2">нейлон</param>
+<param paramcode="11397" name="Вид амуніції" valuecode="37c5bdb41ff0e5cc93a9d59fc3f58792">звичайний</param>
+<param paramcode="12097" name="Базовий колір" valuecode="c0ac579117df213cfe2a942ace8f1eca">червоний</param>
+<param paramcode="width" name="Ширина"><![CDATA[170]]></param>
+<param paramcode="height" name="Висота"><![CDATA[98]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[120]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[200]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="barcodes" name="Штрих код"><![CDATA[4019008604833]]></param>
+</offer>
+<offer id="TX30585" available="false">
+<price>2455.00</price>
+<availability>out_of_stock</availability>
+<category code="7366">Одяг для собак</category>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30585-1.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30585-2.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30585-3.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30585-5.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30585-6.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30585-7.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30585-8.jpg</picture>
+<name lang="ua">Черевики для собак Ruffwear Grip Trex 51 мм Чорний</name>
+<name lang="ru">Ботинки для собак Ruffwear Grip Trex 51 мм Черный</name>
+<description lang="ua"><![CDATA[<p>Черевики для собак Grip Trex встановлюють нові стандарти взуття для собак, призначених для подорожей пішки, велосипедних прогулянок, бігу або подорожей природою разом з господарями.</p><p>З черевиками Grip Trex ваші вихованці можуть легко долати далекі відстані завдяки міцній і гнучкій підошві Vibram, розробленій Ruffwear, що забезпечує виняткове зчеплення та захист на різноманітній місцевості. Дихаючий верх із сітки забезпечує хорошу вентиляцію, а система застібок поєднує в собі липучку та фурнітуру, яка охоплює найвужчу частину ноги собаки, забезпечуючи надійну посадку.</p><p>Рекомендується перевірити систему застібки та, при необхідності, відрегулювати її через 15 хвилин після початку носіння та протягом усього часу пригоди.</p><p>Черевики поставляються комплектом із двох штук. Оскільки у багатьох собак передні лапи ширші за задні, ми рекомендуємо замовляти черевики комплектами по два, щоб забезпечити відповідну посадку як для передніх, так і для задніх лап.</p>]]></description>
+<description lang="ru"><![CDATA[<p>Ботинки для собак Grip Trex устанавливают новые стандарты обуви для собак, предназначенной для путешествий пешком, велосипедных прогулок, бега или путешествий по природе вместе с хозяевами.</p><p>С ботинками Grip Trex ваши питомцы могут без труда преодолевать дальние расстояния благодаря прочной и гибкой подошве Vibram, разработанной Ruffwear, обеспечивающей исключительное сцепление и защиту на разнообразной местности. Дышащий верх из сетки обеспечивает хорошую вентиляцию, а система застежек сочетает в себе липучку и фурнитуру, которая обхватывает самую узкую часть ноги собаки, обеспечивая надежную посадку.</p><p>Рекомендуется проверить систему застежки и, при необходимости, отрегулировать ее через 15 минут после начала ношения и в течение всего времени приключения.</p><p>Ботинки поставляются комплектом из двух штук. Поскольку у многих собак передние лапы шире задних, мы рекомендуем заказывать ботинки комплектами по два, чтобы обеспечить подходящую посадку как для передних, так и для задних лап.</p>]]></description>
+<attribute_set code="7366">Одяг для собак</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="vnm">В&amp;#039;єтнам</param>
+<param paramcode="12097" name="Базовий колір" valuecode="3ec160321d45b95cf3a540ad3a2bf896">чорний</param>
+<param paramcode="9993" name="Колір" valuecode="dthtgp8p">чорний</param>
+<param paramcode="5117" name="Сезон" valuecode="3f12f16d16a12b55d7d076fb6a685e33,ecc5aee1c13bf91c6bc37c77a8ed8065,bdbbe8c30d26f0313b747b35d3aade8d,9f936dee0f5373d5dfa0d21bbeff7409">зима,осінь,весна,літо</param>
+<param paramcode="78" name="Колір виробника" valuecode="ff8cwdpi">чорний</param>
+<param paramcode="4905" name="Матеріал" valuecode="ypkjca4o">поліестер</param>
+<param paramcode="51" name="Вид" valuecode="595bb1adaad02">черевики</param>
+<param paramcode="width" name="Ширина"><![CDATA[340]]></param>
+<param paramcode="height" name="Висота"><![CDATA[98]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[240]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[300]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="barcodes" name="Штрих код"><![CDATA[748960540579]]></param>
+</offer>
+<offer id="TX30592" available="false">
+<price>2455.00</price>
+<availability>out_of_stock</availability>
+<category code="7366">Одяг для собак</category>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30592-1.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30592-2.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30592-5.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30592-4.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30592-6.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30592-7.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30592-8.jpg</picture>
+<name lang="ua">Черевики для собак Ruffwear Grip Trex 44 мм Червоний</name>
+<name lang="ru">Ботинки для собак Ruffwear Grip Trex 44 мм Красный</name>
+<description lang="ua"><![CDATA[<p>Черевики для собак Grip Trex встановлюють нові стандарти взуття для собак, призначених для подорожей пішки, велосипедних прогулянок, бігу або подорожей природою разом з господарями.</p><p>З черевиками Grip Trex ваші вихованці можуть легко долати далекі відстані завдяки міцній і гнучкій підошві Vibram, розробленій Ruffwear, що забезпечує виняткове зчеплення та захист на різноманітній місцевості. Дихаючий верх із сітки забезпечує хорошу вентиляцію, а система застібок поєднує в собі липучку та фурнітуру, яка охоплює найвужчу частину ноги собаки, забезпечуючи надійну посадку.</p><p>Рекомендується перевірити систему застібки та, при необхідності, відрегулювати її через 15 хвилин після початку носіння та протягом усього часу пригоди.</p><p>Черевики поставляються комплектом із двох штук. Оскільки у багатьох собак передні лапи ширші за задні, ми рекомендуємо замовляти черевики комплектами по два, щоб забезпечити відповідну посадку як для передніх, так і для задніх лап.</p>]]></description>
+<description lang="ru"><![CDATA[<p>Ботинки для собак Grip Trex устанавливают новые стандарты обуви для собак, предназначенной для путешествий пешком, велосипедных прогулок, бега или путешествий по природе вместе с хозяевами.</p><p>С ботинками Grip Trex ваши питомцы могут без труда преодолевать дальние расстояния благодаря прочной и гибкой подошве Vibram, разработанной Ruffwear, обеспечивающей исключительное сцепление и защиту на разнообразной местности. Дышащий верх из сетки обеспечивает хорошую вентиляцию, а система застежек сочетает в себе липучку и фурнитуру, которая обхватывает самую узкую часть ноги собаки, обеспечивая надежную посадку.</p><p>Рекомендуется проверить систему застежки и, при необходимости, отрегулировать ее через 15 минут после начала ношения и в течение всего времени приключения.</p><p>Ботинки поставляются комплектом из двух штук. Поскольку у многих собак передние лапы шире задних, мы рекомендуем заказывать ботинки комплектами по два, чтобы обеспечить подходящую посадку как для передних, так и для задних лап.</p>]]></description>
+<attribute_set code="7366">Одяг для собак</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="vnm">В&amp;#039;єтнам</param>
+<param paramcode="12097" name="Базовий колір" valuecode="c0ac579117df213cfe2a942ace8f1eca">червоний</param>
+<param paramcode="9993" name="Колір" valuecode="1fokcymb4ngj5yyd">червоний</param>
+<param paramcode="5117" name="Сезон" valuecode="3f12f16d16a12b55d7d076fb6a685e33,ecc5aee1c13bf91c6bc37c77a8ed8065,bdbbe8c30d26f0313b747b35d3aade8d,9f936dee0f5373d5dfa0d21bbeff7409">зима,осінь,весна,літо</param>
+<param paramcode="78" name="Колір виробника" valuecode="5uooq3p5">червоний</param>
+<param paramcode="4905" name="Матеріал" valuecode="ypkjca4o">поліестер</param>
+<param paramcode="51" name="Вид" valuecode="595bb1adaad02">черевики</param>
+<param paramcode="width" name="Ширина"><![CDATA[340]]></param>
+<param paramcode="height" name="Висота"><![CDATA[98]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[240]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[300]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="barcodes" name="Штрих код"><![CDATA[748960416683]]></param>
+</offer>
+<offer id="TX30762" available="false">
+<price>3417.00</price>
+<availability>out_of_stock</availability>
+<category code="7376">Шлейки для тварин</category>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30762-1.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30762-2.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30762-3.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30762-4.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30762-5.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30762-6.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30762-7.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30762-8.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30762-9.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30762-10.jpg</picture>
+<name lang="ua">Легка шлейка для собак Ruffwear Flagline XS 43-56 см Зелений</name>
+<name lang="ru">Легкая шлейка для собак Ruffwear Flagline XS 43-56 см Зеленый</name>
+<description lang="ua"><![CDATA[<p>Flagline Harness є легкою і зручною шлейкою з гнучкою конструкцією, яка дозволяє собакам зберігати активність від прогулянок сільською місцевістю до подолання повсякденних перешкод.</p><p>Ручка та панель на грудях та животі, що розподіляє навантаження, полегшують підйом, а її мінімалістичний дизайн підходить для тривалого носіння протягом усього дня. Широкі можливості регулювання та простота включення/вимикання роблять Flagline безпечною та зручною, що робить її кращою шлейкою для надання собакам додаткового імпульсу та більшої свободи, коли перед ними не найрівніший шлях.</p><p>Шлейка має легку конструкцію, широкі можливості регулювання та стійку до забруднення підкладку, яка легко очищається від бруду та шерсті. Балансований та зручний підйом забезпечується м'якою ручкою та панеллю для розподілу навантаження на грудях та животі. Три точки кріплення повідця включають алюмінієве V-подібне кільце на спині і дві посилені петлі: одну на грудях для собак, схильних до тяги, і іншу на спині.</p>]]></description>
+<description lang="ru"><![CDATA[<p>Flagline Harness представляет собой легкую и удобную шлейку с гибкой конструкцией, которая позволяет собакам сохранять активность от прогулок по сельской местности до преодоления повседневных препятствий.</p><p>Ручка и панель на груди и животе, распределяющая нагрузку, облегчают подъем, а ее минималистичный дизайн подходит для длительного ношения в течение всего дня. Широкие возможности регулировки и простота включения/выключения делают Flagline безопасной и удобной, что делает ее предпочтительной шлейкой для предоставления собакам дополнительного импульса и большей свободы, когда перед ними не самый ровный путь.</p><p>Шлейка обладает легкой конструкцией, широкими возможностями регулировки и устойчивой к загрязнению подкладкой, которая легко очищается от грязи и шерсти. Балансированный и удобный подъем обеспечивается мягкой ручкой и панелью для распределения нагрузки на груди и животе. Три точки крепления поводка включают в себя алюминиевое V-образное кольцо на спине и две усиленные петли: одну на груди для собак, склонных к тяге, и другую на спине.</p>]]></description>
+<attribute_set code="7376">Шлейки для тварин</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="vnm">В&amp;#039;єтнам</param>
+<param paramcode="9993" name="Колір" valuecode="b9f6zzbllpjc75ur">зелений</param>
+<param paramcode="1120" name="Призначення" valuecode="32800b8b14187e11bd4fd5d4151c7140">для собак</param>
+<param paramcode="12097" name="Базовий колір" valuecode="4f06e3a687481542b424687ecf8d0e8e">зелений</param>
+<param paramcode="12599" name="Розмір" valuecode="f3ae92accec7bd385193fc7756c28265">XS</param>
+<param paramcode="78" name="Колір виробника" valuecode="kd4hovsb">зелений</param>
+<param paramcode="2481" name="Матеріал" valuecode="arscw9nf">поліестер</param>
+<param paramcode="11357" name="Розмір" valuecode="cd016a229dc1ba3a2f97cc2400d00f8e">для малих порід</param>
+<param paramcode="11396" name="Тип амуніції" valuecode="24604d1743099bbffec087c64f7607b8">шлея</param>
+<param paramcode="11398" name="Призначення" valuecode="a4d6641518402653084dd5a7fc3a3c74">для собак</param>
+<param paramcode="width" name="Ширина"><![CDATA[170]]></param>
+<param paramcode="height" name="Висота"><![CDATA[98]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[120]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[200]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="barcodes" name="Штрих код"><![CDATA[748960603854]]></param>
+</offer>
+<offer id="TX31022" available="false">
+<price>1204.00</price>
+<availability>out_of_stock</availability>
+<category code="9410">Іграшки для собак</category>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX31022-2.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX31022-3.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX31022-4.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX31022-5.jpg</picture>
+<name lang="ua">Фрісбі для собак Ruffwear Hydro Plane L Помаранчевий</name>
+<name lang="ru">Фрисби для собак Ruffwear Hydro Plane L Оранжевый</name>
+<description lang="ua"><![CDATA[<p>Для собак, які обожнюють ігри всюди, плавучий фрісбі Hydro Plane піднімається на висоту як у сніг, так і на воді, забезпечуючи можливість грати у будь-яку пору року. Відмінно підійде песикам, які тільки вчаться апортуванню: м'яка конструкція допомагає відчути себе впевненіше. Велике кільце легко хапати, і воно може надихнути на гру в перетяжки, що робить його ідеальним для тренувань, занять спортом та просто чудового проведення часу.</p><p>Іграшки Ruffwear призначені для інтерактивного використання – це робить гру веселішою. Хоча і іграшки підходять для різних стилів гри, собаки можуть бути енергійними та наполегливими у жуванні, тому рекомендується грати під наглядом. Якщо будь-яка частина іграшки відкріпиться або відірветься, заберіть іграшку та викиньте.</p><p>L: 30.5 см.</p><p>M: 23 см.</p>]]></description>
+<description lang="ru"><![CDATA[<p>Для собак, которые обожают игры везде и всюду, плавучий фрисби Hydro Plane поднимается на высоту как в снег, так и на воде, обеспечивая возможность играть в любое время года. Отлично подойдет песикам, которые только учатся апортировке: мягкая конструкция помогает почувствовать себя увереннее. Большое кольцо легко хватать, и оно может вдохновить на игру в перетяжки, что делает его идеальным для тренировок, занятий спортом и просто отличного времяпрепровождения.</p><p>Игрушки Ruffwear предназначены для интерактивного использования - это делает игру более веселой. Хоть и игрушки подходят для разных стилей игры, собаки могут быть энергичными и настойчивыми в жевании, поэтому рекомендуется играть под присмотром. Если какая-либо часть игрушки открепится или оторвется, заберите игрушку и выбросьте.</p><p>L: 30.5 см.</p><p>M: 23 см.</p>]]></description>
+<attribute_set code="9410">Іграшки для собак</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="vnm">В&amp;#039;єтнам</param>
+<param paramcode="78" name="Колір виробника" valuecode="lcjfhn4e">помаранчевий</param>
+<param paramcode="10077" name="Матеріал" valuecode="e598c3b6ce4247d1e132009d1967a983">нейлон</param>
+<param paramcode="12097" name="Базовий колір" valuecode="0820c9c4601c3f21afd927638b26c101">помаранчевий</param>
+<param paramcode="10060" name="Тип іграшки" valuecode="98dad8b296831185febe045c60d75675">іграшки-апорт</param>
+<param paramcode="10067" name="Вид іграшки" valuecode="070f42b0cb8686b34ed3df6abd9c0033">фризбі</param>
+<param paramcode="10072" name="Вікова категорія" valuecode="b0e2bd8480af389ada3dd4097e196970">дорослі</param>
+<param paramcode="10095" name="Чищення зубів" valuecode="4410a7a44580581b3dfdc0e3c0696c43">ні</param>
+<param paramcode="10111" name="Ароматизована" valuecode="1135beafeed586e58a53215a119ef29a">ні</param>
+<param paramcode="10135" name="Світиться у темряві" valuecode="4347745784d80f8b8f0d11e05ee9d8c0">ні</param>
+<param paramcode="10137" name="Пищалка" valuecode="c9e0bce1627ad62a7bef9dfa2195426c">ні</param>
+<param paramcode="10148" name="З мотузкою" valuecode="52bfe5089d396b14d289e95586f0623f">ні</param>
+<param paramcode="10152" name="З шипами" valuecode="daafbb4fad4fa9c2ba42638b662b0179">ні</param>
+<param paramcode="width" name="Ширина"><![CDATA[240]]></param>
+<param paramcode="height" name="Висота"><![CDATA[98]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[170]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[400]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="barcodes" name="Штрих код"><![CDATA[748960222871]]></param>
+</offer>
+<offer id="TX32165" available="false">
+<price>260.00</price>
+<availability>out_of_stock</availability>
+<category code="7933">Ласощі для собак</category>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX32165-1.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX32165-2.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX32165-4.jpg</picture>
+<name lang="ua">Мʼясні натуральні ласощі для собак Chewies 100% Кролик 75 г</name>
+<name lang="ru">Мясное натуральное лакомство для собак Chewies 100% Кролик 75 г</name>
+<description lang="ua"><![CDATA[<p>Наші натуральні ласощі для собак не лише приваблюють своєю зручною формою, але й наповнені насиченим м’ясним смаком, що неодмінно сподобається вашому улюбленцю. Завдяки високому вмісту м’яса – 98% чистого м’язового м’яса – ці ласощі стануть справжнім гастрономічним відкриттям навіть для найвибагливіших хвостиків. У лінійці представлено різні види: яловичина, заєць, кенгуру та багато інших – кожен з них дарує неперевершений смак і користь.</p><p>Ласощі відзначаються не тільки чудовими смаковими якостями, а й високим вмістом білка, необхідного для підтримки здоров’я та активності собаки. Вони не містять зерна, цукру чи штучних добавок – лише натуральні інгредієнти, що приносять користь.</p><p><b>Основні переваги:</b></p><p>Понад 90% чистого м’язового м’яса.</p><p><b>Мінімальний список інгредієнтів – лише корисні складові</b></p><p><b>Високий вміст білка для енергії та витривалості</b></p><p><b>Насичений смак, що сподобається навіть вибагливим собакам</b></p><p><b>Беззернова формула – ідеально для чутливого травлення</b></p><p><b>Без цукру та штучних добавок</b></p><p>Підходить для цуценят та літніх собак.</p>]]></description>
+<description lang="ru"><![CDATA[<p>Наше натуральное лакомство для собак не только привлекает своей удобной формой, но и наполнено насыщенным мясным вкусом, что непременно понравится вашему любимцу. Благодаря высокому содержанию мяса – 98% чистого мышечного мяса – это лакомство станет настоящим гастрономическим открытием даже для самых взыскательных хвостиков. В линейке представлены разные виды: говядина, заяц, кенгуру и много других – каждый из них дарит непревзойденный вкус и пользу.</p><p>Лакомство отличается не только превосходными вкусовыми качествами, но и высоким содержанием белка, необходимого для поддержания здоровья и активности собаки. Они не содержат зерна, сахара или искусственных добавок – только натуральные ингредиенты, приносящие пользу.</p><p><b>Основные преимущества:</b></p><p>Более 90% чистого мышечного мяса.</p><p><b>Минимальный список ингредиентов – только полезные составляющие</b></p><p><b>Высокое содержание белка для энергии и выносливости</b></p><p><b>Насыщенный вкус, который понравится даже требовательным собакам</b></p><p><b>Беззерновая формула – идеально для чувствительного пищеварения</b></p><p><b>Без сахара и искусственных добавок</b></p><p>Подходит для щенков и пожилых собак.</p>]]></description>
+<attribute_set code="7933">Ласощі для собак</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="b21200d53467485180ca77628ee31775">Chewies</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="deu">Німеччина</param>
+<param paramcode="12481" name="Вага" valuecode="93e135c0b08eac9f352b88af9a1bfeeb">75 г</param>
+<param paramcode="11357" name="Розмір" valuecode="58f875b9e149880d5fc48a426749888b">для усіх порід</param>
+<param paramcode="11359" name="Призначення корму" valuecode="4299537583348623545809aa315dcc11">для дресури</param>
+<param paramcode="51" name="Вид" valuecode="ytvfzulwpcn8ujek">сосиски</param>
+<param paramcode="width" name="Ширина"><![CDATA[170]]></param>
+<param paramcode="height" name="Висота"><![CDATA[98]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[120]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[82]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="barcodes" name="Штрих код"><![CDATA[4262437741352]]></param>
+</offer>
+<offer id="TX40397" available="false">
+<price>1319.00</price>
+<availability>out_of_stock</availability>
+<category code="7372">Нашийники для тварин</category>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX40397-1.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX40397-2.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX40397-3.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX40397-4.jpg</picture>
+<name lang="ua">Нашийник для собак Non-stop dogwear Roam Чорний 2XL</name>
+<name lang="ru">Ошейник для собак Non-stop dogwear Roam Черный 2XL</name>
+<description lang="ua"><![CDATA[<p>Roam Collar – це міцний та зручний нашийник, створений для активного повсякденного життя собак і їх власників. Завдяки ергономічній конструкції та м’якому неопреновому підкладу, він рівномірно розподіляє тиск і забезпечує комфорт навіть при натягу повідка.</p><p><b>Переваги Roam Collar:</b></p><ul><li>Регульована конструкція – ідеально підходить для собак будь-якого розміру</li><li>Надійна застібка – легко одягається та знімається</li><li>М’яка неопренова підкладка – запобігає натиранню</li><li>Світловідбивні елементи – покращують видимість у темряві</li><li>Зміцнені зони з Hypalon – для довговічності та зносостійкості</li><li>Легке та міцне алюмінієве кільце – велике D-кільце для зручного кріплення повідка</li></ul><p><b>Ідеально підходить для:</b></p><p><b>Прогулянок у місті та на природі</b></p><p><b>Активного способу життя</b></p><p><b>Безпечних вечірніх виходів завдяки світловідбивним елементам</b></p><p>З Roam Collar ваш собака отримує максимальний комфорт і безпеку, а ви – надійний аксесуар для щоденних пригод.</p>]]></description>
+<description lang="ru"><![CDATA[<p>Roam Collar – это крепкий и удобный ошейник, предназначенный для активной повседневной жизни собак и их владельцев. Благодаря эргономичной конструкции и мягкому неопреновому подкладу он равномерно распределяет давление и обеспечивает комфорт даже при натяжении поводка.</p><p><b>Преимущества Roam Collar:</b></p><ul><li>Регулируемая конструкция – идеально подходит для собак любого размера</li><li>Надежная застежка – легко одевается и снимается.</li><li>Мягкая неопреновая подкладка – предотвращает натирание</li><li>Светоотражающие элементы – улучшают видимость во тьме</li><li>Укрепленные зоны с Hypalon – для долговечности и износостойкости</li><li>Легкое и крепкое алюминиевое кольцо – большое D-кольцо для удобного крепления поводка.</li></ul><p><b>Идеально подходит для:</b></p><p><b>Прогулок в городе и на природе</b></p><p><b>Активный образ жизни</b></p><p><b>Безопасных вечерних выходов благодаря светоотражающим элементам</b></p><p>С Roam Collar ваша собака получает максимальный комфорт и безопасность, а вы – надежный аксессуар для ежедневных приключений.</p>]]></description>
+<attribute_set code="7372">Нашийники для тварин</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="nor">Норвегія</param>
+<param paramcode="78" name="Колір виробника" valuecode="ff8cwdpi">чорний</param>
+<param paramcode="9993" name="Колір" valuecode="dthtgp8p">чорний</param>
+<param paramcode="11398" name="Призначення" valuecode="a4d6641518402653084dd5a7fc3a3c74">для собак</param>
+<param paramcode="12097" name="Базовий колір" valuecode="3ec160321d45b95cf3a540ad3a2bf896">чорний</param>
+<param paramcode="1120" name="Призначення" valuecode="32800b8b14187e11bd4fd5d4151c7140">для собак</param>
+<param paramcode="2481" name="Матеріал" valuecode="arscw9nf">поліестер</param>
+<param paramcode="11397" name="Вид амуніції" valuecode="37c5bdb41ff0e5cc93a9d59fc3f58792">звичайний</param>
+<param paramcode="width" name="Ширина"><![CDATA[170]]></param>
+<param paramcode="height" name="Висота"><![CDATA[98]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[120]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[200]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="barcodes" name="Штрих код"><![CDATA[7071652034791]]></param>
+</offer>
+<offer id="TX40786" available="false">
+<price>3167.00</price>
+<availability>out_of_stock</availability>
+<category code="7376">Шлейки для тварин</category>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX40786-1.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX40786-2.jpg</picture>
+<name lang="ua">Шлейка для собак Non-stop dogwear Line harness 5.0 RP signature edition Фіолетовий/Рожевий 1</name>
+<name lang="ru">Шлея для собак Non-stop dogwear Line harness 5.0 RP signature edition Фиолетовый/Розовый 1</name>
+<description lang="ua"><![CDATA[<p>Line Harness 5.0 – це зручна та універсальна коротка шлейка, розроблена для хайкінгу, трекінгу та щоденних прогулянок. Завдяки ергономічному дизайну вона забезпечує максимальний комфорт і свободу рухів собаки.</p><p><b>Багатофункціональність</b></p><p><b>Шлейка має кілька точок кріплення повідця:</b></p><ul><li>На спині – для звичайних прогулянок.</li><li>Під грудьми – для трекінгового повідця, що запобігає заплутуванню.</li><li>На грудях (від розміру 3) – для м’якого контролю тяги.</li></ul><p><b>Зручна та безпечна</b></p><p>Y-подібний виріз у зоні шиї не обмежує рух плечей і не ускладнює дихання. М’яка внутрішня підкладка без твердих швів запобігає натиранню. Шлейка регулюється в області грудей, а міцні пряжки Duraflex дозволяють легко надягати та знімати її.</p><p><b>Міцні та функціональні матеріали</b></p><p>Виготовлена з міцного нейлону із вставками Hypalon у зонах найбільшого зносу. Закрита коміркова піна не вбирає воду, а світловідбивні елементи 3M покращують видимість у темряві.</p><p>Ідеальний вибір для собак, які цінують комфорт і свободу рухів.</p>]]></description>
+<description lang="ru"><![CDATA[<p>Line Harness 5.0 – это удобная и универсальная короткая подтяжка, разработанная для хайкинга, треккинга и ежедневных прогулок. Благодаря эргономичному дизайну, она обеспечивает максимальный комфорт и свободу движений собаки.</p><p><b>Многофункциональность</b></p><p><b>Шлейка имеет несколько точек крепления поводка:</b></p><ul><li>На спине – для обычных прогулок.</li><li>Под грудью – для трекингового поводка, предотвращающего запутывание.</li><li>На груди (от размера 3) – для мягкого контроля тяги.</li></ul><p><b>Удобная и безопасная</b></p><p>Y-образный вырез в зоне шеи не ограничивает движения плеч и не затрудняет дыхание. Мягкая внутренняя подкладка без твердых швов предотвращает натирку. Подтяжка регулируется в области груди, а прочные пряжки Duraflex позволяют легко надевать и снимать ее.</p><p><b>Прочные и функциональные материалы</b></p><p>Изготовлен из прочного нейлона со вставками Hypalon в зонах наибольшего износа. Закрытая ячеистая пена не впитывает воду, а светоотражающие элементы 3M улучшают видимость в темноте.</p><p>Идеальный выбор для собак, ценящих комфорт и свободу движений.</p>]]></description>
+<attribute_set code="7376">Шлейки для тварин</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="nor">Норвегія</param>
+<param paramcode="1120" name="Призначення" valuecode="32800b8b14187e11bd4fd5d4151c7140">для собак</param>
+<param paramcode="12097" name="Базовий колір" valuecode="57d9544692d9901c663d9372664e0288,af5820f4d82201e791b5ec6b99869faf">фіолетовий,рожевий</param>
+<param paramcode="78" name="Колір виробника" valuecode="7ccb7f0a5382d9235afdf9f207c0fc8a">фіолетовий із рожевим</param>
+<param paramcode="2481" name="Матеріал" valuecode="arscw9nf">поліестер</param>
+<param paramcode="11357" name="Розмір" valuecode="cd016a229dc1ba3a2f97cc2400d00f8e">для малих порід</param>
+<param paramcode="11396" name="Тип амуніції" valuecode="24604d1743099bbffec087c64f7607b8">шлея</param>
+<param paramcode="11398" name="Призначення" valuecode="a4d6641518402653084dd5a7fc3a3c74">для собак</param>
+<param paramcode="width" name="Ширина"><![CDATA[170]]></param>
+<param paramcode="height" name="Висота"><![CDATA[98]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[120]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[200]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="barcodes" name="Штрих код"><![CDATA[7071652016148]]></param>
+</offer>
+<offer id="TX41112" available="false">
+<price>6343.00</price>
+<availability>out_of_stock</availability>
+<category code="7366">Одяг для собак</category>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41112-1.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41112-2.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41112-3.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41112-4.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41112-5.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41112-6.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41112-7.jpg</picture>
+<name lang="ua">Зимова куртка для собак Non-stop dogwear Glacier wool jacket 3.0 Сірий 36</name>
+<name lang="ru">Зимняя куртка для собак Non-stop dogwear Glacier wool jacket 3.0 Серый 36</name>
+<description lang="ua"><![CDATA[<ul><li>Glacier wool jacket 3.0 — нове покоління зимового захисту.</li><li>Зима не має жодного шансу проти сили вовни.</li></ul><p>Ця утеплена куртка для собак виготовлена з природного функціонального волокна — мериносової вовни — у поєднанні з ECO-утеплювачем, що забезпечує виняткове тепло, комфорт і контроль вологості. Вона надійно захищає навіть у найсуворіших погодних умовах, не обмежуючи рухів вашого собаки.</p><p>Оновлена версія Glacier wool jacket 3.0 пропонує ще більше тепла, зручності й довговічності. Водовідштовхувальна та вітрозахисна зовнішня тканина ефективно протистоїть сильному снігу й легкому дощу, зберігаючи сухість і комфорт. Щільніший ECO-утеплювач у поєднанні з м’якою підкладкою з мериносової вовни дарує тепло навіть у найлютіші морози.</p><p>Мериносова вовна — це натуральний і стійкий матеріал з норвезькими традиціями, який чудово вбирає вологу, не створюючи відчуття сирості чи холоду. Вона дихає та підтримує оптимальну температуру тіла собаки як під час активності, так і під час відпочинку.</p><p>Куртка розроблена для активного використання: ергономічний крій забезпечує повну свободу рухів, навіть на високій швидкості. Завдяки 14 розмірам і 4 точкам регулювання вона ідеально підходить більшості собак.</p>]]></description>
+<description lang="ru"><![CDATA[<ul><li>Glacier wool jacket 3.0 — новое поколение зимней защиты.</li><li>Зиме не устоять перед силой шерсти.</li></ul><p>Эта утеплённая куртка для собак изготовлена из природного высокотехнологичного волокна — мериносовой шерсти — в сочетании с ECO-утеплителем, обеспечивая исключительное тепло, комфорт и контроль влаги. Куртка защищает даже в самых суровых погодных условиях, не ограничивая движений вашего питомца.</p><p>Обновлённая Glacier wool jacket 3.0 предлагает ещё больше тепла, комфорта и долговечности. Водоотталкивающая и ветрозащитная внешняя ткань выдерживает сильный снег и лёгкий дождь, сохраняя собаку сухой и уютной. Более плотный ECO-утеплитель в сочетании с мягкой подкладкой из мериносовой шерсти обеспечивает надёжное тепло даже в самые морозные дни.</p><p>Мериносовая шерсть — натуральный и экологичный материал с глубокими норвежскими традициями. Она прекрасно впитывает влагу, оставаясь сухой на ощупь, и эффективно регулирует температуру тела собаки, будь то холодная погода или восстановление после активности.</p><p>Куртка разработана для активного использования: эргономичный крой обеспечивает полную свободу движений даже при высокой скорости. Благодаря 14 размерам и 4 точкам регулировки она идеально подходит большинству собак.</p>]]></description>
+<attribute_set code="7366">Одяг для собак</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="nor">Норвегія</param>
+<param paramcode="11357" name="Розмір" valuecode="cd016a229dc1ba3a2f97cc2400d00f8e,e3d045c40679e25ef2e96d724eca500b">для малих порід,для середніх порід</param>
+<param paramcode="12097" name="Базовий колір" valuecode="59474de51f852">сірий</param>
+<param paramcode="12599" name="Розмір" valuecode="3e54338903387fd18f1d5056209d7c9d">M</param>
+<param paramcode="9993" name="Колір" valuecode="olc1g9pl">сірий</param>
+<param paramcode="5117" name="Сезон" valuecode="3f12f16d16a12b55d7d076fb6a685e33">зима</param>
+<param paramcode="51" name="Вид" valuecode="59474de50c575">куртка</param>
+<param paramcode="78" name="Колір виробника" valuecode="gsyiryzw">сірий</param>
+<param paramcode="4905" name="Матеріал" valuecode="ypkjca4o">поліестер</param>
+<param paramcode="width" name="Ширина"><![CDATA[340]]></param>
+<param paramcode="height" name="Висота"><![CDATA[98]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[240]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[300]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="barcodes" name="Штрих код"><![CDATA[7071652326131]]></param>
+</offer>
+<offer id="TX41712" available="false">
+<price>8395.00</price>
+<availability>out_of_stock</availability>
+<category code="493">Сумки, клітки та переноски для тварин</category>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41712-1.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41712-2.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41712-3.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41712-4.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41712-5.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41712-6.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41712-7.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41712-8.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41712-9.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41712-10.jpg</picture>
+<name lang="ua">Сумка-переноска для собак Palopa Weda Сіро-коричневий</name>
+<name lang="ru">Сумка-переноска для собак Palopa Weda Серо-коричневый</name>
+<description lang="ua"><![CDATA[<p><b>Стильна та функціональна сумка-переноска Weda – комфорт і безпека для вашого улюбленця</b></p><p>Сумка Weda – ідеальне рішення для власників собак вагою до 10 кг. Вона поєднує стильний дизайн, продуману ергономіку та надійні матеріали, забезпечуючи максимальний комфорт і безпеку вашого улюбленця як у подорожах, так і в повсякденному житті.</p><p><b>Основні переваги:</b></p><ul><li>Зручність у перенесенні – регульований ремінь і м’яка ручка дозволяють носити сумку на плечі або в руці без дискомфорту.</li><li>Оптимальна вентиляція – сітчасті вставки із застібкою-блискавкою гарантують хорошу циркуляцію повітря та огляд для собаки.</li><li>Комфорт для улюбленця – двосторонній знімний матрацик: одна сторона охолоджує, інша – зігріває.</li></ul><p>Легко переться при 40°C.</p><p>Максимальна безпека – інтегрований короткий повідець із карабіном надійно фіксує собаку та запобігає випадковому вискакуванню.</p><p>Практичність у використанні – зручна зовнішня кишеня для аксесуарів та додаткове відділення з еластичними стрічками для дрібниць.</p><p>Легкість у догляді – матеріали, що відштовхують воду та бруд, забезпечують довговічність і простоту очищення.</p><p>Зручність у подорожах – спеціальне кріплення дозволяє надійно фіксувати сумку на валізі для комфортного транспортування.</p>]]></description>
+<description lang="ru"><![CDATA[<p><b>Стильная и функциональная сумка-переноска Weda – комфорт и безопасность для вашего питомца</b></p><p>Сумка Weda – идеальное решение для владельцев собак весом до 10 кг. Она сочетает стильный дизайн, продуманную эргономику и надежные материалы, обеспечивая максимальный комфорт и безопасность вашего питомца как в путешествиях, так и в повседневной жизни.</p><p><b>Основные преимущества:</b></p><ul><li>Удобство в переноске – регулируемый ремень и мягкая ручка позволяют носить сумку на плече или в руке без дискомфорта.</li><li>Оптимальная вентиляция – сетчатые вставки с застежкой-молнией гарантируют хорошую циркуляцию воздуха и обзор для собаки.</li><li>Комфорт для питомца – двусторонний съемный матрасик: одна сторона охлаждает, другая – согревает.</li></ul><p>Легко стирается при 40°C.</p><p>Максимальная безопасность – интегрированный короткий поводок с карабином надежно фиксирует собаку и предотвращает случайное выпрыгивание.</p><p>Практичность в использовании – удобный внешний карман для аксессуаров и дополнительное отделение с эластичными лентами для мелочей.</p><p>Легкость в уходе – материалы, отталкивающие воду и грязь, обеспечивают долговечность и простоту очистки.</p><p>Удобство в путешествиях – специальное крепление позволяет надежно зафиксировать сумку на чемодане для комфортной транспортировки.</p>]]></description>
+<attribute_set code="493">Сумки, клітки та переноски для тварин</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="deu">Німеччина</param>
+<param paramcode="11383" name="Призначення" valuecode="e5c731a39b5b9cea0e5b85adab8d3a0d">для собак</param>
+<param paramcode="2481" name="Матеріал" valuecode="arscw9nf">поліестер</param>
+<param paramcode="78" name="Колір виробника" valuecode="bmoqgqpfb0o1bbfb">коричневий із сірим</param>
+<param paramcode="11387" name="Тип" valuecode="6afd490bd4c9b491bc398b9bb459c368">сумка переносна</param>
+<param paramcode="width" name="Ширина"><![CDATA[400]]></param>
+<param paramcode="height" name="Висота"><![CDATA[285]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[340]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[1500]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="barcodes" name="Штрих код"><![CDATA[4066239161215]]></param>
+</offer>
+<offer id="TX41959" available="false">
+<price>1045.00</price>
+<availability>out_of_stock</availability>
+<category code="9410">Іграшки для собак</category>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41959-1.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41959-3.jpg</picture>
+<name lang="ua">Іграшка для апортування для собак Ruffwear Gnawt-a-Stick Помаранчевий</name>
+<name lang="ru">Игрушка для апартовки для собак Ruffwear Gnawt-a-Stick Оранжевый</name>
+<description lang="ua"><![CDATA[<p>Gnawt-a-Stick натхненний прибережними чагарниками штату Орегон, улюбленою знахідкою собак, що прочісують пляжі на північному заході Тихого океану. Ця іграшка з натурального каучуку міцна, стійка до жування та хаотично підстрибує, що дозволяє захоплююче грати в апортування. Для гри у воді, стратегічно розташований пінопласт на одному кінці, допомагає іграшці плавати під кутом, щоб покращити видимість та полегшити пошук у воді.</p><p>Розмір: 4 х 30 см.</p><p>Іграшки Ruffwear створені для інтерактивного використання – так веселіше. Хоча іграшки і підходять для різних стилів гри, собаки можуть бути серйозно налаштованими у жуванні, тому рекомендується грати під наглядом. Якщо будь-яка частина іграшки відкріпиться або від'єднається, заберіть іграшку та викиньте.</p>]]></description>
+<description lang="ru"><![CDATA[<p>Gnawt-a-Stick вдохновлен прибрежными корягами штата Орегон, любимой находкой собак, прочесывающих пляжи на северо-западе Тихого океана. Эта игрушка из натурального каучука прочна, устойчива к жеванию и хаотично подпрыгивает, что позволяет увлекательно играть в апортировку. Для игры в воде, стратегически расположенный пенопласт на одном конце, помогает игрушке плавать под углом, чтобы улучшить видимость и облегчить поиск в воде.</p><p>Размер: 4 х 30 см.</p><p>Игрушки Ruffwear созданы для интерактивного использования – так веселее. Хоть и игрушки подходят для разных стилей игры, собаки могут быть серьезно настроенными в жевании, поэтому рекомендуется играть под присмотром. Если какая-либо часть игрушки открепится или отсоединится, заберите игрушку и выбросьте.</p>]]></description>
+<attribute_set code="9410">Іграшки для собак</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="vnm">В&amp;#039;єтнам</param>
+<param paramcode="78" name="Колір виробника" valuecode="lcjfhn4e">помаранчевий</param>
+<param paramcode="10060" name="Тип іграшки" valuecode="98dad8b296831185febe045c60d75675">іграшки-апорт</param>
+<param paramcode="10077" name="Матеріал" valuecode="ad2b53ed3c37ca51e78341bb69412959">каучук</param>
+<param paramcode="12097" name="Базовий колір" valuecode="0820c9c4601c3f21afd927638b26c101">помаранчевий</param>
+<param paramcode="10068" name="Розмір собаки" valuecode="3070cca8ae9a0486f0a3037acbb1c8c6">для всіх</param>
+<param paramcode="10072" name="Вікова категорія" valuecode="332a76167905e63acd1376bff246153e">для всіх</param>
+<param paramcode="10095" name="Чищення зубів" valuecode="4410a7a44580581b3dfdc0e3c0696c43">ні</param>
+<param paramcode="10111" name="Ароматизована" valuecode="1135beafeed586e58a53215a119ef29a">ні</param>
+<param paramcode="10135" name="Світиться у темряві" valuecode="4347745784d80f8b8f0d11e05ee9d8c0">ні</param>
+<param paramcode="10137" name="Пищалка" valuecode="c9e0bce1627ad62a7bef9dfa2195426c">ні</param>
+<param paramcode="10148" name="З мотузкою" valuecode="52bfe5089d396b14d289e95586f0623f">ні</param>
+<param paramcode="10152" name="З шипами" valuecode="daafbb4fad4fa9c2ba42638b662b0179">ні</param>
+<param paramcode="width" name="Ширина"><![CDATA[240]]></param>
+<param paramcode="height" name="Висота"><![CDATA[98]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[170]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[400]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="barcodes" name="Штрих код"><![CDATA[748960000103]]></param>
+</offer>
+<offer id="TX41980" available="false">
+<price>603.00</price>
+<availability>out_of_stock</availability>
+<category code="9410">Іграшки для собак</category>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41980-1.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41980-2.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41980-3.jpg</picture>
+<name lang="ua">Іграшка для собак Ruffwear Toadstool Зелений</name>
+<name lang="ru">Игрушка для собак Ruffwear Toadstool Зеленый</name>
+<description lang="ua"><![CDATA[<p>Пригощайте або приносьте іграшка Toadstool створена для обох.</p><ul><li>Завдяки грайливому, натхненному природою дизайну та барвистій естетиці вашому цуценяті ніколи не буде нудно з цією міцною і стійкою до жування іграшкою в їхній колекції.</li><li>Нестабільний відскок створює захоплюючу гру в принесення, тоді як дизайн роздачі ласощів ідеально підходить для інтерактивної гри.</li></ul><ul><li>Ця гумова іграшка з натурального латексу, створена для тих, хто помірно жує, поміщається в кидок для метання м яча стандартного розміру, її можна мити в посудомийній машині та схвалено FDA для контакту з їжею.</li><li>Стиль жування: помірнийСтиль гри: Fetch &amp; TreatРозміри: 6,35 см 6,35 см 7 см</li></ul>]]></description>
+<description lang="ru"><![CDATA[<p>Лакомство или апорт — игрушка Toadstool создана для обоих.</p><ul><li>Благодаря игривому, вдохновленному природой дизайну и красочной эстетике ваш щенок никогда не заскучает с этой прочной и устойчивой к жеванию игрушкой в ​​своей коллекции.</li><li>Неравномерные прыжки делают игру апорт увлекательной, а дизайн с выдачей лакомства идеально подходит для интерактивной игры.</li></ul><ul><li>Созданная для умеренных любителей жевания, эта игрушка из натурального латекса помещается в стандартный метатель мячей и безопасна для мытья в посудомоечной машине и одобрена FDA для контакта с пищевыми продуктами.</li><li>Стиль жевания: умеренныйСтиль игры: апорт и лакомствоРазмеры: 6,35 см × 6,35 см × 7 см</li></ul>]]></description>
+<attribute_set code="9410">Іграшки для собак</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="vnm">В&amp;#039;єтнам</param>
+<param paramcode="78" name="Колір виробника" valuecode="kd4hovsb">зелений</param>
+<param paramcode="10060" name="Тип іграшки" valuecode="dca6a8a7401e17d8918a6646de40245d">жувальні</param>
+<param paramcode="10077" name="Матеріал" valuecode="ad2b53ed3c37ca51e78341bb69412959">каучук</param>
+<param paramcode="12097" name="Базовий колір" valuecode="4f06e3a687481542b424687ecf8d0e8e">зелений</param>
+<param paramcode="10068" name="Розмір собаки" valuecode="3070cca8ae9a0486f0a3037acbb1c8c6">для всіх</param>
+<param paramcode="10095" name="Чищення зубів" valuecode="4410a7a44580581b3dfdc0e3c0696c43">ні</param>
+<param paramcode="10111" name="Ароматизована" valuecode="1135beafeed586e58a53215a119ef29a">ні</param>
+<param paramcode="10135" name="Світиться у темряві" valuecode="4347745784d80f8b8f0d11e05ee9d8c0">ні</param>
+<param paramcode="10137" name="Пищалка" valuecode="c9e0bce1627ad62a7bef9dfa2195426c">ні</param>
+<param paramcode="10148" name="З мотузкою" valuecode="52bfe5089d396b14d289e95586f0623f">ні</param>
+<param paramcode="width" name="Ширина"><![CDATA[240]]></param>
+<param paramcode="height" name="Висота"><![CDATA[98]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[170]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[400]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="barcodes" name="Штрих код"><![CDATA[748960713478]]></param>
+</offer>
+<offer id="TX41983" available="false">
+<price>1011.00</price>
+<availability>out_of_stock</availability>
+<category code="7366">Одяг для собак</category>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41983-1.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41983-2.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41983-3.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41983-4.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41983-5.jpg</picture>
+<name lang="ua">Шкарпетки для собак швидковисихаючі Ruffwear Bark&apos;n Boot 64/70 мм Блакитний</name>
+<name lang="ru">Носки для собак быстросохнущие Ruffwear Bark&apos;n Boot 64/70 мм Голубой</name>
+<description lang="ua"><![CDATA[<p>Ruffwear Bark'n Boot Liners — це спеціальні шкарпетки для собак, створені для покращення посадки, комфорту та ефективності використання собачого взуття. Завдяки продуманій в’язаній структурі та анатомічно сформованій конструкції шкарпетки повторюють форму лапи собаки, зменшуючи зайвий об’єм і полегшуючи процес взування.</p><p>Матеріал добре відводить вологу, швидко висихає та забезпечує комфорт навіть під час тривалих прогулянок. Звужена манжета надійно фіксує шкарпетку на лапі, запобігаючи сповзанню, у тому числі у собак із прибулим пальцем. Bark'n Boot Liners допомагають зменшити натирання та підвищують загальний комфорт під час носіння черевиків.</p><p>Для вибору розміру рекомендується орієнтуватися на розмір взуття для передніх лап собаки.</p><p><b>Особливості:</b></p><p><b>В’язана конструкція та анатомічна форма, що відповідає будові лапи собаки</b></p><p><b>Полегшують і пришвидшують взування собачих черевиків</b></p><p><b>Матеріал відводить вологу, швидко сохне та забезпечує комфорт</b></p><p><b>Звужена манжета утримує шкарпетку на лапі</b></p><p>Комплект із чотирьох шкарпеток.</p>]]></description>
+<description lang="ru"><![CDATA[<p>Ruffwear Bark'n Boot Liners — это специальные носки для собак, предназначенные для улучшения посадки, комфорта и эффективности использования собачьей обуви. Инженерная вязаная структура и анатомическая форма повторяют строение лапы собаки, уменьшая лишний объем и делая процесс надевания ботинок проще и удобнее.</p><p>Материал эффективно отводит влагу, быстро сохнет и обеспечивает комфорт даже во время длительных прогулок. Зауженная манжета надежно удерживает носок на лапе и предотвращает сползание, в том числе у собак с прибылым пальцем. Bark'n Boot Liners помогают снизить трение и повышают общий комфорт при ношении обуви.</p><p>При выборе размера рекомендуется ориентироваться на размер ботинок для передних лап собаки.</p><p><b>Особенности:</b></p><p><b>Вязаная конструкция и анатомическая форма, соответствующие строению лапы собаки</b></p><p><b>Упрощают и ускоряют надевание собачьей обуви</b></p><p><b>Материал отводит влагу, быстро сохнет и обеспечивает комфорт</b></p><p><b>Зауженная манжета надежно фиксирует носок на лапе</b></p><p>Поставляются в комплекте из четырех штук.</p>]]></description>
+<attribute_set code="7366">Одяг для собак</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="vnm">В&amp;#039;єтнам</param>
+<param paramcode="12097" name="Базовий колір" valuecode="1bb311a4e0544d0fd17fe471fa81299c">блакитний</param>
+<param paramcode="9993" name="Колір" valuecode="8mk9in0ytjjov5po">блакитний</param>
+<param paramcode="5117" name="Сезон" valuecode="bdbbe8c30d26f0313b747b35d3aade8d,ecc5aee1c13bf91c6bc37c77a8ed8065">весна,осінь</param>
+<param paramcode="51" name="Вид" valuecode="59474de50f612">шкарпетки</param>
+<param paramcode="78" name="Колір виробника" valuecode="u2rqrf0q">блакитний</param>
+<param paramcode="width" name="Ширина"><![CDATA[340]]></param>
+<param paramcode="height" name="Висота"><![CDATA[98]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[240]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[300]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="barcodes" name="Штрих код"><![CDATA[748960017576]]></param>
+</offer>
+<offer id="TX46375" available="false">
+<price>728.00</price>
+<availability>out_of_stock</availability>
+<category code="9410">Іграшки для собак</category>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX46375-1.jpg</picture>
+<name lang="ua">М&apos;яка іграшка для собак FuzzYard Лускунчик</name>
+<name lang="ru">Мягкая игрушка для собак FuzzYard Щелкунчик</name>
+<description lang="ua"><![CDATA[<p>Вишуканий погляд на святкову класику. Цей Лускунчик має впевнену поставу — стриманий, елегантний і безпомилково впізнаваний. Стильний акцент, що вдало поєднує традиції та сучасний дизайн.</p><p>Ваш улюбленець буде захоплений надовго завдяки м’якій текстурі іграшки та інтерактивному вбудованому пищику.</p><p>Колекція Life — це поєднання трендових палітр, тактильних текстур та високоякісних матеріалів, створених для власників, які цінують естетику у всьому — для себе і своїх тварин. Кожен матеріал FuzzYard Life ретельно відібраний із фокусом на відчуття та стиль, що дозволяє створювати витончені предмети, гармонійні у вашому просторі та надзвичайно комфортні для улюбленця.</p><p><b>Переваги:</b></p><p><b>Дизайн в Австралії</b></p><p><b>Бавовняна оболонка та поліефірний наповнювач</b></p><p><b>Вбудований пищик</b></p><p>Догляд:Делікатне машинне або ручне прання у холодній воді з подібними кольорами. Не вибілювати, не замочувати і не віддавати у хімчистку.</p><p>Розмір:14 × 6 × 36 см.</p>]]></description>
+<description lang="ru"><![CDATA[<p>Изысканное переосмысление праздничной классики. Этот Щелкунчик стоит уверенно и благородно — сдержанный, элегантный и безошибочно узнаваемый. Стильный акцент, который сочетает традиции и современность.</p><p>Ваш питомец будет увлечён игрушкой надолго благодаря её мягкой текстуре и встроенному игровому пищику.</p><p>Коллекция Life объединяет трендовые палитры, приятные текстуры и качественные материалы для владельцев, которые ценят эстетику во всем — и для себя, и для своих животных. Каждый материал FuzzYard Life тщательно отобран, чтобы достичь идеального баланса тактильности и визуальной утончённости, создавая вещи, которые гармонично вписываются в интерьер и обеспечивают максимальный комфорт питомцу.</p><p><b>Преимущества:</b></p><p><b>Дизайн в Австралии / отправка из Калифорнии</b></p><p><b>Хлопковая оболочка и наполнитель из полиэфирного волокна</b></p><p><b>Встроенный пищик</b></p><p>Размер:14 × 6 × 36 см.</p>]]></description>
+<attribute_set code="9410">Іграшки для собак</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="aus">Австралія</param>
+<param paramcode="78" name="Колір виробника" valuecode="u2rqrf0q">блакитний</param>
+<param paramcode="10060" name="Тип іграшки" valuecode="373f72b659032fe55acaddbaf2c81b1c">м’які</param>
+<param paramcode="12097" name="Базовий колір" valuecode="1bb311a4e0544d0fd17fe471fa81299c">блакитний</param>
+<param paramcode="10068" name="Розмір собаки" valuecode="3070cca8ae9a0486f0a3037acbb1c8c6">для всіх</param>
+<param paramcode="10072" name="Вікова категорія" valuecode="332a76167905e63acd1376bff246153e">для всіх</param>
+<param paramcode="10077" name="Матеріал" valuecode="aeaae8cb4e2599f4bd85aa81dbcbe538">текстиль</param>
+<param paramcode="10095" name="Чищення зубів" valuecode="4410a7a44580581b3dfdc0e3c0696c43">ні</param>
+<param paramcode="10111" name="Ароматизована" valuecode="1135beafeed586e58a53215a119ef29a">ні</param>
+<param paramcode="10135" name="Світиться у темряві" valuecode="4347745784d80f8b8f0d11e05ee9d8c0">ні</param>
+<param paramcode="10137" name="Пищалка" valuecode="34f2ee6c2fc5265674c8985cb4b01f86">так</param>
+<param paramcode="10148" name="З мотузкою" valuecode="52bfe5089d396b14d289e95586f0623f">ні</param>
+<param paramcode="10152" name="З шипами" valuecode="daafbb4fad4fa9c2ba42638b662b0179">ні</param>
+<param paramcode="width" name="Ширина"><![CDATA[240]]></param>
+<param paramcode="height" name="Висота"><![CDATA[98]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[170]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[400]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="barcodes" name="Штрих код"><![CDATA[9345719115616]]></param>
+</offer>
+<offer id="TX48805" available="false">
+<price>1847.00</price>
+<availability>out_of_stock</availability>
+<category code="495">Посуд для тварин</category>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX48805-1.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX48805-2.jpg</picture>
+<name lang="ua">Набір мисок для собак Egg Back Home New Party Ø14.5 × В12 см Білий 2 шт</name>
+<name lang="ru">Набор мисок для собак Egg Back Home New Party Ø14.5 × В12 см Белый 2 шт</name>
+<description lang="ua"><![CDATA[<p>New Party Pet Bowl — набір із двох керамічних мисок для домашніх улюбленців, створений для тих, хто цінує не лише комфорт свого собаки чи кота, а й гармонію в інтер'єрі. Спокійний відтінок колекції New Party та лаконічний дизайн легко поєднуються з будь-яким стилем оселі.</p><p>Миски виготовлені з міцної кераміки (stoneware) та розроблені в Португалії. Вони чудово підходять для води, сухого або вологого корму й стануть ідеальним вибором для котів, собак малих порід або невеликих порцій корму.</p><p><b>Особливості:</b></p><p>Набір із 2 керамічних мисок;</p><p><b>виготовлені з міцної кераміки (stoneware);</b></p><p><b>підходять для води, сухого та вологого корму;</b></p><p><b>сучасний дизайн колекції New Party;</b></p><p><b>спокійний універсальний відтінок;</b></p><p><b>ручне виготовлення та глазурування;</b></p><p><b>розроблені в Португалії;</b></p><p>Кожна миска має унікальний відтінок, текстуру та фініш.</p><p><b>Характеристики:</b></p><p><b>матеріал: кераміка (stoneware);</b></p><p>Кількість у наборі: 2 шт.;</p><p>Розміри: Ø14,5 × H12 см.</p><p>Кожна миска виготовляється та покривається глазур'ю вручну. Незначні відмінності у кольорі, текстурі, тоні чи покритті є природною особливістю ручної роботи та підтверджують автентичність виробу.</p>]]></description>
+<description lang="ru"><![CDATA[<p>New Party Pet Bowl — набор из двух керамических мисок для домашних питомцев, созданный для тех, кто ценит не только комфорт своей собаки или кошки, но и гармонию в интерьере. Спокойный оттенок коллекции New Party и лаконичный дизайн легко вписываются в любой стиль дома.</p><p>Миски изготовлены из прочной керамики (stoneware) и разработаны в Португалии. Они отлично подходят для воды, сухого и влажного корма и станут идеальным выбором для кошек, собак мелких пород или небольших порций корма.</p><p><b>Особенности:</b></p><p>Набор из 2 керамических мисок;</p><p><b>изготовлены из прочной керамики (stoneware);</b></p><p><b>подходят для воды, сухого и влажного корма;</b></p><p><b>современный дизайн коллекции New Party;</b></p><p><b>спокойный универсальный оттенок;</b></p><p><b>ручная работа и ручное глазурование;</b></p><p><b>разработаны в Португалии;</b></p><p>Каждая миска имеет уникальный оттенок, текстуру и отделку.</p><p><b>Характеристики:</b></p><p><b>материал: керамика (stoneware);</b></p><p>Количество в наборе: 2 шт.;</p><p>Размеры: Ø14,5 × H12 см.</p><p>Каждая миска изготавливается и покрывается глазурью вручную. Небольшие различия в цвете, тоне, текстуре и финишном покрытии являются естественной особенностью ручной работы и подчёркивают уникальность каждого изделия.</p>]]></description>
+<attribute_set code="495">Посуд для тварин</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="prt">Португалія</param>
+<param paramcode="11383" name="Призначення" valuecode="e5c731a39b5b9cea0e5b85adab8d3a0d">для собак</param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
+<param paramcode="2481" name="Матеріал" valuecode="gkzh5fcd">кераміка</param>
+<param paramcode="1120" name="Призначення" valuecode="32800b8b14187e11bd4fd5d4151c7140">для собак</param>
+<param paramcode="11350" name="Вид посуду" valuecode="f1e9887b3698a9e34bacaa27991901c4">набір</param>
+<param paramcode="width" name="Ширина"><![CDATA[240]]></param>
+<param paramcode="height" name="Висота"><![CDATA[98]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[170]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[400]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_package">уп.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="barcodes" name="Штрих код"><![CDATA[5600808381575]]></param>
+</offer>
 <offer id="TX28328" available="false">
 <price>1050.00</price>
 <availability>out_of_stock</availability>
@@ -128754,9 +128754,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB4851" available="true">
+<offer id="ZB4851" available="false">
 <price>825.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="492">Будинки та лежаки для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/cf5d0406ce5d60f5.jpg</picture>
 <name lang="ua">Будка ЗооБаза Геросс 36х32х32 см</name>
@@ -130256,7 +130256,7 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
 <offer id="TX30633" available="false">
-<price>1750.00</price>
+<price>1685.00</price>
 <availability>out_of_stock</availability>
 <category code="7372">Нашийники для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30633-1.jpg</picture>
@@ -130282,7 +130282,7 @@
 <param paramcode="barcodes" name="Штрих код"><![CDATA[748960079611]]></param>
 </offer>
 <offer id="TX30799" available="false">
-<price>2990.00</price>
+<price>2878.00</price>
 <availability>out_of_stock</availability>
 <category code="7376">Шлейки для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30799-9.jpg</picture>
@@ -130316,7 +130316,7 @@
 <param paramcode="barcodes" name="Штрих код"><![CDATA[748960162566]]></param>
 </offer>
 <offer id="TX32743" available="false">
-<price>1745.00</price>
+<price>1679.00</price>
 <availability>out_of_stock</availability>
 <category code="7358">Вітаміни для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX32743-1.jpg</picture>
@@ -130341,7 +130341,7 @@
 <param paramcode="barcodes" name="Штрих код"><![CDATA[5430003885024]]></param>
 </offer>
 <offer id="TX41292" available="false">
-<price>5690.00</price>
+<price>5477.00</price>
 <availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41292-1.jpg</picture>
@@ -130368,7 +130368,7 @@
 <param paramcode="barcodes" name="Штрих код"><![CDATA[7071652325707]]></param>
 </offer>
 <offer id="TX41524" available="false">
-<price>1340.00</price>
+<price>1290.00</price>
 <availability>out_of_stock</availability>
 <category code="9410">Іграшки для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41524-1.jpg</picture>
@@ -130389,7 +130389,7 @@
 <param paramcode="barcodes" name="Штрих код"><![CDATA[886284415309]]></param>
 </offer>
 <offer id="TX42152" available="false">
-<price>6380.00</price>
+<price>6141.00</price>
 <availability>out_of_stock</availability>
 <category code="4842">Корм для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX42152-1.jpg</picture>
@@ -130412,7 +130412,7 @@
 <param paramcode="barcodes" name="Штрих код"><![CDATA[9421038210024]]></param>
 </offer>
 <offer id="TX45465" available="false">
-<price>408.00</price>
+<price>392.00</price>
 <availability>out_of_stock</availability>
 <category code="7933">Ласощі для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX45465-1.jpg</picture>
@@ -130433,7 +130433,7 @@
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4262437744841]]></param>
 </offer>
 <offer id="TX46797" available="false">
-<price>11786.00</price>
+<price>11344.00</price>
 <availability>out_of_stock</availability>
 <category code="493">Сумки, клітки та переноски для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX46797-2.jpg</picture>
@@ -130458,7 +130458,7 @@
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4250990443363]]></param>
 </offer>
 <offer id="TX49171" available="false">
-<price>1650.00</price>
+<price>1589.00</price>
 <availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX49171-2.jpg</picture>
@@ -130534,9 +130534,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT30466" available="true">
+<offer id="HT30466" available="false">
 <price>255.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="93">Аксесуари до техніки для догляду за домом</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000011902_20338_.jpg</picture>
 <name lang="ua">Мішок д/пилососа б/р СЛОН P-03 C-I c до Philips</name>
@@ -130636,7 +130636,7 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
 <offer id="TX29754" available="false">
-<price>2650.00</price>
+<price>2551.00</price>
 <availability>out_of_stock</availability>
 <category code="7376">Шлейки для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX29754-2.jpg</picture>
@@ -130658,7 +130658,7 @@
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4019008623520]]></param>
 </offer>
 <offer id="TX45442" available="false">
-<price>949.00</price>
+<price>913.00</price>
 <availability>out_of_stock</availability>
 <category code="9410">Іграшки для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX45442-1.jpg</picture>
@@ -130676,7 +130676,7 @@
 <param paramcode="barcodes" name="Штрих код"><![CDATA[886284451512]]></param>
 </offer>
 <offer id="TX46597" available="false">
-<price>656.00</price>
+<price>632.00</price>
 <availability>out_of_stock</availability>
 <category code="4850">Засоби для прибирання за тваринами</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX46597-1.jpg</picture>
@@ -130716,7 +130716,7 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
 <offer id="TX41102" available="false">
-<price>7190.00</price>
+<price>6921.00</price>
 <availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41102-1.jpg</picture>
