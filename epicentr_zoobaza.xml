@@ -6906,11 +6906,37 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823118700022]]></param>
 </offer>
+<offer id="ZB3780" available="true">
+<price>1572.00</price>
+<availability>in_stock</availability>
+<category code="493">Сумки, клітки та переноски для тварин</category>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/b2928b8ac36f0161.jpg</picture>
+<name lang="ua">Сумка-переноска ЗооБаза Баллу 23х35х30 см сірий (304242)</name>
+<name lang="ru">Сумка-переноска ЗооБаза Баллу 23х35х30 см серый (304242)</name>
+<description lang="ua"><![CDATA[<p>Сумка-переноска Баллу — сумка з двома текстильними ручками, нашитою кишенею спереду та сітчастим вікном збоку, яке закривається на блискавку. Знизу чорна вставка з щільним дном, на бічній стінці вишиті лапки. Усередині лежить плоска знімна підстилка.</p><ul><li>Пошита з войлочної рогожки та оксфорду, ручки регульовані, повідець вшитий.</li><li>Обирайте за довжиною тварини та вагою, яку вам зручно носити на плечі: менший розмір підійде для котів і невеликих собак, більший дасть трохи більше простору.</li></ul>]]></description>
+<description lang="ru"><![CDATA[<p>Сумка-переноска Баллу — сумка с двумя текстильными ручками, нашитым карманом спереди и сетчатым окном сбоку, которое закрывается на молнию. Снизу черная вставка с плотным дном, на боковой стенке вышиты лапки. Внутри лежит плоская съемная подстилка.</p><ul><li>Сшита из войлочной рогожки и оксфорда, ручки регулируемые, поводок вшит.</li><li>Выбирайте по длине животного и весу, который вам удобно носить на плече: меньший размер подойдет для кошек и небольших собак, больший даст чуть больше пространства.</li></ul>]]></description>
+<attribute_set code="493">Сумки, клітки та переноски для тварин</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="4d6bf879bafb46ea860438132d2abb37">Zoobaza</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
+<param paramcode="10792" name="Розмір">23х35х30 см</param>
+<param paramcode="11383" name="Призначення" valuecode="3c3a9247c867d2f7cfcc582bb0b7868f,e5c731a39b5b9cea0e5b85adab8d3a0d">для котів,для собак</param>
+<param paramcode="111" name="Ширина">23</param>
+<param paramcode="78" name="Колір виробника" valuecode="gsyiryzw">сірий</param>
+<param paramcode="11387" name="Тип" valuecode="6afd490bd4c9b491bc398b9bb459c368">сумка переносна</param>
+<param paramcode="width" name="Ширина"><![CDATA[250]]></param>
+<param paramcode="height" name="Висота"><![CDATA[320]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[370]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[990]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="barcodes" name="Штрих код"><![CDATA[4823118705768]]></param>
+</offer>
 <offer id="ZB3781" available="true">
 <price>1642.00</price>
 <availability>in_stock</availability>
 <category code="493">Сумки, клітки та переноски для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3781-1.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/b2928b8ac36f0161.jpg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/32/700x700l80mc0/86687758641077.jpeg</picture>
 <name lang="ua">Сумка-переноска ЗооБаза Баллу 23х40х34 см сірий (304243)</name>
 <name lang="ru">Сумка-переноска ЗооБаза Баллу 23х40х34 см серый (304243)</name>
@@ -125035,37 +125061,6 @@
 <param paramcode="weight" name="Вага"><![CDATA[1650]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
-</offer>
-<offer id="ZB3780" available="false">
-<price>1572.00</price>
-<availability>out_of_stock</availability>
-<category code="493">Сумки, клітки та переноски для тварин</category>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3780-1.jpg</picture>
-<picture>https://www.zoobaza.com.ua/content/images/31/700x700l80mc0/28513981765398.jpeg</picture>
-<picture>https://www.zoobaza.com.ua/content/images/31/1208x800l80mc0/17087281545040.jpeg</picture>
-<picture>https://www.zoobaza.com.ua/content/images/31/1208x800l80mc0/12359216572645.jpeg</picture>
-<picture>https://www.zoobaza.com.ua/content/images/31/1208x800l80mc0/45585319497370.jpeg</picture>
-<picture>https://www.zoobaza.com.ua/content/images/31/1208x800l80mc0/92323309185461.jpeg</picture>
-<picture>https://www.zoobaza.com.ua/content/images/31/1208x800l80mc0/79854406870059.jpeg</picture>
-<name lang="ua">Сумка-переноска ЗооБаза Баллу 23х35х30 см сірий (304242)</name>
-<name lang="ru">Сумка-переноска ЗооБаза Баллу 23х35х30 см серый (304242)</name>
-<description lang="ua"><![CDATA[<p>Сумка-переноска Баллу — сумка з двома текстильними ручками, нашитою кишенею спереду та сітчастим вікном збоку, яке закривається на блискавку. Знизу чорна вставка з щільним дном, на бічній стінці вишиті лапки. Усередині лежить плоска знімна підстилка.</p><ul><li>Пошита з войлочної рогожки та оксфорду, ручки регульовані, повідець вшитий.</li><li>Обирайте за довжиною тварини та вагою, яку вам зручно носити на плечі: менший розмір підійде для котів і невеликих собак, більший дасть трохи більше простору.</li></ul>]]></description>
-<description lang="ru"><![CDATA[<p>Сумка-переноска Баллу — сумка с двумя текстильными ручками, нашитым карманом спереди и сетчатым окном сбоку, которое закрывается на молнию. Снизу черная вставка с плотным дном, на боковой стенке вышиты лапки. Внутри лежит плоская съемная подстилка.</p><ul><li>Сшита из войлочной рогожки и оксфорда, ручки регулируемые, поводок вшит.</li><li>Выбирайте по длине животного и весу, который вам удобно носить на плече: меньший размер подойдет для кошек и небольших собак, больший даст чуть больше пространства.</li></ul>]]></description>
-<attribute_set code="493">Сумки, клітки та переноски для тварин</attribute_set>
-<param paramcode="brand" name="Бренд" valuecode="4d6bf879bafb46ea860438132d2abb37">Zoobaza</param>
-<param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
-<param paramcode="10792" name="Розмір">23х35х30 см</param>
-<param paramcode="11383" name="Призначення" valuecode="3c3a9247c867d2f7cfcc582bb0b7868f,e5c731a39b5b9cea0e5b85adab8d3a0d">для котів,для собак</param>
-<param paramcode="111" name="Ширина">23</param>
-<param paramcode="78" name="Колір виробника" valuecode="gsyiryzw">сірий</param>
-<param paramcode="11387" name="Тип" valuecode="6afd490bd4c9b491bc398b9bb459c368">сумка переносна</param>
-<param paramcode="width" name="Ширина"><![CDATA[250]]></param>
-<param paramcode="height" name="Висота"><![CDATA[320]]></param>
-<param paramcode="length" name="Глибина"><![CDATA[370]]></param>
-<param paramcode="weight" name="Вага"><![CDATA[990]]></param>
-<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
-<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
-<param paramcode="barcodes" name="Штрих код"><![CDATA[4823118705768]]></param>
 </offer>
 <offer id="TX28254" available="false">
 <price>755.00</price>
