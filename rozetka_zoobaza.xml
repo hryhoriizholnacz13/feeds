@@ -81667,7 +81667,7 @@
 <param name="Гарантія">14 днів</param>
 </offer>
 <offer id="HT27586" available="true">
-<stock_quantity>28</stock_quantity>
+<stock_quantity>34</stock_quantity>
 <price>159.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4627031</categoryId>
@@ -83269,7 +83269,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT30209" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>13963.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80122</categoryId>
@@ -83754,7 +83754,7 @@
 <param name="Вага">0.1 кг</param>
 </offer>
 <offer id="HT30483" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>5850.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80142</categoryId>
@@ -85487,7 +85487,7 @@
 <param name="Гарантія">60 міс</param>
 </offer>
 <offer id="HT31351" available="true">
-<stock_quantity>17</stock_quantity>
+<stock_quantity>16</stock_quantity>
 <price>576.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4672863</categoryId>
@@ -88809,7 +88809,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT32546" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>497.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4652737</categoryId>
@@ -99469,30 +99469,6 @@
 <param name="Елементи живлення в комплекті">Так</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
-<offer id="HT35351" available="true">
-<stock_quantity>1</stock_quantity>
-<price>431.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80148</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000173181.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000173182.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000173183.jpg</picture>
-<vendor>Saturn</vendor>
-<article>ST-KS7834</article>
-<name>Весы кухонные Saturn ST-KS7834 (ST-KS7834)</name>
-<name_ua>Ваги кухонні Saturn ST-KS7834 (ST-KS7834)</name_ua>
-<description><![CDATA[<p>Индикатор низкого уровня заряда батареи: ДаИндикатор нагрузки: ДаГрадация, г: 1ЖК-дисплей: ДаМаксимальный вес, кг: 5Сенсорное управление: ДаТип питания: 2 батареи AAAУправление: сенсорное.</p>]]></description>
-<description_ua><![CDATA[<p>Індикатор низького рівня заряду батареї: ТакІндикатор навантаження: ТакГрадація, г: 1РК-дисплей: ТакМаксимальна вага, кг: 5Сенсорне управління: ТакТип живлення: 2 батареї AAAУправління: сенсорне.</p>]]></description_ua>
-<param name="Тип">Ваги кухонні</param>
-<param name="Колір">Коричневий</param>
-<param name="Живлення">Від батарейок</param>
-<param name="Тип ваг">Кухонні</param>
-<param name="Керування">Сенсорне</param>
-<param name="Матеріал корпусу">Скло</param>
-<param name="Максимальне навантаження, кг">5 кг</param>
-<param name="Елементи живлення в комплекті">Так</param>
-<param name="Гарантія">24 місяці</param>
-</offer>
 <offer id="HT35352" available="true">
 <stock_quantity>2</stock_quantity>
 <price>450.00</price>
@@ -105829,7 +105805,7 @@
 <param name="Гарантія">25 місяців</param>
 </offer>
 <offer id="HT36036" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>7619.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80140</categoryId>
@@ -106499,7 +106475,7 @@
 <param name="Глибина">59 см</param>
 </offer>
 <offer id="HT36082" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>3005.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81234</categoryId>
@@ -112115,7 +112091,7 @@
 <param name="EAN">4894512060388</param>
 </offer>
 <offer id="DB00005575" available="true">
-<stock_quantity>16</stock_quantity>
+<stock_quantity>15</stock_quantity>
 <price>686.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -113278,7 +113254,7 @@
 <param name="EAN">7898574026266</param>
 </offer>
 <offer id="DB00007157" available="true">
-<stock_quantity>21</stock_quantity>
+<stock_quantity>20</stock_quantity>
 <price>1880.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -113329,7 +113305,7 @@
 <param name="EAN">7898574026273</param>
 </offer>
 <offer id="DB00007162" available="true">
-<stock_quantity>9</stock_quantity>
+<stock_quantity>8</stock_quantity>
 <price>1880.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -113478,7 +113454,7 @@
 <param name="EAN">7898574024064</param>
 </offer>
 <offer id="DB00007173" available="true">
-<stock_quantity>32</stock_quantity>
+<stock_quantity>31</stock_quantity>
 <price>6240.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -114994,7 +114970,7 @@
 <param name="EAN">8031398252131</param>
 </offer>
 <offer id="DB00007320" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>573.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4632096</categoryId>
@@ -115010,7 +114986,7 @@
 <param name="EAN">8031398252087</param>
 </offer>
 <offer id="DB00007321" available="true">
-<stock_quantity>66</stock_quantity>
+<stock_quantity>65</stock_quantity>
 <price>573.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4632096</categoryId>
@@ -115042,7 +115018,7 @@
 <param name="EAN">8031398252117</param>
 </offer>
 <offer id="DB00007324" available="true">
-<stock_quantity>30</stock_quantity>
+<stock_quantity>29</stock_quantity>
 <price>573.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4632096</categoryId>
@@ -119276,7 +119252,7 @@
 <param name="Вид тварин">Собаки/Коти</param>
 </offer>
 <offer id="DB00010503" available="true">
-<stock_quantity>19</stock_quantity>
+<stock_quantity>18</stock_quantity>
 <price>591.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
