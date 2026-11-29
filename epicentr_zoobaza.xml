@@ -95417,6 +95417,7 @@
 <param paramcode="103" name="Потужність">900</param>
 <param paramcode="113" name="Гарантія">12</param>
 <param paramcode="762" name="Вага">3.7</param>
+<param paramcode="184" name="Кількість програм">30</param>
 <param paramcode="50" name="Тип" valuecode="6b0dbb4c1405db2283acc3c9e195a179">мультиварка</param>
 <param paramcode="78" name="Колір виробника" valuecode="658">чорний із сріблястим</param>
 <param paramcode="9561" name="Функції" valuecode="4681030d877bd1a17ac80ec8e2a75de6,c11c864c37dbd56226dd0db98913becc,c2880a4cb7b96af32691e2d1667ff0c4,6ae09f6e5c1c2d76b771cf5797ba4e05,5b3d0a0ec4aa144b6d6ec715721be503">пароварки,йогуртниці,духовки,підтримання температури,мультикухаря</param>
@@ -95451,6 +95452,8 @@
 <param paramcode="103" name="Потужність">900</param>
 <param paramcode="113" name="Гарантія">24</param>
 <param paramcode="762" name="Вага">5.7</param>
+<param paramcode="184" name="Кількість програм">17</param>
+<param paramcode="9565" name="Внутрішнє покриття чаші" valuecode="ee6856b21c4ccee55e55ed63cbaa52f5">антипригарне</param>
 <param paramcode="width" name="Ширина"><![CDATA[375]]></param>
 <param paramcode="height" name="Висота"><![CDATA[350]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[350]]></param>
@@ -100802,6 +100805,7 @@
 <param paramcode="762" name="Вага">0.3</param>
 <param paramcode="103" name="Потужність">32</param>
 <param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="14358" name="Тип живлення" valuecode="74761a570613e0d6456d295b0aea20ec">мережевий</param>
 <param paramcode="15941" name="Тип керування" valuecode="658879faa48f2f8cd4c7db4bbec13cca">кнопки та регулятори</param>
 <param paramcode="15974" name="Чохол" valuecode="no">ні</param>
 <param paramcode="15975" name="Кейс/футляр" valuecode="no">ні</param>
@@ -102723,6 +102727,7 @@
 <param paramcode="12891" name="Форма" valuecode="2816c2b03afbb8fefe6319cf395b719f">кругла</param>
 <param paramcode="12905" name="Антипригарне покриття" valuecode="3d0d2568fa85f9d761db67084172b33c">так</param>
 <param paramcode="12993" name="Наявність кришки" valuecode="d35b044ee92185e1416c246062b0174b">ні</param>
+<param paramcode="13055" name="Підходить для індукційної плити" valuecode="10628bc0a0a062742500b0fac65d3e14">так</param>
 <param paramcode="14225" name="Розмір" valuecode="cfac13273e5db8bd7bd66d140b46f669">Ø 28</param>
 <param paramcode="5259" name="Тип" valuecode="47e1185e8a1d49246c47af8415e06132">класична</param>
 <param paramcode="8549" name="Діаметр" valuecode="55c09c66f6363fcd28944f069aadb511">28</param>
@@ -104374,11 +104379,13 @@
 <param paramcode="14358" name="Тип живлення" valuecode="74761a570613e0d6456d295b0aea20ec">мережевий</param>
 <param paramcode="15941" name="Тип керування" valuecode="658879faa48f2f8cd4c7db4bbec13cca">кнопки та регулятори</param>
 <param paramcode="15947" name="Режим холодного повітря" valuecode="yes">так</param>
+<param paramcode="15956" name="Фіксація насадок" valuecode="e04a434415a153e970d4f42346c2453c">магнітна</param>
 <param paramcode="15957" name="Концентратор" valuecode="yes">так</param>
 <param paramcode="15958" name="Дифузор" valuecode="no">ні</param>
 <param paramcode="15959" name="Гребінець" valuecode="no">ні</param>
 <param paramcode="15960" name="Щітка" valuecode="no">ні</param>
 <param paramcode="7316" name="Тип фена" valuecode="47c10e71a0fbb0bd6d7e0f003fe15613">побутовий</param>
+<param paramcode="7317" name="Потужність (Вт)" valuecode="9657bf7cdfeec15b1a650d0caab7dd2f">від 1501 Вт до 2000 Вт</param>
 <param paramcode="width" name="Ширина"><![CDATA[330]]></param>
 <param paramcode="height" name="Висота"><![CDATA[160]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[80]]></param>
@@ -110080,6 +110087,7 @@
 <param paramcode="12891" name="Форма" valuecode="2816c2b03afbb8fefe6319cf395b719f">кругла</param>
 <param paramcode="12905" name="Антипригарне покриття" valuecode="3d0d2568fa85f9d761db67084172b33c">так</param>
 <param paramcode="12993" name="Наявність кришки" valuecode="d35b044ee92185e1416c246062b0174b">ні</param>
+<param paramcode="13055" name="Підходить для індукційної плити" valuecode="10628bc0a0a062742500b0fac65d3e14">так</param>
 <param paramcode="14225" name="Розмір" valuecode="ecc98ee8dde82c9ba90da9ecebbd1685">Ø 26</param>
 <param paramcode="5259" name="Тип" valuecode="47e1185e8a1d49246c47af8415e06132">класична</param>
 <param paramcode="8549" name="Діаметр" valuecode="ebf5fb7458e1801e22573cc247a912d7">26</param>
@@ -110203,6 +110211,7 @@
 <param paramcode="12891" name="Форма" valuecode="2816c2b03afbb8fefe6319cf395b719f">кругла</param>
 <param paramcode="12905" name="Антипригарне покриття" valuecode="3d0d2568fa85f9d761db67084172b33c">так</param>
 <param paramcode="12993" name="Наявність кришки" valuecode="d35b044ee92185e1416c246062b0174b">ні</param>
+<param paramcode="13055" name="Підходить для індукційної плити" valuecode="10628bc0a0a062742500b0fac65d3e14">так</param>
 <param paramcode="14225" name="Розмір" valuecode="cfac13273e5db8bd7bd66d140b46f669">Ø 28</param>
 <param paramcode="8549" name="Діаметр" valuecode="55c09c66f6363fcd28944f069aadb511">28</param>
 <param paramcode="width" name="Ширина"><![CDATA[300]]></param>
@@ -110619,6 +110628,7 @@
 <param paramcode="16076" name="Нековзкі ніжки" valuecode="no">ні</param>
 <param paramcode="16097" name="Матеріал корпусу" valuecode="54ab4342f28b3b6defa0d68b48835d23">комбінований</param>
 <param paramcode="16406" name="Пульт ДК" valuecode="no">ні</param>
+<param paramcode="16743" name="Кількість нагрівальних елементів" valuecode="fd346241ca965176de6a4ef3afd53478">2</param>
 <param paramcode="168" name="Керування" valuecode="14bd7223eafbeea7eafef3a7be3266f7">сенсорне/електронне</param>
 <param paramcode="17136" name="Звуковий сигнал" valuecode="no">ні</param>
 <param paramcode="17151" name="Розморожування" valuecode="no">ні</param>
@@ -114231,11 +114241,13 @@
 <param paramcode="103" name="Потужність">45</param>
 <param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
 <param paramcode="12097" name="Базовий колір" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
+<param paramcode="14358" name="Тип живлення" valuecode="74761a570613e0d6456d295b0aea20ec">мережевий</param>
 <param paramcode="15941" name="Тип керування" valuecode="c6f449eed51fb751a8619b531809a9c3">комбіноване</param>
 <param paramcode="15974" name="Чохол" valuecode="no">ні</param>
 <param paramcode="15975" name="Кейс/футляр" valuecode="no">ні</param>
 <param paramcode="16763" name="Тип" valuecode="0db56f6f4d046176c520c7439aa0571f">класичний</param>
 <param paramcode="16766" name="Покриття пластин" valuecode="2aa886565bc4d2c982faf143bd2c4ea6">турмалінове</param>
+<param paramcode="16770" name="Швидкий нагрів" valuecode="yes">так</param>
 <param paramcode="16778" name="Подача пари" valuecode="no">ні</param>
 <param paramcode="width" name="Ширина"><![CDATA[110]]></param>
 <param paramcode="height" name="Висота"><![CDATA[55]]></param>
@@ -115422,6 +115434,7 @@
 <param paramcode="17279" name="Покриття робочих панелей" valuecode="ee9c4fc0f1950397b96c73145e4db62a">антипригарне</param>
 <param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
 <param paramcode="12097" name="Базовий колір" valuecode="cda97fb08eda186db32c35530a77c169">срібло</param>
+<param paramcode="17278" name="Матеріал робочих панелей" valuecode="6f86ffe5061f60c4bed68db245d682db">нержавіюча сталь</param>
 <param paramcode="17283" name="Регулювання температури" valuecode="yes">так</param>
 <param paramcode="17284" name="Індикатор увімкнення" valuecode="yes">так</param>
 <param paramcode="17285" name="Індикатор готовності до роботи" valuecode="yes">так</param>
@@ -116022,6 +116035,7 @@
 <param paramcode="16076" name="Нековзкі ніжки" valuecode="no">ні</param>
 <param paramcode="16097" name="Матеріал корпусу" valuecode="54ab4342f28b3b6defa0d68b48835d23">комбінований</param>
 <param paramcode="16406" name="Пульт ДК" valuecode="no">ні</param>
+<param paramcode="16743" name="Кількість нагрівальних елементів" valuecode="fd346241ca965176de6a4ef3afd53478">2</param>
 <param paramcode="168" name="Керування" valuecode="14bd7223eafbeea7eafef3a7be3266f7">сенсорне/електронне</param>
 <param paramcode="17136" name="Звуковий сигнал" valuecode="no">ні</param>
 <param paramcode="17151" name="Розморожування" valuecode="no">ні</param>
@@ -117468,6 +117482,7 @@
 <param paramcode="103" name="Потужність">700</param>
 <param paramcode="113" name="Гарантія">36</param>
 <param paramcode="168" name="Керування" valuecode="cb6352211cac284e9d209e0dbe0fc254">сенсорне</param>
+<param paramcode="184" name="Кількість програм">6</param>
 <param paramcode="50" name="Тип" valuecode="6b0dbb4c1405db2283acc3c9e195a179">мультиварка</param>
 <param paramcode="9561" name="Функції" valuecode="6ae09f6e5c1c2d76b771cf5797ba4e05,4681030d877bd1a17ac80ec8e2a75de6,bca0e7eb6488216334d738c7d67c79e3">підтримання температури,пароварки,повільноварки</param>
 <param paramcode="9563" name="Особливості" valuecode="a450cb3323ca5563105739e669daa216">таймер відкладення приготування</param>
@@ -118039,6 +118054,7 @@
 <param paramcode="15974" name="Чохол" valuecode="no">ні</param>
 <param paramcode="15975" name="Кейс/футляр" valuecode="no">ні</param>
 <param paramcode="16763" name="Тип" valuecode="0db56f6f4d046176c520c7439aa0571f">класичний</param>
+<param paramcode="16770" name="Швидкий нагрів" valuecode="yes">так</param>
 <param paramcode="16778" name="Подача пари" valuecode="no">ні</param>
 <param paramcode="width" name="Ширина"><![CDATA[240]]></param>
 <param paramcode="height" name="Висота"><![CDATA[90]]></param>
@@ -118711,6 +118727,7 @@
 <param paramcode="106" name="Матеріал корпусу" valuecode="0a44fd2bd0b6c8cf6cb8ba6861dc3843">скло</param>
 <param paramcode="113" name="Гарантія">25</param>
 <param paramcode="6443" name="Колір" valuecode="e50dbb36d72507435a4881d04f18bbf1">чорний</param>
+<param paramcode="584" name="Освітлення" valuecode="86caf82f42206c6000aad0e5dc985cf3">LED-стрічка</param>
 <param paramcode="width" name="Ширина"><![CDATA[620]]></param>
 <param paramcode="height" name="Висота"><![CDATA[380]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[270]]></param>
@@ -119379,6 +119396,7 @@
 <param paramcode="113" name="Гарантія">12</param>
 <param paramcode="168" name="Керування" valuecode="d231088f3219b51209485539e0e0fd2a">електронне</param>
 <param paramcode="762" name="Вага">5.2</param>
+<param paramcode="184" name="Кількість програм">8</param>
 <param paramcode="50" name="Тип" valuecode="6b0dbb4c1405db2283acc3c9e195a179,b575b9d0d8c6d4e9cacaf71f6c3d15e2">мультиварка,скороварка</param>
 <param paramcode="78" name="Колір виробника" valuecode="658">чорний із сріблястим</param>
 <param paramcode="9561" name="Функції" valuecode="f6505eebd6abddf1cd2dff9fcd449c1a,4681030d877bd1a17ac80ec8e2a75de6,c11c864c37dbd56226dd0db98913becc,6ae09f6e5c1c2d76b771cf5797ba4e05,bca0e7eb6488216334d738c7d67c79e3,5b3d0a0ec4aa144b6d6ec715721be503">скороварки,пароварки,йогуртниці,підтримання температури,повільноварки,мультикухаря</param>
@@ -119453,6 +119471,7 @@
 <param paramcode="2562" name="Тип керування" valuecode="edab354b2e4a0106da6395378c0bf58f">механічний</param>
 <param paramcode="2563" name="Тип установки" valuecode="e297d88ff1fb00050ed765ebfe3c52a1">вертикальний</param>
 <param paramcode="2565" name="Форма" valuecode="eee8a39d94cfb36c0c1e4a5f47bfb622">циліндрична (кругла)</param>
+<param paramcode="4360" name="Діапазон потужностей" valuecode="b360a1f2181f4c19b55ebc57ea74d2c4">2000 – 2499</param>
 <param paramcode="width" name="Ширина"><![CDATA[470]]></param>
 <param paramcode="height" name="Висота"><![CDATA[770]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[470]]></param>
@@ -120077,6 +120096,7 @@
 <param paramcode="10529" name="Вага">2.5</param>
 <param paramcode="12097" name="Базовий колір" valuecode="59474de51f852">сірий</param>
 <param paramcode="17280" name="Матеріал корпусу" valuecode="6c2f24df8af4857cd9824aaff546e08c">пластик</param>
+<param paramcode="17281" name="Тип керування" valuecode="74f54e81981ae98bd33d3339953244bb">сенсорне</param>
 <param paramcode="17283" name="Регулювання температури" valuecode="yes">так</param>
 <param paramcode="17287" name="Автоматичне вимкнення" valuecode="no">ні</param>
 <param paramcode="17288" name="Таймер" valuecode="yes">так</param>
@@ -121290,8 +121310,10 @@
 <param paramcode="103" name="Потужність">900</param>
 <param paramcode="113" name="Гарантія">24</param>
 <param paramcode="762" name="Вага">5.7</param>
+<param paramcode="184" name="Кількість програм">15</param>
 <param paramcode="50" name="Тип" valuecode="6b0dbb4c1405db2283acc3c9e195a179,b575b9d0d8c6d4e9cacaf71f6c3d15e2">мультиварка,скороварка</param>
 <param paramcode="5017" name="Тип нагріву" valuecode="383778ee4bdd1dc24a616c7858a0840b,aebc1cdbd69872c44420a2e6cfb6351e">ТЕН-нагрів,3D-нагрів</param>
+<param paramcode="9563" name="Особливості" valuecode="a450cb3323ca5563105739e669daa216">таймер відкладення приготування</param>
 <param paramcode="width" name="Ширина"><![CDATA[314]]></param>
 <param paramcode="height" name="Висота"><![CDATA[321]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[340]]></param>
