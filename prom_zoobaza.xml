@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-11-27 12:00">
+<yml_catalog date="2026-11-30 12:00">
 <shop>
 <categories>
 <category id="105501">Одяг для тварин</category>
@@ -23605,13 +23605,13 @@
 <param name="Вік тварини">дорослі</param>
 <description><![CDATA[Fitmin Cat Purity Castrate   сухий беззерновий холістик-корм для дорослих стерилізованих і кастрованих котів. Містить свіже курине м'ясо, трав'яний комплекс, фрукти та овочі.80% протеїнів тваринного походженняБеззернова рецептура: без глютену, знижує ризик алергічних реакцій на пшеничний глютен і кукурудзуHerbs Vitality комплекс із трав для підтримки організмуFresh meat technology   свіже м'ясо без кістокL-карнітин підтримує розщеплення жиру та серцевий м'язКомплекс дентального догляду та олія норвезького лососяСклад: м'ясо (27,5% свіже куряче, 30,5% сушене куряче, 6% сушена індичка, 4% свиняча печінка), фермерська картопля, горох, бурякова клітковина, жир птиці, люцерна 2,5%, яблука, курячі яйця, пивні дріжджі, інактивовані дріжджі Saccharomyces cerevisiae, насіння льону, чорна смородина 1%, трав'яний комплекс (листя кропиви дводомної, листя кульбаби лікарської 0,25%, квіти ромашки, листя меліси, квіти липи), холодно пресована олія норвезького лосося, мінеральні речовини, корінь цикорію, розторопша 0,1%, прісноводна водорость хлорела, юка шидигера, комплекс натуральних антиоксидантів.Аналітичні складові: білок 35%, жир 12%, клітковина 3,5%, зола 7,4%, кальцій 1,1%, фосфор 0,83%, натрій 0,33%, енергія 15,83 МДж/кг.Норму годування див. на упаковці: для дорослого кота вагою 3 5 кг   60 85 г на добу.]]></description>
 </offer>
-<offer id="ZB4233" available="false" selling_type="r">
+<offer id="ZB4233" available="true" selling_type="r">
 <name>Fitmin cat Purity Delicious (Для вибагливих з дичиною), 1,5 кг</name>
 <categoryId>1087</categoryId>
 <portal_category_id>270262</portal_category_id>
 <price>972.00</price>
 <currencyId>UAH</currencyId>
-<quantity_in_stock>0</quantity_in_stock>
+<quantity_in_stock>2</quantity_in_stock>
 <picture>https://www.zoobaza.com.ua/content/images/34/22531632127511_+437ddcb18f.jpg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/34/1024x768l80mc0/17371242191513.jpg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/34/1024x768l80mc0/56502945771797.jpg</picture>
@@ -23743,13 +23743,13 @@
 <param name="Вік тварини">літні</param>
 <description><![CDATA[Fitmin Cat Purity Senior   холістичний беззерновий сухий корм для котів літнього віку (від 7 років) з низькою активністю. Рецептура на свіжому м'ясі кролика та ягняти, підходить котам із чутливим травленням.Переваги:понад 50 % свіжого м'яса; 71 % білків тваринного походження;беззернова рецептура (grain free), без пшениці;комплекс Herbs Vitality з трав для підтримки життєвих сил організму;кролик   висока поживна цінність, добре засвоювані білки, низький вміст жиру та холестеролу;розторопша   для підтримки печінки, чорниця   для зору, люцерна   для травної системи;мідія зеленогуба   природне джерело таурину.Склад: м'ясо (20 % курячого сушеного, 15 % кролика свіжого, 15 % ягняти свіжого, 9 % ягняти сушеного, 4 % свинячої печінки), фермерська картопля, горох, пташиний жир, яблука, буряковий жом, насіння льону, куряче яйце, пивні дріжджі, холодного віджиму олія норвезького лосося, інактивовані дріжджі Saccharomyces cerevisiae, люцерна 1 %, чорна смородина 1 %, трав'яний комплекс (листя кропиви дводомної, листя кульбаби лікарської, квіти ромашки лікарської, листя меліси лікарської, квіти липи серцелистої), чорниця 1 %, мінеральні речовини, корінь цикорію, перна (мідія) 0,2 %, розторопша плямиста 0,1 %, юка шидигера, комплекс природних антиоксидантів.Аналітичні складові: сирий білок 34 %, сирі олії та жири 14 %, сира клітковина 3,4 %, сира зола 7,6 %, кальцій 1,3 %, фосфор 0,95 %, натрій 0,35 %. Енергетична цінність 16,10 МДж/кг.Добова норма для дорослого кота: вага 2 3 кг   40 60 г, 3 5 кг   55 85 г, 5 7 кг   80 100 г, 7 10 кг   95 125 г.]]></description>
 </offer>
-<offer id="ZB4243" available="false" selling_type="r">
+<offer id="ZB4243" available="true" selling_type="r">
 <name>Fitmin cat Purity Urinary (профілактика хвороб сечовивідної системи з індичкою), 1,5 кг</name>
 <categoryId>1087</categoryId>
 <portal_category_id>270262</portal_category_id>
 <price>972.00</price>
 <currencyId>UAH</currencyId>
-<quantity_in_stock>0</quantity_in_stock>
+<quantity_in_stock>2</quantity_in_stock>
 <picture>https://www.zoobaza.com.ua/content/images/44/fitmin-cat-purity-urinary-1-5kg-84455541085051_+00b3206161.png</picture>
 <picture>https://www.zoobaza.com.ua/content/images/44/1000x1000l80mc0/33048840003838.jpg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/44/1024x768l80mc0/54188166790049.jpg</picture>
@@ -38066,7 +38066,7 @@
 <param name="Гарантія">12 міс</param>
 <description><![CDATA[Блендер Rotex RTB RTB3510-W Sport насамперед привертає увагу значним набором виконуваних функцій. Крім блендера, в комплектацію також входить 2 спортивні пляшечки з герметичними кришками ємністю 0,4 л, в яких ви можете взяти з собою смузі відразу після приготування. Потужність даного агрегату становить 260 Вт, що дозволяє без проблем змішувати, подрібнювати та збивати.]]></description>
 </offer>
-<offer id="HT22394" available="true" selling_type="r">
+<offer id="HT22394" available="false" selling_type="r">
 <name>Блендер Rotex RTB807-B (подрібнювач, міксер, пюре, спінювач)</name>
 <categoryId>274</categoryId>
 <portal_category_id>64301</portal_category_id>
@@ -39445,7 +39445,7 @@
 <portal_category_id>607</portal_category_id>
 <price>4500.00</price>
 <currencyId>UAH</currencyId>
-<quantity_in_stock>4</quantity_in_stock>
+<quantity_in_stock>3</quantity_in_stock>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_dbb1028f-286a-11e9-b847-8c89a59571bd.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000001755_Standar.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000001755_Standar.jpg</picture>
@@ -41057,7 +41057,7 @@
 <portal_category_id>605</portal_category_id>
 <price>4963.00</price>
 <currencyId>UAH</currencyId>
-<quantity_in_stock>5</quantity_in_stock>
+<quantity_in_stock>2</quantity_in_stock>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_7c4a544e-1c49-11ec-89e5-dc4a3e701323.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_7c4a544e-1c49-11ec-89e5-dc4a3e701323.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_7c4a544e-1c49-11ec-89e5-dc4a3e701323.jpg</picture>
@@ -41914,7 +41914,7 @@
 <portal_category_id>603</portal_category_id>
 <price>17438.00</price>
 <currencyId>UAH</currencyId>
-<quantity_in_stock>26</quantity_in_stock>
+<quantity_in_stock>24</quantity_in_stock>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_cec7ed8c-40f6-11ed-89f0-dc4a3e701323.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_cec7ed8c-40f6-11ed-89f0-dc4a3e701323.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_cec7ed8c-40f6-11ed-89f0-dc4a3e701323.jpg</picture>
@@ -46865,7 +46865,7 @@
 <portal_category_id>641</portal_category_id>
 <price>1742.00</price>
 <currencyId>UAH</currencyId>
-<quantity_in_stock>5</quantity_in_stock>
+<quantity_in_stock>4</quantity_in_stock>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000012058__astor_idc_21042.jpg</picture>
 <vendor>ASTOR</vendor>
 <vendorCode>HT30623</vendorCode>
@@ -47134,7 +47134,7 @@
 <portal_category_id>608</portal_category_id>
 <price>1741.00</price>
 <currencyId>UAH</currencyId>
-<quantity_in_stock>6</quantity_in_stock>
+<quantity_in_stock>5</quantity_in_stock>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000012075_img_0_105_2612_0.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000012075_img_0_105_2612_1.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000012075_img_0_105_2612_2.jpg</picture>
@@ -48020,7 +48020,7 @@
 <portal_category_id>63303</portal_category_id>
 <price>413.00</price>
 <currencyId>UAH</currencyId>
-<quantity_in_stock>24</quantity_in_stock>
+<quantity_in_stock>23</quantity_in_stock>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000012301_125.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000012301_img_0_100_1155_1.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_08cdd06d-9f27-11ee-8a59-dc4a3e701323.jpg</picture>
@@ -48398,13 +48398,13 @@
 <param name="Гарантія">36 місяців</param>
 <description><![CDATA[Преміальний дизайн і широкий вибір кольорів Виберіть вбудовану мікрохвильову піч, яка ідеально впишеться в дизайн вашої кухні і задовольнить ваш смак. Поліпшите вашу кухню за допомогою елегантного дизайну Glass Touch і широкого вибору стильних кольорів. Розморожування хліба Розморожуйте хліб швидко і просто, зберігаючи його первинний смак і аромат. Функція розморожування хліба дозволяє вважати оптимальний час і температуру розморожування, щоб насолодитися випічкою, як ніби тільки з печі. Домашні десерти Насолоджуйтесь приготованими без зайвої витрати часу домашніми десертами. Виберіть десерт зі списку, змішайте інгредієнти і виберіть опцію «Десерти» і за допомогою одного дотику ви отримаєте доступ до великого списку встановлених рецептів найбільш популярних десертів. Триконтурна система розподілення Унікальна і інноваційна система розподілу мікрохвиль допомагає досягти більшого прогресу в готуванні. Мікрохвилі розподіляються по 3 напрямкам, завдяки трьом антен всередині печі. Мікрохвилі проникають в їжу під різними кутами, за рахунок чого досягається кращий досвід приготування. Швидке розморожування Розморожуйте продукти ефективніше з функцією швидкого розморожування. Просто виберіть продукт і вагу, щоб порахувати оптимальний час для того щоб розморозити продукт, не втративши його корисні властивості. Керамічне покриття Міцне покриття мікрохвильової печі легко тримати в чистоті і на ньому не залишається подряпин. За рахунок відсутності сколів на емалі не створюється середовища для поширення бактерій. Біокерамічні покриття камери Samsung схвалено інститутом Хоенштейн, міцна поверхня захищає від бактерій на 99.9%. Зносостійкість і довговічність керамічного покриття роблять його в 7 разів стійкішим до подряпин і іржі.]]></description>
 </offer>
-<offer id="HT31158" available="false" selling_type="r">
+<offer id="HT31158" available="true" selling_type="r">
 <name>Пральна машина Candy CW50-BP12307WU-S (компакт-70 см висота, 5 кг)</name>
 <categoryId>229</categoryId>
 <portal_category_id>603</portal_category_id>
 <price>22375.00</price>
 <currencyId>UAH</currencyId>
-<quantity_in_stock>1</quantity_in_stock>
+<quantity_in_stock>27</quantity_in_stock>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000125951.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000125952.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000125953.jpg</picture>
@@ -49636,7 +49636,7 @@
 <param name="Гарантія">12 міс</param>
 <description><![CDATA[Відкрийте для себе новий вимір догляду за волоссям із феном Adler AD 2270 SUPERSPEED. Це не просто звичайна сушарка, а справжня зміна правил у вашій щоденній рутині укладання. Оснащений інноваційними технологіями фен AD 2270 забезпечує професійні результати сушіння в комфорті вашого власного дому. Фен Adler AD 2270 SUPERSPEED є обов'язковим елементом будь-якої ванної кімнати. Якщо ви готуєтеся до роботи, важливої прогулянки або просто хочете забезпечити своєму волоссю найкращий догляд, AD 2270 стане відмінним вибором. Оновіть свій режим догляду за волоссям сьогодні! Переваги ADLER AD-2270P: Удосконалений безщітковий двигун: із потужністю 110 000 обертів на хвилину фен забезпечує неперевершену ефективність, забезпечуючи швидке сушіння волосся без пошкодження його структури. Універсальний контроль. Завдяки 3 рівням швидкості та 3 налаштуванням температури, а також додатковому налаштуванню холодного повітря AD 2270 забезпечує точне налаштування для кожного типу волосся. Режим змінної температури: інноваційний режим змінної температури «холодна/тепла» забезпечує динамічне чергування повітряного потоку, що має вирішальне значення для захисту волосся від перегріву. Функція іонізації: за допомогою вбудованого перемикача функція іонізації зменшує статику, надаючи гладкість і блиск волоссю, мінімізуючи завивку. Інтуїтивно зрозумілий кольоровий світлодіодний дисплей: полегшує навігацію налаштуваннями фена, забезпечуючи легкість у використанні та контроль над процесом сушіння. Безпека використання: захист від перегріву забезпечує безпечне користування, захищаючи фен і волосся від пошкодження. Тиха робота: завдяки оптимізованій конструкції фен працює тихо, що робить його використання приємнішим як для вас, так і для оточуючих. Магнітні аксесуари: магнітний концентратор повітря та дифузор легко прикріпити та від’єднати, що забезпечує гнучкість у стилі та адаптації до різних потреб. Практичний повітряний фільтр: знімний фільтр із магнітною кришкою спрощує очищення та обслуговування, забезпечуючи тривалу роботу. Комфорт у використанні: довгий шнур довжиною 1,8 метра забезпечує свободу рухів під час укладання, забезпечуючи легкий доступ до кожної частини голови.]]></description>
 </offer>
-<offer id="HT31802" available="true" selling_type="r">
+<offer id="HT31802" available="false" selling_type="r">
 <name>Мультиварка-скороварка Rotex REPC78-B Universal</name>
 <categoryId>282</categoryId>
 <portal_category_id>606</portal_category_id>
@@ -51780,7 +51780,7 @@
 <portal_category_id>6300413</portal_category_id>
 <price>1062.00</price>
 <currencyId>UAH</currencyId>
-<quantity_in_stock>6</quantity_in_stock>
+<quantity_in_stock>5</quantity_in_stock>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000013572_322694827.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000013572_322694833.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000013572_322694828.jpg</picture>
@@ -52002,7 +52002,7 @@
 <portal_category_id>6300413</portal_category_id>
 <price>829.00</price>
 <currencyId>UAH</currencyId>
-<quantity_in_stock>4</quantity_in_stock>
+<quantity_in_stock>3</quantity_in_stock>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000013587_2411004.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000013587_hcaakpqkqk1.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000013587_hcaakca8c21.jpg</picture>
@@ -52234,7 +52234,7 @@
 <portal_category_id>64301</portal_category_id>
 <price>3054.00</price>
 <currencyId>UAH</currencyId>
-<quantity_in_stock>5</quantity_in_stock>
+<quantity_in_stock>2</quantity_in_stock>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000013618_431080059.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000013618_0_114_2078_0_1_p5YdTt.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000013618_431080060.jpg</picture>
@@ -52990,7 +52990,7 @@
 <portal_category_id>3314</portal_category_id>
 <price>1116.00</price>
 <currencyId>UAH</currencyId>
-<quantity_in_stock>8</quantity_in_stock>
+<quantity_in_stock>7</quantity_in_stock>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000013912_424625359.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000013912_424625361.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000013912_424625362.jpg</picture>
@@ -53440,7 +53440,7 @@
 <portal_category_id>61911</portal_category_id>
 <price>15925.00</price>
 <currencyId>UAH</currencyId>
-<quantity_in_stock>2</quantity_in_stock>
+<quantity_in_stock>1</quantity_in_stock>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000014082_396232910.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_00014082_396232911.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000014082_396232912.jpg</picture>
@@ -54132,7 +54132,7 @@
 <portal_category_id>6300424</portal_category_id>
 <price>5621.00</price>
 <currencyId>UAH</currencyId>
-<quantity_in_stock>6</quantity_in_stock>
+<quantity_in_stock>5</quantity_in_stock>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000014196_289413057.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000014196_289378998.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000014196_398350985.jpg</picture>
@@ -54801,7 +54801,7 @@
 <portal_category_id>603</portal_category_id>
 <price>18563.00</price>
 <currencyId>UAH</currencyId>
-<quantity_in_stock>8</quantity_in_stock>
+<quantity_in_stock>7</quantity_in_stock>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000014333_378674871.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000014333_378674872.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000014333_378674873.jpg</picture>
@@ -55132,7 +55132,7 @@
 <portal_category_id>640</portal_category_id>
 <price>1403.00</price>
 <currencyId>UAH</currencyId>
-<quantity_in_stock>3</quantity_in_stock>
+<quantity_in_stock>2</quantity_in_stock>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000014464_439409210.jpg</picture>
 <vendor>CASTLE</vendor>
 <vendorCode>HT33027</vendorCode>
@@ -58015,7 +58015,7 @@
 <portal_category_id>6300424</portal_category_id>
 <price>3063.00</price>
 <currencyId>UAH</currencyId>
-<quantity_in_stock>32</quantity_in_stock>
+<quantity_in_stock>31</quantity_in_stock>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000015087_488174774.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000015087_488174802.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000015087_488174838.jpg</picture>
@@ -58124,7 +58124,7 @@
 <portal_category_id>615</portal_category_id>
 <price>17000.00</price>
 <currencyId>UAH</currencyId>
-<quantity_in_stock>3</quantity_in_stock>
+<quantity_in_stock>2</quantity_in_stock>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000015103_247225927.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000015103_247225930.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000015103_247225931.jpg</picture>
@@ -60615,7 +60615,7 @@
 <portal_category_id>62707</portal_category_id>
 <price>2265.00</price>
 <currencyId>UAH</currencyId>
-<quantity_in_stock>2</quantity_in_stock>
+<quantity_in_stock>1</quantity_in_stock>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000155281.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000155282.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000155283.jpg</picture>
@@ -60763,7 +60763,7 @@
 <portal_category_id>602</portal_category_id>
 <price>16600.00</price>
 <currencyId>UAH</currencyId>
-<quantity_in_stock>46</quantity_in_stock>
+<quantity_in_stock>44</quantity_in_stock>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000155605.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000155606.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000155607.jpg</picture>
@@ -61195,7 +61195,7 @@
 <portal_category_id>64302</portal_category_id>
 <price>3857.00</price>
 <currencyId>UAH</currencyId>
-<quantity_in_stock>3</quantity_in_stock>
+<quantity_in_stock>1</quantity_in_stock>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000156691.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000156692.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000156693.jpg</picture>
@@ -61222,7 +61222,7 @@
 <portal_category_id>6300424</portal_category_id>
 <price>2508.00</price>
 <currencyId>UAH</currencyId>
-<quantity_in_stock>6</quantity_in_stock>
+<quantity_in_stock>1</quantity_in_stock>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000156781.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000156782.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000156783.jpg</picture>
@@ -61426,7 +61426,7 @@
 <portal_category_id>6300424</portal_category_id>
 <price>3239.00</price>
 <currencyId>UAH</currencyId>
-<quantity_in_stock>12</quantity_in_stock>
+<quantity_in_stock>9</quantity_in_stock>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000157051.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000157052.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000157053.jpg</picture>
@@ -61739,7 +61739,7 @@
 <portal_category_id>603</portal_category_id>
 <price>17488.00</price>
 <currencyId>UAH</currencyId>
-<quantity_in_stock>7</quantity_in_stock>
+<quantity_in_stock>6</quantity_in_stock>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000157521.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000157522.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000157523.jpg</picture>
@@ -62407,7 +62407,7 @@
 <portal_category_id>6300401</portal_category_id>
 <price>826.00</price>
 <currencyId>UAH</currencyId>
-<quantity_in_stock>13</quantity_in_stock>
+<quantity_in_stock>12</quantity_in_stock>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000158901.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000158902.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000158904.jpg</picture>
@@ -63771,7 +63771,7 @@
 <param name="Гарантія">36 місяців</param>
 <description><![CDATA[Побутова техніка чутлива до змін напруги у мережі та може вийти з ладу під час нестабільного електропостачання. Volt Control – це інноваційна технологія від Samsung, яка захистить вашу техніку від перепадів напруги та продовжить термін її експлуатації. Ми дбаємо про вашу техніку: пральні машини, холодильники та деякі моделі духовок Samsung оснащені надійним захистом Volt Control.БезпекаПри значних стрибках напруги, що можуть виникати одразу після відключення світла, Volt Control автоматично вимикає прилад, запобігаючи його пошкодженню чи замиканню.ЗахистVolt Control захищає вашу техніку при незначних коливаннях напруги +/-15% від номінального значення. При критичних стрибках (від 380 В) обладнання автоматично вимикається, доки напруга не стабілізується.Стабільна роботаНасолоджуйтесь комфортом, який дарує вам техніка Samsung, навіть за несприятливих умов у електропостачанні. Ваша техніка працюватиме надійно завдяки Volt Control.ДовговічністьІнвестуйте в надійну техніку, яка прослужить довгі роки. Більшість випадків, спричинених перепадами напруги, не покриваються гарантією. Технологія Volt Control мінімізує ризик таких ситуацій.]]></description>
 </offer>
-<offer id="HT34723" available="true" selling_type="r">
+<offer id="HT34723" available="false" selling_type="r">
 <name>Духова шафа Samsung NV7B41201AS</name>
 <categoryId>323</categoryId>
 <portal_category_id>61903</portal_category_id>
@@ -64250,7 +64250,7 @@
 <portal_category_id>6300424</portal_category_id>
 <price>6106.00</price>
 <currencyId>UAH</currencyId>
-<quantity_in_stock>3</quantity_in_stock>
+<quantity_in_stock>2</quantity_in_stock>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000163151.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000163152.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000163153.jpg</picture>
@@ -64351,7 +64351,7 @@
 <portal_category_id>6300407</portal_category_id>
 <price>4269.00</price>
 <currencyId>UAH</currencyId>
-<quantity_in_stock>3</quantity_in_stock>
+<quantity_in_stock>2</quantity_in_stock>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000163620.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000163621.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000163622.jpg</picture>
@@ -65594,7 +65594,7 @@
 <portal_category_id>6300401</portal_category_id>
 <price>851.00</price>
 <currencyId>UAH</currencyId>
-<quantity_in_stock>5</quantity_in_stock>
+<quantity_in_stock>4</quantity_in_stock>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000167011.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000167012.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000167013.jpg</picture>
@@ -66456,7 +66456,7 @@
 <portal_category_id>612</portal_category_id>
 <price>4972.00</price>
 <currencyId>UAH</currencyId>
-<quantity_in_stock>2</quantity_in_stock>
+<quantity_in_stock>1</quantity_in_stock>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000168571.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000168572.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000168573.jpg</picture>
@@ -68281,7 +68281,7 @@
 <portal_category_id>6300424</portal_category_id>
 <price>3718.00</price>
 <currencyId>UAH</currencyId>
-<quantity_in_stock>11</quantity_in_stock>
+<quantity_in_stock>8</quantity_in_stock>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171881.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171882.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171883.jpg</picture>
@@ -71152,7 +71152,7 @@
 <portal_category_id>612</portal_category_id>
 <price>3819.00</price>
 <currencyId>UAH</currencyId>
-<quantity_in_stock>2</quantity_in_stock>
+<quantity_in_stock>1</quantity_in_stock>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000174721.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000174722.jpg</picture>
 <vendor>CASTLE</vendor>
@@ -72796,7 +72796,7 @@
 <param name="Гарантія">3 роки</param>
 <description><![CDATA[Кондиціонер-спліт SATURN ST-12HR/HB із технологією Heating Belt – це надійна універсальна модель для створення комфортного клімату вдома чи офісі. Вона поєднує високу продуктивність, енергоефективність та розширений функціонал для роботи протягом усього року.Продуктивність та споживання енергіїКондиціонер розрахований на середні приміщення та забезпечує:Потужність охолодження – 3500 Вт (діапазон 660-3700 Вт)Потужність обігріву – 3500 Вт (660–3800 Вт)Незважаючи на високу продуктивність, пристрій залишається економним:Потужність в режимі охолодження - 1190 Вт,У режимі обігріву лише 650 Вт.Енергоефективність відповідає класу A++ при охолодженні та A+ при обігріві, що робить модель вигідною у тривалій експлуатації.Функціональні можливостіSATURN ST-12HR/HB підтримують усі необхідні сучасні режими:Охолодження, обігрів, осушенняФункція Turbo – для інтенсивного нагрівання або охолодженняРежим ECO – для мінімального споживання електроенергіїТаймер на 24 годиниСистема автоматичної діагностикиСистема Heating Belt для холодної пори рокуМодель оснащена підігрівом піддону компресора Heating Belt, що гарантує стабільну роботу кондиціонера у зимовий період. Завдяки цьому функція обігріву залишається ефективною навіть за низьких температур.Екологічний холодоагент R32Кондиціонер використовує найновіший холодоагент R32, який не тільки менш шкідливий для навколишнього середовища, але й покращує енергоефективність та продуктивність пристрою.Габарити та вагаВнутрішній блок: вага нетто – 7,5 кг, брутто – 9 кг, розмір – 898x328x273 ммЗовнішній блок: вага нетто – 22,8 кг, брутто – 24,8 кг, розмір – 768x326x570 ммSATURN ST-12HR/HB — це збалансований вибір для тих, хто шукає ефективний кондиціонер з обігрівом, оптимальний для умов українського клімату. Він легко впорається з підтримкою температури в міжсезоння та взимку, а влітку подарує приємну прохолоду без навантаження електромережі.Площа приміщення, м²35Тип установки внутрішнього блокуНастіннийВидІнверторнийРежими роботиАвтоматичнийОбігрівОсушенняОхолодженняТурборежимУправлінняПульт ДКРобота при негативній температурі, °C-15ФункціїТаймерКлас енергоспоживання (охолодження)A++ТипСпліт-системаТип фреонуR32ЕлектроживленняНапруга/частота: 220-240 В/50-60 ГцКолір внутрішнього блокуБілийФільтри в комплектіПиловийХолодопродуктивність, кВт3.5Тип компресораРоторнийТеплопродуктивність, кВт3.5КомплектаціяЗовнішній та внутрішній блокиПотужність обігрів/охолодження0.65/1.19 кВтРівень шуму, внутрішній блок52 дБРівень шуму, зовнішній блок64 дБГабарити внутрішнього блоку (ВхШхГ)32.8 х 89.8 х 27.3 смВага внутрішнього блоку7.5 кгГабарити зовнішнього блоку (ВхШхГ)57 х 76.8 х 32.6 смВага зовнішнього блоку22.8 кгКолір зовнішнього блокуБілийКраїна реєстрації брендуУкраїнаГарантія24 місяці офіційної гарантії від виробникаКраїна-виробник товаруКитай]]></description>
 </offer>
-<offer id="HT35587" available="true" selling_type="r">
+<offer id="HT35587" available="false" selling_type="r">
 <name>Вакууматор Gorenje VS 110 BE</name>
 <categoryId>290</categoryId>
 <portal_category_id>64302</portal_category_id>
@@ -72886,7 +72886,7 @@
 <param name="Гарантія">24 міс</param>
 <description><![CDATA[Універсальний гель для прання Active Universal 6л.Пральний рідкий порошок, який застосовується при машинному чи ручному пранні.Використовуються найпередовіші технології, тому вони перевершують традиційні засоби, представлені на ринку. Нова формула гелю Active справляється з різними забрудненнями навіть в холодній воді. При використанні Active тканини залишаються яскравими, одяг не втрачає форму, структура тканин не пошкоджується. Густа консистенція, економічний у використанні. Заливається безпосередньо в барабан пральної машини. Підходить для пральних машин будь-якого типу і для ручного прання. Не використовувати для прання вовни і шовку. До складу гелю входять компоненти, що оберігають пральну машину від утворення осаду на нагрівальних елементах.]]></description>
 </offer>
-<offer id="HT35595" available="true" selling_type="r">
+<offer id="HT35595" available="false" selling_type="r">
 <name>Прал.гель FREE Ultra Orhidee 5л (150 пр)</name>
 <categoryId>311</categoryId>
 <portal_category_id>82104</portal_category_id>
@@ -73043,7 +73043,7 @@
 <param name="Гарантія">12 міс</param>
 <description><![CDATA[Водонагрівач RENS Performax – практичне та доступне рішення для забезпечення гарячого водопостачання у побуті. Оснащений сухим ТЕНом потужністю 1,5 кВт, він гарантує довговічну та безпечну роботу, адже нагрівальний елемент не контактує з водою, що знижує ризик утворення накипу. Бак водонагрівача виготовлений із високоякісної сталі з емалевим покриттям, яке захищає від корозії та продовжує термін служби пристрою. Наявність захисного магнієвого анода додатково забезпечує ефективну антикорозійну дію. Температура нагрівання регулюється за допомогою зручного механічного терморегулятора і індикатори роботи дозволяють легко контролювати стан пристрою.]]></description>
 </offer>
-<offer id="HT35610" available="true" selling_type="r">
+<offer id="HT35610" available="false" selling_type="r">
 <name>Пральна машина LG F2Y2HS5WE (7 кг)</name>
 <categoryId>229</categoryId>
 <portal_category_id>603</portal_category_id>
@@ -73169,7 +73169,7 @@
 <portal_category_id>607</portal_category_id>
 <price>9875.00</price>
 <currencyId>UAH</currencyId>
-<quantity_in_stock>89</quantity_in_stock>
+<quantity_in_stock>88</quantity_in_stock>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000176041.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000176042.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000176043.jpg</picture>
@@ -73947,7 +73947,7 @@
 <portal_category_id>642</portal_category_id>
 <price>2969.00</price>
 <currencyId>UAH</currencyId>
-<quantity_in_stock>4</quantity_in_stock>
+<quantity_in_stock>3</quantity_in_stock>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000178541.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000178542.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000178543.jpg</picture>
@@ -75588,7 +75588,7 @@
 <portal_category_id>640</portal_category_id>
 <price>601.00</price>
 <currencyId>UAH</currencyId>
-<quantity_in_stock>3</quantity_in_stock>
+<quantity_in_stock>2</quantity_in_stock>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000173441.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000173442.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000173443.jpg</picture>
@@ -75918,7 +75918,7 @@
 <portal_category_id>602</portal_category_id>
 <price>34750.00</price>
 <currencyId>UAH</currencyId>
-<quantity_in_stock>2</quantity_in_stock>
+<quantity_in_stock>1</quantity_in_stock>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000178811.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000178812.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000178813.jpg</picture>
@@ -76273,7 +76273,7 @@
 <portal_category_id>603</portal_category_id>
 <price>17563.00</price>
 <currencyId>UAH</currencyId>
-<quantity_in_stock>36</quantity_in_stock>
+<quantity_in_stock>35</quantity_in_stock>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000180451.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000180452.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000180453.jpg</picture>
@@ -76868,7 +76868,7 @@
 <portal_category_id>605</portal_category_id>
 <price>3557.00</price>
 <currencyId>UAH</currencyId>
-<quantity_in_stock>11</quantity_in_stock>
+<quantity_in_stock>9</quantity_in_stock>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000180901.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000180902.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000180903.jpg</picture>
@@ -77020,7 +77020,7 @@
 <portal_category_id>62701</portal_category_id>
 <price>12932.00</price>
 <currencyId>UAH</currencyId>
-<quantity_in_stock>3</quantity_in_stock>
+<quantity_in_stock>2</quantity_in_stock>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000181101.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000181102.jpg</picture>
 <vendor>Indesit</vendor>
@@ -79940,7 +79940,7 @@
 <portal_category_id>15230411</portal_category_id>
 <price>328.00</price>
 <currencyId>UAH</currencyId>
-<quantity_in_stock>5</quantity_in_stock>
+<quantity_in_stock>4</quantity_in_stock>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000184941.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000184942.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000184943.jpg</picture>
@@ -80775,7 +80775,7 @@
 <portal_category_id>6300403</portal_category_id>
 <price>2488.00</price>
 <currencyId>UAH</currencyId>
-<quantity_in_stock>5</quantity_in_stock>
+<quantity_in_stock>4</quantity_in_stock>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185361.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185362.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185363.jpg</picture>
@@ -81405,7 +81405,7 @@
 <portal_category_id>615</portal_category_id>
 <price>29688.00</price>
 <currencyId>UAH</currencyId>
-<quantity_in_stock>3</quantity_in_stock>
+<quantity_in_stock>2</quantity_in_stock>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000183782.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000183783.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000183784.jpg</picture>
@@ -81966,7 +81966,7 @@
 <param name="Гарантія">1 рік</param>
 <description><![CDATA[Вбудована витяжка Hansa OMP4251BGH — компактне та стильне рішення для сучасної кухні. Модель призначена для монтажу в кухонну шафу, завдяки чому практично непомітна в інтер'єрі та не займає зайвого простору. Чорне скляне оздоблення гармонійно поєднується з різними стилями кухонних меблів, а сенсорне керування забезпечує зручний доступ до всіх функцій.Витяжка оснащена продуктивним двигуном потужністю 70 Вт із максимальною продуктивністю 245 м³/год, що ефективно видаляє запахи, пару та продукти приготування їжі. Передбачено 3 швидкості роботи, які дають змогу обрати оптимальний режим залежно від інтенсивності приготування. Пристрій підтримує роботу як у режимі відведення повітря, так і рециркуляції (вугільний фільтр FWP 12 купується окремо).Для очищення повітря використовується п'ятишаровий алюмінієвий жироуловлювальний фільтр, який легко знімається для очищення. Витяжка також обладнана LED-стрічкою потужністю 4 Вт, що забезпечує яскраве та економне освітлення робочої поверхні. Додатковий комфорт під час експлуатації забезпечують таймер та зворотний клапан, який запобігає потраплянню повітря назад у приміщення.]]></description>
 </offer>
-<offer id="HT36150" available="true" selling_type="r">
+<offer id="HT36150" available="false" selling_type="r">
 <name>Бритва Philips S1151/00</name>
 <categoryId>275</categoryId>
 <portal_category_id>3314</portal_category_id>
@@ -84652,7 +84652,7 @@
 <param name="Гарантія">24 міс</param>
 <description><![CDATA[Пральна машина Gorenje WG2P84A32/UA — автоматична пральна машина з фронтальним завантаженням до 8 кг білизни, оснащена інверторним двигуном та має клас енергоспоживання A. Максимальна швидкість віджимання становить 1400 об/хв, клас віджимання — B. Модель має дисплей, механічне та сенсорне керування, а також сенсор рівня води. Об'єм барабана становить 54 л, споживання води за один цикл — 43 л, а електроенергії — 0,331 кВт·год. Для безпеки передбачене блокування від дітей. Країна-виробник — Словенія.Модель має 15 програм прання, серед яких «Бавовна», «Синтетика», «Шерсть», «Пух», швидке прання 49 хвилин, «ExtraHygiene», «Еко 40–60 °C», «Постільна білизна», програма для пухових речей, «Сорочки», швидке прання 15 хвилин, автоматична програма та «Дитячий одяг». Також передбачені режими віджиму, полоскання/віджимання та самоочищення барабана SterilTub. Серед додаткових функцій — попереднє прання, регулювання температури, коротка програма, додаткове полоскання та налаштування завершення прання. Корпус виконаний у білому кольорі. Габарити машини становлять 84,5 × 59,5 × 51 см, габарити в упаковці — 88 × 64,5 × 56 см, вага в упаковці — 59 кг. Рівень шуму під час віджимання — 72 дБ.Gorenje WG2P84A32/UA — пральна машина із завантаженням до 8 кг, інверторним двигуном, віджиманням до 1400 об/хв, дисплеєм та 15 програмами. Автоматична програма, швидке прання, ExtraHygiene, обробка пухових речей, самоочищення SterilTub та додаткове полоскання забезпечують широкі можливості для догляду за різними видами білизни.]]></description>
 </offer>
-<offer id="HT36254" available="true" selling_type="r">
+<offer id="HT36254" available="false" selling_type="r">
 <name>Пральна машина LG F2X5FS5W</name>
 <categoryId>229</categoryId>
 <portal_category_id>603</portal_category_id>
@@ -84902,7 +84902,7 @@
 <param name="Гарантія">24 міс</param>
 <description><![CDATA[Холодильник Gorenje NRS917E41BXWD: Ефективність та стиль в одному пристроїХолодильник GORENJE NRS917E41BXWD – це втілення сучасних технологій та вишуканого дизайну, готове стати ідеальним доповненням будь-якої кухні. Цей холодильник типу SIDE-BY-SIDE виділяється своїм інверторним компресором, що забезпечує тиху та економічну роботу. У чорному кольорі він гармонійно вписується у будь-який інтер'єр, надаючи йому нотки елегантності.Енергоефективність та продуманий дизайнЗ класом енергоспоживання E та середнім споживанням електроенергії за добу всього 0.87 кВт, GORENJE NRS917E41BXWD дозволяє значно економити на комунальних витратах. Річне споживання становить 317 кВт.год, що робить його одним із найбільш енергоефективних рішень на ринку. Рівень шуму всього 39 дБ гарантує, що пристрій не відволікатиме від повсякденних справ.Загальний об'єм холодильника становить 541 літр, з яких 344 літри корисного об'єму виділено під холодильну камеру, та 197 літрів – під морозильну. Холодильна камера оснащена п'ятьма скляними полицями та трьома кишенями дверей, що забезпечує зручність зберігання продуктів. У морозильній камері розташовано п'ять відділень і три дверні кишені, що дозволяє зберігати велику кількість заморожених продуктів.Передові технології та функціональністьСистема No Frost в обох камерах запобігає утворенню льоду, що позбавляє необхідності ручного розморожування. Багатопотокова система охолодження MultiFlow 360° забезпечує рівномірне розподілення температури по всьому об'єму, підтримуючи свіжість продуктів. Функції суперохолодження та швидкого заморожування дозволяють швидко досягти необхідної температури для нових продуктів.GORENJE NRS917E41BXWD оснащений сучасним сенсорним керуванням та дисплеєм, що робить його використання інтуїтивно зрозумілим. Незалежне регулювання температури камери дозволяє встановлювати оптимальні умови для зберігання різних продуктів. Диспенсер для води та льоду додає зручності у повсякденне використання. Пристрій також має режим "Відпустка", попередження про незачинені дверцята та підвищення температури, що забезпечує додаткову безпеку.Внутрішнє оснащення включає лоток для яєць, підставку для пляшок, ящик для овочів та фруктів та форму для льоду, що робить зберігання більш зручним та організованим. Температурні зони допомагають зберегти свіжість та аромат продуктів на тривалий термін.Холодильник GORENJE NRS917E41BXWD - це не просто побутова техніка, а надійний помічник у зберіганні та підтримці свіжості ваших продуктів. З його допомогою можна не тільки зберегти натуральний смак і якість їжі, але й додати стильний акцент в інтер'єрі вашої кухні.]]></description>
 </offer>
-<offer id="HT36262" available="true" selling_type="r">
+<offer id="HT36262" available="false" selling_type="r">
 <name>Холодильник Whirlpool WHK2 5293 B5E2 (вбудований)</name>
 <categoryId>218</categoryId>
 <portal_category_id>602</portal_category_id>
@@ -85996,7 +85996,7 @@
 <param name="Гарантія">24 міс</param>
 <description><![CDATA[Холодильник Gorenje NRKI519E41, що вбудовується: Інновації та ЕфективністьВбудований холодильник GORENJE NRKI519E41 (HZFI29282) є вдалим поєднанням інноваційних технологій і функціонального дизайну, забезпечуючи максимальну зручність і ефективність у використанні. Цей двокамерний холодильник з нижнім розташуванням морозильної камери пропонує загальний корисний об'єм 284 літри, що робить його ідеальним вибором для тих, хто цінує простір та організованість у зберіганні продуктів.Холодильна камера з корисним об'ємом 208 літрів оснащена чотирма скляними полицями та чотирма кишенями дверей, що дозволяє зручно розміщувати продукти та забезпечувати до них легкий доступ. Морозильна камера об'ємом 76 літрів оснащена трьома висувними ящиками, що робить процес заморожування та зберігання продуктів зручнішим та організованішим. Завдяки технологіям No Frost розморожування обох камер відбувається автоматично, що значно спрощує догляд за холодильником.Енергоефективність та Зручність УправлінняКлас енергоспоживання E та річне споживання електроенергії в 232 кВт роблять цей холодильник економічним рішенням для будь-якої родини. Рівень шуму всього 35 дБ забезпечує тиху роботу пристрою, що особливо важливо для моделей, що вбудовуються. Хладагент R600a та кліматичний клас N, SN, T, ST забезпечують надійну та стабільну роботу в різних кліматичних умовах.Управління холодильником здійснюється за допомогою сенсорної панелі, забезпечуючи легкість та точність у налаштуванні. Світлодіодне освітлення LED рівномірно розподіляє світло по всій камері, забезпечуючи чудову видимість та доступність усіх продуктів. Вбудовані технології, такі як зона свіжості, суперохолодження та швидке заморожування, дозволяють зберігати свіжість та якість продуктів на більш тривалий термін.Технічні Особливості та Продумана КонструкціяВбудований холодильник GORENJE NRKI519E41 оснащений інверторним компресором, що забезпечує ефективну та стабільну роботу при мінімальному рівні шуму та енергоспоживання. Додаткові функції, такі як дверцята, що навішують, дисплей, сповіщення про незачинені дверцята і сповіщення про підвищення температури, роблять використання холодильника ще більш зручним і безпечним.Внутрішнє оснащення включає лоток для яєць та ящик для овочів та фруктів, що дозволяє зручно організувати простір для зберігання різних видів продуктів. Габарити холодильника (висота 193.2 см, ширина 54 см, глибина 54.5 см) та розмір ніші для вбудовування (193.8-194.2 х 56-56.8 х 56 см) забезпечують легку інтеграцію в кухонний простір, зберігаючи його стиль та функціональність.Термін гарантії на холодильник становить 24 місяці, що свідчить про надійність та високу якість виробу. Вбудований холодильник GORENJE NRKI519E41 – це продумане рішення для тих, хто цінує інновації, функціональність та стиль в одному пристрої.]]></description>
 </offer>
-<offer id="HT36306" available="true" selling_type="r">
+<offer id="HT36306" available="false" selling_type="r">
 <name>Холодильник Samsung RB50DG602ES9UA</name>
 <categoryId>218</categoryId>
 <portal_category_id>602</portal_category_id>
@@ -86685,7 +86685,7 @@
 <portal_category_id>602</portal_category_id>
 <price>15025.00</price>
 <currencyId>UAH</currencyId>
-<quantity_in_stock>5</quantity_in_stock>
+<quantity_in_stock>4</quantity_in_stock>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000190621.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000190622.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000190623.jpg</picture>
@@ -86859,7 +86859,7 @@
 <param name="Керування">Механічне</param>
 <param name="Нагрівальний елемент">Закритий</param>
 <param name="Потужність">800 Вт</param>
-<param name="Гарантія">24 міс</param>
+<param name="Гарантія">12 міс</param>
 <description><![CDATA[Електрочайник Adler AD-1372W - це ефективний і енергозберігаючий пристрій з компактним об'ємом 0,6 літра, що ідеально підходить для швидкого кип'ятіння води на двох. Цей міні-чайник стане чудовим вибором для мандрівників та тих, хто цінує економію простору та ресурсів.Потужність чайника становить 800 Вт, що дозволяє швидко нагріти навіть невелику кількість води – для цього достатньо лише 200 мл. Стійка основа та світловий індикатор роботи додають зручності у використанні, а автоматичне вимкнення після закипання гарантує безпеку.Завдяки своєму невеликому розміру Adler AD-1372W займає мінімальний простір на кухонній стійці, що особливо корисно для малогабаритних кухонь або при відсутності місця для зберігання більших приладів. Цей чайник стане чудовим рішенням для одинаків чи пар, які не споживають великих обсягів гарячих напоїв. Його простота у використанні робить його підходящим вибором для людей похилого віку та осіб з обмеженими можливостями.]]></description>
 </offer>
 <offer id="HT36337" available="true" selling_type="r">
@@ -87802,7 +87802,7 @@
 <portal_category_id>603</portal_category_id>
 <price>19394.00</price>
 <currencyId>UAH</currencyId>
-<quantity_in_stock>15</quantity_in_stock>
+<quantity_in_stock>14</quantity_in_stock>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000191701.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000191702.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000191703.jpg</picture>
@@ -88417,7 +88417,7 @@
 <portal_category_id>6370714</portal_category_id>
 <price>23750.00</price>
 <currencyId>UAH</currencyId>
-<quantity_in_stock>6</quantity_in_stock>
+<quantity_in_stock>5</quantity_in_stock>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185071.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185072.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185073.jpg</picture>
@@ -88802,7 +88802,7 @@
 <param name="Гарантія">24 міс</param>
 <description><![CDATA[Горішниця RSM130-B від компанії Rotex потужністю 750 Вт, має 1 відділення та пластини для приготування горішків. Теплоізоляційний корпус моделі оснащений індикатором роботи, а для зручності є можливість вертикального зберігання і ручка, що не нагрівається.]]></description>
 </offer>
-<offer id="HT6089" available="true" selling_type="r">
+<offer id="HT6089" available="false" selling_type="r">
 <name>Кавоварка-еспресо Rotex RCM750-S Life Espresso</name>
 <categoryId>278</categoryId>
 <portal_category_id>638</portal_category_id>
@@ -88928,7 +88928,7 @@
 <param name="Розмір">168 х 310 х 368 мм</param>
 <description><![CDATA[М'ясорубка ECG MG 2510 Power має високу потужність, функціональність, компактні габарити і велику кількість насадок для виконання різних кулінарних завдань. М'ясорубка має одну швидкість і режим "Реверс". Ергономічний дизайн та компактні розміри спрощують зберігання приладу. М'ясорубка укомплектована трьома решітками з отворами різного діаметра (3 мм; 5 мм; 8 мм). Отримуйте фарш різного ступеня помелу, щоб приготувати будь-яку страву з м'яса. Насадка для ковбас дозволить швидко приготувати найніжніші домашні ковбаски. У комплекті також є насадка - кеббе для приготування напрочуд смачних м'ясних трубочок з різною начинкою. М'ясорубка легко перетворюється на тертку та подрібнювач для овочів та фруктів. Використовуйте для цього три насадки - терки і одну шатківницю. Приготувати овочевий або фруктовий салат, натерти картопля для дерунів, підготувати овочі для консервації тепер займе зовсім небагато часу та зусиль.]]></description>
 </offer>
-<offer id="HT6462" available="true" selling_type="r">
+<offer id="HT6462" available="false" selling_type="r">
 <name>М`ясорубка Rotex RMG180-B MultiFun шинковка</name>
 <categoryId>283</categoryId>
 <portal_category_id>63005</portal_category_id>
@@ -89000,7 +89000,7 @@
 <portal_category_id>63005</portal_category_id>
 <price>2813.00</price>
 <currencyId>UAH</currencyId>
-<quantity_in_stock>5</quantity_in_stock>
+<quantity_in_stock>4</quantity_in_stock>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000000771_10934341.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_bfb3ee64-5478-11e8-b5a4-8c89a59571bd.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000000771_10934298.jpg</picture>
