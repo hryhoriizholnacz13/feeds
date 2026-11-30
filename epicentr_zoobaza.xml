@@ -13795,9 +13795,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB4233" available="false">
+<offer id="ZB4233" available="true">
 <price>1126.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="4844">Корм для котів</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB4233-1.jpg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/34/1024x768l80mc0/56502945771797.jpg</picture>
@@ -14016,9 +14016,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB4243" available="false">
+<offer id="ZB4243" available="true">
 <price>1126.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="4844">Корм для котів</category>
 <picture>https://www.zoobaza.com.ua/content/images/44/1024x768l80mc0/54188166790049.jpg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/44/1024x768l80mc0/73966791626929.jpg</picture>
@@ -96269,9 +96269,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT22394" available="true">
+<offer id="HT22394" available="false">
 <price>1740.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="119">Блендери</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_55c35fb2-349f-11eb-89d5-dc4a3e701323.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/7_55c35fb2-349f-11eb-89d5-dc4a3e701323.jpg</picture>
@@ -102399,9 +102399,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT31802" available="true">
+<offer id="HT31802" available="false">
 <price>3713.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="101">Мультиварки</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000013239_444673144.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000013239_444673145.jpg</picture>
@@ -115834,9 +115834,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT35595" available="true">
+<offer id="HT35595" available="false">
 <price>282.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="3099">Пральний порошок</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/ae8bf43d90e3a9d2.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/e59c6db379830c09.jpg</picture>
@@ -121168,9 +121168,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT6089" available="true">
+<offer id="HT6089" available="false">
 <price>3830.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="8239">Кавоварки</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000007053_RCM750-S-Life-Espresso-4.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000007053_RCM750-S-Life-Espresso-5.jpg</picture>
@@ -121313,9 +121313,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT6462" available="true">
+<offer id="HT6462" available="false">
 <price>2558.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="116">М&apos;ясорубки</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000002291_4897758.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/7_000002291_4897758.jpg</picture>
