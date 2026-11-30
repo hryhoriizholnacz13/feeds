@@ -11108,9 +11108,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823118708240]]></param>
 </offer>
-<offer id="ZB3960" available="true">
+<offer id="ZB3960" available="false">
 <price>1147.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3960-1.jpg</picture>
 <name lang="ua">Черевички ЗооБаза Фанат №5 9х12х21 см синій (305437)</name>
@@ -11134,9 +11134,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823118705522]]></param>
 </offer>
-<offer id="ZB3961" available="true">
+<offer id="ZB3961" available="false">
 <price>1069.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3961-1.jpg</picture>
 <name lang="ua">Черевички ЗооБаза Фанат №4 8х11х18 см синій (305438)</name>
@@ -11160,9 +11160,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823118705515]]></param>
 </offer>
-<offer id="ZB3962" available="true">
+<offer id="ZB3962" available="false">
 <price>875.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3962-1.jpg</picture>
 <name lang="ua">Черевички ЗооБаза Фанат №3 7х9х15 см синій (305439)</name>
@@ -11186,9 +11186,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823118705508]]></param>
 </offer>
-<offer id="ZB3963" available="true">
+<offer id="ZB3963" available="false">
 <price>788.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3963-1.jpg</picture>
 <name lang="ua">Черевички ЗооБаза Фанат №2 6х8х13 см синій (305440)</name>
@@ -11212,9 +11212,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823118705492]]></param>
 </offer>
-<offer id="ZB3964" available="true">
+<offer id="ZB3964" available="false">
 <price>714.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3964-1.jpg</picture>
 <name lang="ua">Черевички ЗооБаза Фанат №1 5х6х11 см синій (305441)</name>
@@ -11238,9 +11238,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823118705485]]></param>
 </offer>
-<offer id="ZB3965" available="true">
+<offer id="ZB3965" available="false">
 <price>652.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3965-1.jpg</picture>
 <name lang="ua">Черевички ЗооБаза Фанат №0 4х5х9 см синій (305442)</name>
@@ -11263,9 +11263,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823118705478]]></param>
 </offer>
-<offer id="ZB3966" available="true">
+<offer id="ZB3966" available="false">
 <price>599.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3966-1.jpg</picture>
 <name lang="ua">Черевички ЗооБаза Фанат міні 3х4х7 см синій (305443)</name>
@@ -11289,9 +11289,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823118705461]]></param>
 </offer>
-<offer id="ZB3967" available="true">
+<offer id="ZB3967" available="false">
 <price>1147.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3967-1.jpg</picture>
 <name lang="ua">Черевички ЗооБаза Фанат №5 9х12х21 см червоний (305444)</name>
@@ -11314,9 +11314,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB3968" available="true">
+<offer id="ZB3968" available="false">
 <price>1069.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3968-1.jpg</picture>
 <name lang="ua">Черевички ЗооБаза Фанат №4 8х11х18 см червоний (305445)</name>
@@ -11339,9 +11339,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB3969" available="true">
+<offer id="ZB3969" available="false">
 <price>875.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3969-1.jpg</picture>
 <name lang="ua">Черевички ЗооБаза Фанат №3 7х9х15 см червоний (305446)</name>
@@ -11365,9 +11365,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823118705430]]></param>
 </offer>
-<offer id="ZB3970" available="true">
+<offer id="ZB3970" available="false">
 <price>788.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3970-1.jpg</picture>
 <name lang="ua">Черевички ЗооБаза Фанат №2 6х8х13 см червоний (305447)</name>
@@ -11391,9 +11391,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823118705423]]></param>
 </offer>
-<offer id="ZB3971" available="true">
+<offer id="ZB3971" available="false">
 <price>714.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3971-1.jpg</picture>
 <name lang="ua">Черевички ЗооБаза Фанат №1 5х6х11 см червоний (305448)</name>
@@ -11417,9 +11417,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823118705416]]></param>
 </offer>
-<offer id="ZB3972" available="true">
+<offer id="ZB3972" available="false">
 <price>652.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3972-1.jpg</picture>
 <name lang="ua">Черевички ЗооБаза Фанат №0 4х5х9 см червоний (305449)</name>
@@ -11442,9 +11442,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823118705409]]></param>
 </offer>
-<offer id="ZB3973" available="true">
+<offer id="ZB3973" available="false">
 <price>599.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3973-1.jpg</picture>
 <name lang="ua">Черевички ЗооБаза Фанат міні 3х4х7 см червоний (305450)</name>
@@ -20439,9 +20439,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB4535" available="true">
+<offer id="ZB4535" available="false">
 <price>611.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/3e16b541dc256ebd.jpg</picture>
 <name lang="ua">Черевички ЗооБаза Хутро міні 3х4х7,5 см</name>
@@ -20463,9 +20463,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820033207209]]></param>
 </offer>
-<offer id="ZB4536" available="true">
+<offer id="ZB4536" available="false">
 <price>644.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/3e16b541dc256ebd.jpg</picture>
 <name lang="ua">Черевички ЗооБаза Хутро №0 3,5х5х9 см</name>
@@ -20486,9 +20486,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820033207094]]></param>
 </offer>
-<offer id="ZB4537" available="true">
+<offer id="ZB4537" available="false">
 <price>702.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/3e16b541dc256ebd.jpg</picture>
 <name lang="ua">Черевички ЗооБаза Хутро №1 4,5х6,5х11 см</name>
@@ -20510,9 +20510,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820033207117]]></param>
 </offer>
-<offer id="ZB4538" available="true">
+<offer id="ZB4538" available="false">
 <price>776.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/3e16b541dc256ebd.jpg</picture>
 <name lang="ua">Черевички ЗооБаза Хутро №2 5,5х8х13 см</name>
@@ -20534,9 +20534,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820033207131]]></param>
 </offer>
-<offer id="ZB4539" available="true">
+<offer id="ZB4539" available="false">
 <price>846.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/3e16b541dc256ebd.jpg</picture>
 <name lang="ua">Черевички ЗооБаза Хутро №3 6,5х9х14,5 см</name>
@@ -20558,9 +20558,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820033207155]]></param>
 </offer>
-<offer id="ZB4540" available="true">
+<offer id="ZB4540" available="false">
 <price>669.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/3e16b541dc256ebd.jpg</picture>
 <name lang="ua">Черевички ЗооБаза Хутро №0,5 4х5,5х9 см</name>
@@ -20581,9 +20581,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823094309653]]></param>
 </offer>
-<offer id="ZB4541" available="true">
+<offer id="ZB4541" available="false">
 <price>726.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/3e16b541dc256ebd.jpg</picture>
 <name lang="ua">Черевички ЗооБаза Хутро №1,5 5х7х11 см</name>
@@ -20604,9 +20604,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823094309080]]></param>
 </offer>
-<offer id="ZB4542" available="true">
+<offer id="ZB4542" available="false">
 <price>805.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/3e16b541dc256ebd.jpg</picture>
 <name lang="ua">Черевички ЗооБаза Хутро №2,5 6х8,5х13 см</name>
@@ -20627,9 +20627,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823094309103]]></param>
 </offer>
-<offer id="ZB4543" available="true">
+<offer id="ZB4543" available="false">
 <price>611.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/3a19069012df42b5.jpg</picture>
 <name lang="ua">Черевички ЗооБаза Фліс міні 3х4х7,5 см</name>
@@ -20653,9 +20653,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820177255364]]></param>
 </offer>
-<offer id="ZB4544" available="true">
+<offer id="ZB4544" available="false">
 <price>644.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/3a19069012df42b5.jpg</picture>
 <name lang="ua">Черевички ЗооБаза Фліс №0 3,5х5х9 см</name>
@@ -20678,9 +20678,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820177255371]]></param>
 </offer>
-<offer id="ZB4545" available="true">
+<offer id="ZB4545" available="false">
 <price>702.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/3a19069012df42b5.jpg</picture>
 <name lang="ua">Черевички ЗооБаза Фліс №1 4,5х6,5х11 см</name>
@@ -20704,9 +20704,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820177255388]]></param>
 </offer>
-<offer id="ZB4546" available="true">
+<offer id="ZB4546" available="false">
 <price>776.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/3a19069012df42b5.jpg</picture>
 <name lang="ua">Черевички ЗооБаза Фліс №2 5,5х8х13 см</name>
@@ -20730,9 +20730,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820177255395]]></param>
 </offer>
-<offer id="ZB4547" available="true">
+<offer id="ZB4547" available="false">
 <price>846.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/3a19069012df42b5.jpg</picture>
 <name lang="ua">Черевички ЗооБаза Фліс №3 6,5х9х14,5 см</name>
@@ -20756,9 +20756,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820177255401]]></param>
 </offer>
-<offer id="ZB4548" available="true">
+<offer id="ZB4548" available="false">
 <price>669.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/3a19069012df42b5.jpg</picture>
 <name lang="ua">Черевички ЗооБаза Фліс №0,5 4х5,5х9 см</name>
@@ -20781,9 +20781,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823094309646]]></param>
 </offer>
-<offer id="ZB4549" available="true">
+<offer id="ZB4549" available="false">
 <price>726.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/3a19069012df42b5.jpg</picture>
 <name lang="ua">Черевички ЗооБаза Фліс №1,5 5х7х11 см</name>
@@ -20806,9 +20806,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823094309097]]></param>
 </offer>
-<offer id="ZB4550" available="true">
+<offer id="ZB4550" available="false">
 <price>805.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/3a19069012df42b5.jpg</picture>
 <name lang="ua">Черевички ЗооБаза Фліс №2,5 6х8,5х13 см</name>
@@ -49095,9 +49095,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4019008707534]]></param>
 </offer>
-<offer id="TX30085" available="true">
+<offer id="TX30085" available="false">
 <price>4091.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30085-1.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30085-2.jpg</picture>
@@ -49314,9 +49314,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4019008531412]]></param>
 </offer>
-<offer id="TX30106" available="true">
+<offer id="TX30106" available="false">
 <price>3417.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30106-1.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30106-2.jpg</picture>
@@ -53458,9 +53458,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[748960119768]]></param>
 </offer>
-<offer id="TX30965" available="true">
+<offer id="TX30965" available="false">
 <price>4809.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30965-1.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30965-2.jpg</picture>
@@ -71749,9 +71749,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[748960818982]]></param>
 </offer>
-<offer id="TX41974" available="true">
+<offer id="TX41974" available="false">
 <price>1107.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="9410">Іграшки для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41974-1.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41974-2.jpg</picture>
@@ -95202,9 +95202,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT14151" available="true">
+<offer id="HT14151" available="false">
 <price>2489.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="101">Мультиварки</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_d136315d-189e-11e9-9766-8c89a59571bd.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000001724_261710334.jpg</picture>
@@ -98015,9 +98015,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT25296" available="true">
+<offer id="HT25296" available="false">
 <price>3465.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="101">Мультиварки</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/000001357_130.png</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/000001357_131.png</picture>
@@ -112341,9 +112341,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT34948" available="true">
+<offer id="HT34948" available="false">
 <price>27927.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="81">Кухонні плити</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000165491.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000165492.jpg</picture>
@@ -120397,9 +120397,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT36354" available="true">
+<offer id="HT36354" available="false">
 <price>33585.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="77">Пральні машини</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000191453.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000191456.jpg</picture>
@@ -129232,9 +129232,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4019008711678]]></param>
 </offer>
-<offer id="HT35861" available="false">
+<offer id="HT35861" available="true">
 <price>8986.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="82">Духові шафи</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000180281.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000180282.jpg</picture>
