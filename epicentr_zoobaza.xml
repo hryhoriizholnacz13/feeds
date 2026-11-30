@@ -96810,6 +96810,8 @@
 <param paramcode="762" name="Вага">8.8</param>
 <param paramcode="168" name="Керування" valuecode="26278d2d5b19fa4382210af095be4768">механічне</param>
 <param paramcode="104" name="Об&apos;єм">45</param>
+<param paramcode="9759" name="Ширина (см)" valuecode="a1719367546a8e396a3ef9705e5360ee">55-64</param>
+<param paramcode="9760" name="Глибина (см)" valuecode="4db36e69a9ff116f96a9b58b491f05b8">менш ніж 47</param>
 <param paramcode="9763" name="Функції" valuecode="ca010d9327ca07d29a031165b88c8d44,4ae21860cbc7f084541ddfaeeace4313,568441ae4a4dab6e16a064306994fdef">конвекція,запікання,випікання</param>
 <param paramcode="width" name="Ширина"><![CDATA[460]]></param>
 <param paramcode="height" name="Висота"><![CDATA[620]]></param>
@@ -96841,6 +96843,8 @@
 <param paramcode="762" name="Вага">11.5</param>
 <param paramcode="168" name="Керування" valuecode="26278d2d5b19fa4382210af095be4768">механічне</param>
 <param paramcode="104" name="Об&apos;єм">60</param>
+<param paramcode="9759" name="Ширина (см)" valuecode="a1719367546a8e396a3ef9705e5360ee">55-64</param>
+<param paramcode="9760" name="Глибина (см)" valuecode="4db36e69a9ff116f96a9b58b491f05b8">менш ніж 47</param>
 <param paramcode="9763" name="Функції" valuecode="ca010d9327ca07d29a031165b88c8d44,9e0736c48f8f43bdddabd44a1f489625">конвекція,гриль</param>
 <param paramcode="width" name="Ширина"><![CDATA[600]]></param>
 <param paramcode="height" name="Висота"><![CDATA[405]]></param>
@@ -96868,6 +96872,7 @@
 <param paramcode="762" name="Вага">18.2</param>
 <param paramcode="168" name="Керування" valuecode="26278d2d5b19fa4382210af095be4768">механічне</param>
 <param paramcode="104" name="Об&apos;єм">80</param>
+<param paramcode="9759" name="Ширина (см)" valuecode="c01343bc0b309745377e34d97b838d90">більш ніж 65</param>
 <param paramcode="9763" name="Функції" valuecode="ca010d9327ca07d29a031165b88c8d44,9e0736c48f8f43bdddabd44a1f489625,568441ae4a4dab6e16a064306994fdef">конвекція,гриль,випікання</param>
 <param paramcode="width" name="Ширина"><![CDATA[440]]></param>
 <param paramcode="height" name="Висота"><![CDATA[485]]></param>
@@ -99130,6 +99135,7 @@
 <param paramcode="103" name="Потужність">200</param>
 <param paramcode="113" name="Гарантія">12</param>
 <param paramcode="6443" name="Колір" valuecode="e50dbb36d72507435a4881d04f18bbf1">чорний</param>
+<param paramcode="243" name="Рівень шуму">72</param>
 <param paramcode="580" name="Тип витяжки" valuecode="d83b9df9bc11eba195ba814604b8a784">повновбудовувана</param>
 <param paramcode="581" name="Тип монтажу" valuecode="8ef35124e8ad8e01ff1a982ef24e6d8a">вбудовуваний</param>
 <param paramcode="584" name="Освітлення" valuecode="72da8d1575ad2f3f6df2e0ab82a271c2">2 LED-лампи по 1,5 Вт</param>
@@ -99425,6 +99431,7 @@
 <param paramcode="113" name="Гарантія">12</param>
 <param paramcode="168" name="Керування" valuecode="26278d2d5b19fa4382210af095be4768">механічне</param>
 <param paramcode="104" name="Об&apos;єм">60</param>
+<param paramcode="9760" name="Глибина (см)" valuecode="a2017133bffa1b295cb05a39c92992a1">47-55</param>
 <param paramcode="9763" name="Функції" valuecode="ca010d9327ca07d29a031165b88c8d44,568441ae4a4dab6e16a064306994fdef">конвекція,випікання</param>
 <param paramcode="width" name="Ширина"><![CDATA[660]]></param>
 <param paramcode="height" name="Висота"><![CDATA[420]]></param>
@@ -100716,6 +100723,7 @@
 <param paramcode="17427" name="З вертикальними чашами" valuecode="no">ні</param>
 <param paramcode="17428" name="З прозорим вікном" valuecode="no">ні</param>
 <param paramcode="184" name="Кількість програм">8</param>
+<param paramcode="309" name="Кришка" valuecode="091481c1383465c025e52430354aa9b1">знімна</param>
 <param paramcode="345" name="Функції приготування" valuecode="jxos6ncq">випікання</param>
 <param paramcode="643" name="Кількість програм">8</param>
 <param paramcode="8863" name="Максимальна температура">200</param>
@@ -107146,6 +107154,7 @@
 <param paramcode="14403" name="Керування зі смартфона" valuecode="no">ні</param>
 <param paramcode="15129" name="Дисплей" valuecode="49665ccb5f56434d940c5d36577a8559">LED</param>
 <param paramcode="15160" name="Автовимкнення" valuecode="yes">так</param>
+<param paramcode="15232" name="Таймер" valuecode="yes">так</param>
 <param paramcode="16076" name="Нековзкі ніжки" valuecode="no">ні</param>
 <param paramcode="16097" name="Матеріал корпусу" valuecode="54ab4342f28b3b6defa0d68b48835d23">комбінований</param>
 <param paramcode="16406" name="Пульт ДК" valuecode="no">ні</param>
