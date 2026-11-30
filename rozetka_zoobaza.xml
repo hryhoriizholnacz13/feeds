@@ -37,7 +37,6 @@
 <category id="4626670" rz_id="4626670">Посуд</category>
 <category id="4626676" rz_id="4626676">Посуд</category>
 <category id="4626754" rz_id="4626754">Посуд</category>
-<category id="4626760" rz_id="4626760">Посуд</category>
 <category id="4626766" rz_id="4626766">Посуд</category>
 <category id="4626772" rz_id="4626772">Посуд</category>
 <category id="4626868" rz_id="4626868">Посуд</category>
@@ -1571,9 +1570,9 @@
 <categoryId>4675999</categoryId>
 <picture>https://www.zoobaza.com.ua/content/images/28/1208x800l80mc0/24092260066154.jpeg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/28/1208x800l80mc0/84811874526746.jpeg</picture>
+<picture>https://www.zoobaza.com.ua/content/images/28/1208x800l80mc0/58051131381500.jpeg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/28/1208x800l80mc0/54837872642311.jpeg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/28/1208x800l80mc0/25156766522435.jpeg</picture>
-<picture>https://www.zoobaza.com.ua/content/images/28/1208x800l80mc0/58051131381500.jpeg</picture>
 <vendor>ЗооБаза</vendor>
 <article>303732</article>
 <name>Лежак ЗооБаза прямоугольный Магнус 53х70х33 см салатовый и серый (303732)</name>
@@ -1956,8 +1955,8 @@
 <currencyId>UAH</currencyId>
 <categoryId>4675999</categoryId>
 <picture>https://www.zoobaza.com.ua/content/images/46/1208x800l80mc0/64694841281974.jpeg</picture>
-<picture>https://www.zoobaza.com.ua/content/images/46/1208x800l80mc0/29496697700440.jpeg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3545-1.jpg</picture>
+<picture>https://www.zoobaza.com.ua/content/images/46/1208x800l80mc0/29496697700440.jpeg</picture>
 <vendor>ЗооБаза</vendor>
 <article>8434</article>
 <name>Матрас ЗооБаза Магнус 45х60 см фуксия и серый (8434)</name>
@@ -3001,10 +3000,10 @@
 <currencyId>UAH</currencyId>
 <categoryId>4675999</categoryId>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3604-1.jpg</picture>
+<picture>https://www.zoobaza.com.ua/content/images/5/1208x800l80mc0/61402048250965.jpeg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/5/1208x800l80mc0/18226600286590.jpeg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/5/1208x800l80mc0/51455335174618.jpeg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/5/1208x800l80mc0/39087928389051.jpeg</picture>
-<picture>https://www.zoobaza.com.ua/content/images/5/1208x800l80mc0/61402048250965.jpeg</picture>
 <vendor>ЗооБаза</vendor>
 <article>8378</article>
 <name>Матрас ЗооБаза Фокс 50х66 см коричневый (8378)</name>
@@ -41027,34 +41026,6 @@
 <param name="Колір">Зелений</param>
 <param name="EAN">748960265519</param>
 </offer>
-<offer id="TX30690" available="true">
-<stock_quantity>1</stock_quantity>
-<price>985.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>3970650</categoryId>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30690-2.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30690-3.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30690-1.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30690-4.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30690-5.jpg</picture>
-<vendor>Ruffwear</vendor>
-<article>30690</article>
-<name>Облегченный ошейник для собак Ruffwear Hi &amp; Light 23-28 см Зеленый (30690)</name>
-<name_ua>Полегшений нашийник для собак Ruffwear Hi &amp; Light 23-28 см Зелений (30690)</name_ua>
-<description><![CDATA[<p>Hi &amp; Light Collar представляет собой сверхлегкий ошейник для собак с простым дизайном. Он создан на основе дизайна, вдохновленном снаряжением для скалолазания, которое известно своим превосходным соотношением прочности и веса. Этот ошейник отличается благодаря прочной боковой пряжке, обеспечивающей легкость надевания и снятия, а также характерными элементами бренда Ruffwear: алюминиевым D-образным кольцом для крепления поводка, отдельной точкой для крепления идентификационного жетона в форме крюка и силиконовым фиксатором.</p><p>Легкий, прочный и низкопрофильный ошейник обеспечивает удобное прилегание к шерсти, боковая пряжка обеспечивает удобство использования, а алюминиевое D-образное кольцо гарантирует надежное крепление поводка.</p>]]></description>
-<description_ua><![CDATA[<p>Hi &amp; Light Collar є надлегким нашийником для собак з простим дизайном. Він створений на основі дизайну, натхненному спорядженням для скелелазіння, яке відоме своїм чудовим співвідношенням міцності та ваги. Цей нашийник відрізняється завдяки міцній бічній пряжці, що забезпечує легкість надягання та зняття, а також характерними елементами бренду Ruffwear: алюмінієвим D-подібним кільцем для кріплення повідця, окремою точкою для кріплення ідентифікаційного жетону у формі гачка та силіконовим фіксатором.</p><p>Легкий, міцний та низькопрофільний нашийник забезпечує зручне прилягання до шерсті, бічна пряжка забезпечує зручність використання, а алюмінієве D-подібне кільце гарантує надійне кріплення повідця.</p>]]></description_ua>
-<param name="Ширина">15 мм</param>
-<param name="Серія">Hi &amp; Light</param>
-<param name="Сезон">Демісезон</param>
-<param name="Обхват шиї">23-28 см</param>
-<param name="Тип">Нашийники</param>
-<param name="Тварина">Собака</param>
-<param name="Призначення">Для собак</param>
-<param name="Для кого">Для собак</param>
-<param name="Матеріал">Поліестер</param>
-<param name="Колір">Зелений</param>
-<param name="EAN">748960803810</param>
-</offer>
 <offer id="TX30691" available="true">
 <stock_quantity>1</stock_quantity>
 <price>985.00</price>
@@ -41446,42 +41417,6 @@
 <param name="Обхват груди">33-43 см</param>
 <param name="Для кого">Для собак</param>
 <param name="EAN">748960324339</param>
-</offer>
-<offer id="TX30810" available="true">
-<stock_quantity>1</stock_quantity>
-<price>2550.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>4626659</categoryId>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30810-1.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30810-2.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30810-3.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30810-4.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30810-5.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30810-6.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30810-7.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30810-9.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30810-10.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30810-11.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30810-12.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30810-13.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30810-14.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30810-15.jpg</picture>
-<vendor>Ruffwear</vendor>
-<article>30810</article>
-<name>Облегченная шлейка для собак Ruffwear Hi &amp; Light M 69-81 см Малиновый (30810)</name>
-<name_ua>Полегшена шлейка для собак Ruffwear Hi &amp; Light M 69-81 см Малиновий (30810)</name_ua>
-<description><![CDATA[<p>Hi &amp; Light Harness — это легкая, низкопрофильная шлейка для собак, которая отлично подходит как для активных занятий, так и для тех, кто ценит свободу минималистского дизайна. Отлично подходит для маленьких собак. Доступен широкий диапазон размеров и вы можете выбрать удобную посадку с четырьмя точками регулировки. Шлея регулируется благодаря двум точкам крепления поводка: алюминиевому V-образному кольцу на спине и сверхлегкой и сверхпрочной петле на груди.</p><p>Маленькие детали обеспечивают большую функциональность без увеличения веса: устойчивая к грязи подкладка для защиты от загрязнений и шерсти, небольшой карман для идентификационных жетонов и светоотражающие вставки для улучшения видимости в условиях низкой освещенности. Независимо от того, занимаются ли они спортом или просто предпочитают сохранять прохладу и облегченную нагрузку, собаки могут сохранять свой импульс с помощью шлейки Hi &amp; Light.</p><p>Ткань корпуса имеет улучшенную прочность и стойкость к выцветанию, а также обновленный дизайн для более точной посадки по размеру. Кроме того, добавлена новая точка крепления поводка на груди для собак, которые склонны тянуть поводок.</p>]]></description>
-<description_ua><![CDATA[<p>Hi &amp; Light Harness - це легка, низькопрофільна шлейка для собак, яка відмінно підходить як для активниих занять, так і для тих, хто просто цінує свободу мінімалістського дизайну. Чудово підходить для маленьких собак. Доступний широкий діапазон розмірів і ви можете вибрати зручну посадку із чотирма точками регулювання. Шлейка регулюється завдяки двом точкам кріплення повідця: алюмінієвому V-подібному кільцю на спині та надлегкій та надміцній петлі на грудях.</p><p>Маленькі деталі забезпечують більшу функціональність без збільшення ваги: стійка до бруду підкладка для захисту від сміття та шерсті, невелика кишеня для ідентифікаційних жетонів та світловідбивні вставки для покращення видимості в умовах низького освітлення. Незалежно від того, чи займаються вони спортом або просто воліють зберігати прохолоду та полегшене навантаження, собаки можуть зберігати свій імпульс за допомогою шлейки Hi&amp;Light.</p><p>Тканина корпусу має покращену міцність та стійкість до вицвітання, а також оновлений дизайн для більш точної посадки за розміром. Крім того, додано нову точку кріплення повідця на грудях для собак, які схильні тягнути повідець.</p>]]></description_ua>
-<param name="Колір">Малиновий</param>
-<param name="Розмір">M</param>
-<param name="Тварина">Собака</param>
-<param name="Особливості">Активный образ жизни</param>
-<param name="Матеріал">Поліестер</param>
-<param name="Серія">Hi &amp; Light</param>
-<param name="Сезон">Демісезон</param>
-<param name="Обхват груди">69-81 см</param>
-<param name="Для кого">Для собак</param>
-<param name="EAN">748960368159</param>
 </offer>
 <offer id="TX30811" available="true">
 <stock_quantity>1</stock_quantity>
@@ -42227,45 +42162,6 @@
 <param name="Тип">Жилети</param>
 <param name="Розмір">S</param>
 <param name="EAN">748960987282</param>
-</offer>
-<offer id="TX30967" available="true">
-<stock_quantity>1</stock_quantity>
-<price>4995.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>3935762</categoryId>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30967-1.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30967-2.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30967-4.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30967-5.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30967-7.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30967-8.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30967-9.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30967-10.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30967-3.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30967-6.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30967-11.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30967-12.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30967-13.jpg</picture>
-<vendor>Ruffwear</vendor>
-<article>30967</article>
-<name>Спасательный жилет для собак Ruffwear Float Coat L Оранжевый (30967)</name>
-<name_ua>Рятувальний жилет для собак Ruffwear Float Coat L Помаранчевий (30967)</name_ua>
-<description><![CDATA[<p>Float Coat - это незаменимый спасательный жилет для собак, которые предпочитают активный отдых на воде в компании своих хозяев: рафтинг, каякинг, катание на лодках или байдарках и серфинг.</p><p>Этот высокотехнологичный жилет, созданный для собак всех размеров и пород, обеспечивает полную безопасность и комфорт. Он оснащен прочной ручкой для удобного подъема собаки из воды, а также имеет специальное крепление для поводка, расположенное под ручкой. Светоотражающие элементы обеспечивают хорошую видимость даже в условиях низкой освещенности. Жилет Float Coat обеспечивает максимальную маневренность и комфорт как в воде, так и на суше. Изготовлен из мягкой, плавучей пены без использования ПВХ.</p>]]></description>
-<description_ua><![CDATA[<p>Float Coat - це незамінний рятувальний жилет для собак, які віддають перевагу активному відпочинку на воді в компанії своїх господарів: рафтинг, каякінг, катання на човнах або байдарках і серфінг.</p><p>Цей високотехнологічний жилет, створений для собак усіх розмірів та порід, забезпечує повну безпеку та комфорт. Він оснащений міцною ручкою для зручного підйому собаки з води, а також має спеціальне кріплення для повідця, розташоване під ручкою. Світловідбивні елементи забезпечують хорошу видимість навіть в умовах низького освітлення. Жилет Float Coat забезпечує максимальну маневреність та комфорт як у воді, так і на суші. Виготовлений із м'якої, плавучої піни без використання ПВХ.</p>]]></description_ua>
-<param name="Довжина">41,5 см</param>
-<param name="Особливості">Активный образ жизни</param>
-<param name="Матеріал">Поліестер</param>
-<param name="Вид">Рятівний жилет</param>
-<param name="Тематика">Повседневный</param>
-<param name="Обхват груди">81-91 см</param>
-<param name="Обхват шиї">53-68 см</param>
-<param name="Кількість в упаковці, шт">1</param>
-<param name="Колір">Жовтогарячий</param>
-<param name="Тварина">Собака</param>
-<param name="Сезон">Літо</param>
-<param name="Тип">Жилети</param>
-<param name="Розмір">L</param>
-<param name="EAN">748960671112</param>
 </offer>
 <offer id="TX30969" available="true">
 <stock_quantity>1</stock_quantity>
@@ -43343,33 +43239,6 @@
 <param name="Тварина">Собаки</param>
 <param name="Вік">Цуценята, Дорослі, Літні</param>
 <param name="EAN">5060189755837</param>
-</offer>
-<offer id="TX31369" available="true">
-<stock_quantity>1</stock_quantity>
-<price>277.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>4675022</categoryId>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX31369-1.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX31369-2.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX31369-3.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX31369-4.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX31369-5.jpg</picture>
-<vendor>Beco Pets</vendor>
-<article>31369</article>
-<name>Печенье для собак Beco Pets Куриная печень с пастернаком и медом 60 г (31369)</name>
-<name_ua>Печиво для собак Beco Pets Куряча печінка з пастернаком і медом 60 г (31369)</name_ua>
-<description><![CDATA[<p>Лакомство с куриной печенью, медом и пастернаком — идеальный способ порадовать вашу собаку и помочь ему сосредоточиться во время тренировок. Их насыщенный вкус и полезные ингредиенты делают это лакомство отличным выбором для положительного подкрепления во время дрессировки. Куриная печень является отличным источником белка и витаминов, а мед и пастернак помогают поддерживать энергию и сосредоточенность вашего питомца во время обучения.</p><p>Это лакомство легко разламывается на мелкие кусочки, что делает их идеальными для вознаграждения собаки во время тренировочных сессий. Они также упакованы в биоразлагаемую упаковку, что делает их экологически чистыми и удобными для транспортировки.</p><p>Почему они им так нравятся?</p><p>Вкусная курица свободного выгула: лакомство изготовлено из мяса кур, которые свободно гуляли, дышали свежим воздухом, ели личинки и полевые цветы, что делает их не только вкусными, но и полезными.</p><p>Сосредоточенность и внимание: в состав лакомства входят мед и пастернак, которые помогают собакам дольше сосредотачиваться во время дрессировки.</p><p>Удобная упаковка: лакомство упаковано в биоразлагаемую упаковку, что делает его не только экологически чистым, но и удобным для транспортировки.</p><p>Почему это лакомство идеально подходит для тренировки вашей собаки?</p><p>Небольшой размер: лакомство легко разломать на мелкие кусочки, что делает их идеальным для вознаграждения во время дрессировки.</p><p>Сильный вкус: собаки обожают запах и вкус этого лакомства, поэтому они с радостью будут выполнять ваши команды.</p><p>Помогает сосредоточиться: это лакомство поможет вашей собаке дольше сосредоточиться на обучении и достичь лучших результатов.</p><p>Это лакомство производится в Великобритании небольшими партиями, с использованием местных ингредиентов.</p>]]></description>
-<description_ua><![CDATA[<p>Ласощі з курячою печінкою, медом та пастернаком — ідеальний спосіб порадувати вашого собаку та допомогти йому зосередитися під час тренувань. Їх насичений смак та корисні інгредієнти роблять ці ласощі чудовим вибором для позитивного підкріплення під час дресирування. Куряча печінка є чудовим джерелом білка та вітамінів, а мед і пастернак допомагають підтримувати енергію і зосередженість вашого улюбленця під час навчання.</p><p>Ці ласощі легко розламуються на дрібні шматочки, що робить їх ідеальними для винагородження собаки під час тренувальних сесій. Вони також упаковані в біорозкладну упаковку, що робить їх екологічно чистими та зручними для транспортування.</p><p>Чому вони так подобаються песикам?</p><p>Смачна курка вільного вигулу: ласощі виготовлені з м'яса курей, які вільно гуляли, дихали свіжим повітрям, їли личинки та польові квіти, що робить їх не лише смачними, але й корисними.</p><p>Зосередженість та увага: до складу ласощів входять мед та пастернак, які допомагають собакам довше зосереджуватися під час дресирування.</p><p>Зручна упаковка: ласощі упаковані в біорозкладну упаковку, що робить їх не лише екологічно чистими, а й зручними для транспортування.</p><p>Чому ці ласощі ідеально підходять для тренування вашого собаки?</p><p>Невеликий розмір: ласощі легко розламати на дрібні шматочки, що робить їх ідеальними для винагородження під час дресирування.</p><p>Сильний смак: собаки обожнюють запах та смак цих ласощів, тому вони з радістю будуть виконувати ваші команди.</p><p>Допомагають зосередитися: ці ласощі допоможуть вашому собаці довше зосередитися на навчанні та досягти кращих результатів.</p>]]></description_ua>
-<param name="Вага">60 г</param>
-<param name="Розмір породи">Средние ; Крупные ; Миниатюрные ; Гигантские</param>
-<param name="Особливості">Мясные</param>
-<param name="Інгредієнти">Куряча печінка ; Пастернак ; Мед</param>
-<param name="Вид">Печиво</param>
-<param name="Призначення">Для тренировок</param>
-<param name="Фасовка">60 г</param>
-<param name="Тварина">Собаки</param>
-<param name="Вік">Цуценята, Дорослі, Літні</param>
-<param name="EAN">5060189755790</param>
 </offer>
 <offer id="TX31387" available="true">
 <stock_quantity>1</stock_quantity>
@@ -45962,6 +45831,31 @@
 <param name="Для кого">Для собак</param>
 <param name="EAN">6410329344275</param>
 </offer>
+<offer id="TX31654" available="true">
+<stock_quantity>1</stock_quantity>
+<price>2150.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>4626659</categoryId>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX31654-1.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX31654-4.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX31654-5.jpg</picture>
+<vendor>Hurtta</vendor>
+<article>31654</article>
+<name>Анатомическая шлейка для собак Hurtta Casual Y-harness 30-35 Розовый (31654)</name>
+<name_ua>Анатомічна шлейка для собак Hurtta Casual Y-harness 30-35 Рожевий (31654)</name_ua>
+<description><![CDATA[<p>Hurtta Casual Y-Harness – это надежная и универсальная шлейка, подходящая для собак любой породы. Ее можно использовать как для ежедневных прогулок, так и для активных видов деятельности, требующих большей свободы движений. Благодаря своему усовершенствованному дизайну, шлейка обеспечивает комфорт и поддержку собаки, позволяя ей свободно двигать передними лапами и уменьшая напряжение на шее и спине.</p><p><strong>Основные характеристики Hurtta Casual Y-Harness:</strong></p><p>Экологичность: изготовлена ​​из переработанных материалов, шлейка становится не только комфортной для вашей собаки, но и экологически чистым выбором, что помогает снизить количество отходов и углеродный след.</p><p>Свобода движений: Y-образный дизайн позволяет передним лапам собаки двигаться свободно, не ущемляя ее естественные движения, что идеально подходит для активных прогулок и тренировок.</p><p>Равномерное распределение тяжестей: конструкция бретеля распределяет силу тяги равномерно по всей области груди, снижая нагрузку на шею и спину собаки, что делает ее комфортной даже при длительных прогулках или активном движении.</p><p>Быстрое надевание и съемка: прочные пряжки позволяют быстро и удобно надевать и снимать шлейку, что особенно удобно, когда нужно быстро выйти на прогулку.</p><p>Регулировка: регулируемая окружность груди позволяет подобрать идеальную посадку бретеля под размер вашей собаки, обеспечивая комфорт и надежность.</p><p>Водонепроницаемая подкладка: шлея имеет водонепроницаемую неопреновую подложку, которая придает дополнительный комфорт и защиту во время дождя или влажных условий.</p><p>Светоотражатели: яркие отражатели 3M обеспечивают высокий уровень видимости во тьме, что повышает безопасность во время прогулок в ночное время или в условиях плохой видимости.</p><p>Hurtta Casual Y-Harness – это не только практичное и комфортное решение для вашего любимца, но и экологичный выбор, который поможет вам сохранить окружающую среду, не уступая качество и удобство. Выбирайте ее для безопасных и комфортных прогулок!</p>]]></description>
+<description_ua><![CDATA[<p>Hurtta Casual Y-Harness — це надійна та універсальна шлея, що підходить для собак будь-якої породи. Її можна використовувати як для щоденних прогулянок, так і для активних видів діяльності, що потребують більшої свободи рухів. Завдяки своєму вдосконаленому дизайну, шлея забезпечує комфорт і підтримку собаки, дозволяючи їй вільно рухати передніми лапами та зменшуючи напругу на шиї і спині.</p><p><strong>Основні характеристики Hurtta Casual Y-Harness:</strong></p><p>Екологічність: виготовлена з перероблених матеріалів, шлея стає не тільки комфортною для вашої собаки, але й екологічно чистим вибором, що допомагає зменшити кількість відходів та вуглецевий слід.</p><p>Свобода рухів: Y-подібний дизайн дозволяє переднім лапам собаки рухатися вільно, не обмежуючи її природні рухи, що ідеально підходить для активних прогулянок і тренувань.</p><p>Рівномірний розподіл тягарів: конструкція шлеї розподіляє силу тяги рівномірно по всій області грудей, знижуючи навантаження на шию і спину собаки, що робить її комфортною навіть при тривалих прогулянках або активному русі.</p><p>Швидке надягання та знімання: міцні пряжки дозволяють швидко і зручно надягати і знімати шлею, що особливо зручно, коли треба швидко вийти на прогулянку.</p><p>Регулювання: регульована окружність грудей дозволяє підібрати ідеальну посадку шлеї під розмір вашої собаки, забезпечуючи комфорт та надійність.</p><p>Водонепроникна підкладка: шлея має водонепроникну неопренову підкладку, яка додає додатковий комфорт і захист під час дощу чи вологих умов.</p><p>Світловідбивачі: яскраві відбивачі 3M забезпечують високий рівень видимості в темряві, що підвищує безпеку під час прогулянок у нічний час або в умовах поганої видимості.</p><p>Hurtta Casual Y-Harness — це не тільки практичне та комфортне рішення для вашого улюбленця, але й екологічний вибір, який допоможе вам зберегти навколишнє середовище, не поступаючись якістю та зручністю. Обирайте її для безпечних та комфортних прогулянок!</p>]]></description_ua>
+<param name="Колір">Рожевий</param>
+<param name="Розмір">30-35</param>
+<param name="Тварина">Собака</param>
+<param name="Особливості">Анатомический</param>
+<param name="Матеріал">Поліестер</param>
+<param name="Серія">Casual</param>
+<param name="Обхват груди">28-35 см</param>
+<param name="Обхват шиї">15-30 см</param>
+<param name="Для кого">Для собак</param>
+<param name="EAN">6410329344497</param>
+</offer>
 <offer id="TX31655" available="true">
 <stock_quantity>1</stock_quantity>
 <price>2150.00</price>
@@ -46540,38 +46434,6 @@
 <param name="Тип">Жилети</param>
 <param name="Розмір">M</param>
 <param name="EAN">6410329342806</param>
-</offer>
-<offer id="TX31705" available="true">
-<stock_quantity>1</stock_quantity>
-<price>6350.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>3935762</categoryId>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX31705-1.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX31705-2.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX31705-4.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX31705-5.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX31705-6.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX31705-3.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX31705-7.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX31705-8.jpg</picture>
-<vendor>Hurtta</vendor>
-<article>31705</article>
-<name>Спасательный жилет для собак Hurtta Life Savior размер L (20-30 кг) Бирюзовый (31705)</name>
-<name_ua>Рятувальний жилет для собак Hurtta Life Savior розмір L (20-30 кг) Бірюзовий (31705)</name_ua>
-<description><![CDATA[<p>Hurtta Life Savior – это легкий и эргономичный спасательный жилет, обеспечивающий безопасность вашей собаки во время активностей на воде. Плавание, путешествия на лодке или просто летний отдых у воды – с этим жилетом вы можете быть спокойны за комфорт и защиту своего четырехлапого друга.</p><p><strong>Характеристики:</strong></p><ul><li>Легкая конструкция – новое усовершенствованное наполнение снижает вес жилета, не уменьшая плавучести.</li><li>Удобная посадка – эргономичный крой и мягкие материалы обеспечивают комфортную носку, не ограничивая движений собаки.</li><li>Надежная ручка расположена на спине для удобного и безопасного подъема собаки из воды.</li><li>Светоотражающие элементы улучшают видимость в сумерках и при плохом освещении.</li><li>Регулируемые ремни – на груди и животе для точной подстройки под размер собаки.</li><li>Устойчивость к влаге – быстросохнущие материалы не натирают даже в мокром состоянии.</li><li>Легкость ухода можно стирать вручную и легко очищать от песка или соли.</li></ul><p><strong>Для кого создан этот жилет</strong></p><p>Hurtta Life Savior идеально подходит для всех собак, отдыхающих или тренирующихся на воде. Его легкость и комфорт позволяют собаке свободно двигаться, а высокая плавучесть поддерживает ее на поверхности. Незаменимый аксессуар для путешествий на лодке, кемпинге у озера или активного водного спорта с вашим любимцем.</p>]]></description>
-<description_ua><![CDATA[<p>Hurtta Life Savior — це легкий та ергономічний рятувальний жилет, який забезпечує безпеку вашої собаки під час активностей на воді. Плавання, подорожі човном або просто літній відпочинок біля води — з цим жилетом ви можете бути спокійні за комфорт та захист свого чотирилапого друга.</p><p><strong>Характеристики:</strong></p><ul><li>Легка конструкція — нове вдосконалене наповнення знижує вагу жилета, не зменшуючи плавучості.</li><li>Зручна посадка — ергономічний крій і м’які матеріали забезпечують комфортну носку, не обмежуючи рухів собаки.</li><li>Надійна ручка — розташована на спині для зручного та безпечного підйому собаки з води.</li><li>Світловідбивні елементи — покращують видимість у сутінках і при поганому освітленні.</li><li>Регульовані ремені — на грудях і животі для точного підлаштування під розмір собаки.</li><li>Стійкість до вологи — швидковисихаючі матеріали не натирають навіть у мокрому стані.</li><li>Легкість догляду — можна прати вручну та легко очищати від піску чи солі.</li></ul><p><strong>Для кого створено цей жилет</strong></p><p>Hurtta Life Savior ідеально підходить для всіх собак, які відпочивають або тренуються на воді. Його легкість і комфорт дозволяють собаці вільно рухатися, а висока плавучість підтримує її на поверхні. Незамінний аксесуар для подорожей човном, кемпінгу біля озера або активного водного спорту з вашим улюбленцем.</p>]]></description_ua>
-<param name="Особливості">Для плавания</param>
-<param name="Матеріал">100% перероблений саржа PES</param>
-<param name="Вид">Рятівний жилет</param>
-<param name="Обхват груди">70-85 см</param>
-<param name="Обхват шиї">45-55 см</param>
-<param name="Кількість в упаковці, шт">1</param>
-<param name="Колір">Бірюзовий</param>
-<param name="Тварина">Собака</param>
-<param name="Сезон">Літо</param>
-<param name="Тип">Жилети</param>
-<param name="Розмір">L</param>
-<param name="EAN">6410329342813</param>
 </offer>
 <offer id="TX31728" available="true">
 <stock_quantity>1</stock_quantity>
@@ -56538,6 +56400,30 @@
 <param name="Вид">М&apos;які іграшки</param>
 <param name="EAN">035585459424</param>
 </offer>
+<offer id="TX41712" available="true">
+<stock_quantity>1</stock_quantity>
+<price>8250.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>4675996</categoryId>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41712-1.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41712-2.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41712-3.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41712-4.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41712-5.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41712-6.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41712-7.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41712-8.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41712-9.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41712-10.jpg</picture>
+<vendor>Palopa</vendor>
+<article>41712</article>
+<name>Сумка-переноска для собак Palopa Weda Серо-коричневый (41712)</name>
+<name_ua>Сумка-переноска для собак Palopa Weda Сіро-коричневий (41712)</name_ua>
+<description><![CDATA[<p><strong>Стильная и функциональная сумка-переноска Weda – комфорт и безопасность для вашего питомца</strong></p><p>Сумка Weda – идеальное решение для владельцев собак весом до 10 кг. Она сочетает стильный дизайн, продуманную эргономику и надежные материалы, обеспечивая максимальный комфорт и безопасность вашего питомца как в путешествиях, так и в повседневной жизни.</p><p><strong>Основные преимущества:</strong></p><ul><li>Удобство в переноске – регулируемый ремень и мягкая ручка позволяют носить сумку на плече или в руке без дискомфорта.</li><li>Оптимальная вентиляция – сетчатые вставки с застежкой-молнией гарантируют хорошую циркуляцию воздуха и обзор для собаки.</li><li>Комфорт для питомца – двусторонний съемный матрасик: одна сторона охлаждает, другая – согревает.</li></ul><p>Легко стирается при 40°C.</p><p>Максимальная безопасность – интегрированный короткий поводок с карабином надежно фиксирует собаку и предотвращает случайное выпрыгивание.</p><p>Практичность в использовании – удобный внешний карман для аксессуаров и дополнительное отделение с эластичными лентами для мелочей.</p><p>Легкость в уходе – материалы, отталкивающие воду и грязь, обеспечивают долговечность и простоту очистки.</p><p>Удобство в путешествиях – специальное крепление позволяет надежно зафиксировать сумку на чемодане для комфортной транспортировки.</p><p><strong>Характеристики:</strong></p><p>Размеры: 44 × 21 × 32 см.</p><p>Вес: 1,15 кг.</p><p>Материалы: 100% переработанный полиэстер, покрытие – полиуретан.</p><p>Сумка-переноска Weda – это не просто аксессуар, а забота о комфорте и безопасности вашего питомца в любом путешествии!</p>]]></description>
+<description_ua><![CDATA[<p><strong>Стильна та функціональна сумка-переноска Weda – комфорт і безпека для вашого улюбленця</strong></p><p>Сумка Weda – ідеальне рішення для власників собак вагою до 10 кг. Вона поєднує стильний дизайн, продуману ергономіку та надійні матеріали, забезпечуючи максимальний комфорт і безпеку вашого улюбленця як у подорожах, так і в повсякденному житті.</p><p><strong>Основні переваги:</strong></p><ul><li>Зручність у перенесенні – регульований ремінь і м’яка ручка дозволяють носити сумку на плечі або в руці без дискомфорту.</li><li>Оптимальна вентиляція – сітчасті вставки із застібкою-блискавкою гарантують хорошу циркуляцію повітря та огляд для собаки.</li><li>Комфорт для улюбленця – двосторонній знімний матрацик: одна сторона охолоджує, інша – зігріває.</li></ul><p>Легко переться при 40°C.</p><p>Максимальна безпека – інтегрований короткий повідець із карабіном надійно фіксує собаку та запобігає випадковому вискакуванню.</p><p>Практичність у використанні – зручна зовнішня кишеня для аксесуарів та додаткове відділення з еластичними стрічками для дрібниць.</p><p>Легкість у догляді – матеріали, що відштовхують воду та бруд, забезпечують довговічність і простоту очищення.</p><p>Зручність у подорожах – спеціальне кріплення дозволяє надійно фіксувати сумку на валізі для комфортного транспортування.</p><p><strong>Характеристики:</strong></p><p>Розміри: 44 × 21 × 32 см.</p><p>Вага: 1,15 кг.</p><p>Матеріали: 100% перероблений поліестер, покриття – поліуретан.</p><p>Сумка-переноска Weda – це не просто аксесуар, а турбота про комфорт і безпеку вашого улюбленця в будь-якій подорожі!</p>]]></description_ua>
+<param name="Тварина">Собака</param>
+<param name="EAN">4066239161215</param>
+</offer>
 <offer id="TX41732" available="true">
 <stock_quantity>1</stock_quantity>
 <price>197.00</price>
@@ -57859,32 +57745,6 @@
 <param name="Серія">Morel</param>
 <param name="Сезон">Демісезон</param>
 <param name="EAN">748960128807</param>
-</offer>
-<offer id="TX41979" available="true">
-<stock_quantity>1</stock_quantity>
-<price>646.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>3439219</categoryId>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41979-1.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41979-2.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41979-3.jpg</picture>
-<vendor>Ruffwear</vendor>
-<article>41979</article>
-<name>Игрушка для собак Ruffwear Toadstool Серый (41979)</name>
-<name_ua>Іграшка для собак Ruffwear Toadstool Сірий (41979)</name_ua>
-<description><![CDATA[<p>Лакомство или апорт — игрушка Toadstool создана для обоих.</p><ul><li>Благодаря игривому, вдохновленному природой дизайну и красочной эстетике ваш щенок никогда не заскучает с этой прочной и устойчивой к жеванию игрушкой в ​​своей коллекции.</li><li>Неравномерные прыжки делают игру апорт увлекательной, а дизайн с выдачей лакомства идеально подходит для интерактивной игры.</li></ul><ul><li>Созданная для умеренных любителей жевания, эта игрушка из натурального латекса помещается в стандартный метатель мячей и безопасна для мытья в посудомоечной машине и одобрена FDA для контакта с пищевыми продуктами.</li><li>Стиль жевания: умеренныйСтиль игры: апорт и лакомствоРазмеры: 6,35 см × 6,35 см × 7 см</li></ul>]]></description>
-<description_ua><![CDATA[<p>Пригощайте або приносьте іграшка Toadstool створена для обох.</p><ul><li>Завдяки грайливому, натхненному природою дизайну та барвистій естетиці вашому цуценяті ніколи не буде нудно з цією міцною і стійкою до жування іграшкою в їхній колекції.</li><li>Нестабільний відскок створює захоплюючу гру в принесення, тоді як дизайн роздачі ласощів ідеально підходить для інтерактивної гри.</li></ul><ul><li>Ця гумова іграшка з натурального латексу, створена для тих, хто помірно жує, поміщається в кидок для метання м яча стандартного розміру, її можна мити в посудомийній машині та схвалено FDA для контакту з їжею.</li><li>Стиль жування: помірнийСтиль гри: Fetch &amp; TreatРозміри: 6,35 см 6,35 см 7 см</li></ul>]]></description_ua>
-<param name="Тип">Іграшка для собак</param>
-<param name="Колір">Сірий</param>
-<param name="Вік">Взрослые</param>
-<param name="Тварина">Собака</param>
-<param name="Кількість в упаковці, шт">1</param>
-<param name="Особливості">Активный образ жизни</param>
-<param name="Матеріал">Каучук</param>
-<param name="Вид">Для гризіння</param>
-<param name="Серія">Toadstool</param>
-<param name="Сезон">Демісезон</param>
-<param name="EAN">748960805142</param>
 </offer>
 <offer id="TX41996" available="true">
 <stock_quantity>1</stock_quantity>
@@ -60884,30 +60744,6 @@
 <param name="Вік">Дорослі</param>
 <param name="EAN">42009856</param>
 </offer>
-<offer id="TX45463" available="true">
-<stock_quantity>1</stock_quantity>
-<price>444.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>4675022</categoryId>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX45463-1.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX45463-2.jpg</picture>
-<vendor>Chewies</vendor>
-<article>45463</article>
-<name>Мясные натуральные лакомства для собак Chewies 100% Утка Fleischstreifen Soft для всех возрастов 150 г (45463)</name>
-<name_ua>М&apos;ясні натуральні ласощі для собак Chewies 100% Качка Fleischstreifen Soft 150 г (45463)</name_ua>
-<description><![CDATA[<p>С Мясными полосками Chewies Soft вы радуете свою собаку неотразимым угощением. 95 % бережно высушенного мяса дарят насыщенный вкус – идеально для маленьких моментов радости или как ценное поощрение каждый день.</p><p>Мягкая текстура делает их отличным выбором для щенков, взрослых собак и пожилых питомцев. Их легко разделять, поэтому они быстро станут любимым лакомством вашего хвостатика. Шесть вкусных сортов в размерах MINI и MAXI подходят для любого гурмана.</p><p>Chewies всегда ставит качество на первое место: 95 % мяса, без злаков, сахара, красителей и консервантов. Дополнены витамином С для поддержки иммунной системы и чаще всего монобелковые. Удобная упаковка с замком сохраняет свежесть.</p><p>Wau! Когда этот особый взгляд вашей собаки растопит сердце – пора для FLEISCHSTREIFEN SOFT.</p><ul><li>Баловать – это здорово, ведь счастливы становятся оба.</li><li>Chewies – NOT ONLY FOR CRAZY DOGS!</li></ul><p><strong>Преимущества:</strong></p><p><strong>Подходит для щенков и пожилых собак</strong></p><p>95 % мяса, богатого белком.</p><p><strong>Монобелковые варианты</strong></p><p><strong>Без сахара, красителей, ароматизаторов и консервантов</strong></p><p><strong>Беззерновые</strong></p><p><strong>С дополнительной дозой витамина С</strong></p><p><strong>Бережная воздушная сушка</strong></p><p><strong>(MINI &amp; MAXI)</strong></p><p><strong>Легко делятся</strong></p><p><strong>Упаковка с повторным закрыванием</strong></p><p>Без ГМО и тестирования на животных.</p>]]></description>
-<description_ua><![CDATA[<p>З М’ясними смужками Chewies Soft ви даруєте своєму собаці неймовірно смачний перекус. 95 % ніжно висушеного м’яса забезпечують насичений смак – ідеально для маленьких моментів задоволення або як улюблена винагорода кожного дня.</p><p>М’яка консистенція робить ці ласощі підходящими для цуценят, дорослих собак та навіть для сеньйорів. Їх легко ділити, тому вони швидко стануть улюбленими смаколиками вашого улюбленця. Шість смачних варіантів у розмірах MINI та MAXI дарують кожному собаці особливий досвід смаку.</p><p>Chewies завжди ставить якість на перше місце: 95 % м’яса, без зерна, цукру, барвників і консервантів. Збагачені вітаміном С для підтримки імунітету та переважно монопротеїнові. Зручна упаковка, що щільно закривається, зберігає свіжість.</p><p>Wau! Коли той особливий погляд вашого собаки торкається серця – час для FLEISCHSTREIFEN SOFT.</p><ul><li>Даруйте задоволення, адже воно робить щасливими обох.</li><li>Chewies – NOT ONLY FOR CRAZY DOGS!</li></ul><p><strong>Переваги:</strong></p><p><strong>Підходить для цуценят і літніх собак</strong></p><p>95 % м’яса, багатого на білок.</p><p><strong>Монопротеїнові варіанти</strong></p><p><strong>Без цукру, барвників, ароматизаторів і консервантів</strong></p><p><strong>Беззернові</strong></p><p><strong>З додатковою порцією вітаміну С</strong></p><p><strong>Ніжно висушені повітрям</strong></p><p><strong>(MINI &amp; MAXI)</strong></p><p><strong>Легко ділити</strong></p><p><strong>Упаковка багаторазового закривання</strong></p><p>Без ГМО та тестування на тваринах.</p>]]></description_ua>
-<param name="Розмір">Maxi</param>
-<param name="Вага">150 г</param>
-<param name="Розмір породи">Средние ; Крупные ; Миниатюрные ; Гигантские</param>
-<param name="Особливості">Мясные ; Натуральные</param>
-<param name="Інгредієнти">Утка</param>
-<param name="Вид">Стріпси</param>
-<param name="Призначення">Для тренировок ; Для перекуса</param>
-<param name="Фасовка">150 г</param>
-<param name="Тварина">Собаки</param>
-<param name="EAN">4262437744827</param>
-</offer>
 <offer id="TX45466" available="true">
 <stock_quantity>1</stock_quantity>
 <price>444.00</price>
@@ -61364,34 +61200,6 @@
 <param name="Інгредієнти">Белая рыба ; Батат ; Зеленая фасоль</param>
 <param name="Фасовка">395 г</param>
 <param name="EAN">5056008818098</param>
-</offer>
-<offer id="TX45581" available="true">
-<stock_quantity>1</stock_quantity>
-<price>747.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>4675022</categoryId>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX45581-1.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX45581-2.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX45581-3.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX45581-4.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX45581-5.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX45581-6.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX45581-7.jpg</picture>
-<vendor>Cooka&apos;s Cookies</vendor>
-<article>45581</article>
-<name>Праздничный набор натуральных лакомств для собак Cooka&apos;s Cookies Candy Crush 190 г (45581)</name>
-<name_ua>Святковий набір натуральних ласощів для собак Cooka&apos;s Cookies Candy Crush 190 г (45581)</name_ua>
-<description><![CDATA[<p><strong>Candy Crush Pack — праздничный набор лакомств для собак</strong></p><p>Лимитированная серия CANDY BAG Edition — пакет воздушно-вяленых «конфет» из мяса и рыбы, приготовленных из 100% натуральных ингредиентов. В составе — микс любимых вкусов: Codfish Donut, Beef Bark (рубец), Pork Crackle (внутренние уши), Little Fish (омена), Turkey Crispies (индейка) и Beef Brownies (печень).</p><p>Каждое лакомство присыпано dogfetti — натуральной посыпкой из суперфуд-овса. Примерный вес набора — 180 г. Идеальное сочетание вкуса, пользы и заботы, созданное с любовью к каждому питомцу.</p>]]></description>
-<description_ua><![CDATA[<p><strong>Candy Crush Pack — святковий набір ласощів для собак</strong></p><p>Обмежена CANDY BAG Edition — мішечок повітряно-в’ялених «цукерок» із м’яса та риби, створених зі 100% натуральних інгредієнтів. Усередині — мікс улюблених смаків: Codfish Donut, Beef Bark (рубець), Pork Crackle (внутрішнє вухо), Little Fish (омена), Turkey Crispies (індичі грудки) та Beef Brownies (печінка).</p><p>Кожен шматочок посипаний dogfetti — натуральною «посипкою» із суперфуд-вівсянки. Приблизна вага набору — 180 г. Це ідеальне поєднання текстур, ароматів і користі, наповнене любов’ю до кожного хвостика.</p>]]></description_ua>
-<param name="Розмір породи">Средние ; Крупные ; Миниатюрные ; Гигантские</param>
-<param name="Особливості">Долгоиграющие ; Мясные ; Рыбные ; Сушености</param>
-<param name="Інгредієнти">Рыба ; Индейка ; Говядина</param>
-<param name="Вид">Снеки</param>
-<param name="Призначення">Для тренировок ; Для перекуса</param>
-<param name="Фасовка">190 г</param>
-<param name="Тварина">Собаки</param>
-<param name="Вік">Дорослі</param>
-<param name="EAN">745314272247</param>
 </offer>
 <offer id="TX45595" available="true">
 <stock_quantity>1</stock_quantity>
@@ -68560,33 +68368,6 @@
 <param name="Розмір">L</param>
 <param name="EAN">6410329350665</param>
 </offer>
-<offer id="TX49176" available="true">
-<stock_quantity>1</stock_quantity>
-<price>1650.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>3935762</categoryId>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX49176-2.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX49176-3.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX49176-4.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX49176-1.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX49176-5.jpg</picture>
-<vendor>Hurtta</vendor>
-<article>49176</article>
-<name>Обувь для собак Hurtta Weekend Warrior Boots Песочный XL (49176)</name>
-<name_ua>Взуття для собак Hurtta Weekend Warrior Boots Пісочний XL (49176)</name_ua>
-<description><![CDATA[<p>Обувайте — и вперёд! Ботинки Weekend Warrior обеспечивают защиту, хорошее сцепление с поверхностью и комфорт во время прогулок. Они помогают защитить лапы как от холодного асфальта зимой, так и от острых камней, веток и других неровностей на природе.</p><p><strong>Как правильно определить размер</strong></p><p>Поставьте собаку лапой на лист бумаги и обведите контур лапы.</p><p>Измерьте ширину контура в самом широком месте.</p><p>Измеряйте передние и задние лапы отдельно, поскольку их размеры могут отличаться.</p><p>Совет: измеряйте лапы, когда собака естественно стоит. Под весом тела лапа немного расширяется, поэтому так вы получите более точные измерения и сможете подобрать ботинки, которые будут комфортно сидеть и не будут слишком сильно сдавливать лапу.</p><p><strong>Проверено и одобрено для чувствительных лап</strong></p><p>Ботинки Weekend Warrior созданы для защиты лап в различных условиях. Они пригодятся во время пробежек по морозным улицам, прогулок в лесу и походов по местности с острыми камнями и ветками.</p><p>Ботинки помогают защитить лапы от битого стекла, крупного гравия и других опасных поверхностей. Их также можно использовать для защиты травмированной или чувствительной лапы. Зимой дорожная соль может раздражать подушечки лап, а ботинки помогают сделать прогулки более комфортными.</p><p><strong>Используйте ботинки:</strong></p><p><strong>Во время походов для защиты от острых камней и веток</strong></p><p><strong>В морозную погоду для защиты подушечек лап</strong></p><p><strong>Для защиты повреждённой или чувствительной лапы</strong></p><p>Гибкая и мягкая резиновая подошва практически не ощущается на лапе, поэтому собака может естественно бегать и играть. Её структура обеспечивает хорошее сцепление на скользких поверхностях. Ботинки легко надевать, а регулируемая застёжка-липучка плотно фиксирует их на лапе.</p><p>Внешний слой из влагостойкого неопрена и мягкая внутренняя поверхность из флиса обеспечивают комфорт и тепло. Светоотражающая окантовка по краю ботинка улучшает видимость собаки в условиях недостаточного освещения. Цвета ботинок гармонично сочетаются с коллекцией одежды.</p><p><strong>Созданы для приключений:</strong></p><p><strong>Резиновая подошва обеспечивает хорошее сцепление и отличается износостойкостью в разных погодных условиях</strong></p><p><strong>Легко надеваются и надёжно фиксируются с помощью застёжки-липучки</strong></p><p><strong>Гибкие, мягкие и тёплые материалы</strong></p><p><strong>Светоотражающая окантовка улучшает видимость в темноте</strong></p><p>Правильный размер определяется по ширине лапы в самом широком месте, когда собака стоит. Передние лапы часто больше задних, поэтому рекомендуется измерить все лапы отдельно. В упаковке находятся два ботинка: один для левой и один для правой лапы.</p>]]></description>
-<description_ua><![CDATA[<p>Взувайте — і вперед! Черевички Weekend Warrior забезпечують захист, хороше зчеплення з поверхнею та комфорт під час прогулянок. Вони допомагають захистити лапи як від холодного асфальту взимку, так і від гострого каміння, гілок та інших нерівностей на природі.</p><p><strong>Як правильно визначити розмір</strong></p><p>Поставте собаку лапою на аркуш паперу та обведіть контур лапи.</p><p>Виміряйте ширину контуру в його найширшому місці.</p><p>Вимірюйте передні та задні лапи окремо, адже їхній розмір може відрізнятися.</p><p>Порада: вимірюйте лапи, коли собака природно стоїть. Під вагою тіла лапа трохи розширюється, тому так ви отримаєте точніші виміри та зможете підібрати черевички, які будуть комфортно сидіти й не надто стискатимуть лапу.</p><p><strong>Перевірено та схвалено для чутливих лап</strong></p><p>Черевички Weekend Warrior створені для захисту лап у різних умовах. Вони стануть у пригоді під час пробіжок морозними вулицями, прогулянок лісом і походів місцевістю з гострим камінням та гілками.</p><p>Черевички допомагають захистити лапи від битого скла, грубого гравію та інших небезпечних поверхонь. Вони також можуть використовуватися для захисту травмованої або чутливої лапи. Узимку дорожня сіль може подразнювати подушечки лап, а черевички допомагають зробити прогулянки комфортнішими.</p><p><strong>Використовуйте черевички:</strong></p><p><strong>Під час походів для захисту від гострого каміння та гілок</strong></p><p><strong>У морозну погоду для захисту подушечок лап</strong></p><p><strong>Для захисту пошкодженої або чутливої лапи</strong></p><p>Гнучка та м'яка гумова підошва майже не відчувається на лапі, тому собака може природно бігати та гратися. Її структура забезпечує хороше зчеплення зі слизькими поверхнями. Черевички легко взувати, а регульована застібка-липучка щільно фіксує їх на лапі.</p><p>Зовнішній шар із водостійкого неопрену та м'яка внутрішня поверхня з флісу забезпечують комфорт і тепло. Світловідбивна окантовка по краю черевичка покращує видимість собаки в умовах недостатнього освітлення. Кольори черевичків гармонійно поєднуються з колекцією одягу.</p><p><strong>Створені для пригод:</strong></p><p><strong>Гумова підошва забезпечує хороше зчеплення та вирізняється зносостійкістю за різних погодних умов</strong></p><p><strong>Легко взуваються та надійно фіксуються за допомогою застібки-липучки</strong></p><p><strong>Гнучкі, м'які та теплі матеріали</strong></p><p><strong>Світловідбивна окантовка покращує видимість у темряві</strong></p><p>Правильний розмір визначають за шириною лапи в її найширшому місці, коли собака стоїть. Передні лапи часто більші за задні, тому рекомендується виміряти всі лапи окремо. В упаковці містяться два черевички: один для лівої та один для правої лапи.</p>]]></description_ua>
-<param name="Особливості">Активный образ жизни</param>
-<param name="Матеріал">Поліестер</param>
-<param name="Вид">Взуття</param>
-<param name="Кількість в упаковці, шт">2</param>
-<param name="Колір">Бежевий</param>
-<param name="Тварина">Собака</param>
-<param name="Сезон">Зима</param>
-<param name="Тип">Взуття</param>
-<param name="Розмір">XL</param>
-<param name="EAN">6410329350672</param>
-</offer>
 <offer id="TX49179" available="true">
 <stock_quantity>1</stock_quantity>
 <price>1650.00</price>
@@ -68791,32 +68572,6 @@
 <param name="Тип">Куртки</param>
 <param name="Розмір">45</param>
 <param name="EAN">6410329350832</param>
-</offer>
-<offer id="TX49188" available="true">
-<stock_quantity>1</stock_quantity>
-<price>5395.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>3935762</categoryId>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX49188-1.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX49188-2.jpg</picture>
-<vendor>Hurtta</vendor>
-<article>49188</article>
-<name>Утепленная куртка для собак Hurtta Warming Midlayer ECO Фиолетовый 50 (49188)</name>
-<name_ua>Утеплена куртка для собак Hurtta Warming Midlayer ECO Фіолетовий 50 (49188)</name_ua>
-<description><![CDATA[<p>Зима наступила, и ваша собака готова к новым приключениям в стильной и функциональной куртке Midlayer ECO. Эта одежда создана, чтобы обеспечить надежную защиту от холода и влаги, позволяя любимцу наслаждаться активной жизнью без ограничений. Обновленная версия куртки Midlayer ECO теперь еще теплее благодаря инновационной утеплительной подкладке из фольгированного джерси, отражающего тепло тела назад. Это делает ее идеальным выбором как для спортивных собак, так и для старших или чувствительных к холоду любимцев.</p><p><strong>Преимущества куртки Midlayer ECO:</strong></p><p>Максимальная свобода движения: Специальные отверстия для передних лап предоставляют больше места для движения — идеально для активных прогулок или тренировок.</p><p>Подходит для всех: Незаменима для собак с тонкой шерстью, пожилых животных или для разминки перед физической активностью.</p><p>Мягкий, легкий материал изготовлен из переработанных тканей, а фольгированное джерси внутри эффективно сохраняет тепло, возвращая его обратно к телу.</p><p>Легкая в использовании: Без застежек, молний и пряжек – куртка быстро одевается и не создает дискомфорт собаке.</p><p>Регулируемый крой: Обеспечивает идеальную посадку для собак любого размера и породы.</p><p>Для кого эта куртка?</p><p>Для всех собак, любящих зиму, приключения и комфорт. Midlayer ECO – это универсальный вариант для ежедневных прогулок, активных игр на снегу и тренировок в холодное время года.</p><p>Нужен комфорт, тепло и стиль? Midlayer ECO – ваш беспроигрышный выбор для любой зимы.</p>]]></description>
-<description_ua><![CDATA[<p>Зима настала, і ваша собака готова до нових пригод у стильній та функціональній куртці Midlayer ECO. Цей одяг створений, щоб забезпечити надійний захист від холоду та вологи, дозволяючи улюбленцю насолоджуватись активним життям без жодних обмежень. Оновлена версія куртки Midlayer ECO тепер ще тепліша завдяки інноваційній утеплювальній підкладці з фольгованого джерсі, що відбиває тепло тіла назад. Це робить її ідеальним вибором як для спортивних собак, так і для старших або чутливих до холоду улюбленців.</p><p><strong>Переваги куртки Midlayer ECO:</strong></p><p>Максимальна свобода руху: Спеціальні отвори для передніх лап надають більше простору для руху — ідеально для активних прогулянок чи тренувань.</p><p>Підходить для всіх: Незамінна для собак з тонкою шерстю, літніх тварин або для розминки перед фізичною активністю.</p><p>Тепло та еко-дружність: М’який, легкий матеріал виготовлений із перероблених тканин, а фольговане джерсі всередині ефективно зберігає тепло, повертаючи його назад до тіла.</p><p>Легка у використанні: Без застібок, блискавок та пряжок – куртка швидко одягається й не створює дискомфорту собаці.</p><p>Регульований крій: Забезпечує ідеальну посадку для собак будь-якого розміру та породи.</p><p>Для кого ця куртка?</p><p>Для всіх собак, що люблять зиму, пригоди й комфорт. Midlayer ECO — це універсальний варіант для щоденних прогулянок, активних ігор на снігу та тренувань у холодну пору року.</p><p>Потрібен комфорт, тепло й стиль? Midlayer ECO — ваш безпрограшний вибір для будь-якої зими.</p>]]></description_ua>
-<param name="Особливості">Утепленный</param>
-<param name="Матеріал">Поліестер</param>
-<param name="Вид">Куртки</param>
-<param name="Обхват груди">50-65 см</param>
-<param name="Обхват шиї">35-45 см</param>
-<param name="Кількість в упаковці, шт">1</param>
-<param name="Колір">Фіолетовий</param>
-<param name="Тварина">Собака</param>
-<param name="Сезон">Демісезон</param>
-<param name="Тип">Куртки</param>
-<param name="Розмір">50</param>
-<param name="EAN">6410329350849</param>
 </offer>
 <offer id="TX49189" available="true">
 <stock_quantity>1</stock_quantity>
@@ -85201,7 +84956,7 @@
 <param name="Гарантія">3 місяці</param>
 </offer>
 <offer id="HT31364" available="true">
-<stock_quantity>9</stock_quantity>
+<stock_quantity>8</stock_quantity>
 <price>2839.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81229</categoryId>
@@ -87992,29 +87747,6 @@
 <param name="Розмір">30 x 45 x 33 см</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
-<offer id="HT32427" available="true">
-<stock_quantity>1</stock_quantity>
-<price>1172.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>4626760</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000013864_IMG_2561-scaled.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000013864_IMG_2559-scaled.jpg</picture>
-<vendor>Victoria</vendor>
-<article>Diamond Induction D07</article>
-<name>Кастрюля Victoria Diamond Induction D07 (Diamond Induction D07)</name>
-<name_ua>Каструля Victoria Diamond Induction D07 (Diamond Induction D07)</name_ua>
-<description><![CDATA[<p>Кастрюля Victoria Diamond Induction D07 является традиционной моделью объемом 4 литра. Она изготовлена из алюминия и имеет антипригарное покрытие, которое обеспечивает легкость приготовления еды и очистки. Ручки кастрюли выполнены из бакелитового материала, что делает их удобными для использования. Кастрюля комплектуется крышкой, что добавляет функциональности. Она совместима со всеми типами плит: газовыми, индукционными и электрическими. Дополнительным преимуществом является возможность мытья в посудомоечной машине. Выполненная в элегантном черном цвете, кастрюля станет стильным дополнением к вашей кухне.</p>]]></description>
-<description_ua><![CDATA[<p>Каструля Victoria Diamond Induction D07 є традиційною моделлю об'ємом 4 літри. Вона виготовлена з алюмінію і має антипригарне покриття, що забезпечує легкість приготування їжі та очищення. Ручки каструлі виконані з бакелітового матеріалу, що робить їх зручними для використання. Каструля комплектується кришкою, що додає функціональності. Вона сумісна з усіма типами плит: газовими, індукційними та електричними. Додатковою перевагою є можливість миття в посудомийній машині. Виготовлена в елегантному чорному кольорі, каструля стане стильним доповненням до вашої кухні.</p>]]></description_ua>
-<param name="Тип">Каструля</param>
-<param name="Колір">Чорний</param>
-<param name="Об`єм">4 л</param>
-<param name="Призначення">Універсальне</param>
-<param name="Матеріал корпусу">Алюміній</param>
-<param name="Матеріал покриття">Антипригарне</param>
-<param name="Діаметр">24 см</param>
-<param name="Вага">1,77 кг</param>
-<param name="Гарантія">12 місяців</param>
-</offer>
 <offer id="HT32435" available="true">
 <stock_quantity>3</stock_quantity>
 <price>2694.00</price>
@@ -88988,7 +88720,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT32747" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>1933.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4626766</categoryId>
@@ -96918,7 +96650,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35083" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>497.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81667</categoryId>
@@ -98224,7 +97956,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35273" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>3104.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80155</categoryId>
@@ -102243,7 +101975,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35715" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>232.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4660433</categoryId>
@@ -103857,7 +103589,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35865" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>10200.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80225</categoryId>
