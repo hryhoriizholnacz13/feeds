@@ -105267,6 +105267,7 @@
 <param paramcode="10952" name="Гарантія" valuecode="df0fbae5f20e723ed10701c5f2b69e0d">36 місяців</param>
 <param paramcode="13470" name="Матеріал полиць" valuecode="72882bff3087394a6a5ccac1002a6817">дерево</param>
 <param paramcode="14405" name="Блокування кнопок від дітей" valuecode="no">ні</param>
+<param paramcode="14845" name="Тип розміщення" valuecode="a37158cf0fbc48f5924d291e31ed9962">окремо стоячий</param>
 <param paramcode="14851" name="Загальний об&apos;єм" valuecode="e23957a051fd3bc8100ce9c6c2929f7b">450–499 л</param>
 <param paramcode="14853" name="Зона свіжості" valuecode="no">ні</param>
 <param paramcode="14862" name="Морозильна камера" valuecode="no">ні</param>
@@ -107213,7 +107214,9 @@
 <param paramcode="9918" name="Тип" valuecode="250c89baab931c138958fb0ad92350e7">машинка для стрижки</param>
 <param paramcode="9919" name="Призначення" valuecode="42994b25f3f84ca7bb4336e1ba97ae99">для вусів і бороди</param>
 <param paramcode="9920" name="Тип керування" valuecode="f910686e0316aeae990bcab415ba9cb0">кнопкове</param>
+<param paramcode="9921" name="Матеріал лез" valuecode="f2e216b0f03967fe2746bccd98ccd499">кераміка</param>
 <param paramcode="9922" name="Максимальна довжина стрижки (мм)" valuecode="a5d052dc51c93779a0bccd2b0f92f54d">1-10</param>
+<param paramcode="9923" name="Тип установки довжини" valuecode="63edbbc723e36f43641fa4d26cc33cf5">знімні насадки</param>
 <param paramcode="9924" name="Живлення" valuecode="5c9ed0b170ec405243a247c067a70628,42e7c4d61b1d36e509791eda65e439b3">від мережі,від акумулятора</param>
 <param paramcode="width" name="Ширина"><![CDATA[180]]></param>
 <param paramcode="height" name="Висота"><![CDATA[64]]></param>
@@ -114811,9 +114814,12 @@
 <param paramcode="15083" name="DVB-C" valuecode="yes">так</param>
 <param paramcode="15084" name="DVB-S" valuecode="yes">так</param>
 <param paramcode="15085" name="DVB-S2" valuecode="yes">так</param>
+<param paramcode="1208" name="Операційна система" valuecode="efbc279987daa9e6c42544db72f63743">VIDAA</param>
 <param paramcode="12645" name="Тип підсвічування" valuecode="c1dc962ef446ccd782cc24aa924cbc9e">Mini LED</param>
 <param paramcode="15074" name="RCA" valuecode="no">ні</param>
 <param paramcode="15076" name="Ethernet (LAN)" valuecode="no">ні</param>
+<param paramcode="1541" name="Наявність Wi-Fi" valuecode="6b0988047f5b334967c0e3c94ac31011">Wi-Fi 5 (802.11ac)</param>
+<param paramcode="7254" name="Стандарт VESA" valuecode="d5c7583fc5d50cf75fa4c3d3652d7ae8">600x400</param>
 <param paramcode="width" name="Ширина"><![CDATA[870]]></param>
 <param paramcode="height" name="Висота"><![CDATA[860]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[190]]></param>
@@ -115638,6 +115644,8 @@
 <param paramcode="12645" name="Тип підсвічування" valuecode="50e858d6132a570aec241332352456ce">Direct LED</param>
 <param paramcode="15074" name="RCA" valuecode="no">ні</param>
 <param paramcode="15076" name="Ethernet (LAN)" valuecode="no">ні</param>
+<param paramcode="1541" name="Наявність Wi-Fi" valuecode="6b0988047f5b334967c0e3c94ac31011">Wi-Fi 5 (802.11ac)</param>
+<param paramcode="7254" name="Стандарт VESA" valuecode="35570de37b2f157466fb47e99cd64632">200x400</param>
 <param paramcode="width" name="Ширина"><![CDATA[870]]></param>
 <param paramcode="height" name="Висота"><![CDATA[860]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[190]]></param>
@@ -118330,6 +118338,8 @@
 <param paramcode="15085" name="DVB-S2" valuecode="yes">так</param>
 <param paramcode="15074" name="RCA" valuecode="no">ні</param>
 <param paramcode="15076" name="Ethernet (LAN)" valuecode="no">ні</param>
+<param paramcode="1541" name="Наявність Wi-Fi" valuecode="6b0988047f5b334967c0e3c94ac31011">Wi-Fi 5 (802.11ac)</param>
+<param paramcode="7254" name="Стандарт VESA" valuecode="9ad82efc92c2236bdb861c961081db47">200x200</param>
 <param paramcode="width" name="Ширина"><![CDATA[975]]></param>
 <param paramcode="height" name="Висота"><![CDATA[617]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[247]]></param>
@@ -118717,6 +118727,11 @@
 <param paramcode="15083" name="DVB-C" valuecode="yes">так</param>
 <param paramcode="15084" name="DVB-S" valuecode="yes">так</param>
 <param paramcode="15085" name="DVB-S2" valuecode="yes">так</param>
+<param paramcode="12645" name="Тип підсвічування" valuecode="c1dc962ef446ccd782cc24aa924cbc9e">Mini LED</param>
+<param paramcode="15076" name="Ethernet (LAN)" valuecode="yes">так</param>
+<param paramcode="1541" name="Наявність Wi-Fi" valuecode="6b0988047f5b334967c0e3c94ac31011">Wi-Fi 5 (802.11ac)</param>
+<param paramcode="7254" name="Стандарт VESA" valuecode="0c666597c665048df0746d51fc0d36ae">400x300</param>
+<param paramcode="7256" name="Підтримка Smart TV" valuecode="ca5af6e680394026b496189851c2e7ea">зі Smart TV</param>
 <param paramcode="width" name="Ширина"><![CDATA[870]]></param>
 <param paramcode="height" name="Висота"><![CDATA[857]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[190]]></param>
@@ -118775,7 +118790,10 @@
 <param paramcode="15083" name="DVB-C" valuecode="yes">так</param>
 <param paramcode="15084" name="DVB-S" valuecode="yes">так</param>
 <param paramcode="15085" name="DVB-S2" valuecode="yes">так</param>
+<param paramcode="15045" name="Клас енергоефективності" valuecode="232af7f2827d70d988a35e788a004aa1">F</param>
 <param paramcode="15076" name="Ethernet (LAN)" valuecode="yes">так</param>
+<param paramcode="1541" name="Наявність Wi-Fi" valuecode="6b0988047f5b334967c0e3c94ac31011">Wi-Fi 5 (802.11ac)</param>
+<param paramcode="7254" name="Стандарт VESA" valuecode="0c666597c665048df0746d51fc0d36ae">400x300</param>
 <param paramcode="width" name="Ширина"><![CDATA[664.2]]></param>
 <param paramcode="height" name="Висота"><![CDATA[102.7]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[1131.2]]></param>
@@ -118848,6 +118866,7 @@
 <param paramcode="15083" name="DVB-C" valuecode="yes">так</param>
 <param paramcode="15084" name="DVB-S" valuecode="yes">так</param>
 <param paramcode="15085" name="DVB-S2" valuecode="yes">так</param>
+<param paramcode="15045" name="Клас енергоефективності" valuecode="abed2e738b1a6058b8d9ffc3336f8f5c">E</param>
 <param paramcode="15076" name="Ethernet (LAN)" valuecode="yes">так</param>
 <param paramcode="15088" name="Матеріал корпусу" valuecode="eb352cbf02ac8821306d44fe30e458c0">пластик</param>
 <param paramcode="1541" name="Наявність Wi-Fi" valuecode="8524bf813dbd1df8f78d0b186acd0d16,6b0988047f5b334967c0e3c94ac31011">Wi-Fi 4 (802.11n),Wi-Fi 5 (802.11ac)</param>
@@ -119497,10 +119516,16 @@
 <param paramcode="2506" name="Діапазон об&apos;єму" valuecode="eaac761ffc589e08c553060bcb9efd72">80-90</param>
 <param paramcode="2507" name="Оснащення" valuecode="a88e47cafd33fff2b4c2f7c38ae28726,2e92a7dc27496a375653aeaa5a1eb04e">ТЕН,магнієвий анод</param>
 <param paramcode="2508" name="Тип нагрівального елемента" valuecode="4605c7cb6d4bda0857e179eee585b2be">відкритий (мокрий)</param>
+<param paramcode="2514" name="Матеріал бака і покриття" valuecode="a4b607882c9dcbc9dc1ebd998756e867">склокераміка (сталь з емальованим покриттям)</param>
 <param paramcode="2515" name="Тип водонагрівача" valuecode="d92335df517669f4024842c1bfbbe149">електричний</param>
+<param paramcode="2554" name="Підводка труб" valuecode="0b00dc8387d2ca0ac456465696c49a9b">нижня</param>
 <param paramcode="2562" name="Тип керування" valuecode="edab354b2e4a0106da6395378c0bf58f">механічний</param>
+<param paramcode="2563" name="Тип установки" valuecode="e297d88ff1fb00050ed765ebfe3c52a1">вертикальний</param>
 <param paramcode="2565" name="Форма" valuecode="eee8a39d94cfb36c0c1e4a5f47bfb622">циліндрична (кругла)</param>
 <param paramcode="4086" name="Кількість ТЕНів" valuecode="3f6fb8c364e7743a3b13df0d3b71d0bd">1</param>
+<param paramcode="4283" name="Вид бойлера" valuecode="44b760c9711884cba4bf61cb6759cd91">поширені моделі</param>
+<param paramcode="4360" name="Діапазон потужностей" valuecode="fb7881147b1a9d1d0f2ddd61d7720482">1500 – 1999</param>
+<param paramcode="6077" name="Потужність">1500</param>
 <param paramcode="width" name="Ширина"><![CDATA[481]]></param>
 <param paramcode="height" name="Висота"><![CDATA[768]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[481]]></param>
