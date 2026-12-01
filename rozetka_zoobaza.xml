@@ -1955,8 +1955,8 @@
 <currencyId>UAH</currencyId>
 <categoryId>4675999</categoryId>
 <picture>https://www.zoobaza.com.ua/content/images/46/1208x800l80mc0/64694841281974.jpeg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3545-1.jpg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/46/1208x800l80mc0/29496697700440.jpeg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3545-1.jpg</picture>
 <vendor>ЗооБаза</vendor>
 <article>8434</article>
 <name>Матрас ЗооБаза Магнус 45х60 см фуксия и серый (8434)</name>
@@ -11323,8 +11323,8 @@
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB4234-1.jpg</picture>
-<picture>https://www.zoobaza.com.ua/content/images/35/1024x768l80mc0/14083378644290.jpg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/35/1024x768l80mc0/56708240423540.jpg</picture>
+<picture>https://www.zoobaza.com.ua/content/images/35/1024x768l80mc0/14083378644290.jpg</picture>
 <vendor>Fitmin</vendor>
 <article>532114008</article>
 <name>Сухой корм для котов Fitmin Purity Delicious 10 кг (532114008)</name>
@@ -83444,7 +83444,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT30787" available="true">
-<stock_quantity>30</stock_quantity>
+<stock_quantity>29</stock_quantity>
 <price>346.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4674121</categoryId>
@@ -83569,7 +83569,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT30821" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>1708.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4626676</categoryId>
@@ -86070,7 +86070,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT32116" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>7538.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80141</categoryId>
@@ -86870,6 +86870,7 @@
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000138115.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000138118.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000138119.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/00001381199.jpg</picture>
 <vendor>Gelius</vendor>
 <article>GP-PK008 Black</article>
 <name>Смарт-часы детские Gelius GP-PK008 Black (GP-PK008 Black)</name>
@@ -86879,40 +86880,6 @@
 <param name="Тип">Смарт-годинник дитячий</param>
 <param name="Колір">Різнокольоровий</param>
 <param name="Тип управління">Сенсорний дисплей</param>
-<param name="Wi-Fi">Так</param>
-<param name="Об&apos;єм оперативної пам&apos;яті">16 МБ</param>
-<param name="Роздільна здатність дисплея">240x320</param>
-<param name="Ємність акумулятора">700 мАг</param>
-<param name="Вбудована пам&apos;ять">24 МБ</param>
-<param name="Тип сімкарти">Nano-SIM</param>
-<param name="Модель процесора">ARM Cortex-R5</param>
-<param name="GPS">Так</param>
-<param name="Тип матриці">IPS</param>
-<param name="Діагональ екрана">1,85&apos;&apos;</param>
-<param name="Час роботи на одному заряді">до 24 год</param>
-<param name="Особливості">SOS. Відстеження геолокації. Підтримка відеовикликів. Прослушка¶</param>
-<param name="Підтримка відеовикликів">Так</param>
-</offer>
-<offer id="HT32374" available="true">
-<stock_quantity>1</stock_quantity>
-<price>2890.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>651392</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000138101.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000138102.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000138103.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000138105.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000138108.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000138109.jpg</picture>
-<vendor>Gelius</vendor>
-<article>GP-PK008 White</article>
-<name>Смарт-часы детские Gelius GP-PK008 White (GP-PK008 White)</name>
-<name_ua>Смарт-годинник дитячий Gelius GP-PK008 White (GP-PK008 White)</name_ua>
-<description><![CDATA[<p>Созданы для детей - одобрены родителями Детские часы Gelius Rainbow созданы для детей - одобрены любящими родителями. Наслаждайтесь быстрым процессором, четким и ярким экраном и многими другими особенностями часов. Позвольте детям свободно наслаждаться и исследовать реальный мир - обо всем остальном позаботится Gelius! Все под контролем в бесплатном приложении Setracker. Комбинация цветов Дети могут персонализировать свои часы Rainbow Kids с помощью сменных цветных резинок на корпус устройства, что позволит менять внешний вид гаджета. Функция видеозвонка и фронтальной камеры Ребенок всегда сможет связаться с вами и друзьями через видеосвязь или сделать фото и поделиться всеми своими приключениями! Местоположение по последним стандартам и технологиям Родители всегда могут отслеживать местоположение своего ребенка в реальном времени, независимо от того, где он находится - дома или на улице, благодаря быстрой и надежной системе глобального позиционирования GPS, AGPS, LBS, WIFI. Много возможностей в одних часах. Gelius Rainbow Kids - это настоящее сочетание практичности и стиля. Детские часы не только впечатляют функциональностью, но и имеют возможность персонализации главного экрана благодаря сменным вотч фейсам. P67 защита от влаги Стандарт защиты от влаги IP67 означает, что смарт-часы полностью защищены от пыли и воды. Поэтому дети могут безопасно играть под дождем или у бассейна, и вам не нужно волноваться за их безопасность. С Gelius Rainbow Kids - все под контролем. Особенности: Точность GPS: 5-30 мТочность Wi-Fi: 30-50 мТочность LBS: 100 м и вышеФункция видеозвонкаМестоположение: GPS, AGPS, LBS, Wi-FiСеть 2G / Сеть 3G / Сеть 4GСменные цветные резинки на корпус устройстваЗвонок на номер телефона 3 номера SOS + 15 в телефонной книгеПоддержка SOS в приложенииПоддержка G-сенсора (три оси)Приложение: Setracker.</p>]]></description>
-<description_ua><![CDATA[<p>Створений для дітей - погоджений батьками Дитячий годинник Gelius Rainbow створений для дітей - погоджений люблячими батьками. Насолоджуйтесь швидким процесором, чітким і яскравим екраном та багатьма іншими особливостями годинника. Дозвольте дітям вільно насолоджуватись та досліджувати реальний світ - про все інше подбає Gelius! Все під контролем у безкоштовному додатку Setracker. Комбінація кольорів Діти можуть персоналізувати свій годинник Rainbow Kids за допомогою змінних кольорових резинок на корпус пристрою, що дозволить змінювати зовнішній вигляд гаджету. Функція відеодзвінка та фронтальної камери Дитина завжди зможе зв'язатися з вами та друзями через відеозв'язок, або зробити фото та поділитися усіма своїми пригодами! Місцезнаходження за останніми стандартами та технологіями Батьки завжди можуть відстежувати розташування своєї дитини у реальному часі, незалежно від того, де вона знаходиться - вдома чи на вулиці, завдяки швидкій та надійній системі глобального позиціонування GPS, AGPS, LBS, WIFI. Багато можливостей в одному годиннику. Gelius Rainbow Kids - це справжнє поєднання практичності та стилю. Дитячі годинники не лише вражають функціональністю, але й мають можливість персоналізації головного екрану завдяки змінним вотч фейсам. P67 захист від вологи Стандарт захисту від вологи IP67 означає, що смарт-годинник повністю захищений від пилу і води. Тому діти можуть безпечно грати під дощем або біля басейну, і вам не треба хвилюватись за їхню безпеку. З Gelius Rainbow Kids - все під контролем. Особливості: Точність GPS: 5-30 мТочність Wi-Fi: 30-50 мТочність LBS: 100 м і вищеФункція відеодзвінкаРозташування: GPS, AGPS, LBS, Wi-FiМережа 2G / Мережа 3G / Мережа 4GЗмінні кольорові резинки на корпус пристроюДзвінок на номер телефону 3 номери SOS + 15 у телефонній книзіПідтримка SOS у додаткуПідтримка G-сенсора (три осі)Додаток: Setracker.</p>]]></description_ua>
-<param name="Тип">Смарт-годинник дитячий</param>
-<param name="Колір">Білий</param>
-<param name="Bluetooth">Так</param>
 <param name="Wi-Fi">Так</param>
 <param name="Об&apos;єм оперативної пам&apos;яті">16 МБ</param>
 <param name="Роздільна здатність дисплея">240x320</param>
@@ -94177,7 +94144,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT34703" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>4850.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80225</categoryId>
@@ -94631,7 +94598,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT34857" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>2237.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81667</categoryId>
@@ -99481,7 +99448,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35471" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>705.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80186</categoryId>
