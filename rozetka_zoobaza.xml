@@ -55067,31 +55067,6 @@
 <param name="Розмір">27 см</param>
 <param name="EAN">7071652325684</param>
 </offer>
-<offer id="TX41293" available="true">
-<stock_quantity>1</stock_quantity>
-<price>5690.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>3935762</categoryId>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41293-1.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41293-2.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41293-3.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41293-4.jpg</picture>
-<vendor>Non-stop dogwear</vendor>
-<article>41293</article>
-<name>Теплая зимняя куртка для собак Non-stop dogwear Glacier jacket 3.0 Фиолетовый размер 36 см (41293)</name>
-<name_ua>Тепла зимова куртка для собак Non-stop dogwear Glacier jacket 3.0 Фіолетовий розмір 36 см (41293)</name_ua>
-<description><![CDATA[<p>Glacier Jacket 3.0 — тёплая зимняя куртка для собак, созданная покорять холод.</p><p>Обновлённая Glacier Jacket 3.0 обеспечивает исключительное тепло и комфорт даже в сильные морозы, не ограничивая движений. Благодаря утеплителю PrimaLoft Black Insulation Eco, куртка сочетает лёгкость, воздухопроницаемость и надёжную защиту от холода. Волокна сохраняют тепло даже во влажном состоянии, а сама куртка легко сжимается и помещается в компактный чехол — отличный вариант для походов и путешествий в холодное время года.</p><p>Прочная внешняя ткань теперь вдвое более устойчива к ветру и влаге, защищая собаку при снегопаде или дожде. Эргономичный крой и гибкие панели обеспечивают полную свободу движений даже при активном беге.</p><p>14 размеров и четыре регулируемые зоны гарантируют индивидуальную посадку, а эластичные ремешки на задних лапах удерживают куртку на месте даже при сильном ветре.</p><p>Практичные детали делают её ещё удобнее: дренажные отверстия предотвращают скопление влаги, двойные прорези для поводка обеспечивают универсальность, светоотражающие элементы повышают видимость со всех сторон, а усиленные панели защищают от контакта с ветками и камнями.</p><p>Glacier Jacket 3.0 — лёгкая, прочная и по-настоящему тёплая куртка для зимних приключений вашего питомца.</p>]]></description>
-<description_ua><![CDATA[<p>Glacier Jacket 3.0 — найтепліша куртка для собак, створена, щоб підкорювати зиму.</p><p>Оновлена Glacier Jacket 3.0 забезпечує максимальний комфорт і тепло навіть у найхолодніші дні, не обмежуючи рухів. Завдяки інноваційному утеплювачу PrimaLoft Black Insulation Eco куртка поєднує надлегку вагу з винятковими теплоізоляційними властивостями. Матеріал зберігає тепло навіть у вологому стані, а також дихає, стискається й легко пакується в зручну сумку — ідеально для подорожей, походів і зимових пригод.</p><p>Міцна вітро- та водовідштовхувальна зовнішня тканина тепер удвічі ефективніша, захищаючи від снігу й дощу. Ергономічний крій і еластичні панелі забезпечують повну свободу рухів навіть під час активного бігу.</p><p>14 розмірів і чотири регульовані зони гарантують індивідуальну посадку для більшості порід. Еластичні ремінці на задніх лапах утримують куртку на місці навіть при сильному вітрі.</p><p>Продумані деталі підсилюють функціональність: дренажні отвори запобігають накопиченню води, подвійні отвори для повідця додають універсальності, а світловідбивні елементи забезпечують помітність з усіх боків. Посилені вставки захищають від контакту з гілками чи камінням.</p><p>Glacier Jacket 3.0 — це тепло, легкість і надійний захист для кожної зимової пригоди вашого собаки.</p>]]></description_ua>
-<param name="Особливості">Со светоотражающими элементами</param>
-<param name="Матеріал">Поліестер</param>
-<param name="Вид">Куртки</param>
-<param name="Колір">Фіолетовий</param>
-<param name="Тварина">Собака</param>
-<param name="Сезон">Зима</param>
-<param name="Тип">Куртки</param>
-<param name="Розмір">36 см</param>
-<param name="EAN">7071652325714</param>
-</offer>
 <offer id="TX41295" available="true">
 <stock_quantity>1</stock_quantity>
 <price>6290.00</price>
@@ -78777,7 +78752,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT23892" available="true">
-<stock_quantity>9</stock_quantity>
+<stock_quantity>8</stock_quantity>
 <price>6000.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80142</categoryId>
@@ -79545,7 +79520,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT25562" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>5658.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80162</categoryId>
@@ -84320,7 +84295,7 @@
 <param name="Гарантія">3 місяці</param>
 </offer>
 <offer id="HT31364" available="true">
-<stock_quantity>7</stock_quantity>
+<stock_quantity>6</stock_quantity>
 <price>2839.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81229</categoryId>
@@ -84348,7 +84323,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT31384" available="true">
-<stock_quantity>10</stock_quantity>
+<stock_quantity>8</stock_quantity>
 <price>2025.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80155</categoryId>
@@ -86890,7 +86865,7 @@
 <param name="Кількість циклів прання">60</param>
 </offer>
 <offer id="HT32373" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>7</stock_quantity>
 <price>2890.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>651392</categoryId>
@@ -86900,7 +86875,6 @@
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000138115.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000138118.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000138119.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/00001381199.jpg</picture>
 <vendor>Gelius</vendor>
 <article>GP-PK008 Black</article>
 <name>Смарт-часы детские Gelius GP-PK008 Black (GP-PK008 Black)</name>
@@ -86924,8 +86898,42 @@
 <param name="Особливості">SOS. Відстеження геолокації. Підтримка відеовикликів. Прослушка¶</param>
 <param name="Підтримка відеовикликів">Так</param>
 </offer>
+<offer id="HT32374" available="true">
+<stock_quantity>11</stock_quantity>
+<price>2890.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>651392</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000138101.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000138102.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000138103.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000138105.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000138108.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000138109.jpg</picture>
+<vendor>Gelius</vendor>
+<article>GP-PK008 White</article>
+<name>Смарт-часы детские Gelius GP-PK008 White (GP-PK008 White)</name>
+<name_ua>Смарт-годинник дитячий Gelius GP-PK008 White (GP-PK008 White)</name_ua>
+<description><![CDATA[<p>Созданы для детей - одобрены родителями Детские часы Gelius Rainbow созданы для детей - одобрены любящими родителями. Наслаждайтесь быстрым процессором, четким и ярким экраном и многими другими особенностями часов. Позвольте детям свободно наслаждаться и исследовать реальный мир - обо всем остальном позаботится Gelius! Все под контролем в бесплатном приложении Setracker. Комбинация цветов Дети могут персонализировать свои часы Rainbow Kids с помощью сменных цветных резинок на корпус устройства, что позволит менять внешний вид гаджета. Функция видеозвонка и фронтальной камеры Ребенок всегда сможет связаться с вами и друзьями через видеосвязь или сделать фото и поделиться всеми своими приключениями! Местоположение по последним стандартам и технологиям Родители всегда могут отслеживать местоположение своего ребенка в реальном времени, независимо от того, где он находится - дома или на улице, благодаря быстрой и надежной системе глобального позиционирования GPS, AGPS, LBS, WIFI. Много возможностей в одних часах. Gelius Rainbow Kids - это настоящее сочетание практичности и стиля. Детские часы не только впечатляют функциональностью, но и имеют возможность персонализации главного экрана благодаря сменным вотч фейсам. P67 защита от влаги Стандарт защиты от влаги IP67 означает, что смарт-часы полностью защищены от пыли и воды. Поэтому дети могут безопасно играть под дождем или у бассейна, и вам не нужно волноваться за их безопасность. С Gelius Rainbow Kids - все под контролем. Особенности: Точность GPS: 5-30 мТочность Wi-Fi: 30-50 мТочность LBS: 100 м и вышеФункция видеозвонкаМестоположение: GPS, AGPS, LBS, Wi-FiСеть 2G / Сеть 3G / Сеть 4GСменные цветные резинки на корпус устройстваЗвонок на номер телефона 3 номера SOS + 15 в телефонной книгеПоддержка SOS в приложенииПоддержка G-сенсора (три оси)Приложение: Setracker.</p>]]></description>
+<description_ua><![CDATA[<p>Створений для дітей - погоджений батьками Дитячий годинник Gelius Rainbow створений для дітей - погоджений люблячими батьками. Насолоджуйтесь швидким процесором, чітким і яскравим екраном та багатьма іншими особливостями годинника. Дозвольте дітям вільно насолоджуватись та досліджувати реальний світ - про все інше подбає Gelius! Все під контролем у безкоштовному додатку Setracker. Комбінація кольорів Діти можуть персоналізувати свій годинник Rainbow Kids за допомогою змінних кольорових резинок на корпус пристрою, що дозволить змінювати зовнішній вигляд гаджету. Функція відеодзвінка та фронтальної камери Дитина завжди зможе зв'язатися з вами та друзями через відеозв'язок, або зробити фото та поділитися усіма своїми пригодами! Місцезнаходження за останніми стандартами та технологіями Батьки завжди можуть відстежувати розташування своєї дитини у реальному часі, незалежно від того, де вона знаходиться - вдома чи на вулиці, завдяки швидкій та надійній системі глобального позиціонування GPS, AGPS, LBS, WIFI. Багато можливостей в одному годиннику. Gelius Rainbow Kids - це справжнє поєднання практичності та стилю. Дитячі годинники не лише вражають функціональністю, але й мають можливість персоналізації головного екрану завдяки змінним вотч фейсам. P67 захист від вологи Стандарт захисту від вологи IP67 означає, що смарт-годинник повністю захищений від пилу і води. Тому діти можуть безпечно грати під дощем або біля басейну, і вам не треба хвилюватись за їхню безпеку. З Gelius Rainbow Kids - все під контролем. Особливості: Точність GPS: 5-30 мТочність Wi-Fi: 30-50 мТочність LBS: 100 м і вищеФункція відеодзвінкаРозташування: GPS, AGPS, LBS, Wi-FiМережа 2G / Мережа 3G / Мережа 4GЗмінні кольорові резинки на корпус пристроюДзвінок на номер телефону 3 номери SOS + 15 у телефонній книзіПідтримка SOS у додаткуПідтримка G-сенсора (три осі)Додаток: Setracker.</p>]]></description_ua>
+<param name="Тип">Смарт-годинник дитячий</param>
+<param name="Колір">Білий</param>
+<param name="Bluetooth">Так</param>
+<param name="Wi-Fi">Так</param>
+<param name="Об&apos;єм оперативної пам&apos;яті">16 МБ</param>
+<param name="Роздільна здатність дисплея">240x320</param>
+<param name="Ємність акумулятора">700 мАг</param>
+<param name="Вбудована пам&apos;ять">24 МБ</param>
+<param name="Тип сімкарти">Nano-SIM</param>
+<param name="Модель процесора">ARM Cortex-R5</param>
+<param name="GPS">Так</param>
+<param name="Тип матриці">IPS</param>
+<param name="Діагональ екрана">1,85&apos;&apos;</param>
+<param name="Час роботи на одному заряді">до 24 год</param>
+<param name="Особливості">SOS. Відстеження геолокації. Підтримка відеовикликів. Прослушка¶</param>
+<param name="Підтримка відеовикликів">Так</param>
+</offer>
 <offer id="HT32385" available="true">
-<stock_quantity>31</stock_quantity>
+<stock_quantity>30</stock_quantity>
 <price>857.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80071</categoryId>
@@ -89172,28 +89180,6 @@
 <param name="Нагрівальний елемент">Дисковий</param>
 <param name="Об&apos;єм чайника">1,7 л</param>
 <param name="Вага">0.93 кг</param>
-<param name="Гарантія">12 місяців</param>
-</offer>
-<offer id="HT33199" available="true">
-<stock_quantity>1</stock_quantity>
-<price>2905.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>81667</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000014636_2712616.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000014636_hqtrscj6ge.jpg</picture>
-<vendor>MPM</vendor>
-<article>MKE-15</article>
-<name>Плитка MPM MKE-15 (MKE-15)</name>
-<name_ua>Плитка MPM MKE-15 (MKE-15)</name_ua>
-<description><![CDATA[<p>Маленькая плитка, большие возможности Ты любишь готовить и вкусно поесть, независимо от того, где ты находишься? Познакомься с индукционной плиткой с одной конфоркой мощностью 2000 Вт, которая пригодится тебе во время отпуска, в кемпере, на пикнике или в поездке за город на выходные. Она также отлично подходит для оснащения маленькой кухни или гостиничного номера. Благодаря индукционной технологии твои блюда будут готовиться равномерно и быстро, а функции регулировки мощности позволяют настроить температуру под каждый тип блюда. Удобная, практичная и энергосберегающая – идеальная для ежедневного использования! Большая мощность, молниеносный эффект Любимое блюдо на пикнике можно приготовить за несколько минут? Да, это возможно! Плитка индукционная MKE-15 оснащена впечатляющей мощностью 2000 Вт, что гарантирует быстрое приготовление и разогрев любимых блюд, одновременно минимизируя потребление энергии. Свобода в приготовлении Плита индукционная MKE-15 имеет одно нагревательное поле диаметром 190 мм, которое отлично подойдет как для малых, так и для более крупных посудин диаметром от 120 до 260 мм. Благодаря этому ты без проблем нагреешь молоко в маленькой кастрюле или приготовишь вкусный суп в большой кастрюле. Интуитивное управление Несколько кнопок и готово! Плитка индукционная MKE-15 оснащена электронной панелью управления с LED-индикаторами, которая позволяет точно настроить параметры приготовления. Легко настроишь время, температуру и мощность нагрева, чтобы каждый раз наслаждаться вкусными блюдами. Точная настройка параметров Регулировка температуры в одноконфорочной индукционной плитке MKE-15 позволяет точно настроить тепло под конкретный вид блюда или этап приготовления. Ты сможешь контролировать температуру с большой точностью в диапазоне от 60 до 240°C, что позволяет избежать перегрева или недоготовки блюд. Модель MKE-15 универсальна, ты без проблем приготовишь разные блюда: от нежного разогрева соусов до интенсивной жарки мяса или рыбы.</p>]]></description>
-<description_ua><![CDATA[<p>Мала плитка, великі можливості Ти любиш готувати і смачно поїсти, незалежно від того, де ти знаходишся? Ознайомся з індукційною плиткою з однією конфоркою потужністю 2000 Вт, яка стане тобі в пригоді під час відпустки, в кемпері, на пікніку чи на вікендовій поїздці за місто. Вона також чудово підходить для оснащення маленької кухні чи готельного номеру. Завдяки індукційній технології твої страви будуть готуватися рівномірно і швидко, а функції регулювання потужності дозволяють налаштувати температуру під кожен тип страви. Зручна, практична та енергозберігаюча – ідеальна для щоденного використання! Велика потужність, блискавичний ефект Улюблену страву на пікніку можна приготувати за кілька хвилин? Так, це можливо! Плитка індукційна MKE-15 оснащена вражаючою потужністю 2000 Вт, що гарантує швидке приготування та розігрівання улюблених страв, одночасно мінімізуючи споживання енергії. Свобода в приготуванні Плита індукційна MKE-15 має одне нагрівальне поле діаметром 190 мм, яке чудово підійде як для малих, так і для більших посудин діаметром від 120 до 260 мм. Завдяки цьому ти без проблем нагрієш молоко в маленькій каструлі або приготуєш смачний суп у великій каструлі. Інтуїтивне управління Кілька кнопок і готово! Плитка індукційна MKE-15 оснащена електронною панеллю керування з LED-індикаторами, яка дозволяє точно налаштувати параметри приготування. Легко налаштуєш час, температуру та потужність нагрівання, щоб кожного разу насолоджуватися смачними стравами. Точне налаштування параметрів Регулювання температури в одноконфорочній індукційній плитці MKE-15 дозволяє точно налаштувати тепло під конкретний вид страви або етап приготування. Ти зможеш контролювати температуру з великою точністю в діапазоні від 60 до 240°C, що дозволяє уникнути перегріву або недоготування страв. Модель MKE-15 універсальна, ти без проблем приготуєш різні страви: від ніжного розігрівання соусів до інтенсивного смаження м’яса чи риби.</p>]]></description_ua>
-<param name="Тип">Плитка</param>
-<param name="Колір">Чорний з сірим</param>
-<param name="Споживана потужність">1800 Вт</param>
-<param name="Тип управління">Сенсорне</param>
-<param name="Номінальна напруга">220-240 В</param>
-<param name="Матеріал корпусу">Склокераміка</param>
-<param name="Кількість конфорок">1</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT33200" available="true">
@@ -91531,7 +91517,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT33877" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>13</stock_quantity>
 <price>22900.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80123</categoryId>
@@ -92218,7 +92204,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT34120" available="true">
-<stock_quantity>10</stock_quantity>
+<stock_quantity>9</stock_quantity>
 <price>3875.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -95364,7 +95350,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35003" available="true">
-<stock_quantity>7</stock_quantity>
+<stock_quantity>6</stock_quantity>
 <price>20475.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80125</categoryId>
@@ -96127,7 +96113,7 @@
 <param name="Діаметр">20 см</param>
 </offer>
 <offer id="HT35137" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>523.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4626772</categoryId>
@@ -98245,7 +98231,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35373" available="true">
-<stock_quantity>9</stock_quantity>
+<stock_quantity>7</stock_quantity>
 <price>265.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3495687</categoryId>
@@ -100460,7 +100446,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35612" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>37500.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80125</categoryId>
@@ -100627,7 +100613,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35654" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>4249.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81089</categoryId>
@@ -102701,7 +102687,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35862" available="true">
-<stock_quantity>7</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>3832.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80162</categoryId>
@@ -103757,7 +103743,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT36000" available="true">
-<stock_quantity>7</stock_quantity>
+<stock_quantity>6</stock_quantity>
 <price>2707.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81229</categoryId>
@@ -104538,7 +104524,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT36048" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>953.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80163</categoryId>
@@ -105034,7 +105020,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT36087" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>5363.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80131</categoryId>
@@ -105111,7 +105097,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT36095" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>2700.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80697</categoryId>
@@ -105193,7 +105179,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT36103" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>23950.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80122</categoryId>
@@ -106793,7 +106779,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT36221" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>4858.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80162</categoryId>
