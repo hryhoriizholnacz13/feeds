@@ -105906,7 +105906,7 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
 <offer id="HT33185" available="true">
-<price>784.00</price>
+<price>791.00</price>
 <availability>in_stock</availability>
 <category code="1758">Сковорідки</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000014622_maxmark_mk-fp9024.jpg</picture>
@@ -105942,7 +105942,7 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
 <offer id="HT33186" available="true">
-<price>880.00</price>
+<price>887.00</price>
 <availability>in_stock</availability>
 <category code="1758">Сковорідки</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000014623_maxmark_mk-fp9024.jpg</picture>
@@ -105976,7 +105976,7 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
 <offer id="HT33188" available="true">
-<price>736.00</price>
+<price>743.00</price>
 <availability>in_stock</availability>
 <category code="1758">Сковорідки</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/192c06591a4289a2.jpg</picture>
@@ -106011,7 +106011,7 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
 <offer id="HT33189" available="true">
-<price>853.00</price>
+<price>867.00</price>
 <availability>in_stock</availability>
 <category code="1758">Сковорідки</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/192c06591a4289a2.jpg</picture>
@@ -108499,7 +108499,7 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
 <offer id="HT33910" available="true">
-<price>537.00</price>
+<price>544.00</price>
 <availability>in_stock</availability>
 <category code="1758">Сковорідки</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000153481.jpg</picture>
@@ -108530,7 +108530,7 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
 <offer id="HT33911" available="true">
-<price>585.00</price>
+<price>592.00</price>
 <availability>in_stock</availability>
 <category code="1758">Сковорідки</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/f94ffb9a249666f9.jpg</picture>
@@ -108599,7 +108599,7 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
 <offer id="HT33913" available="true">
-<price>1176.00</price>
+<price>1183.00</price>
 <availability>in_stock</availability>
 <category code="1758">Сковорідки</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/00001535138.jpg</picture>
@@ -108660,7 +108660,7 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
 <offer id="HT33919" available="true">
-<price>660.00</price>
+<price>667.00</price>
 <availability>in_stock</availability>
 <category code="1758">Сковорідки</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000153571.jpg</picture>
@@ -108972,7 +108972,7 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
 <offer id="HT34155" available="true">
-<price>743.00</price>
+<price>750.00</price>
 <availability>in_stock</availability>
 <category code="1715">Кришки для посуду</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000156188.jpg</picture>
@@ -111265,7 +111265,7 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
 <offer id="HT35094" available="true">
-<price>929.00</price>
+<price>935.00</price>
 <availability>in_stock</availability>
 <category code="1758">Сковорідки</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000168481.jpg</picture>
@@ -113606,9 +113606,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT35483" available="true">
+<offer id="HT35483" available="false">
 <price>25438.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="77">Пральні машини</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000175432.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000175435.jpg</picture>
@@ -116116,7 +116116,7 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
 <offer id="HT35876" available="true">
-<price>970.00</price>
+<price>984.00</price>
 <availability>in_stock</availability>
 <category code="1758">Сковорідки</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000181212.jpg</picture>
@@ -116316,9 +116316,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT35968" available="true">
+<offer id="HT35968" available="false">
 <price>605.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="109">Настільні плити</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000182921.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000182922.jpg</picture>
@@ -118956,9 +118956,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT36378" available="true">
+<offer id="HT36378" available="false">
 <price>32313.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="161">Телевізори</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000187152.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000187158.jpg</picture>
@@ -119714,9 +119714,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT6412" available="true">
+<offer id="HT6412" available="false">
 <price>310.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="6843">Ліхтарі</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000006976_199526666.jpg</picture>
 <name lang="ua">Ліхтар налобний Westinghouse LED WF210-3LR03DB</name>
@@ -124093,9 +124093,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT30820" available="false">
-<price>1747.00</price>
-<availability>out_of_stock</availability>
+<offer id="HT30820" available="true">
+<price>1754.00</price>
+<availability>in_stock</availability>
 <category code="3300">Набори ножів</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/c0960d96717d6df2.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/a65b1fa3e922c5ef.jpg</picture>
@@ -124215,9 +124215,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT32059" available="false">
-<price>1609.00</price>
-<availability>out_of_stock</availability>
+<offer id="HT32059" available="true">
+<price>1630.00</price>
+<availability>in_stock</availability>
 <category code="1758">Сковорідки</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000013495_473724961.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000013495_473724963.jpg</picture>
@@ -128670,9 +128670,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT30913" available="false">
+<offer id="HT30913" available="true">
 <price>626.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="107">Тостери</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000012349__toster-rotex-rtm121-b.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000012349_RTM121-B-2.jpg</picture>
@@ -132395,9 +132395,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT33170" available="false">
-<price>579.00</price>
-<availability>out_of_stock</availability>
+<offer id="HT33170" available="true">
+<price>564.00</price>
+<availability>in_stock</availability>
 <category code="1708">Каструлі</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000014607_489793599.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000014607_489793600.jpg</picture>
