@@ -50664,33 +50664,6 @@
 <param name="Розмір">26 см</param>
 <param name="EAN">4019008705127</param>
 </offer>
-<offer id="TX39579" available="true">
-<stock_quantity>1</stock_quantity>
-<price>2280.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>3935762</categoryId>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX39579-1.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX39579-2.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX39579-3.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX39579-4.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX39579-5.jpg</picture>
-<vendor>Wolters</vendor>
-<article>39579</article>
-<name>Флисовая куртка для собак демисезонная Wolters Casual Серый 30 см (39579)</name>
-<name_ua>Флісова куртка для собак демісезонна Wolters Casual Сірий 30 см (39579)</name_ua>
-<description><![CDATA[<p>Wolters Fleece Jacket Casual – это практичная куртка для собак, идеальная для прохладного времени года.</p><p>Куртка изготовлена из легкой и приятной на ощупь флисовой ткани, а также имеет встроенную водонепроницаемую и дышащую мембрану, делая ее абсолютно водонепроницаемой и защищенной от ветра. Благодаря эргономичному крою, куртка идеально подойдет под пропорции вашего любимца и не ограничит его движения во время прогулок. Мягкая резинка на животе обеспечивает комфорт во время ношения. Надеть флисовую куртку просто – нужно лишь просунуть ее через голову собаки по принципу попоны, а для удобства есть практичная молния на воротнике и застежки-липучки на животе.</p><p>Эта куртка особенно удобна для тех, кто пользуется поводками. Благодаря водонепроницаемой молнии, вшитой в ткань, собаку можно легко привязать к шлейке даже в куртке.</p><p>Совет по очистке: Повседневную флисовую куртку можно стирать при температуре 30 градусов по Цельсию в деликатном режиме. Используйте мягкое моющее средство и удерживайтесь от использования для смягчения ткани. Рекомендуется сушить на воздухе, избегая сушильной машины.</p><p><strong>Детали продукта:</strong></p><p><strong>Куртка очень мягкая и удобная в ношении;</strong></p><p>Водонепроницаемость до 5000 мм благодаря ПУ-мембране;</p><p><strong>Ветрозащитная;</strong></p><p><strong>Очень легкий материал;</strong></p><p>100% полиэстер;</p><p>Можно стирать.</p>]]></description>
-<description_ua><![CDATA[<p>Wolters Fleece Jacket Casual - це практична куртка для собак, ідеальна для прохолодної пори року.</p><p>Куртка виготовлена з легкої та приємної на дотик флісової тканини, а також має вбудовану водонепроникну та дихаючу мембрану, роблячи її абсолютно водонепроникною та захищеною від вітру. Завдяки ергономічному крою, куртка ідеально підійде під пропорції вашого улюбленця і не обмежить його рухи під час прогулянок. М'яка гумка на животі забезпечує комфорт під час носіння. Одягнути флісову куртку просто – треба лише просунути її через голову собаки по принципу попони, а для зручності є практична блискавка на комірі та застібки-липучки на животі.</p><p>Ця куртка особливо зручна для тих, хто користується повідцями. Завдяки водонепроникній блискавці, вшитій у тканину, собаку можна легко прив'язати до шлейки навіть у куртці.</p><p>Порада з очищення: Повсякденну флісову куртку можна прати при температурі 30 градусів за Цельсієм у делікатному режимі. Використовуйте м'який миючий засіб і утримуйтеся від використання засобів для пом'якшення тканини. Рекомендовано сушити на повітрі, уникаючи сушільної машини.</p><p><strong>Деталі продукту:</strong></p><p><strong>Куртка надзвичайно м'яка і комфортна у носінні;</strong></p><p>Водонепроникність до 5000 мм завдяки ПУ-мембрані;</p><p><strong>Вітрозахисна;</strong></p><p><strong>Дуже легкий матеріал;</strong></p><p>100% поліестер;</p><p>Можна прати.</p>]]></description_ua>
-<param name="Довжина">30 см</param>
-<param name="Особливості">Активный образ жизни</param>
-<param name="Матеріал">Поліестер</param>
-<param name="Вид">Куртки</param>
-<param name="Колір">Сірий</param>
-<param name="Тварина">Собака</param>
-<param name="Сезон">Демісезон</param>
-<param name="Тип">Куртки</param>
-<param name="Розмір">30 см</param>
-<param name="EAN">4019008705172</param>
-</offer>
 <offer id="TX39594" available="true">
 <stock_quantity>1</stock_quantity>
 <price>2680.00</price>
@@ -76681,7 +76654,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT17115" available="true">
-<stock_quantity>32</stock_quantity>
+<stock_quantity>20</stock_quantity>
 <price>431.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -82287,7 +82260,6 @@
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000011859_RKT%2075-S.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000011859_RKT75-S-3.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000011859_RKT75-S-4.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000011859_RKT75-S-5.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000011859_RKT75-S-6.jpg</picture>
@@ -84403,7 +84375,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT31388" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>3375.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4631249</categoryId>
@@ -84425,7 +84397,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT31389" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>3375.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4631249</categoryId>
@@ -84809,7 +84781,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT31803" available="true">
-<stock_quantity>7</stock_quantity>
+<stock_quantity>6</stock_quantity>
 <price>424.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -94758,6 +94730,7 @@
 <categoryId>80160</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000164831.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000164832.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000164833.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000164834.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000164835.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000164836.jpg</picture>
@@ -104592,35 +104565,6 @@
 <param name="Висота">18 см</param>
 <param name="Глибина">28 см</param>
 <param name="Гарантія">36 місяців</param>
-</offer>
-<offer id="HT36061" available="true">
-<stock_quantity>1</stock_quantity>
-<price>11125.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80140</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185211.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185212.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185213.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185214.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185215.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185216.jpg</picture>
-<vendor>Samsung</vendor>
-<article>NK52FG454CM/UR</article>
-<name>Вытяжка Samsung NK52FG454CM/UR (NK52FG454CM/UR)</name>
-<name_ua>Витяжка Samsung NK52FG454CM/UR (NK52FG454CM/UR)</name_ua>
-<description><![CDATA[<p>Непревзойденная свежесть на кухне3 скорости втягиванияНаслаждайтесь комфортной атмосферой на кухне, сколько бы блюд вы ни готовили, с вытяжкой, которая отлично отводит все испарения, дым, запахи и тепло, сохраняя ощущение свежести.</p><ul><li>Просто регулируйте мощность втягивания в пределах трех скоростей или активируйте Boost, чтобы мгновенно очистить воздух с производительностью до 647 м3/ч*.</li><li>Утонченный минимализмИзысканный дизайнДополните вашу кухню встраиваемой вытяжкой, которая сохраняет идеальную гармонию интерьера благодаря сверхтонкому профилю, который полностью прячется в конструкции мебели.</li></ul><ul><li>Ее утонченный минималистичный дизайн с отделкой из нержавеющей стали отлично подчеркнет дизайн вашей кухни, где все элементы техники дополняют единый целостный стиль.</li><li>Идеальный обзорРасширенная зона подсветкиНаслаждайтесь максимальным комфортом благодаря LED-панели, которая создает расширенную зону подсветки на всю область приготовления.</li></ul><ul><li>Легко контролируйте каждое блюдо с яркой светодиодной подсветкой, которая охватывает всю варочную поверхность на кухне и создает ощущение роскоши.</li><li>Быстрый и комфортный уходМоющийся алюминиевый фильтрБлагодаря алюминиевому фильтру, который защищает двигатель от засорения, вытяжка прослужит исключительно долго, сохраняя высокую производительность втягивания.</li></ul><p>Очищайте его через каждые 3-4 недели использования и легко мойте в посудомоечной машине, чтобы поддерживать высокую эффективность фильтрации без снижения мощности.</p>]]></description>
-<description_ua><![CDATA[<p>Неперевершена свіжість на кухні3 швидкості втягуванняНасолоджуйтеся комфортною атмосферою на кухні, як би багато не готував страв, з витяжкою, яка чудово відводить усі випари, дим, запахи та тепло, зберігаючи відчуття свіжості.</p><ul><li>Просто регулюйте потужність втягування в межах трьох швидкостей або активуйте Boost, щоб миттєво очистити повітря з продуктивністю до 647 м3/год*.</li><li>Витончений мінімалізмВитончений дизайнДоповніть вашу кухню витяжкою, що вбудовується, що зберігає ідеальну гармонію інтер'єру завдяки надтонкому профілю, який повністю ховається в конструкції меблів.</li></ul><ul><li>Її витончений мінімалістичний дизайн з оздобленням із нержавіючої сталі чудово підкреслить дизайн вашої кухні, де всі елементи техніки доповнюють єдиний цілісний стиль.</li><li>Ідеальний оглядРозширена зона підсвічуванняНасолоджуйтесь максимальним комфортом завдяки LED-панелі, що створює розширену зону підсвічування на всю область виготовлення.</li></ul><ul><li>Легко контролюйте кожну страву з яскравим світлодіодним підсвічуванням, що охоплює всю варильну поверхню на кухні і створює відчуття розкоші.</li><li>Швидкий та комфортний доглядАлюмінієвий фільтр, що миєтьсяЗавдяки алюмінієвому фільтру, що захищає двигун від засмічення, витяжка прослужить виключно довго, зберігаючи високу продуктивність втягування.</li></ul><p>Очищайте його через кожні 3-4 тижні використання і легко мийте в посудомийній машині, щоб підтримувати високу ефективність фільтрації без зниження потужності.</p>]]></description_ua>
-<param name="Тип">Витяжка</param>
-<param name="Колір">Чорний</param>
-<param name="Кількість швидкостей">3</param>
-<param name="Ширина">52 см</param>
-<param name="Керування">Електронне</param>
-<param name="Продуктивність">620 куб.м/г</param>
-<param name="Тип конструкції">Повновбудована</param>
-<param name="Кількість моторів">1</param>
-<param name="Матеріал корпусу">Метал</param>
-<param name="Глибина">28 см</param>
-<param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT36064" available="true">
 <stock_quantity>2</stock_quantity>
