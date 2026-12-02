@@ -93920,7 +93920,7 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
 <offer id="HT10420" available="true">
-<price>3575.00</price>
+<price>3747.00</price>
 <availability>in_stock</availability>
 <category code="89">Праски</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000008895_Plancha-ZIR3210-performance.jpg</picture>
@@ -94224,7 +94224,7 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
 <offer id="HT13812" available="true">
-<price>6319.00</price>
+<price>5494.00</price>
 <availability>in_stock</availability>
 <category code="116">М&apos;ясорубки</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000006985_141825866.jpg</picture>
@@ -94257,7 +94257,7 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
 <offer id="HT13813" available="true">
-<price>7453.00</price>
+<price>7776.00</price>
 <availability>in_stock</availability>
 <category code="116">М&apos;ясорубки</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000007402_230596067.jpg</picture>
@@ -105470,9 +105470,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT33000" available="true">
+<offer id="HT33000" available="false">
 <price>392.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="5401">Тримери для стрижки</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_00014413_470782898.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000014413_470782894.jpg</picture>
@@ -108462,9 +108462,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT33887" available="true">
+<offer id="HT33887" available="false">
 <price>28078.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="78">Холодильники</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000153251.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000153252.jpg</picture>
@@ -130367,9 +130367,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB4851" available="false">
+<offer id="ZB4851" available="true">
 <price>825.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="492">Будинки та лежаки для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/cf5d0406ce5d60f5.jpg</picture>
 <name lang="ua">Будка ЗооБаза Геросс 36х32х32 см</name>
@@ -131006,9 +131006,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[748960276201]]></param>
 </offer>
-<offer id="HT10416" available="false">
-<price>3569.00</price>
-<availability>out_of_stock</availability>
+<offer id="HT10416" available="true">
+<price>3658.00</price>
+<availability>in_stock</availability>
 <category code="119">Блендери</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/0f708718a0a0969e.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/62a0023e000a4e9b.jpg</picture>
@@ -131167,9 +131167,9 @@
 <param paramcode="4883" name="Кількість предметів">1</param>
 <param paramcode="5361" name="Форма" valuecode="56084c00dd271ec3e8dfcb4e243ca652">кругла</param>
 </offer>
-<offer id="HT30858" available="false">
-<price>8615.00</price>
-<availability>out_of_stock</availability>
+<offer id="HT30858" available="true">
+<price>8519.00</price>
+<availability>in_stock</availability>
 <category code="8750">Мультипечі</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000012293_378479827.jpg</picture>
 <name lang="ua">Мультипіч-фритюрниця Zelmer ZAF 9000 Dual</name>
@@ -132382,9 +132382,9 @@
 <param paramcode="657" name="Завантаження білизни (max)">6</param>
 <param paramcode="78" name="Колір виробника" valuecode="676">білий із синім</param>
 </offer>
-<offer id="HT30466" available="false">
+<offer id="HT30466" available="true">
 <price>255.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="93">Аксесуари до техніки для догляду за домом</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000011902_20338_.jpg</picture>
 <name lang="ua">Мішок д/пилососа б/р СЛОН P-03 C-I c до Philips</name>
@@ -132487,9 +132487,9 @@
 <param paramcode="6806" name="Тип холодоагенту" valuecode="bde249d73f87a5b581fe8ddc87b2bdd5">R600a</param>
 <param paramcode="9687" name="Висота" valuecode="4eab05d60b1722c033f8e9091cc3293f">від 171 до 185 см</param>
 </offer>
-<offer id="HT4888" available="false">
-<price>1108.00</price>
-<availability>out_of_stock</availability>
+<offer id="HT4888" available="true">
+<price>1100.00</price>
+<availability>in_stock</availability>
 <category code="108">Ваги кухонні</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000007504_SZelmer-Studio-2-010.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000007504_SZelmer-Studio-2-008.jpg</picture>
