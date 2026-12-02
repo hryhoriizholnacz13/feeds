@@ -1427,9 +1427,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823118701760]]></param>
 </offer>
-<offer id="ZB3499" available="true">
+<offer id="ZB3499" available="false">
 <price>2129.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="493">Сумки, клітки та переноски для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3499-1.jpg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/50/1208x755l80mc0/40487526784927.jpeg</picture>
@@ -1459,9 +1459,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823118700305]]></param>
 </offer>
-<offer id="ZB3500" available="true">
+<offer id="ZB3500" available="false">
 <price>1919.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="493">Сумки, клітки та переноски для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3500-1.jpg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/1/1208x755l80mc0/14212956919013.jpeg</picture>
@@ -1491,9 +1491,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823118700299]]></param>
 </offer>
-<offer id="ZB3501" available="true">
+<offer id="ZB3501" available="false">
 <price>2323.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="493">Сумки, клітки та переноски для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3501-1.jpg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/2/1208x755l80mc0/53990386404786.jpeg</picture>
@@ -1523,9 +1523,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823118705713]]></param>
 </offer>
-<offer id="ZB3502" available="true">
+<offer id="ZB3502" available="false">
 <price>2129.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="493">Сумки, клітки та переноски для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3502-1.jpg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/3/1208x800l80mc0/84708639816011.jpeg</picture>
@@ -1555,9 +1555,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823118700305]]></param>
 </offer>
-<offer id="ZB3503" available="true">
+<offer id="ZB3503" available="false">
 <price>1919.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="493">Сумки, клітки та переноски для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3503-1.jpg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/4/1208x800l80mc0/71024754955410.jpeg</picture>
@@ -1586,9 +1586,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823118700299]]></param>
 </offer>
-<offer id="ZB3504" available="true">
+<offer id="ZB3504" available="false">
 <price>2323.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="493">Сумки, клітки та переноски для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3504-1.jpg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/5/1208x800l80mc0/32502900080748.jpeg</picture>
@@ -11468,9 +11468,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823118705393]]></param>
 </offer>
-<offer id="ZB4013" available="true">
+<offer id="ZB4013" available="false">
 <price>2455.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="493">Сумки, клітки та переноски для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB4013-1.jpg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/14/1208x800l80mc0/73453546508300.jpeg</picture>
@@ -31915,9 +31915,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB5163" available="true">
+<offer id="ZB5163" available="false">
 <price>1919.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="493">Сумки, клітки та переноски для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB5163-1.jpg</picture>
 <picture>https://zoobaza.com.ua/content/images/14/1200x900l80mc0/50117501415521.jpg</picture>
@@ -31943,9 +31943,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823118700299]]></param>
 </offer>
-<offer id="ZB5164" available="true">
+<offer id="ZB5164" available="false">
 <price>2129.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="493">Сумки, клітки та переноски для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB5164-1.jpg</picture>
 <picture>https://zoobaza.com.ua/content/images/14/1200x900l80mc0/50117501415521.jpg</picture>
@@ -31971,9 +31971,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823118700305]]></param>
 </offer>
-<offer id="ZB5165" available="true">
+<offer id="ZB5165" available="false">
 <price>2323.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="493">Сумки, клітки та переноски для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB5165-1.jpg</picture>
 <picture>https://zoobaza.com.ua/content/images/14/1200x900l80mc0/50117501415521.jpg</picture>
@@ -65624,9 +65624,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[7071652013307]]></param>
 </offer>
-<offer id="TX40313" available="true">
+<offer id="TX40313" available="false">
 <price>728.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX40313-1.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX40313-2.jpg</picture>
@@ -124894,9 +124894,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[748960128807]]></param>
 </offer>
-<offer id="TX41979" available="false">
+<offer id="TX41979" available="true">
 <price>603.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="9410">Іграшки для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41979-1.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41979-2.jpg</picture>
@@ -125785,9 +125785,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[7071652021418]]></param>
 </offer>
-<offer id="TX41813" available="false">
+<offer id="TX41813" available="true">
 <price>1492.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41813-1.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41813-2.jpg</picture>
