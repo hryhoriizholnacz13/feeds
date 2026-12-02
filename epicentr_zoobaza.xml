@@ -119575,9 +119575,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT6164" available="true">
+<offer id="HT6164" available="false">
 <price>1568.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="96">Кавомолки</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/640de9e9b44e14a6.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/bd2b5dd26003e907.jpg</picture>
