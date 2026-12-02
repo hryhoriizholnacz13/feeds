@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-01 22:15">
+<yml_catalog date="2026-12-02 06:45">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -1280,8 +1280,8 @@
 <param name="Матеріал">Оксфорд</param>
 <param name="EAN">4823118701760</param>
 </offer>
-<offer id="ZB3499" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="ZB3499" available="false">
+<stock_quantity>0</stock_quantity>
 <price>2322.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675996</categoryId>
@@ -1306,8 +1306,8 @@
 <param name="Матеріал">Оксфорд</param>
 <param name="EAN">4823118700305</param>
 </offer>
-<offer id="ZB3500" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="ZB3500" available="false">
+<stock_quantity>0</stock_quantity>
 <price>2093.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675996</categoryId>
@@ -1332,8 +1332,8 @@
 <param name="Матеріал">Оксфорд</param>
 <param name="EAN">4823118700299</param>
 </offer>
-<offer id="ZB3501" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="ZB3501" available="false">
+<stock_quantity>0</stock_quantity>
 <price>2534.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675996</categoryId>
@@ -1358,8 +1358,8 @@
 <param name="Матеріал">Оксфорд</param>
 <param name="EAN">4823118705713</param>
 </offer>
-<offer id="ZB3502" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="ZB3502" available="false">
+<stock_quantity>0</stock_quantity>
 <price>2322.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675996</categoryId>
@@ -1384,8 +1384,8 @@
 <param name="Матеріал">Оксфорд</param>
 <param name="EAN">4823118700305</param>
 </offer>
-<offer id="ZB3503" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="ZB3503" available="false">
+<stock_quantity>0</stock_quantity>
 <price>2093.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675996</categoryId>
@@ -1409,8 +1409,8 @@
 <param name="Матеріал">Оксфорд</param>
 <param name="EAN">4823118700299</param>
 </offer>
-<offer id="ZB3504" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="ZB3504" available="false">
+<stock_quantity>0</stock_quantity>
 <price>2534.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675996</categoryId>
@@ -9468,8 +9468,8 @@
 <param name="Розмір">XXS</param>
 <param name="EAN">4823118705393</param>
 </offer>
-<offer id="ZB4013" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="ZB4013" available="false">
+<stock_quantity>0</stock_quantity>
 <price>2678.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675996</categoryId>
@@ -23505,8 +23505,8 @@
 <param name="Призначення">Основне годування</param>
 <param name="Основні інгредієнти">Ягня, Яловичина</param>
 </offer>
-<offer id="ZB5163" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="ZB5163" available="false">
+<stock_quantity>0</stock_quantity>
 <price>2093.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675996</categoryId>
@@ -23527,8 +23527,8 @@
 <param name="Матеріал">Оксфорд</param>
 <param name="EAN">4823118700299</param>
 </offer>
-<offer id="ZB5164" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="ZB5164" available="false">
+<stock_quantity>0</stock_quantity>
 <price>2322.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675996</categoryId>
@@ -23549,8 +23549,8 @@
 <param name="Матеріал">Оксфорд</param>
 <param name="EAN">4823118700305</param>
 </offer>
-<offer id="ZB5165" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="ZB5165" available="false">
+<stock_quantity>0</stock_quantity>
 <price>2534.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675996</categoryId>
@@ -34285,7 +34285,7 @@
 <param name="Тематика">Повседневный</param>
 <param name="Кількість в упаковці, шт">1</param>
 <param name="Колір">Зелений</param>
-<param name="Сезон">Зима, Літо</param>
+<param name="Сезон">Літо, Зима</param>
 <param name="Тип">Бандана</param>
 <param name="Розмір">XS</param>
 <param name="EAN">1110000264223</param>
@@ -34310,7 +34310,7 @@
 <param name="Кількість в упаковці, шт">1</param>
 <param name="Колір">Зелений</param>
 <param name="Тварина">Собака</param>
-<param name="Сезон">Зима, Літо</param>
+<param name="Сезон">Літо, Зима</param>
 <param name="Тип">Бандана</param>
 <param name="Розмір">S</param>
 <param name="EAN">1110000264230</param>
@@ -34335,7 +34335,7 @@
 <param name="Кількість в упаковці, шт">1</param>
 <param name="Колір">Зелений</param>
 <param name="Тварина">Собака</param>
-<param name="Сезон">Зима, Літо</param>
+<param name="Сезон">Літо, Зима</param>
 <param name="Тип">Бандана</param>
 <param name="Розмір">M</param>
 <param name="EAN">1110000264247</param>
@@ -34360,7 +34360,7 @@
 <param name="Кількість в упаковці, шт">1</param>
 <param name="Колір">Зелений</param>
 <param name="Тварина">Собака</param>
-<param name="Сезон">Зима, Літо</param>
+<param name="Сезон">Літо, Зима</param>
 <param name="Тип">Бандана</param>
 <param name="Розмір">L</param>
 <param name="EAN">1110000264254</param>
@@ -34385,7 +34385,7 @@
 <param name="Кількість в упаковці, шт">1</param>
 <param name="Колір">Різнобарвний</param>
 <param name="Тварина">Собака</param>
-<param name="Сезон">Зима, Літо</param>
+<param name="Сезон">Літо, Зима</param>
 <param name="Тип">Бандана</param>
 <param name="Розмір">XS</param>
 <param name="EAN">1110000264278</param>
@@ -34410,7 +34410,7 @@
 <param name="Кількість в упаковці, шт">1</param>
 <param name="Колір">Різнобарвний</param>
 <param name="Тварина">Собака</param>
-<param name="Сезон">Зима, Літо</param>
+<param name="Сезон">Літо, Зима</param>
 <param name="Тип">Бандана</param>
 <param name="Розмір">S</param>
 <param name="EAN">1110000264339</param>
@@ -34435,7 +34435,7 @@
 <param name="Кількість в упаковці, шт">1</param>
 <param name="Колір">Різнобарвний</param>
 <param name="Тварина">Собака</param>
-<param name="Сезон">Зима, Літо</param>
+<param name="Сезон">Літо, Зима</param>
 <param name="Тип">Бандана</param>
 <param name="Розмір">M</param>
 <param name="EAN">1110000264346</param>
@@ -34460,7 +34460,7 @@
 <param name="Кількість в упаковці, шт">1</param>
 <param name="Колір">Різнобарвний</param>
 <param name="Тварина">Собака</param>
-<param name="Сезон">Зима, Літо</param>
+<param name="Сезон">Літо, Зима</param>
 <param name="Тип">Бандана</param>
 <param name="Розмір">XS</param>
 <param name="EAN">1110000264421</param>
@@ -34485,7 +34485,7 @@
 <param name="Кількість в упаковці, шт">1</param>
 <param name="Колір">Різнобарвний</param>
 <param name="Тварина">Собака</param>
-<param name="Сезон">Зима, Літо</param>
+<param name="Сезон">Літо, Зима</param>
 <param name="Тип">Бандана</param>
 <param name="Розмір">S</param>
 <param name="EAN">1110000264438</param>
@@ -34510,7 +34510,7 @@
 <param name="Кількість в упаковці, шт">1</param>
 <param name="Колір">Різнобарвний</param>
 <param name="Тварина">Собака</param>
-<param name="Сезон">Зима, Літо</param>
+<param name="Сезон">Літо, Зима</param>
 <param name="Тип">Бандана</param>
 <param name="Розмір">M</param>
 <param name="EAN">1110000264445</param>
@@ -35135,7 +35135,7 @@
 <param name="Кількість в упаковці, шт">1</param>
 <param name="Колір">Різнобарвний</param>
 <param name="Тварина">Собака</param>
-<param name="Сезон">Зима, Літо</param>
+<param name="Сезон">Літо, Зима</param>
 <param name="Тип">Бандана</param>
 <param name="Розмір">XS</param>
 <param name="EAN">1110000264988</param>
@@ -35160,7 +35160,7 @@
 <param name="Кількість в упаковці, шт">1</param>
 <param name="Колір">Різнобарвний</param>
 <param name="Тварина">Собака</param>
-<param name="Сезон">Зима, Літо</param>
+<param name="Сезон">Літо, Зима</param>
 <param name="Тип">Бандана</param>
 <param name="Розмір">S</param>
 <param name="EAN">1110000264995</param>
@@ -36320,6 +36320,34 @@
 <param name="Тип">Дощовики</param>
 <param name="Розмір">24</param>
 <param name="EAN">4019008709033</param>
+</offer>
+<offer id="TX28360" available="true">
+<stock_quantity>1</stock_quantity>
+<price>2550.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX28360-1.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX28360-2.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX28360-3.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX28360-4.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX28360-5.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX28360-6.jpg</picture>
+<vendor>Wolters</vendor>
+<article>28360</article>
+<name>Попона дождевик для собак Wolters Modern Classic 32 см Оливковый (28360)</name>
+<name_ua>Попона дощовик для собак Wolters Modern Classic 32 см Оливковий (28360)</name_ua>
+<description><![CDATA[<p>Если вы ищете надежную и стильную куртку для собак, наша куртка Wolters Outdoor Jacket Modern Classic станет идеальным выбором. Дождевик изготовлен из легко чистящегося полиэстера, имеет удобную подкладку из мягкого флиса и оснащен светоотражающей полоской на шее для улучшенной видимости в условиях темноты.</p><p>Очень широкий воротничок эффективно защищает чувствительную область шеи вашей собаки. Затяжки на воротнике и сзади позволяют регулировать ширину воротника в соответствии с размером шеи, а также регулировать нижний шов под заднюю часть тела. Мягкая резинка на животе обеспечивает комфорт при ношении куртки. Чтобы надеть дождевик, нужно просто просунуть его через голову собаки, а застежки-липучки на животе делают этот процесс еще более легким.</p><p>Благодаря водонепроницаемой молнии, вшитой в ткань, вы можете легко использовать амуницию.</p><p>Куртка доступна как в классическом крое, так и в специальном для такс и других собачек с узкой и длинной спинкой.</p><p>Еще одним преимуществом является то, что Wolters не используют перфторуглерод (PFC) в производстве курток для собак. Эти опасные химические соединения часто используются для создания водонепроницаемых мембран и водо- и грязеотталкивающих покрытий. Однако бренд полностью отказывается от использования PFC в целях сохранения здоровья людей, животных и окружающей среды и использует экологически безопасную гидроизоляцию ecorepel. Система ecorepel эмулирует естественную водоотталкивающую защиту пера утки и гарантирует, что ваши изделия будут оставаться чистыми и сухими (до 10000 миллиметров водного столба). Кроме того, куртка ветрозащитная и дышащая.</p><p>Совет по очистке: Куртку можно стирать при температуре 30 градусов по Цельсию на деликатном режиме. Пожалуйста, используйте мягкое моющее средство и удерживайтесь от использования для смягчения ткани. Рекомендуется сушить на воздухе, избегая сушильной машины.</p><p><strong>Детали продукта:</strong></p><p><strong>Идеально подходит для осени и зимы;</strong></p><p><strong>Стильная палитра цветов;</strong></p><p><strong>Доступны специальные размеры для такс;</strong></p><p><strong>Особенно водо- и грязеотталкивающий благодаря гидроизоляции ecorepel;</strong></p><p>100% без PFC (без вредных пер- и полифторуглеродов);</p><p><strong>Очень широкий воротничок для защиты шеи собаки;</strong></p><p><strong>Подложен удобным мягким флисом;</strong></p><p>Водонепроницаемость до 10 000 мм водного столба;</p><p><strong>Ветрозащитный и дышащий;</strong></p><p><strong>Оснащен водонепроницаемой системой молнии Zip&amp;Go;</strong></p><p><strong>С прорезями на ячейке и нижнем шве для идеальной посадки;</strong></p><p><strong>Со светоотражающей полоской на шее;</strong></p><p>100% полиэстер.</p>]]></description>
+<description_ua><![CDATA[<p>Якщо ви шукаєте надійну та стильну куртку для собаки, наша куртка Wolters Outdoor Jacket Modern Classic стане ідеальним вибором. Дощовик виготовлений з поліестеру, який легко чиститься, має зручну підкладку з м'якого флісу та обладнаний світловідбиваючою смужкою на шиї для поліпшеної видимості в умовах темряви.</p><p>Дуже широкий комірець ефективно захищає чутливу область шиї вашої собаки. Затяжки на комірі та ззаду на дощовику дозволяють регулювати ширину коміра відповідно до розміру шиї, а також регулювати нижній шов під розмір задньої частини тіла. М'яка гумка на животі забезпечує комфорт при носінні куртки. Щоб одягнути дощовик, потрібно просто просунути його через голову собаки, а застібки-липучки на животі роблять цей процес ще легшим.</p><p>Завдяки водонепроникній блискавці, вшитій у тканину, ви можете легко використовувати амуніцію.</p><p>Куртка доступна як в класичному крої, так і в спеціальному для такс та інших песиків із вузькою та довгою спиною.</p><p>Ще однією перевагою є те, що Wolters не використовують перфторуглероди (PFC) у виробництві курток для собак. Ці небезпечні хімічні сполуки часто використовуються для створення водонепроникних мембран та водо- та брудовідштовхувальних покриттів. Проте, бренд повністю відмовляється від використання PFC з метою збереження здоров'я людей, тварин та навколишнього середовища, і використовує екологічно безпечну гідроізоляцію ecorepel. Система ecorepel емулює природний водовідштовхувальний захист пера качки та гарантує, що ваші вироби будуть залишатися чистими та сухими (до 10000 міліметрів водного стовпа). Крім того, куртка є вітрозахисною та дихаючою.</p><p>Порада з очищення: Куртку можна прати при температурі 30 градусів за Цельсієм на делікатному режимі. Будь ласка, використовуйте м'який миючий засіб та утримуйтеся від використання засобів для пом'якшення тканини. Рекомендується сушити на повітрі, уникаючи сушільної машини.</p><p><strong>Деталі продукту:</strong></p><p><strong>Ідеально підходить для осені та зими;</strong></p><p><strong>Стильна палітра кольорів;</strong></p><p><strong>Доступні спеціальні розміри для такс;</strong></p><p><strong>Особливо водо- та брудовідштовхувальний завдяки гідроізоляції ecorepel;</strong></p><p>100% без PFC (без шкідливих пер- та поліфторвуглеців);</p><p><strong>Дуже широкий комірець для захисту шиї собаки;</strong></p><p><strong>Підкладений зручним м'яким флісом;</strong></p><p>Водонепроникність до 10000 мм водного стовпа;</p><p><strong>Вітрозахисний і дихаючий;</strong></p><p><strong>Оснащений водонепроникною системою блискавки Zip &amp; Go;</strong></p><p><strong>З прорізями на комірці та нижньому шві для ідеальної посадки;</strong></p><p><strong>Зі світловідбиваючою смужкою на шиї;</strong></p><p>100% поліестер.</p>]]></description_ua>
+<param name="Довжина">38 см</param>
+<param name="Особливості">Водонепроницаемая ; Со светоотражающими элементами</param>
+<param name="Матеріал">Поліестер</param>
+<param name="Вид">Дощовики</param>
+<param name="Тематика">Повседневный</param>
+<param name="Колір">Оливковий</param>
+<param name="Тварина">Собака</param>
+<param name="Тип">Дощовики</param>
+<param name="Розмір">32 см</param>
+<param name="EAN">4019008709439</param>
 </offer>
 <offer id="TX28366" available="true">
 <stock_quantity>1</stock_quantity>
@@ -39826,7 +39854,7 @@
 <param name="Кількість в упаковці, шт">2</param>
 <param name="Колір">Чорний</param>
 <param name="Тварина">Собака</param>
-<param name="Сезон">Зима, Демісезон, Літо</param>
+<param name="Сезон">Демісезон, Літо, Зима</param>
 <param name="Тип">Взуття</param>
 <param name="Розмір">3.8 см</param>
 <param name="EAN">748960859855</param>
@@ -39857,7 +39885,7 @@
 <param name="Кількість в упаковці, шт">2</param>
 <param name="Колір">Чорний</param>
 <param name="Тварина">Собака</param>
-<param name="Сезон">Зима, Демісезон, Літо</param>
+<param name="Сезон">Демісезон, Літо, Зима</param>
 <param name="Тип">Взуття</param>
 <param name="Розмір">4.4 см</param>
 <param name="EAN">748960282530</param>
@@ -39888,7 +39916,7 @@
 <param name="Кількість в упаковці, шт">2</param>
 <param name="Колір">Чорний</param>
 <param name="Тварина">Собака</param>
-<param name="Сезон">Зима, Демісезон, Літо</param>
+<param name="Сезон">Демісезон, Літо, Зима</param>
 <param name="Тип">Взуття</param>
 <param name="Розмір">5.7 см</param>
 <param name="EAN">748960451943</param>
@@ -39919,7 +39947,7 @@
 <param name="Кількість в упаковці, шт">2</param>
 <param name="Колір">Червоний</param>
 <param name="Тварина">Собака</param>
-<param name="Сезон">Зима, Демісезон, Літо</param>
+<param name="Сезон">Демісезон, Літо, Зима</param>
 <param name="Тип">Взуття</param>
 <param name="Розмір">3.8 см</param>
 <param name="EAN">748960579050</param>
@@ -49757,7 +49785,7 @@
 <param name="Кількість в упаковці, шт">2</param>
 <param name="Колір">Чорний</param>
 <param name="Тварина">Собака</param>
-<param name="Сезон">Зима, Демісезон, Літо</param>
+<param name="Сезон">Демісезон, Літо, Зима</param>
 <param name="Тип">Взуття</param>
 <param name="Розмір">4.4 см</param>
 <param name="EAN">748960937805</param>
@@ -52991,7 +53019,7 @@
 <param name="Вид">Взуття</param>
 <param name="Кількість в упаковці, шт">4</param>
 <param name="Колір">Синій</param>
-<param name="Сезон">Зима, Демісезон, Літо</param>
+<param name="Сезон">Демісезон, Літо, Зима</param>
 <param name="Тип">Взуття</param>
 <param name="Розмір">3XS</param>
 <param name="EAN">7071652013291</param>
@@ -53016,35 +53044,10 @@
 <param name="Вид">Взуття</param>
 <param name="Кількість в упаковці, шт">4</param>
 <param name="Колір">Синій</param>
-<param name="Сезон">Зима, Демісезон, Літо</param>
+<param name="Сезон">Демісезон, Літо, Зима</param>
 <param name="Тип">Взуття</param>
 <param name="Розмір">XXS</param>
 <param name="EAN">7071652013307</param>
-</offer>
-<offer id="TX40313" available="true">
-<stock_quantity>1</stock_quantity>
-<price>767.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>3935762</categoryId>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX40313-1.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX40313-2.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX40313-3.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX40313-4.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX40313-5.jpg</picture>
-<vendor>Non-stop dogwear</vendor>
-<article>40313</article>
-<name>Ботинки для собак Non-stop dogwear Long distance bootie Синий M (40313)</name>
-<name_ua>Черевики для собак Non-stop dogwear Long distance bootie Синій M (40313)</name_ua>
-<description><![CDATA[<p>Long Distance Booties – это удобная и надежная обувь для собак, разработанная в сотрудничестве с ведущими гонщиками на собачьих упряжках. Они обеспечивают отличное сцепление и защиту лап от снега, льда и неровных поверхностей.</p><p><strong>Основные преимущества:</strong></p><p>Легкие и гибкие – не ограничивают движение лап и позволяют когтям двигаться естественно.</p><p>Крепкий нейлон выдерживает снег, лед и может использоваться на сухих поверхностях.</p><p>Эластичная застежка на липучке – гарантирует плотную посадку для собак любого размера.</p><p>Защита от стирания – предотвращает травмирование лап во время бега или прогулок.</p><p><strong>Идеально подходят для:</strong></p><p><strong>Беговых тренировок и гонок</strong></p><p><strong>Защиты лап в холодное время года</strong></p><p><strong>Активных прогулок по пересеченной местности</strong></p><p>Long Distance Booties – это комфорт и безопасность вашей собаки даже в самых строгих условиях!</p><p><strong>Идеально подходят для:</strong></p><p><strong>Беговых тренировок и гонок</strong></p><p><strong>Защиты лап в холодное время года</strong></p><p><strong>Активных прогулок по пересеченной местности</strong></p><p>Long Distance Booties – это комфорт и безопасность вашей собаки даже в самых строгих условиях!</p><p>* Обратите внимание, что ботиночки для собак подвержены износу. Такие факторы, как тип поверхности, длина когтей вашей собаки и пройденное расстояние, влияют на срок службы ботиночек.</p><p>В комплекте - 4 ботиночка.</p>]]></description>
-<description_ua><![CDATA[<p>Long Distance Booties – це зручне і надійне взуття для собак, розроблене у співпраці з провідними гонщиками на собачих упряжках. Вони забезпечують відмінне зчеплення та захист лап від снігу, льоду та нерівних поверхонь.</p><p><strong>Основні переваги:</strong></p><ul><li>Легкі та гнучкі – не обмежують рух лап і дозволяють кігтям рухатися природно.</li><li>Міцний нейлон – витримує сніг, лід і може використовуватися на сухих поверхнях.</li><li>Еластична застібка на липучці – гарантує щільну посадку для собак будь-якого розміру.</li><li>Захист від стирання – запобігає травмуванню лап під час бігу або прогулянок.</li></ul><p><strong>Ідеально підходять для:</strong></p><p><strong>Бігових тренувань і перегонів</strong></p><p><strong>Захисту лап у холодну пору року</strong></p><p><strong>Активних прогулянок по пересіченій місцевості</strong></p><p>Long Distance Booties – це комфорт і безпека вашого собаки навіть у найсуворіших умовах!</p><p>*Зверніть увагу, що черевики для собак можуть зношуватися. Такі фактори, як тип поверхні, довжина кігтів вашої собаки та пройдена відстань впливають на термін служби черевиків.</p><p>У комплекті — 4 черевички.</p>]]></description_ua>
-<param name="Матеріал">Нейлон</param>
-<param name="Вид">Взуття</param>
-<param name="Кількість в упаковці, шт">4</param>
-<param name="Колір">Синій</param>
-<param name="Сезон">Зима, Демісезон, Літо</param>
-<param name="Тип">Взуття</param>
-<param name="Розмір">M</param>
-<param name="EAN">7071652013338</param>
 </offer>
 <offer id="TX40314" available="true">
 <stock_quantity>1</stock_quantity>
@@ -53066,7 +53069,7 @@
 <param name="Вид">Взуття</param>
 <param name="Кількість в упаковці, шт">4</param>
 <param name="Колір">Синій</param>
-<param name="Сезон">Зима, Демісезон, Літо</param>
+<param name="Сезон">Демісезон, Літо, Зима</param>
 <param name="Тип">Взуття</param>
 <param name="Розмір">L</param>
 <param name="EAN">7071652013345</param>
@@ -53095,7 +53098,7 @@
 <param name="Вид">Взуття|Шкарпетки</param>
 <param name="Кількість в упаковці, шт">4</param>
 <param name="Колір">Жовтогарячий</param>
-<param name="Сезон">Зима, Демісезон, Літо</param>
+<param name="Сезон">Демісезон, Літо, Зима</param>
 <param name="Розмір">XS</param>
 <param name="EAN">7071652132121</param>
 </offer>
@@ -53123,7 +53126,7 @@
 <param name="Вид">Взуття|Шкарпетки</param>
 <param name="Кількість в упаковці, шт">4</param>
 <param name="Колір">Жовтогарячий</param>
-<param name="Сезон">Зима, Демісезон, Літо</param>
+<param name="Сезон">Демісезон, Літо, Зима</param>
 <param name="Розмір">S</param>
 <param name="EAN">7071652132220</param>
 </offer>
@@ -53151,7 +53154,7 @@
 <param name="Вид">Взуття|Шкарпетки</param>
 <param name="Кількість в упаковці, шт">4</param>
 <param name="Колір">Жовтогарячий</param>
-<param name="Сезон">Зима, Демісезон, Літо</param>
+<param name="Сезон">Демісезон, Літо, Зима</param>
 <param name="Розмір">M</param>
 <param name="EAN">7071652132329</param>
 </offer>
@@ -53179,7 +53182,7 @@
 <param name="Вид">Взуття|Шкарпетки</param>
 <param name="Кількість в упаковці, шт">4</param>
 <param name="Колір">Жовтогарячий</param>
-<param name="Сезон">Зима, Демісезон, Літо</param>
+<param name="Сезон">Демісезон, Літо, Зима</param>
 <param name="Розмір">L</param>
 <param name="EAN">7071652132428</param>
 </offer>
@@ -53206,7 +53209,7 @@
 <param name="Вид">Взуття|Шкарпетки</param>
 <param name="Кількість в упаковці, шт">4</param>
 <param name="Колір">Жовтогарячий</param>
-<param name="Сезон">Зима, Демісезон, Літо</param>
+<param name="Сезон">Демісезон, Літо, Зима</param>
 <param name="Розмір">XS</param>
 <param name="EAN">7071652132435</param>
 </offer>
@@ -53233,7 +53236,7 @@
 <param name="Вид">Взуття|Шкарпетки</param>
 <param name="Кількість в упаковці, шт">4</param>
 <param name="Колір">Жовтогарячий</param>
-<param name="Сезон">Зима, Демісезон, Літо</param>
+<param name="Сезон">Демісезон, Літо, Зима</param>
 <param name="Розмір">S</param>
 <param name="EAN">7071652132534</param>
 </offer>
@@ -53260,7 +53263,7 @@
 <param name="Вид">Взуття|Шкарпетки</param>
 <param name="Кількість в упаковці, шт">4</param>
 <param name="Колір">Жовтогарячий</param>
-<param name="Сезон">Зима, Демісезон, Літо</param>
+<param name="Сезон">Демісезон, Літо, Зима</param>
 <param name="Розмір">M</param>
 <param name="EAN">7071652132633</param>
 </offer>
@@ -53288,7 +53291,7 @@
 <param name="Вид">Взуття</param>
 <param name="Кількість в упаковці, шт">4</param>
 <param name="Колір">Жовтогарячий</param>
-<param name="Сезон">Зима, Демісезон, Літо</param>
+<param name="Сезон">Демісезон, Літо, Зима</param>
 <param name="Тип">Взуття</param>
 <param name="Розмір">3XS</param>
 <param name="EAN">7071652041003</param>
@@ -55942,10 +55945,38 @@
 <param name="Кількість в упаковці, шт">2</param>
 <param name="Колір">Жовтий</param>
 <param name="Тварина">Собака</param>
-<param name="Сезон">Зима, Демісезон, Літо</param>
+<param name="Сезон">Демісезон, Літо, Зима</param>
 <param name="Тип">Взуття</param>
 <param name="Розмір">4.4 см</param>
 <param name="EAN">748960081850</param>
+</offer>
+<offer id="TX41813" available="true">
+<stock_quantity>1</stock_quantity>
+<price>1550.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41813-1.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41813-2.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41813-3.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41813-4.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41813-5.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41813-6.jpg</picture>
+<vendor>Ruffwear</vendor>
+<article>41813</article>
+<name>Обувь для собак Ruffwear Summit Trex Желтый размер 5.7 см (57 мм) (41813)</name>
+<name_ua>Взуття для собак Ruffwear Summit Trex Жовтий розмір 5.7 см (57 мм) (41813)</name_ua>
+<description><![CDATA[<p>Новая версия обуви Summit Trex стала еще более прочной и гибкой, при этом сохраняя высокий уровень защиты лап. Эти ботинки прекрасно подходят для ежедневных прогулок, защищая лапы от грязи, льда, соли и истирания.</p><p>Верх ботинок выполнен из водонепроницаемого полиэстера рипстоп, который предотвращает попадание влаги и мусора, а подошва, не оставляющая следов, обеспечивает отличное сцепление и защиту. Обновленная система фиксации с манжетой помогает обуви надежно сидеть на лапе, а застежка-липучка гарантирует плотное прилегание.</p><p><strong>Основные преимущества:</strong></p><p>Устойчивость к погодным условиям: Верх из легкого и прочного полиэстера защищает лапы в любых погодных условиях.</p><p>Защита лап: Специальная резиновая подошва предотвращает скольжение и защищает лапы от внешних факторов.</p><p>Надежная фиксация: Застежка-липучка обеспечивает удобную и надежную посадку на лапе.</p><p>Дополнительные особенности: Ботинки защищают лапы от горячего асфальта, неровных поверхностей, снега, дождя и химикатов, применяемых для таяния льда. Широкое раскрытие облегчает надевание, а светоотражающие элементы повышают видимость в темное время суток.</p><p>Эти ботинки идеально подходят для ежедневного использования, предлагая комфорт и защиту в любых условиях.</p><p>В комплекте - 2 ботиночка.</p>]]></description>
+<description_ua><![CDATA[<p>Нова версія взуття Summit Trex стала ще міцнішою та гнучкішою, при цьому зберігаючи високий рівень захисту лап. Ці черевики чудово підходять для щоденних прогулянок, захищаючи лапи від бруду, льоду, солі та стирання.</p><p>Верх черевиків виконаний з водонепроникного поліестеру ріпстоп, який запобігає попаданню вологи та сміття, а підошва, що не залишає слідів, забезпечує відмінне зчеплення та захист. Оновлена система фіксації з манжетою допомагає взуттю надійно сидіти на лапі, а застібка-липучка гарантує щільне прилягання.</p><p><strong>Основні переваги:</strong></p><p>Стійкість до погодних умов: Верх з легкого та міцного поліестеру захищає лапи у будь-яких погодних умовах.</p><p>Захист лап: Спеціальна гумова підошва запобігає ковзанню та захищає лапи від зовнішніх факторів.</p><p>Надійна фіксація: Застібка-липучка забезпечує зручну та надійну посадку на лапі.</p><p>Додаткові особливості: Черевики захищають лапи від гарячого асфальту, нерівних поверхонь, снігу, дощу та хімікатів, що застосовуються для танення льоду. Широке розкриття полегшує надягання, а світловідбиваючі елементи підвищують видимість у темний час доби.</p><p>Ці черевики ідеально підходять для щоденного використання, пропонуючи комфорт та захист у будь-яких умовах.</p><p>У комплекті — 2 черевички.</p>]]></description_ua>
+<param name="Особливості">Водонепроницаемая</param>
+<param name="Матеріал">Поліестер</param>
+<param name="Вид">Взуття</param>
+<param name="Кількість в упаковці, шт">2</param>
+<param name="Колір">Жовтий</param>
+<param name="Тварина">Собака</param>
+<param name="Сезон">Демісезон, Літо, Зима</param>
+<param name="Тип">Взуття</param>
+<param name="Розмір">5.7 см</param>
+<param name="EAN">748960208295</param>
 </offer>
 <offer id="TX41818" available="true">
 <stock_quantity>1</stock_quantity>
@@ -57189,6 +57220,32 @@
 <param name="Серія">Morel</param>
 <param name="Сезон">Демісезон</param>
 <param name="EAN">748960818982</param>
+</offer>
+<offer id="TX41979" available="true">
+<stock_quantity>1</stock_quantity>
+<price>646.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3439219</categoryId>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41979-1.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41979-2.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41979-3.jpg</picture>
+<vendor>Ruffwear</vendor>
+<article>41979</article>
+<name>Игрушка для собак Ruffwear Toadstool Серый (41979)</name>
+<name_ua>Іграшка для собак Ruffwear Toadstool Сірий (41979)</name_ua>
+<description><![CDATA[<p>Лакомство или апорт — игрушка Toadstool создана для обоих.</p><ul><li>Благодаря игривому, вдохновленному природой дизайну и красочной эстетике ваш щенок никогда не заскучает с этой прочной и устойчивой к жеванию игрушкой в ​​своей коллекции.</li><li>Неравномерные прыжки делают игру апорт увлекательной, а дизайн с выдачей лакомства идеально подходит для интерактивной игры.</li></ul><ul><li>Созданная для умеренных любителей жевания, эта игрушка из натурального латекса помещается в стандартный метатель мячей и безопасна для мытья в посудомоечной машине и одобрена FDA для контакта с пищевыми продуктами.</li><li>Стиль жевания: умеренныйСтиль игры: апорт и лакомствоРазмеры: 6,35 см × 6,35 см × 7 см</li></ul>]]></description>
+<description_ua><![CDATA[<p>Пригощайте або приносьте іграшка Toadstool створена для обох.</p><ul><li>Завдяки грайливому, натхненному природою дизайну та барвистій естетиці вашому цуценяті ніколи не буде нудно з цією міцною і стійкою до жування іграшкою в їхній колекції.</li><li>Нестабільний відскок створює захоплюючу гру в принесення, тоді як дизайн роздачі ласощів ідеально підходить для інтерактивної гри.</li></ul><ul><li>Ця гумова іграшка з натурального латексу, створена для тих, хто помірно жує, поміщається в кидок для метання м яча стандартного розміру, її можна мити в посудомийній машині та схвалено FDA для контакту з їжею.</li><li>Стиль жування: помірнийСтиль гри: Fetch &amp; TreatРозміри: 6,35 см 6,35 см 7 см</li></ul>]]></description_ua>
+<param name="Тип">Іграшка для собак</param>
+<param name="Колір">Сірий</param>
+<param name="Вік">Взрослые</param>
+<param name="Тварина">Собака</param>
+<param name="Кількість в упаковці, шт">1</param>
+<param name="Особливості">Активный образ жизни</param>
+<param name="Матеріал">Каучук</param>
+<param name="Вид">Для гризіння</param>
+<param name="Серія">Toadstool</param>
+<param name="Сезон">Демісезон</param>
+<param name="EAN">748960805142</param>
 </offer>
 <offer id="TX41996" available="true">
 <stock_quantity>1</stock_quantity>
