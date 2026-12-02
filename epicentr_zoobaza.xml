@@ -116434,9 +116434,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT35974" available="true">
+<offer id="HT35974" available="false">
 <price>14122.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="80">Посудомийні машини</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000182961.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000182965.jpg</picture>
