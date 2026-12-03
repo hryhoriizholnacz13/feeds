@@ -95319,9 +95319,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT22394" available="true">
+<offer id="HT22394" available="false">
 <price>1740.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="119">Блендери</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_55c35fb2-349f-11eb-89d5-dc4a3e701323.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/7_55c35fb2-349f-11eb-89d5-dc4a3e701323.jpg</picture>
@@ -97021,9 +97021,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT25345" available="true">
+<offer id="HT25345" available="false">
 <price>1747.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="8797">Запчастини для кухонної техніки</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/f27736bd2e940fdf.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/9739a378017b2e27.jpg</picture>
@@ -98035,9 +98035,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT28043" available="true">
+<offer id="HT28043" available="false">
 <price>1829.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="98">Електрочайники</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/3627f565cbcc80b0.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/9a953d331d7ba006.jpg</picture>
@@ -118793,9 +118793,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT36364" available="false">
+<offer id="HT36364" available="true">
 <price>7453.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="186">Проєктори</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000190321.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000190322.jpg</picture>
@@ -119493,9 +119493,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT4832" available="true">
+<offer id="HT4832" available="false">
 <price>1286.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="131">Ваги підлогові</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000002037_754830.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000002037_7845934-1653386007.jpg</picture>
@@ -119883,9 +119883,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT6644" available="true">
+<offer id="HT6644" available="false">
 <price>853.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="120">Міксери</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_b9cab564-6375-11e8-a892-8c89a59571bd.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000000967_10719104.jpg</picture>
