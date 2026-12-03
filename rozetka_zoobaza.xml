@@ -17,7 +17,6 @@
 <category id="196466" rz_id="196466">Чистий дім (собаки, коти, гризуни)</category>
 <category id="2183122" rz_id="2183122">Посуд</category>
 <category id="237815" rz_id="237815">Порохотяги</category>
-<category id="268764" rz_id="268764">Ваги</category>
 <category id="2986023" rz_id="2986023">Добавки</category>
 <category id="301871" rz_id="301871">Амуніція</category>
 <category id="3439219" rz_id="3439219">Аксесуари</category>
@@ -91,7 +90,6 @@
 <category id="4675999" rz_id="4675999">Лежаки, матраци, дивани</category>
 <category id="4676002" rz_id="4676002">Сумки та переноски</category>
 <category id="651392" rz_id="651392">Смарт-годинники</category>
-<category id="80007" rz_id="80007">МФУ та принтери</category>
 <category id="80012" rz_id="80012">Проектори</category>
 <category id="80027" rz_id="80027">Навушники</category>
 <category id="80036" rz_id="80036">Сумки для ноутбуків</category>
@@ -76216,7 +76214,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT12242" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>2859.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80155</categoryId>
@@ -76573,7 +76571,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT14185" available="true">
-<stock_quantity>8</stock_quantity>
+<stock_quantity>7</stock_quantity>
 <price>3329.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>112986</categoryId>
@@ -77630,8 +77628,8 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT19906" available="true">
-<stock_quantity>1</stock_quantity>
-<price>13369.00</price>
+<stock_quantity>3</stock_quantity>
+<price>14938.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80225</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_6ef6c552-e388-11ed-8a4d-dc4a3e701323.jpg</picture>
@@ -77712,42 +77710,13 @@
 <param name="Розмір">23 x 9 x 19,8 см</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
-<offer id="HT22394" available="true">
-<stock_quantity>1</stock_quantity>
-<price>1741.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80155</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_55c35fb2-349f-11eb-89d5-dc4a3e701323.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/7_55c35fb2-349f-11eb-89d5-dc4a3e701323.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/8_55c35fb2-349f-11eb-89d5-dc4a3e701323.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/9_55c35fb2-349f-11eb-89d5-dc4a3e701323.jpg</picture>
-<vendor>Rotex</vendor>
-<article>RTB807-B</article>
-<name>Блендер Rotex RTB807-B (RTB807-B)</name>
-<name_ua>Блендер Rotex RTB807-B (RTB807-B)</name_ua>
-<description><![CDATA[<p>Блендер Rotex RTB807-B является отличным представителем ручных моделей, которые идеально вписываются в современное кухонное пространство. Его эргономичная форма позволяет удобно манипулировать устройством в любых условиях. Благодаря мощному двигателю на 1000 Вт блендер без проблем измельчает даже самые твердые ингредиенты, а ножи из нержавеющей стали обеспечивают эффективную механическую обработку. Внешний вид блендера привлекает внимание, корпус сочетает пластиковые и стальные элементы в элегантных черном и серебристом цветах. Удобная рукоятка обеспечивает надежный хват, что позволяет комфортно использовать устройство. На корпусе расположены простые в использовании кнопки, а механизм смены насадок характеризуется надежностью и легкостью в эксплуатации. Стандартная блендер-ножка выполняет функции многих кухонных инструментов благодаря своей зонтикообразной форме, которая предотвращает разбрызгивание содержимого во время обработки. Универсальность этой насадки подтверждена практическим использованием. Венчик предназначен для превращения ингредиентов в пену или легкую взбитую массу, а вспениватель молока помогает получить идеальную пену для кофе или коктейлей. Специальная насадка для взбивания пюре позволяет легко превратить овощи и фрукты в однородное пюре, которое можно использовать как гарнир или основной ингредиент для других блюд. В комплекте есть мерный стакан объемом 600 мл с удобным носиком, который позволяет точно измерять жидкость без проливаний. Мини-измельчитель объемом 400 мл позволяет быстро обрабатывать мясо, травы и хлеб, упрощая приготовление паштета, фарша или соуса.</p>]]></description>
-<description_ua><![CDATA[<p>Блендер Rotex RTB807-B є чудовим представником ручних моделей, які ідеально вписуються в сучасний кухонний простір. Його ергономічна форма дозволяє зручно маніпулювати пристроєм у будь-яких умовах. Завдяки потужному двигуну на 1000 Вт блендер без проблем подрібнює навіть найтвердіші інгредієнти, а ножі з нержавіючої сталі забезпечують ефективну механічну обробку. Зовнішній вигляд блендера привертає увагу, корпус поєднує пластикові та сталеві елементи в елегантних чорному і сріблястому кольорах. Зручна рукоятка забезпечує надійний хват, що дозволяє комфортно використовувати пристрій. На корпусі розташовані прості у використанні кнопки, а механізм зміни насадок характеризується надійністю та легкістю в експлуатації. Стандартна блендер-ніжка виконує функції багатьох кухонних інструментів завдяки своїй зонтикоподібній формі, яка запобігає розбризкуванню вмісту під час обробки. Універсальність цієї насадки підтверджена практичним використанням. Віночок призначений для перетворення інгредієнтів у піну або легкий збитий склад, а спінювач молока допомагає отримати ідеальну піну для кави або коктейлів. Спеціальна насадка для збивання пюре дозволяє легко перетворити овочі та фрукти на однорідне пюре, яке можна використовувати як гарнір або основний інгредієнт для інших страв. У комплекті є мірний стакан об’ємом 600 мл з зручним носиком, що дозволяє точно вимірювати рідину без проливань. Міні-подрібнювач об’ємом 400 мл дозволяє швидко обробляти м'ясо, трави та хліб, спрощуючи приготування паштету, фаршу або соусу.</p>]]></description_ua>
-<param name="Тип">Блендер</param>
-<param name="Колір">Чорний</param>
-<param name="Споживана потужність">1000 Вт</param>
-<param name="Ємність мірної склянки">600 мл</param>
-<param name="Кількість швидкостей">2</param>
-<param name="Матеріал занурювальної частини">Метал</param>
-<param name="Насадка вінчик">Так</param>
-<param name="Тип блендера">Занурювальний</param>
-<param name="Подрібнювач">Так</param>
-<param name="Ємність подрібнювача">400 мл</param>
-<param name="Матеріал корпусу">Пластик</param>
-<param name="Насадка пюре">Так</param>
-<param name="Вага">1.8 кг</param>
-<param name="Гарантія">12 місяців</param>
-</offer>
 <offer id="HT22395" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>2317.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80155</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_3c539be4-5478-11e8-b5a4-8c89a59571bd.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000000768_303726475.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000000768_RTB810-B-6.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/7_000000768_RTB810-B-7.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/8_000000768_RTB810-B-8.jpg</picture>
@@ -77853,7 +77822,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT22662" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>589.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81232</categoryId>
@@ -77934,6 +77903,40 @@
 <param name="Матеріал корпусу">Пластик</param>
 <param name="Вага">1,3 кг</param>
 <param name="Розмір">22 х 22 х 8.5 см</param>
+<param name="Гарантія">24 місяці</param>
+</offer>
+<offer id="HT22832" available="true">
+<stock_quantity>2</stock_quantity>
+<price>22250.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>80141</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_b5e5fd81-0db0-11ed-89ed-dc4a3e701323.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_b5e5fd81-0db0-11ed-89ed-dc4a3e701323.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000008842_327362308.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/7_000008842_327362329.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/8_000008842_327362349.jpg</picture>
+<vendor>Gorenje</vendor>
+<article>BOS6737E20FBG</article>
+<name>Духовой шкаф Gorenje BOS6737E20FBG (BOS6737E20FBG)</name>
+<name_ua>Духова шафа Gorenje BOS6737E20FBG (BOS6737E20FBG)</name_ua>
+<description><![CDATA[<p>Объем 77 л Нужно приготовить очень много еды? Инновационное решение позволило расширить внутреннее пространство камеры духового шкафа, благодаря чему вы можете использовать всю ее ширину. Теперь у каждого противня больше места, а благодаря передовым технологиям блюда готовятся равномерно на всех уровнях. Эффективная система регулирования тепла Система DynamiCooling эффективно охлаждает внешнюю поверхность (корпус) духовки и предотвращает повреждение вследствие ее нагрева. Тепловые датчики в духовках с системой DynamiCooling+ регулируют охлаждение внешних стенок духовки до безопасной температуры — 60 °C. Это особенно полезно для духовых шкафов с функцией пиролитической очистки, выполнение которой происходит при очень высокой температуре. Более простой способ выпекания с паром Эта программа создает идеальные условия для подъема теста и хрустящей корочки благодаря дополнительному пару. Просто налейте немного воды в неглубокий противень и выберите программу ExtraSteam, а обо всем остальном позаботится духовой шкаф. Когда внезапно нахлынуло вдохновение Температура в духовых шкафах OptiBake достигает 200 °C всего за 5 минут, а это на 30 % быстрее, чем при обычном разогреве. Благодаря этому наши модели духовок — одни из самых быстрых на рынке. Очень удобно, когда вы готовите блюда, требующие предварительного разогрева. Как только устройство разогреется, отобразится световой индикатор и прозвучит звуковой сигнал. Самый быстрый способ выпекания замороженных продуктов Эта эффективная программа выпекания идеально подходит для всех типов замороженных продуктов и полуфабрикатов.</p>]]></description>
+<description_ua><![CDATA[<p>Об’єм 77 л Потрібно приготувати дуже багато їжі? Інноваційне рішення дало змогу розширити внутрішній простір камери духової шафи, завдяки чому ви можете використовувати всю її ширину. Тепер кожне деко має більше місця, а завдяки передовим технологіям страви готуються рівномірно на всіх рівнях. Ефективна система регулювання тепла Система DynamiCooling ефективно охолоджує зовнішню поверхню (корпус) духовки та запобігає пошкодженню внаслідок її нагрівання. Теплові датчики в духовках із системою DynamiCooling+ регулюють охолодження зовнішніх стінок духовки до безпечної температури — 60 °C. Це особливо корисно для духових шаф з функцією піролітичного очищення, виконання якого відбувається при дуже високій температурі. Простіший спосіб випікання з парою Ця програма створює ідеальні умови для підняття тіста й хрусткої скоринки завдяки додатковій парі. Просто налийте трохи води в мілке деко та виберіть програму ExtraSteam, а про все інше подбає духова шафа. Коли зненацька напало натхнення Температура в духових шафах OptiBake досягає 200 °C усього за 5 хвилин, а це на 30 % швидше, ніж при звичайному розігріванні. Завдяки цьому наші моделі духовок — одні з найшвидших на ринку. Дуже зручно, коли ви готуєте страви, що потребують попереднього розігрівання. Щойно пристрій розігріється, відобразиться світловий індикатор і пролунає звуковий сигнал. Найшвидший спосіб випікання заморожених продуктів Ця ефективна програма випікання ідеально підходить для всіх типів заморожених продуктів і напівфабрикатів.</p>]]></description_ua>
+<param name="Тип">Духова шафа</param>
+<param name="Колір">Чорний</param>
+<param name="Споживана потужність">3500 Вт</param>
+<param name="Тип управління">Механічно-сенсорне</param>
+<param name="Номінальна напруга">220-240 В</param>
+<param name="Ширина">59.5 см</param>
+<param name="Об&apos;єм духовки">77 л</param>
+<param name="Тип духової шафи">Електрична</param>
+<param name="Тип гриля">Електричний</param>
+<param name="Максимальна температура нагріву">до 300 °C</param>
+<param name="Клас енергоспоживання">А</param>
+<param name="Кількість програм приготування">13</param>
+<param name="Технологія чищення">Очищення парою</param>
+<param name="Вага">30.8 кг</param>
+<param name="Висота">59,5 см</param>
+<param name="Глибина">56,4 см</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT23013" available="true">
@@ -78518,7 +78521,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT23620" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>4857.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80131</categoryId>
@@ -78751,7 +78754,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT23892" available="true">
-<stock_quantity>8</stock_quantity>
+<stock_quantity>6</stock_quantity>
 <price>6000.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80142</categoryId>
@@ -78783,7 +78786,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT23894" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>6463.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80142</categoryId>
@@ -79043,7 +79046,7 @@
 <param name="Гарантія">60 міс</param>
 </offer>
 <offer id="HT24441" available="true">
-<stock_quantity>40</stock_quantity>
+<stock_quantity>34</stock_quantity>
 <price>344.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80071</categoryId>
@@ -79388,7 +79391,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT25295" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>3256.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>112986</categoryId>
@@ -79438,25 +79441,6 @@
 <param name="Розмір">16 х 8 х 6 см</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
-<offer id="HT25345" available="true">
-<stock_quantity>1</stock_quantity>
-<price>1747.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>4672958</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000008991_198018736.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000008991_198018735.jpg</picture>
-<vendor>Zelmer</vendor>
-<article>ZMMA086W</article>
-<name>Насадки для шинковки Zelmer ZMMA086W (ZMMA086W)</name>
-<name_ua>Насадки для шинкування Zelmer ZMMA086W (ZMMA086W)</name_ua>
-<description><![CDATA[<p>Измельчитель (шинковка) ZMMA086W к мясорубкам Zelmer.</p><ul><li>В комплекте 4 измельчителя (шинковки): мелкая терка, крупная терка, сверхмелкая терка, крупная шинковка.</li><li>Аксессуар к мясорубкам: ZMM4045B ZMM4080B ZMM4048B ZMM4055B ZMM2851B ZMM2853B ZMM2854B</li></ul>]]></description>
-<description_ua><![CDATA[<p>Подрібнювач (шатківниця) ZMMA086W до м'ясорубок Zelmer.</p><ul><li>В комплекті 4 подрібнювача (шинкування): дрібна терка, велика терка, супердрібна терка, крупна шинковка.</li><li>Аксесуар до мя'сорубок: ZMM4045B ZMM4080B ZMM4048B ZMM4055B ZMM2851B ZMM2853B ZMM2854B</li></ul>]]></description_ua>
-<param name="Тип">Насадки для шинкування</param>
-<param name="Колір">Білий</param>
-<param name="Призначення">для м&apos;ясорубок</param>
-<param name="Стан">Новий</param>
-<param name="Матеріал корпусу">Пластик</param>
-</offer>
 <offer id="HT25399" available="true">
 <stock_quantity>4</stock_quantity>
 <price>16982.00</price>
@@ -79489,7 +79473,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT25562" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>5658.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80162</categoryId>
@@ -79840,7 +79824,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT26698" available="true">
-<stock_quantity>33</stock_quantity>
+<stock_quantity>32</stock_quantity>
 <price>15625.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -80444,6 +80428,7 @@
 <categoryId>80160</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000007743_2341325.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000007743_RTP352-S-4.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000007743_RTP352-S-5.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000007743_RTP352-S-6.jpg</picture>
 <vendor>Rotex</vendor>
 <article>RTP352-S</article>
@@ -80461,30 +80446,6 @@
 <param name="Вага">2.4 кг</param>
 <param name="Розмір">28 х 21 х 32 см</param>
 <param name="Гарантія">12 місяців</param>
-</offer>
-<offer id="HT28043" available="true">
-<stock_quantity>1</stock_quantity>
-<price>1827.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80160</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000007744_256054968.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000007744_256054966.jpg</picture>
-<vendor>Rotex</vendor>
-<article>RTP452-S</article>
-<name>Термопот Rotex RTP452-S (RTP452-S)</name>
-<name_ua>Термопот Rotex RTP452-S (RTP452-S)</name_ua>
-<description><![CDATA[<p>Термопот Rotex RTP452-S станет отличным помощником как в хозяйстве для любой семьи, так и для рабочего коллектива в офисе. Ведь постоянный подогрев воды на плите или с помощью электрочайника выходит недешево, а термопот способен не только нагреть большое количество воды с минимальным расходом электричества, но и долго сохранить воду горячей. Также уменьшению расходов в данной модели способствует функция автовыключения: сразу после нагрева необходимого количества воды он не использует электричество. Термопот имеет стильный корпус из нержавеющей стали, на котором видно индикатор воды. Имеет три способа подачи воды: автоматический, механический, прямой (нажатие кнопки чашкой под носиком подачи воды). Термопот Rotex RTP452-S - электронагревательный бытовой прибор, который имеет трубчатые электронагревательные элементы (ТЭНы). Предназначен для кипячения воды и поддержания ее температуры на заданном уровне с помощью периодического нагрева. Иногда оборудован фильтрами для очистки воды. У термопота двойная стенка, но в отличие от термоса между ними воздух, а не вакуум, а также она не покрыта отражающим слоем, из-за чего теплопотери у термопота многократно выше, чем у термоса.</p>]]></description>
-<description_ua><![CDATA[<p>Термопот Rotex RTP452-S стане чудовим помічником як у господарстві для будь-якої родини, так і для робочого колективу в офісі. Адже постійний підігрів води на плиті або за допомогою електрочайника виходить не дешево, а термопот здатний не лише нагріти велику кількість води з мінімальною витратою електрики, але й довго зберегти воду гарячою. Також зменшенню витрат у даній моделі сприяє функція автовимкнення: відразу після нагрівання необхідної кількості води він не використовує електрику. Термопот має стильний корпус із нержавіючої сталі, на якому видно індикатор води. Має три способи подачі води: автоматичний, механічний, прямий (натискання кнопки чашкою за носиком подачі води). Термопот Rotex RTP452-S - електронагрівальний побутовий прилад, який має трубчасті електронагрівальні елементи (ТЕНи). Призначений для кип'ятіння води та підтримки її температури на заданому рівні за допомогою періодичного нагріву. Іноді обладнано фільтрами для очищення води. У термопоту подвійна стінка, але на відміну від термоса, між ними повітря, а не вакуум, а так само вона не покрита шаром, що відбиває, через що тепловтрата у термопоту багаторазово вище, ніж у термоса.</p>]]></description_ua>
-<param name="Тип">Термопот</param>
-<param name="Колір">Нержавіюча сталь</param>
-<param name="Призначення">Побутове</param>
-<param name="Стан">Новий</param>
-<param name="Матеріал корпусу">Нержавіюча сталь + пластик</param>
-<param name="Нагрівальний елемент">Дисковий</param>
-<param name="Об&apos;єм чайника">4,5 л</param>
-<param name="Вага">2.53 кг</param>
-<param name="Розмір">33 х 19 х 26 см</param>
-<param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT28086" available="true">
 <stock_quantity>3</stock_quantity>
@@ -83379,7 +83340,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT30777" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>4368.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81089</categoryId>
@@ -83432,7 +83393,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT30787" available="true">
-<stock_quantity>23</stock_quantity>
+<stock_quantity>21</stock_quantity>
 <price>346.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4674121</categoryId>
@@ -83581,7 +83542,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT30835" available="true">
-<stock_quantity>12</stock_quantity>
+<stock_quantity>11</stock_quantity>
 <price>58500.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80125</categoryId>
@@ -84465,7 +84426,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT31419" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>3276.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80176</categoryId>
@@ -84604,7 +84565,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT31549" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>1496.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80156</categoryId>
@@ -84693,7 +84654,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT31712" available="true">
-<stock_quantity>18</stock_quantity>
+<stock_quantity>16</stock_quantity>
 <price>1601.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80071</categoryId>
@@ -86525,42 +86486,6 @@
 <param name="Глибина">51 см</param>
 <param name="Гарантія">36 місяців</param>
 </offer>
-<offer id="HT32198" available="true">
-<stock_quantity>1</stock_quantity>
-<price>14875.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80123</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000013635_13670644.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000013635_180099248.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000013635_13670707.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000013635_13670723.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000013635_13670759.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/7_000013635_13670769.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/8_000013635_13670778.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/9_000013635_13670789.jpg</picture>
-<vendor>Indesit</vendor>
-<article>DSIE 2B10</article>
-<name>Посудомоечная машина Indesit DSIE 2B10 (DSIE 2B10)</name>
-<name_ua>Посудомийна машина Indesit DSIE 2B10 (DSIE 2B10)</name_ua>
-<description><![CDATA[<p>Встраиваемая посудомоечная машина Indesit DSIE 2B10 - это идеальная бытовая техника для мытья посуды Она продумана функционально, а также с позиций дизайна. Эргономика в конструкции занимает далеко не последнее место, поэтому встраивание машины происходит максимально просто и легко. Нейтральная цветовая окраска и отсутствие деталей сделали дизайн лаконичным, что позволит легко внедрить технику в интерьер минималистичной кухни. Половинная загрузка Больше не нужно ждать, пока грязной посуды наберется на полную загрузку Расположите посуду в обеих корзинах, и машина будет тратить соответственно меньше воды, чем при полной загрузке. Устройство регулирует расход воды и продолжительность цикла в соответствии с количеством загруженной посуды. Внутренняя камера - 100% нержавеющая сталь Оптимальное качество и гигиена Камера посудомоечной машины изготовлена из нержавеющей стали, — это делает процесс мытья посуды максимально безопасным. Таким образом создаются идеальные условия для тщательного мытья всех кухонных предметов.</p>]]></description>
-<description_ua><![CDATA[<p>Вбудована посудомийна машина Indesit DSIE 2B10 - це ідеальна побутова техніка для миття посуду Вона продумана функціонально, а також з позицій дизайну. Ергономіка в конструкції займає далеко не останнє місце, тому вбудовування машини відбувається максимально просто і легко. Нейтральне колірне забарвлення і відсутність деталей зробили дизайн лаконічним, що дасть змогу легко впровадити техніку в інтер'єр мінімалістичної кухні. Половинне завантаження Більше не треба чекати, поки брудного посуду назбирається на повне завантаження Розташуйте посуд в обох кошиках, і машина витрачатиме відповідно менше води, ніж при повному завантаженні. Пристрій регулює витрату води й тривалість циклу відповідно до кількості завантаженого посуду. Внутрішня камера - 100% нержавіюча сталь Оптимальна якість і гігієна Камера посудомийної машини виготовлена з нержавіючої сталі, — це робить процес миття посуду максимально безпечним. Таким чином створюються ідеальні умови для ретельного миття всіх кухонних предметів.</p>]]></description_ua>
-<param name="Тип">Посудомийна машина</param>
-<param name="Колір">Білий</param>
-<param name="Споживана потужність">1900 Вт</param>
-<param name="Тип управління">Електронне</param>
-<param name="Ширина">44,8 см</param>
-<param name="Клас енергоспоживання">А+</param>
-<param name="Кількість програм мийки">5</param>
-<param name="Місткість комплектів посуду">10</param>
-<param name="Тип посудомийки">Вбудована</param>
-<param name="Режим половинного завантаження">Так</param>
-<param name="Споживання води">11,5 л</param>
-<param name="Тип сушіння">Конденсаційний</param>
-<param name="Вага">27,2 кг</param>
-<param name="Висота">82 см</param>
-<param name="Глибина">55,5 см</param>
-<param name="Гарантія">12 місяців</param>
-</offer>
 <offer id="HT32235" available="true">
 <stock_quantity>2</stock_quantity>
 <price>38375.00</price>
@@ -86851,7 +86776,7 @@
 <param name="Підтримка відеовикликів">Так</param>
 </offer>
 <offer id="HT32385" available="true">
-<stock_quantity>30</stock_quantity>
+<stock_quantity>28</stock_quantity>
 <price>857.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80071</categoryId>
@@ -89253,7 +89178,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT33242" available="true">
-<stock_quantity>19</stock_quantity>
+<stock_quantity>18</stock_quantity>
 <price>1741.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80071</categoryId>
@@ -90544,7 +90469,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT33621" available="true">
-<stock_quantity>7</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>2786.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81667</categoryId>
@@ -90688,7 +90613,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT33695" available="true">
-<stock_quantity>9</stock_quantity>
+<stock_quantity>7</stock_quantity>
 <price>303.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4674121</categoryId>
@@ -93109,7 +93034,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT34338" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>570.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80148</categoryId>
@@ -93136,7 +93061,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT34339" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>550.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81232</categoryId>
@@ -94577,7 +94502,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT34857" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>2237.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81667</categoryId>
@@ -94632,7 +94557,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT34867" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>18319.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -95033,7 +94958,6 @@
 <currencyId>UAH</currencyId>
 <categoryId>80162</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000165731.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000165732.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000165733.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000165734.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000165735.jpg</picture>
@@ -95550,7 +95474,6 @@
 <currencyId>UAH</currencyId>
 <categoryId>80162</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000167692.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000167693.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000167694.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000167695.jpg</picture>
 <vendor>Whirlpool</vendor>
@@ -96762,7 +96685,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35242" available="true">
-<stock_quantity>16</stock_quantity>
+<stock_quantity>14</stock_quantity>
 <price>6857.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -96977,6 +96900,34 @@
 <param name="Температура нагріву">80 - 200°C</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
+<offer id="HT35276" available="true">
+<stock_quantity>5</stock_quantity>
+<price>25619.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>80124</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171581.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171585.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171586.jpg</picture>
+<vendor>Samsung</vendor>
+<article>WW90DG5G34AELE</article>
+<name>Стиральная машина Samsung WW90DG5G34AELE (WW90DG5G34AELE)</name>
+<name_ua>Пральна машина Samsung WW90DG5G34AELE (WW90DG5G34AELE)</name_ua>
+<description><![CDATA[<p>Стирка без лишних расходовКласс энергоэффективности А -10%Стирайте одежду с меньшим энергопотреблением. Стиральная машина Samsung является энергоэффективной, её показатели даже превышают минимальные требования к энергоэффективности для класса A на 10%*.</p><ul><li>Инновационные технологии повышают эффективность и сокращают время стирки, что уменьшает потребление энергии.</li><li>Умная и деликатная стиркаAI EcobubbleНаслаждайтесь более эффективной стиркой с функцией AI Ecobubble*.</li></ul><p>Она создаёт пузырьки, которые удаляют на 24% больше загрязнений даже при низких температурах, экономя 70% энергии*** и обеспечивая на 45.5% лучший уход за тканью***, по сравнению с предыдущими моделями машин без технологии Ecobubble, без снижения качества стирки.</p><ul><li>Она также определяет тип ткани и оптимизирует количество пузырьков, время стирки, температуру и скорость отжима.</li><li>Тщательная очисткаТехнология Bubble ShotТщательно очищает одежду, экономя время, энергию и воду.</li></ul><p>Технология Bubble Shot замачивает бельё, распыляя воду сверху, благодаря чему используется до 20% меньше воды*, что увеличивает плотность моющего средства.</p><ul><li>Это повышает качество стирки, сокращает продолжительность цикла на 25%* и потребляет меньше энергии.</li><li>Больше внутреннего пространстваТехнология SpaceMaxСтирайте больше белья за один раз с наибольшим объёмом загрузки 9 кг даже в небольшом помещении.</li></ul><ul><li>Технология SpaceMax создаёт больше места внутри, что позволяет установить больший барабан, не увеличивая внешние габариты.</li><li>Стирка за 39 минутСуперскоростьСократите время стирки и получите более чистую одежду.</li></ul><p>Просто выберите функцию QuickDrive, чтобы благодаря функции Суперскорость выстирать полностью загруженную машину всего за 39 минут*.</p><ul><li>Технология Ecobubble обеспечивает мощную очистку, а время полоскания сокращается благодаря Speed Spray.</li><li>SmartThingsВстроенный Wi-FiФункция Laundry Recipe рекомендует надлежащие программы стирки** для каждой загрузки.</li></ul><ul><li>Функция Laundry Planner улучшает ваш ежедневный распорядок***, а функция Auto Cycle Link**** выбирает идеальную программу сушки после цикла стирки.</li><li>Долговечность и эффективностьТехнология цифрового инвертораНаслаждайтесь энергоэффективностью, низким уровнем шума и длительной работой.</li></ul><p>Технология цифрового инвертора применяет прочные магниты для тихой и мощной работы, но потребляет меньше энергии, чем универсальный двигатель.</p><ul><li>Эта технология имеет самый длительный в отрасли срок службы и гарантию на двигатель 10 лет*.</li><li>Уничтожение бактерийГигиенический парПопробуйте глубокую гигиеническую очистку одежды паром.</li></ul><p>Цикл гигиенического пара подаёт пар из нижней части барабана, удаляя въевшуюся грязь и 99.9% определённых бактерий*, а также аллергены, в частности клещей домашней пыли**. Режим очистки гигиеническим паром снижает риск аллергических реакций.</p>]]></description>
+<description_ua><![CDATA[<p>Прання без зайвих витратКлас енергоефективності А -10%Періть одяг із меншим енергоспоживанням. Пральна машина Samsung є енергоефективною, її показники навіть перевищують мінімальні вимоги до енергоефективності для класу A на 10%*.</p><ul><li>Інноваційні технології підвищують ефективність та скорочують час прання, що зменшує споживання енергії.</li><li>Розумне та делікатне пранняAI EcobubbleНасолоджуйтесь ефективнішим пранням із функцією AI Ecobubble*.</li></ul><p>Вона створює бульбашки, які видаляють на 24% більше забруднень навіть за низьких температур, заощаджуючи 70% енергії*** та забезпечуючи на 45.5% кращий догляд за тканиною***, порівняно з попередніми моделями машин без технології Ecobubble, без зниження якості прання.</p><ul><li>Вона також визначає тип тканини та оптимізує кількість бульбашок, час прання, температуру та швидкість віджимання.</li><li>Ретельне очищенняТехнологія Bubble ShotРетельно очищує одяг, заощаджуючи час, енергію та воду.</li></ul><p>Технологія Bubble Shot замочує білизну, розпилюючи воду зверху, завдяки чому використовується до 20% менше води*, що збільшує щільність прального засобу.</p><ul><li>Це підвищує якість прання, скорочує тривалість циклу на 25%* і споживає менше енергії.</li><li>Більше внутрішнього просторуТехнологія SpaceMaxПеріть більше білизни за один раз із найбільшим обсягом завантаженням 9 кг навіть у невеликому приміщенні.</li></ul><ul><li>Технологія SpaceMax створює більше місця всередині, що дозволяє встановити більший барабан, не збільшуючи зовнішні габарити.</li><li>Прання за 39 хвилинСупершвидкістьСкоротіть час прання та отримайте чистіший одяг.</li></ul><p>Просто виберіть функцію QuickDrive, щоб завдяки функції Супершвидкість випрати повністю завантажену машину лише за 39 хвилин*.</p><ul><li>Технологія Ecobubble забезпечує потужне очищення, а час полоскання скорочується завдяки Speed Spray.</li><li>SmartThingsВбудований Wi-FiФункція Laundry Recipe рекомендує належні програми прання** для кожного завантаження.</li></ul><ul><li>Функція Laundry Planner покращує ваш щоденний розклад***, а функція Auto Cycle Link**** вибирає ідеальну програму сушіння після циклу прання.</li><li>Довговічність та ефективністьТехнологія цифрового інвертораНасолоджуйтеся енергоефективністю, низьким рівнем шуму та тривалою роботою.</li></ul><p>Технологія цифрового інвертора застосовує міцні магніти для тихої та потужної роботи, але споживає менше енергії, ніж універсальний двигун.</p><ul><li>Ця технологія має найдовший у галузі термін служби та гарантію на двигун 10 років*.</li><li>Знищення бактерійГігієнічна параСпробуйте глибоке гігієнічне очищення одягу парою.</li></ul><p>Цикл гігієнічної пари подає пар із нижньої частини барабана, видаляючи вкорінений бруд і 99.9% певних бактерій*, а також алергени, зокрема кліщів домашнього пилу**. Режим очищення гігієнічною парою знижує ризик алергічних реакцій.</p>]]></description_ua>
+<param name="Тип">Пральна машина</param>
+<param name="Колір">Білий</param>
+<param name="Тип управління">Smart-управління</param>
+<param name="Ширина">60 см</param>
+<param name="Керування">Електронне</param>
+<param name="Клас енергоспоживання">А</param>
+<param name="Макс. швидкість віджиму">1400 об/хв</param>
+<param name="Тип пральної машини">Автомат</param>
+<param name="Двигун">Інверторний</param>
+<param name="Вага">59 кг</param>
+<param name="Висота">85 см</param>
+<param name="Глибина">48 см</param>
+<param name="Гарантія">36 місяців</param>
+</offer>
 <offer id="HT35278" available="true">
 <stock_quantity>1</stock_quantity>
 <price>38800.00</price>
@@ -97060,7 +97011,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35285" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>450.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -97711,7 +97662,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35345" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>450.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80148</categoryId>
@@ -97734,7 +97685,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35347" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>411.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80148</categoryId>
@@ -98524,7 +98475,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35402" available="true">
-<stock_quantity>7</stock_quantity>
+<stock_quantity>6</stock_quantity>
 <price>722.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80161</categoryId>
@@ -99392,6 +99343,35 @@
 <param name="Глибина">56,4 см</param>
 <param name="Гарантія">36 місяців</param>
 </offer>
+<offer id="HT35458" available="true">
+<stock_quantity>1</stock_quantity>
+<price>26963.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>80162</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000174771.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000174773.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000174774.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000174775.jpg</picture>
+<vendor>Whirlpool</vendor>
+<article>WMD54MB</article>
+<name>Микроволновая печь Whirlpool WMD54MB (WMD54MB)</name>
+<name_ua>Мікрохвильова піч Whirlpool WMD54MB (WMD54MB)</name_ua>
+<description><![CDATA[<p>Объем 31 литр Больше места для приготовления кулинарных творений.</p><ul><li>Эта микроволновая печь Whirlpool имеет объем 31 л, предоставляя вам достаточно места для воплощения в жизнь новых рецептов.</li><li>Функция Crisp Непревзойденно хрустящая корочка.</li></ul><ul><li>Микроволновая печь Whirlpool с функцией Crisp дополнена специальной тарелкой и гарантирует вам приготовление самой хрустящей пиццы, пирога или киша.</li><li>Гриль Быстрое приготовление на гриле, быстрая очистка.</li></ul><p>Мощный гриль обеспечит такие же результаты, как традиционный духовой шкаф.</p><ul><li>Поскольку гриль откидной, очистка станет чрезвычайно простой.</li><li>Функция JetDefrost Турбо разморозка.</li></ul><ul><li>Используйте уникальную систему JetDefrost 3D для эффективной и быстрой разморозки.</li><li>Функция "Разогрев" Быстрый разогрев.</li></ul><p>Эта функция обеспечит разогрев за считанные минуты.3D-Технология Приготовлено до совершенства.</p><ul><li>Революционная система 3D обеспечивает циркуляцию и трехмерное распределение тепла, так что вы всегда можете наслаждаться равномерно приготовленными блюдами одним нажатием кнопки.</li><li>Технология 6th Sense Уверенное приготовление пищи.</li></ul><p>С технологией 6th Sense ваша микроволновая печь автоматически устанавливает время, температуру и уровень энергопотребления.6th Sense меню Готовые рецепты.</p><ul><li>Выберите один из 62 запрограммированных рецептов, и ваша печь автоматически подберет лучшую функцию и отрегулирует температуру, уровень мощности и настройки времени, контролируя приготовление, чтобы вы могли наслаждаться идеальными блюдами.</li><li>Auto Clean Все, что вам необходимо сделать для простой и быстрой очистки микроволновой печи, - поставить в нее емкость с водой и активировать функцию очистки.</li></ul><ul><li>Сила природного пара за считанные минуты смягчит застарелые загрязнения, и вы сможете просто вытереть их чистой влажной тряпкой.</li><li>Блокировка от детейБезопасность в первую очередь.</li></ul><ul><li>Эта модель микроволновой печи Whirlpool имеет систему блокировки от детей, чтобы предотвратить использование прибора без присмотра взрослых.</li><li>Jet MenuГотовые настройки.</li></ul><p>Jet Menu предлагает вам ряд предварительно запрограммированных настроек для быстрого приготовления замороженной готовой еды.</p><ul><li>Просто выберите тип продукта, введите вес, и микроволновая печь сделает все остальное.</li><li>Функция Jet Start Чрезвычайно быстрый нагрев.</li></ul><ul><li>Функция Jet Start ускоряет нагрев до максимума за 30 секунд, обеспечивая идеальный температурный режим для разогрева еды с высоким содержанием воды, такой как бульоны или напитки.</li><li>Кварцевый гриль Многогранный опыт приготовления.</li></ul><p>Кварцевый гриль подогревает и готовит еду быстрее, чем традиционные инфракрасные грили. Он имеет высокую эффективность, уменьшает расходы энергии и очищается автоматически..</p>]]></description>
+<description_ua><![CDATA[<p>Об'єм 31 літр Більше місця для приготування кулінарних творінь.</p><ul><li>Ця мікрохвильова піч Whirlpool має об'єм 31 л, надаючи вам достатньо місця для втілення в життя нових рецептів.</li><li>Функція Crisp Неперевершено хрустка скоринка.</li></ul><ul><li>Мікрохвильова піч Whirlpool із функцією Crisp доповнена спеціальною тарілкою та гарантує вам приготування найхрусткішої піци, пирога або кіша.</li><li>Гриль Швидке приготування на грилі, швидке очищення.</li></ul><p>Потужний гриль забезпечить такі ж результати, як традиційна духова шафа.</p><ul><li>Оскільки гриль відкидний, очищення стане надзвичайно простим.</li><li>Функція JetDefrost Турбо розморозка.</li></ul><ul><li>Використовуйте унікальну систему JetDefrost 3D для ефективної і швидкої розморозки.</li><li>Функція "Розігрів" Швидкий розігрів.</li></ul><p>Ця функція забезпечить розігрів у лічені хвилини.3D-Технологія Приготовано до досконалості.</p><ul><li>Революційна система 3D забезпечує циркуляцію та трьохмірний розподіл тепла, тож ви завжди можете насолоджуватися рівномірно приготовленими стравами одним натисканням кнопки.</li><li>Технологія 6th Sense Впевнене приготування їжі.</li></ul><p>З технологією 6th Sense ваша мікрохвильова піч автоматично встановлює час, температуру і рівень енергоспоживання.6th Sense меню Готові рецепти.</p><ul><li>Виберіть один із 62 запрограмованих рецептів і ваша піч автоматично підбере найкращу функцію та відрегулює температуру, рівень потужності та налаштування часу, контролюючи приготування, щоб ви могли насолоджуватися ідеальними стравами.</li><li>Auto Clean Все, що вам необхідно зробити для простого та швидкого очищення мікрохвильової печі - поставити у неї ємність з водою та активувати функцію очищення.</li></ul><ul><li>Сила природньої пари у лічені хвилини пом'якшить застарілі забруднення і ви зможете просто витерти їх чистою вологою ганчіркою.</li><li>Блокування від дітейБезпека в першу чергу.</li></ul><ul><li>Ця модель мікрохвильової печі Whirlpool має систему блокування від дітей, щоб запобігти використанню приладу без нагляду дорослих.</li><li>Jet MenuГотові налаштування.</li></ul><p>Jet Menu пропонує вам ряд попередньо запрограмованих налаштувань для швидкого приготування замороженої готової їжі.</p><ul><li>Просто виберіть тип продукту, введіть вагу і мікрохвильова піч зробить все інше.</li><li>Функція Jet Start Надзвичайно швидкий нагрів.</li></ul><ul><li>Функція Jet Start прискорює нагрів до максимуму за 30 секунд, забезпечуючи ідеальний температурний режим для розігірву їжі з високим вмістом води, таку як бульйони або напої.</li><li>Кварцовий гриль Багатогранний досвід приготування.</li></ul><p>Кварцовий гриль підігріває і готує їжу швидше, ніж традиційні інфрачервоні грилі. Він має високу ефективність, зменшує витрати енергії і очищується автоматично..</p>]]></description_ua>
+<param name="Тип">Мікрохвильова піч</param>
+<param name="Колір">Чорний</param>
+<param name="Об`єм">31 л</param>
+<param name="Ширина">59,5 см</param>
+<param name="Керування">Електронне</param>
+<param name="Гриль">Так</param>
+<param name="Кількість рівнів">7</param>
+<param name="Тип НВЧ">Вбудована</param>
+<param name="Внутрішнє покриття">Емаль</param>
+<param name="Вага">27 кг</param>
+<param name="Висота">38,5 см</param>
+<param name="Глибина">46,8 см</param>
+<param name="Гарантія">36 місяців</param>
+</offer>
 <offer id="HT35461" available="true">
 <stock_quantity>1</stock_quantity>
 <price>4163.00</price>
@@ -99420,7 +99400,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35465" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>2297.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80155</categoryId>
@@ -99759,33 +99739,6 @@
 <param name="Потужність">1500 Вт</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
-<offer id="HT35523" available="true">
-<stock_quantity>1</stock_quantity>
-<price>1575.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80145</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000175931.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000175938.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000175933.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000175934.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000175935.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000175936.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000175937.jpg</picture>
-<vendor>Gorenje</vendor>
-<article>T850DPB</article>
-<name>Тостер Gorenje T850DPB (T850DPB)</name>
-<name_ua>Тостер Gorenje T850DPB (T850DPB)</name_ua>
-<description><![CDATA[<p>Идеальное угощение для любого случаяХрустящие тосты — это отличная основа для сладких и соленых бутербродов. Наслаждайтесь ими на завтрак, берите с собой в дорогу или устройте веселую вечеринку с тостами! Выдвижной поддон для крошекСекрет идеального тоста заключается в чистом тостере. Чтобы избежать горелого запаха, регулярно очищайте поддон от крошек, и на кухне будет пахнуть только свежими тостами. Размораживание и подогревРазмораживайте хлеб прямо из морозилки или подогревайте готовые тосты, чтобы легко намазывать на них сливочное масло и наслаждаться ароматом свежей выпечки! Два отделенияПоджаривайте сразу два тоста или ломтика хлеба размером до 12х12 сантиметров. Проявите кулинарную фантазию, и обычные тосты превратятся в прекрасный завтрак или перекус! Идеальный оттенокПросто поверните переключатель, чтобы выбрать степень обжаривания. Тостер также имеет функцию подогрева и размораживания. Вы можете остановить поджаривание в любой момент, если тост уже готов.</p>]]></description>
-<description_ua><![CDATA[<p>Ідеальне частування для будь-якого випадкуХрумкі тости — це відмінна основа для солодких і солоних бутербродів. Насолоджуйтесь ними на сніданок, беріть із собою в дорогу або влаштуйте веселу вечірку з тостами! Висувний піддон для крихтСекрет ідеального тосту полягає у чистому тостері. Щоб уникнути горілого запаху, регулярно очищайте піддон від крихт, і на кухні пахне лише свіжими тостами. Розморожування та підігрівРозморожуйте хліб прямо з морозилки або підігрівайте готові тости, щоб легко намазувати на них вершкове масло і насолоджуватися ароматом свіжої випічки! Два відділенняПідсмажуйте одразу два тости або скибочки хліба розміром до 12х12 сантиметрів. Виявіть кулінарну фантазію і звичайні тости перетворяться на чудовий сніданок або перекус! Ідеальний відтінокПросто поверніть перемикач, щоб вибрати ступінь засмаження. Тостер також має функцію підігріву і розморожування. Ви можете зупинити підсмажування будь-якої миті, якщо тост вже готовий.</p>]]></description_ua>
-<param name="Тип">Тостер</param>
-<param name="Колір">Чорний</param>
-<param name="Керування">Механічне</param>
-<param name="Матеріал корпусу">Пластик + метал</param>
-<param name="Кількість порцій за одне завантаження">2</param>
-<param name="Потужність">850 Вт</param>
-<param name="Кількість режимів приготування тостів">7</param>
-<param name="Гарантія">24 місяці</param>
-</offer>
 <offer id="HT35524" available="true">
 <stock_quantity>5</stock_quantity>
 <price>4368.00</price>
@@ -99839,7 +99792,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35537" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>26113.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80203</categoryId>
@@ -100094,38 +100047,6 @@
 <param name="Ємність чаші">0,3 л</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
-<offer id="HT35581" available="true">
-<stock_quantity>2</stock_quantity>
-<price>13600.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80133</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000175011.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000175012.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000175013.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000175014.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000175015.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000175016.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000175017.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000175018.jpg</picture>
-<vendor>Saturn</vendor>
-<article>ST-09HR/HB</article>
-<name>Кондиционер Saturn ST-09HR/HB (ST-09HR/HB)</name>
-<name_ua>Кондиціонер Saturn ST-09HR/HB (ST-09HR/HB)</name_ua>
-<description><![CDATA[<p>Кондиционер Saturn ST-09HR/HB — идеальный микроклимат для небольших помещенийИнверторный кондиционер Saturn ST-09HR/HB — это эффективное решение для создания комфортного климата в помещениях до 25 м².</p><ul><li>Он обеспечивает быстрое охлаждение летом и стабильный обогрев в холодный период, работая экономно и тихо.</li><li>Охлаждение и обогрев — круглый годКондиционер поддерживает все основные режимы:охлаждение в жаркую погодуобогрев в межсезонье и зимойосушение воздуха при повышенной влажностиОдин прибор — комфорт в любое время годаЭффективный обогрев зимойБлагодаря системе Heating Belt (подогрев поддона компрессора):стабильная работа при низких температурахзащита от обмерзанияэффективный обогрев даже в холодное времяОтлично подходит как дополнительный источник теплаИнверторная технология — тишина и экономияИнверторный компрессор:снижает потребление электроэнергииподдерживает стабильную температуруработает тише обычных моделейКласс энергоэффективности: A++ (охлаждение) / A+ (обогрев)Быстрый результат — режим TurboФункция Turbo позволяет:быстро охладить комнатубыстро нагреть помещениеМаксимальный комфорт за считанные минутыЭнергосбережение с режимом ECOРежим ECO:оптимизирует работу кондиционераснижает расходы электроэнергииподдерживает комфортный микроклиматОсушение воздухаснижает уровень влажностипредотвращает появление плесениулучшает самочувствиеУмные функциитаймер на 24 часа — работа по расписаниюавтодиагностика — контроль состояния системыудобное управлениеСовременный хладагент R32высокая эффективностьэкологичностьлучшая производительностьОсновные характеристики:Площадь помещения: до 25 м²Мощность охлаждения: 2500 ВтМощность обогрева: 2600 ВтТип компрессора: инверторныйКласс энергоэффективности: A++ / A+Хладагент: R32Идеально подходит для: спальни; детской комнаты; небольшой гостиной; офисаПочему стоит выбрать именно этот кондиционер?; оптимальный для небольших помещений; экономный в использовании; работает на обогрев зимой; тихая работаКондиционер Saturn ST-09HR/HB — идеальный микроклимат для небольших помещенийИнверторный кондиционер Saturn ST-09HR/HB — это эффективное решение для создания комфортного климата в помещениях до 25 м².</li><li>Охлаждение и обогрев — круглый годКондиционер поддерживает все основные режимы:охлаждение в жаркую погодуобогрев в межсезонье и зимойосушение воздуха при повышенной влажностиОдин прибор — комфорт в любое время годаЭффективный обогрев зимойБлагодаря системе Heating Belt (подогрев поддона компрессора):стабильная работа при низких температурахзащита от обмерзанияэффективный обогрев даже в холодное времяОтлично подходит как дополнительный источник теплаИнверторная технология — тишина и экономияИнверторный компрессор:снижает потребление электроэнергииподдерживает стабильную температуруработает тише обычных моделейКласс энергоэффективности: A++ (охлаждение) / A+ (обогрев)Быстрый результат — режим TurboФункция Turbo позволяет:быстро охладить комнатубыстро нагреть помещениеМаксимальный комфорт за считанные минутыЭнергосбережение с режимом ECOРежим ECO:оптимизирует работу кондиционераснижает расходы электроэнергииподдерживает комфортный микроклиматОсушение воздухапредотвращает появление плесениулучшает самочувствиеУмные функциитаймер на 24 часа — работа по расписаниюавтодиагностика — контроль состояния системыудобное управлениеСовременный хладагент R32высокая эффективностьэкологичностьлучшая производительностьОсновные характеристики:Площадь помещения: до 25 м²Мощность охлаждения: 2500 ВтМощность обогрева: 2600 ВтТип компрессора: инверторныйКласс энергоэффективности: A++ / A+Хладагент: R32Идеально подходит для: спальни; детской комнаты; небольшой гостиной; офисаПочему стоит выбрать именно этот кондиционер?; оптимальный для небольших помещений; экономный в использовании; работает на обогрев зимой; тихая работа</li></ul>]]></description>
-<description_ua><![CDATA[<p>Кондиціонер Saturn ST-09HR/HB — ідеальний мікроклімат для невеликих приміщеньІнверторний кондиціонер Saturn ST-09HR/HB — це ефективне рішення для створення комфортного клімату в приміщеннях до 25 м².</p><ul><li>Він забезпечує швидке охолодження влітку та стабільний обігрів у холодний період, працюючи економно й тихо.</li><li>Охолодження та обігрів — цілий рікКондиціонер підтримує всі основні режими:охолодження у спекотну погодуобігрів у міжсезоння та взимкуосушення повітря при підвищеній вологостіОдин прилад — комфорт у будь-яку пору рокуЕфективний обігрів узимкуЗавдяки системі Heating Belt (підігрів піддона компресора):стабільна робота при низьких температурахзахист від обмерзанняефективний обігрів навіть у холодну поруЧудово підходить як додаткове джерело теплаІнверторна технологія — тиша та економіяІнверторний компресор:знижує споживання електроенергіїпідтримує стабільну температурупрацює тихіше за звичайні моделіКлас енергоефективності: A++ (охолодження) / A+ (обігрів)Швидкий результат — режим TurboФункція Turbo дозволяє:швидко охолодити кімнатушвидко нагріти приміщенняМаксимальний комфорт за лічені хвилиниЕнергозбереження з режимом ECOРежим ECO:оптимізує роботу кондиціонеразнижує витрати електроенергіїпідтримує комфортний мікрокліматОсушення повітрязнижує рівень вологостізапобігає появі пліснявипокращує самопочуттяРозумні функціїтаймер на 24 години — робота за розкладомавтодіагностика — контроль стану системизручне керуванняСучасний холодоагент R32висока ефективністьекологічністькраща продуктивністьОсновні характеристики:Площа приміщення: до 25 м²Потужність охолодження: 2500 ВтПотужність обігріву: 2600 ВтТип компресора: інверторнийКлас енергоефективності: A++ / A+Холодоагент: R32Ідеально підходить для: спальні; дитячої кімнати; невеликої вітальні; офісуЧому варто обрати саме цей кондиціонер?; оптимальний для невеликих приміщень; економний у використанні; працює на обігрів узимку; тиха роботаКондиціонер Saturn ST-09HR/HB — ідеальний мікроклімат для невеликих приміщеньІнверторний кондиціонер Saturn ST-09HR/HB — це ефективне рішення для створення комфортного клімату в приміщеннях до 25 м².</li><li>Охолодження та обігрів — цілий рікКондиціонер підтримує всі основні режими:охолодження у спекотну погодуобігрів у міжсезоння та взимкуосушення повітря при підвищеній вологостіОдин прилад — комфорт у будь-яку пору рокуЕфективний обігрів узимкуЗавдяки системі Heating Belt (підігрів піддона компресора):стабільна робота при низьких температурахзахист від обмерзанняефективний обігрів навіть у холодну поруЧудово підходить як додаткове джерело теплаІнверторна технологія — тиша та економіяІнверторний компресор:знижує споживання електроенергіїпідтримує стабільну температурупрацює тихіше за звичайні моделіКлас енергоефективності: A++ (охолодження) / A+ (обігрів)Швидкий результат — режим TurboФункція Turbo дозволяє:швидко охолодити кімнатушвидко нагріти приміщенняМаксимальний комфорт за лічені хвилиниЕнергозбереження з режимом ECOРежим ECO:оптимізує роботу кондиціонеразнижує витрати електроенергіїпідтримує комфортний мікрокліматОсушення повітрязапобігає появі пліснявипокращує самопочуттяРозумні функціїтаймер на 24 години — робота за розкладомавтодіагностика — контроль стану системизручне керуванняСучасний холодоагент R32висока ефективністьекологічністькраща продуктивністьОсновні характеристики:Площа приміщення: до 25 м²Потужність охолодження: 2500 ВтПотужність обігріву: 2600 ВтТип компресора: інверторнийКлас енергоефективності: A++ / A+Холодоагент: R32Ідеально підходить для: спальні; дитячої кімнати; невеликої вітальні; офісуЧому варто обрати саме цей кондиціонер?; оптимальний для невеликих приміщень; економний у використанні; працює на обігрів узимку; тиха робота</li></ul>]]></description_ua>
-<param name="Тип">Кондиціонер</param>
-<param name="Колір">Білий</param>
-<param name="Ширина">78.6 см</param>
-<param name="Керування">Пульт</param>
-<param name="Площа обслуговування">до 25 м кв</param>
-<param name="Встановлення">Настільний</param>
-<param name="Матеріал корпусу">Пластик</param>
-<param name="Тип компресора">Інверторний</param>
-<param name="Тип кондиціонера">Спліт-система</param>
-<param name="БТЕ/BTU">9</param>
-<param name="Вага">23 кг</param>
-<param name="Гарантія">36 місяців</param>
-</offer>
 <offer id="HT35582" available="true">
 <stock_quantity>1</stock_quantity>
 <price>15813.00</price>
@@ -100223,6 +100144,36 @@
 <param name="Тип">Пральний гель</param>
 <param name="Об`єм">6 л</param>
 <param name="Гарантія">24 місяці</param>
+</offer>
+<offer id="HT35598" available="true">
+<stock_quantity>2</stock_quantity>
+<price>29625.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>80124</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000172531.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000172532.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000172533.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000172534.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000172535.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000172536.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000172539.jpg</picture>
+<vendor>Samsung</vendor>
+<article>WW90DG6G94LBUA</article>
+<name>Стиральная машина Samsung WW90DG6G94LBUA (WW90DG6G94LBUA)</name>
+<name_ua>Пральна машина Samsung WW90DG6G94LBUA (WW90DG6G94LBUA)</name_ua>
+<description><![CDATA[<p>Стирка без лишних расходовКласс энергоэффективности А -10%Стирайте одежду с меньшим энергопотреблением. Стиральная машина Samsung является энергоэффективной, ее показатели даже превышают минимальные требования к энергоэффективности для класса A на 10%.</p><ul><li>Инновационные технологии повышают эффективность и сокращают время стирки, что уменьшает потребление энергии.</li><li>Умная и деликатная стиркаAI EcobubbleНаслаждайтесь более эффективной стиркой с функцией AI Ecobubble*.</li></ul><p>Она создает пузырьки, которые удаляют на 24% больше загрязнений даже при низких температурах, экономя 70% энергии и обеспечивая на 45.5% лучший уход за тканью по сравнению с предыдущими моделями машин без технологии Ecobubble, без снижения качества стирки.</p><ul><li>Она также определяет тип ткани и оптимизирует количество пузырьков, время стирки, температуру и скорость отжима.</li><li>Тщательная очисткаТехнология Bubble ShotТщательно очищает одежду, экономя время, энергию и воду.</li></ul><p>Технология Bubble Shot замачивает белье, распыляя воду сверху, благодаря чему используется до 20% меньше воды, что увеличивает плотность стирального средства.</p><ul><li>Это повышает качество стирки, сокращает продолжительность цикла на 25% и потребляет меньше энергии.</li><li>Умно и тщательноAI WashТщательно стирайте одежду, используя меньше воды и моющего средства.</li></ul><ul><li>Функция AI Wash определяет вес, мягкость ткани и уровень загрязнения и соответственно регулирует количество воды и моющего средства, а также время замачивания, полоскания и отжима.</li><li>Стирка за 39 минутСуперскоростьСократите время стирки и получите более чистую одежду.</li></ul><p>Просто выберите функцию QuickDrive, чтобы благодаря функции Суперскорость выстирать полностью загруженную машину всего за 39 минут.</p><ul><li>Технология Ecobubble обеспечивает мощную очистку, а время полоскания сокращается благодаря Speed Spray.</li><li>Уменьшает количество микропластикаЦикл «Меньше микрофибры»Цикл «Меньше микрофибры» помогает уменьшить количество микропластика, который попадает в сливную воду во время стирки.</li></ul><p>Регулируя скорость оборотов и интенсивность стирки, цикл «Меньше микрофибры» уменьшает количество микрофибры, попадающей в сливную воду, до 54 %Интенсивная очисткаФункция Bubble SoakОдежда станет безупречно чистой, даже если она была довольно грязной. Функция Bubble Soak помогает удалить самые стойкие пятна, например следы крови, чая, вина, макияжа и травы. Одежда тщательно пропитывается активными пузырьками пены, благодаря чему все загрязнения и пятна ослабляются и удаляются.</p>]]></description>
+<description_ua><![CDATA[<p>Прання без зайвих витратКлас енергоефективності А -10%Періть одяг із меншим енергоспоживанням. Пральна машина Samsung є енергоефективною, її показники навіть перевищують мінімальні вимоги до енергоефективності для класу A на 10%.</p><ul><li>Інноваційні технології підвищують ефективність та скорочують час прання, що зменшує споживання енергії.</li><li>Розумне та делікатне пранняAI EcobubbleНасолоджуйтесь ефективнішим пранням із функцією AI Ecobubble*.</li></ul><p>Вона створює бульбашки, які видаляють на 24% більше забруднень навіть за низьких температур, заощаджуючи 70% енергії та забезпечуючи на 45.5% кращий догляд за тканиною, порівняно з попередніми моделями машин без технології Ecobubble, без зниження якості прання.</p><ul><li>Вона також визначає тип тканини та оптимізує кількість бульбашок, час прання, температуру та швидкість віджимання.</li><li>Ретельне очищенняТехнологія Bubble ShotРетельно очищує одяг, заощаджуючи час, енергію та воду.</li></ul><p>Технологія Bubble Shot замочує білизну, розпилюючи воду зверху, завдяки чому використовується до 20% менше води, що збільшує щільність прального засобу.</p><ul><li>Це підвищує якість прання, скорочує тривалість циклу на 25% і споживає менше енергії.</li><li>Розумно та ретельноAI WashРетельно періть одяг, використовуючи менше води та мийного засобу.</li></ul><ul><li>Функція AI Wash визначає вагу, м'якість тканини та рівень забруднення і відповідно регулює кількість води та мийного засобу, а також час замочування, полоскання та віджимання.</li><li>Прання за 39 хвилинСупершвидкістьСкоротіть час прання та отримайте чистіший одяг.</li></ul><p>Просто виберіть функцію QuickDrive, щоб завдяки функції Супершвидкість випрати повністю завантажену машину лише за 39 хвилин.</p><ul><li>Технологія Ecobubble забезпечує потужне очищення, а час полоскання скорочується завдяки Speed Spray.</li><li>Зменшує кількість мікропластикуЦикл «Менше мікрофібри»Цикл «Менше мікрофібри» допомагає зменшити кількість мікропластику, який потрапляє у зливну воду під час прання.</li></ul><p>Регулюючи швидкість обертів та інтенсивність прання, цикл «Менше мікрофібри» зменшує кількість мікрофібри, що потрапляє у зливну воду, до 54 %Інтенсивне очищенняФункція Bubble SoakОдяг стане бездоганно чистим, навіть якщо він був досить брудним. Функція Bubble Soak допомагає видалити найстійкіші плями, наприклад сліди крові, чаю, вина, макіяжу та трави. Одяг ретельно просочується активними бульбашками піни, завдяки чому всі забруднення та плями послаблюються та видаляються.</p>]]></description_ua>
+<param name="Тип">Пральна машина</param>
+<param name="Колір">Чорний</param>
+<param name="Ширина">60 см</param>
+<param name="Керування">Електронне</param>
+<param name="Клас енергоспоживання">А+++</param>
+<param name="Макс. швидкість віджиму">1400 об/хв</param>
+<param name="Тип пральної машини">Автомат</param>
+<param name="Двигун">Інверторний</param>
+<param name="Висота">85 см</param>
+<param name="Глибина">48 см</param>
+<param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT35600" available="true">
 <stock_quantity>1</stock_quantity>
@@ -101089,7 +101040,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35719" available="true">
-<stock_quantity>27</stock_quantity>
+<stock_quantity>25</stock_quantity>
 <price>6063.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80037</categoryId>
@@ -102169,7 +102120,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35820" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>11238.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80131</categoryId>
@@ -102574,7 +102525,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35862" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>3832.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80162</categoryId>
@@ -103058,6 +103009,7 @@
 <currencyId>UAH</currencyId>
 <categoryId>80155</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000181921.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000181924.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000181926.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000181928.jpg</picture>
 <vendor>Rotex</vendor>
@@ -103342,7 +103294,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35955" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>14463.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80203</categoryId>
@@ -103630,7 +103582,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT36000" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>2707.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81229</categoryId>
@@ -103659,36 +103611,6 @@
 <param name="Час роботи на одному заряді">120 хв</param>
 <param name="Матеріал леза">Нержавіюча сталь</param>
 <param name="Гарантія">24 місяці</param>
-</offer>
-<offer id="HT36002" available="true">
-<stock_quantity>1</stock_quantity>
-<price>4004.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80007</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000183221.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000183222.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000183223.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000183224.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000183225.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000183226.jpg</picture>
-<vendor>HP</vendor>
-<article>Envy 6110e 714J3B</article>
-<name>МФУ HP Envy 6110e (Envy 6110e 714J3B)</name>
-<name_ua>МФУ HP Envy 6110e (Envy 6110e 714J3B)</name_ua>
-<description><![CDATA[<p>МФУ HP Envy 6110e (714J3B) – ваш идеальный партнёр для печатиМФУ HP Envy 6110e – это универсальное решение для дома и офиса, которое сочетает в себе функции печати, копирования и сканирования. Благодаря термической технологии печати вы получаете яркие цвета и высокое качество изображений. Максимальное разрешение до 4800 x 1200 DPI обеспечивает чёткость и детализацию ваших документов и фотографий. Особенности, которые стоит знатьЭто устройство поддерживает беспроводную печать через Wi-Fi, что позволяет вам печатать из любого места в вашем доме или офисе. С функцией автоматической двусторонней печати вы сможете сэкономить бумагу и время. Кроме того, HP Envy 6110e имеет встроенный дисплей, который упрощает навигацию и управление устройством. Помимо впечатляющего качества печати, HP Envy 6110e предлагает удобство использования и экономию ресурсов. Он поддерживает различные форматы бумаги, включая A4, A5, A6, а также фотобумагу. Благодаря своей компактной конструкции это МФУ легко впишется в любой интерьер, а его стильный белый цвет добавляет элегантности.</p>]]></description>
-<description_ua><![CDATA[<p>БФП HP Envy 6110e (714J3B) – ваш ідеальний партнер для друкуБФП HP Envy 6110e – це універсальне рішення для дому та офісу, яке поєднує в собі функції друку, копіювання та сканування. Завдяки термічній технології друку, ви отримуєте яскраві кольори і високу якість зображень. Максимальна роздільна здатність до 4800 x 1200 DPI забезпечує чіткість і деталізацію ваших документів і фотографій. Особливості, які варто знатиЦей пристрій підтримує бездротовий друк через Wi-Fi, що дозволяє вам друкувати з будь-якого місця у вашій оселі або офісі. З функцією автоматичного двостороннього друку ви зможете зекономити папір та час. Крім того, HP Envy 6110e має вбудований дисплей, що спрощує навігацію і управління пристроєм. Окрім вражаючої якості друку, HP Envy 6110e пропонує зручність використання та економію ресурсів. Він підтримує різноманітні формати паперу, включаючи A4, A5, A6, а також фотопапір. Завдяки своїй компактній конструкції, цей БФП легко впишеться в будь-який інтер'єр, а його стильний білий колір додає елегантності.</p>]]></description_ua>
-<param name="Тип">МФУ</param>
-<param name="Колір">Білий</param>
-<param name="Матеріал корпусу">Пластик</param>
-<param name="Wi-Fi">Так</param>
-<param name="Стандарти зв&apos;язку">Wi-Fі</param>
-<param name="Максимальний формат друку">4800Х1200dpi</param>
-<param name="Технологія друку">Струменева</param>
-<param name="Тип друку">Кольоровий</param>
-<param name="Тип принтера">БФП</param>
-<param name="Тип сканера">Планшетний</param>
-<param name="Вага">5,13 кг</param>
-<param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT36005" available="true">
 <stock_quantity>1</stock_quantity>
@@ -104477,7 +104399,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT36054" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>3091.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80180</categoryId>
@@ -105299,31 +105221,6 @@
 <param name="Вага">9.6 кг</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
-<offer id="HT36121" available="true">
-<stock_quantity>1</stock_quantity>
-<price>10057.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80122</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000186892.jpg</picture>
-<vendor>MEDISON</vendor>
-<article>GG 5577 BL</article>
-<name>Плита газовая MEDISON GG 5577 BL (GG 5577 BL)</name>
-<name_ua>Плита газова MEDISON GG 5577 BL (GG 5577 BL)</name_ua>
-<description><![CDATA[<p>Газовая плита Medison GG5577BL – это надежное и функциональное решение для вашей кухни, которое обеспечивает быстрое и эффективное приготовление разнообразных блюд.</p><ul><li>Она идеально подходит для ежедневного использования, сочетая в себе современный дизайн и высокую производительность.</li><li>Ключевые преимущества:Эффективное приготовление: Быстрый нагрев и точный контроль температуры.</li><li>Современный дизайн: Элегантный вид, который гармонично впишется в любой интерьер.</li><li>Простота в уходе: Легко очищаемые поверхности.</li><li>Долговечность: Высококачественные материалы обеспечивают длительный срок службы.</li><li>Удобство: Эргономичные ручки и интуитивно понятное управление.</li><li>Технические характеристики:Тип: Газовая плитаКоличество конфорок: 4Тип варочной поверхности: Эмалированная стальТип духовки: ГазоваяУправление: МеханическоеЦвет: Черный.</li></ul><p>Размеры (ВхШхГ): 85 x 50 x 55 см (ориентировочно)Комплектация:Газовая плита Medison GG5577BLПротивень для выпеканияРешетка для духовки Инструкция по эксплуатации Состояние товара: Новый Выбирая газовую плиту Medison GG5577BL, вы получаете надежного помощника на кухне, который будет служить вам долгие годы, обеспечивая комфорт и практичность в приготовлении любимых блюд.</p>]]></description>
-<description_ua><![CDATA[<p>Газова плита Medison GG5577BL – це надійне та функціональне рішення для вашої кухні, що забезпечує швидке та ефективне приготування різноманітних страв.</p><ul><li>Вона ідеально підходить для щоденного використання, поєднуючи в собі сучасний дизайн та високу продуктивність.</li><li>Ключові переваги:Ефективне приготування: Швидкий нагрів та точний контроль температури.</li><li>Сучасний дизайн: Елегантний вигляд, що гармонійно впишеться в будь-який інтер'єр.</li><li>Простота у догляді: Легко очищувані поверхні.</li><li>Довговічність: Високоякісні матеріали забезпечують тривалий термін служби.</li><li>Зручність: Ергономічні ручки та інтуїтивно зрозуміле керування.</li><li>Технічні характеристики:Тип: Газова плитаКількість конфорок: 4Тип варильної поверхні: Емальована стальТип духовки: ГазоваКерування: МеханічнеКолір: Чорний.</li></ul><p>Розміри (ВхШхГ): 85 x 50 x 55 см (орієнтовно)Комплектація:Газова плита Medison GG5577BLДеко для випіканняРешітка для духовки Інструкція з експлуатації Стан товару: Новий Обираючи газову плиту Medison GG5577BL, ви отримуєте надійного помічника на кухні, який служитиме вам довгі роки, забезпечуючи комфорт та практичність у приготуванні улюблених страв.</p>]]></description_ua>
-<param name="Тип">Плита газова</param>
-<param name="Колір">Чорний</param>
-<param name="Ширина">50 см</param>
-<param name="Керування">Механічне</param>
-<param name="Об&apos;єм духовки">54 л</param>
-<param name="Тип духової шафи">Газова</param>
-<param name="Тип варильної панелі">Газова</param>
-<param name="Газ-контроль конфорок">Так</param>
-<param name="Кількість конфорок">4</param>
-<param name="Матеріал решіток">Емальована сталь</param>
-<param name="Висота">85 см</param>
-<param name="Гарантія">12 місяців</param>
-</offer>
 <offer id="HT36124" available="true">
 <stock_quantity>2</stock_quantity>
 <price>29688.00</price>
@@ -105409,6 +105306,40 @@
 <param name="Потужність">750Вт</param>
 <param name="Вага">0.85 кг</param>
 <param name="Гарантія">24 місяці</param>
+</offer>
+<offer id="HT36135" available="true">
+<stock_quantity>5</stock_quantity>
+<price>28125.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>80124</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000186371.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000186372.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000186373.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000186374.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000186375.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000186376.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000186377.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000186378.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000186379.jpg</picture>
+<vendor>LG</vendor>
+<article>F2X5PS5W</article>
+<name>Стиральная машина LG F2X5PS5W (F2X5PS5W)</name>
+<name_ua>Пральна машина LG F2X5PS5W (F2X5PS5W)</name_ua>
+<description><![CDATA[<p>Стиральная машина LG F2X5PS5W — это современная узкая модель с фронтальной загрузкой, которая сочетает высокую эффективность стирки, интеллектуальные технологии и экономное потребление ресурсов.</p><ul><li>Благодаря загрузке до 8 кг белья и компактной глубине 47,5 см она станет отличным выбором для квартир и домов, где важно рационально использовать пространство без потери функциональности.</li><li>Модель оснащена инверторным двигателем Inverter Direct Drive с прямым приводом, который обеспечивает тихую работу, сниженный уровень вибрации и длительный срок службы.</li></ul><p>Технология AI DD автоматически определяет тип и вес тканей, подбирая оптимальные параметры стирки для более бережного ухода за вещами.</p><ul><li>Для быстрой и качественной очистки одежды предусмотрена функция TurboWash 360°, которая позволяет сократить продолжительность цикла без потери эффективности.</li><li>Технология Steam использует пар для более глубокой очистки тканей и уменьшения количества аллергенов, обеспечивая дополнительный комфорт во время стирки.</li></ul><p>Пользователям доступны 12 программ, среди которых AI Wash, быстрая стирка за 14 минут, TurboWash 39, режимы для спортивной одежды, шерсти, смешанных тканей и гипоаллергенная стирка.</p><ul><li>Функция «Добавить вещи» позволяет дозагрузить забытые вещи уже после запуска программы.</li><li>Благодаря поддержке LG ThinQ стиральной машиной можно управлять через Wi-Fi со смартфона, контролируя процесс стирки и используя дополнительные интеллектуальные возможности.</li></ul><p>Модель также оснащена системой контроля напряжения в диапазоне 174–400 В, автоматическим перезапуском после восстановления электропитания и разборным барабаном для более удобного обслуживания.</p><ul><li>Украинский язык панели управления и стильный черный люк делают использование еще комфортнее.</li><li>LG F2X5PS5W сочетает вместительный барабан на 58 литров, современные технологии ухода за одеждой, энергоэффективность класса А и удобное дистанционное управление, обеспечивая качественную стирку и комфортное использование каждый день.</li></ul>]]></description>
+<description_ua><![CDATA[<p>Пральна машина LG F2X5PS5W — це сучасна вузька модель із фронтальним завантаженням, яка поєднує високу ефективність прання, інтелектуальні технології та економне споживання ресурсів.</p><ul><li>Завдяки завантаженню до 8 кг білизни та компактній глибині 47,5 см вона стане чудовим вибором для квартир і будинків, де важливо раціонально використовувати простір без втрати функціональності.</li><li>Модель оснащена інверторним двигуном Inverter Direct Drive з прямим приводом, який забезпечує тиху роботу, зменшений рівень вібрації та тривалий термін служби.</li></ul><p>Технологія AI DD автоматично визначає тип і вагу тканин, підбираючи оптимальні параметри прання для більш дбайливого догляду за речами.</p><ul><li>Для швидкого та якісного очищення одягу передбачена функція TurboWash 360°, яка дозволяє скоротити тривалість циклу без втрати ефективності.</li><li>Технологія Steam використовує пару для глибшого очищення тканин і зменшення кількості алергенів, забезпечуючи додатковий комфорт під час прання.</li></ul><p>Користувачам доступні 12 програм, серед яких AI Wash, швидке прання за 14 хвилин, TurboWash 39, режими для спортивного одягу, вовни, змішаних тканин та гіпоалергенне прання.</p><ul><li>Функція «Додати речі» дозволяє дозавантажити забуті речі вже після запуску програми.</li><li>Завдяки підтримці LG ThinQ пральною машиною можна керувати через Wi-Fi зі смартфона, контролюючи процес прання та використовуючи додаткові інтелектуальні можливості.</li></ul><p>Модель також оснащена системою контролю напруги в діапазоні 174–400 В, автоматичним перезапуском після відновлення електроживлення та розбірним барабаном для зручнішого обслуговування.</p><ul><li>Українська мова панелі керування та стильний чорний люк роблять використання ще комфортнішим.</li><li>LG F2X5PS5W поєднує місткий барабан на 58 літрів, сучасні технології догляду за одягом, енергоефективність класу А та зручне дистанційне керування, забезпечуючи якісне прання та комфортне користування кожного дня.</li></ul>]]></description_ua>
+<param name="Тип">Пральна машина</param>
+<param name="Колір">Білий</param>
+<param name="Ширина">60 см</param>
+<param name="Керування">Електронно-механічне</param>
+<param name="Клас енергоспоживання">А</param>
+<param name="Макс. швидкість віджиму">1200 об/хв</param>
+<param name="Тип двигуна">Інверторний</param>
+<param name="Привід">Прямий</param>
+<param name="Кількість програм">12</param>
+<param name="Вага">59 кг</param>
+<param name="Висота">85 см</param>
+<param name="Глибина">47,5 см</param>
+<param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT36138" available="true">
 <stock_quantity>2</stock_quantity>
@@ -105655,7 +105586,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT36159" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>3898.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>112986</categoryId>
@@ -106870,7 +106801,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT36238" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>4322.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80162</categoryId>
@@ -107114,32 +107045,6 @@
 <param name="Розмір">11 х 24 х 24.6 см</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
-<offer id="HT4832" available="true">
-<stock_quantity>1</stock_quantity>
-<price>1170.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>268764</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000002037_754830.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000002037_7845934-1653386007.jpg</picture>
-<vendor>Rotex</vendor>
-<article>RSB35-P</article>
-<name>Весы детские электронные Rotex RSB35-P (RSB35-P)</name>
-<name_ua>Ваги дитячі електронні Rotex RSB35-P (RSB35-P)</name_ua>
-<description><![CDATA[<p>Наблюдайте, как растет ваш малыш Ежедневное увеличение массы у маленьких детей необходимо фиксировать, чтобы иметь представление о развитии ребенка. Детские весы Rotex RSB35-P приспособлены для этой цели как нельзя лучше. Простые в эксплуатации, оснащенные дополнительными функциями, имеющие лаконичный классический дизайн, они станут достойным пополнением в доме, где появился младенец. Удобный для взвешивания корпус В работе с детьми важно не напугать малыша. Холодные весы вполне могут стать раздражающим фактором. Но только не детские весы Rotex RSB35-P! Их пластиковый идеально гладкий корпус не раздражает кожу низкой температурой, приятен телу. Овальная вытянутая форма позволяет расположить малыша в удобной позиции. Корпус прочный и надежный. Автоматические функции Модель имеет несколько дополнений для автоматического взаимодействия. Вам не нужно отключать весы - они это сделают самостоятельно. Точно так же происходит автоматическое обнуление результатов, подготавливая прибор к новой сессии взвешивания. Индикаторы перегрузки и разряда Максимально допустимый вес для представленной модели составляет 20 кг. Этого показателя вполне достаточно для измерения массы в первые несколько лет. Перегрузка техники лишним весом грозит снижением чувствительности датчика, что может привести к неточным измерениям. Именно поэтому весы имеют индикатор, сигнализирующий о перегрузке. Также эти весы снабжены индикатором контроля заряда, который срабатывает, когда изделие имеет слишком низкий уровень энергии. Это дает своевременную возможность его восполнить. Приспособьте весы под любые нужды Точность измерений находится на высоте (шаг составляет всего 10 г). Поэтому, если есть желание, прибор можно использовать не только для контроля массы новорожденных. А функция обнуления тары позволяет взвешивать любые предметы (сыпучие и жидкие продукты, любую еду и вещества в разнообразной форме) без необходимости вычитания веса тарелки.</p>]]></description>
-<description_ua><![CDATA[<p>Спостерігайте як росте ваш малюк Щоденне збільшення маси у маленьких дітей необхідно фіксувати, щоб мати уявлення про розвиток дитини. Дитячі ваги Rotex RSB35-P пристосовані для цієї мети як не можна краще. Прості в експлуатації, забезпечені додатковими функціями, які мають лаконічний класичний дизайн, вони стануть гідним поповненням в будинку, де з'явилось немовля. Зручний для зважування корпус У роботі з дітьми важливо не налякати малюка. Холодні ваги цілком можуть стати дратівливим чинником. Але тільки не дитячі ваги Rotex RSB35-P! Їх пластиковий ідеально гладкий корпус не подразнює шкіру низькою температурою, приємний тілу. Овальна витягнута форма дозволяє розташувати малюка в зручній позиції. Корпус міцний і надійний. Автоматичні функції Модель має декілька доповнень для автоматичної взаємодії. Вам не потрібно відключати ваги - вони це зроблять самостійно. Точно також відбувається автоматичне занулення результатів, готуючи прилад до нової сесії зважування. Індикатори перевантаження і розряду Максимально допустима вага для представленої моделі становить 20 кг. Цього показника цілком достатньо для вимірювання маси в перші кілька років. Перевантажені техніки зайвою вагою загрожує зниженням чутливості датчика, що може привести до неточних вимірах. Саме тому ваги мають індикатор, що сигналізує про перевантаження. Також ці ваги забезпечені індикатором контролю заряду, який спрацьовує, коли виріб має занадто низький рівень енергії. Це дає своєчасну можливість її заповнювати. Пристосуйте ваги під будь-які потреби Точність вимірювань знаходиться на висоті (крок становить всього 10 г). Тому, якщо є охота, прилад можна використовувати не тільки для контролю маси новонароджених. А функція занулення тари дозволяє зважувати будь-які предмети (сипучі та рідкі продукти, будь-яку їжу і речовини в різноманітній формі) без необхідності вирахування ваги тарілки.</p>]]></description_ua>
-<param name="Тип">Ваги дитячі електронні</param>
-<param name="Колір">Білий</param>
-<param name="Призначення">Побутове</param>
-<param name="Стан">Новий</param>
-<param name="Конструкція">Пласка платформа</param>
-<param name="Матеріал платформи">Пластик</param>
-<param name="Тип ваг">Електронні</param>
-<param name="Матеріал корпусу">Пластик</param>
-<param name="Максимальне навантаження, кг">20 кг</param>
-<param name="Вага">1.8 кг</param>
-<param name="Розмір">3 x 32 x 54.7 см</param>
-<param name="Гарантія">12 місяців</param>
-</offer>
 <offer id="HT4846" available="true">
 <stock_quantity>2</stock_quantity>
 <price>378.00</price>
@@ -107277,7 +107182,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT5793" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>5313.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80131</categoryId>
@@ -107307,7 +107212,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT5831" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>821.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80180</categoryId>
@@ -107482,35 +107387,6 @@
 <param name="Насадка для шинковки/тертки">Так</param>
 <param name="Вага">3.5 кг</param>
 <param name="Розмір">360 х 295 х 180 мм</param>
-<param name="Гарантія">12 місяців</param>
-</offer>
-<offer id="HT6644" available="true">
-<stock_quantity>1</stock_quantity>
-<price>887.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80156</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_b9cab564-6375-11e8-a892-8c89a59571bd.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000000967_10719104.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000000967_10719116.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000000967_10719129.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000000967_RHM200-K-5.jpg</picture>
-<vendor>Rotex</vendor>
-<article>RHM200-K</article>
-<name>Миксер Rotex RHM200-K (RHM200-K)</name>
-<name_ua>Міксер Rotex RHM200-K (RHM200-K)</name_ua>
-<description><![CDATA[<p>Миксер Rotex RHM 200-K - готовьте с удовольствием! Удобный в использовании миксер быстро и легко поможет приготовить любимые вкусные блюда: пироги, кексы, сливки, муссы, йогурты и т.д., процесс приготовления которых предполагает взбивание. Rotex RHM200-K компактный и очень простой в использовании. Эта модель имеет массу преимуществ, которые помогут в приготовлении разнообразных блюд: высокая мощность, выбор скоростных режимов работы, насадки для замешивания теста и взбивания продуктов. Современный миксер Rotex RHM200-K эффективно сочетает в себе компактные размеры с высокой мощностью и универсальностью. Большое количество скоростей позволяет невероятно точно регулировать силу смешивания в зависимости от поставленной задачи. Стильный ручной миксер компании ROTEX имеет две насадки для взбивания, две для замешивания теста и блендерную ножку. ROTEX RHM200-K мощностью 300 Вт оснащен 5 скоростями. Удобная кнопка для извлечения из миксера насадок. Корпус изготовлен из пластика высокого качества. Миксер ROTEX RHM200-K станет незаменимым помощником на вашей кухне.</p>]]></description>
-<description_ua><![CDATA[<p>Міксер Rotex RHM 200-K - готуйте із задоволенням! Зручний в використанні міксер швидко і легко допоможе приготувати улюблені смачні страви: пироги, кекси, вершки, муси, йогурти і т.д., процес приготування, яких передбачає за собою збивання. Rotex RHM200-K компактний і дуже простий у використанні. Ця модель має масу переваг, які допоможуть у приготуванні різноманітних страв: висока потужність, вибір швидкісних режимів роботи, насадки для замішування тіста і збивання продуктів. Сучасний міксер Rotex RHM200-K ефективно поєднує в собі компактні розміри з високою потужністю та універсальністю. Велика кількість швидкостей дозволяють неймовірно точно регулювати силу змішування, в залежності від поставленого завдання. Стильний ручний міксер компанії ROTEX має дві насадки для збивання, дві для розмішування тіста і блендерну ніжку. ROTEX RHM200-K потужністю 300 Вт оснащений 5 швидкостями. Зручна кнопка для видалення з міксера насадок. Корпус виготовлений із пластику високої якості. Міксер ROTEX RHM200-K стане незамінним помічником на вашій кухні.</p>]]></description_ua>
-<param name="Тип">Міксер</param>
-<param name="Колір">Білий з червоним</param>
-<param name="Призначення">Побутове</param>
-<param name="Споживана потужність">300 Вт</param>
-<param name="Кількість швидкостей">5</param>
-<param name="Насадка вінчик">Так</param>
-<param name="Насадка для тіста">Так</param>
-<param name="Матеріал корпусу">Пластик</param>
-<param name="Кількість насадок">5</param>
-<param name="Тип міксера">Ручний</param>
-<param name="Вага">1,3 кг</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT6645" available="true">
@@ -107750,7 +107626,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT9988" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>450.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
