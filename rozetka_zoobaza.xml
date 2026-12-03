@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-02 08:00">
+<yml_catalog date="2026-12-03 06:45">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -23219,8 +23219,8 @@
 <param name="Призначення">Для собак, Для котів</param>
 <param name="Матеріал">Штучне хутро</param>
 </offer>
-<offer id="ZB5069" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="ZB5069" available="false">
+<stock_quantity>0</stock_quantity>
 <price>104.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675999</categoryId>
@@ -23234,8 +23234,8 @@
 <param name="Вага, кг">0.4</param>
 <param name="Тип">Лежак</param>
 </offer>
-<offer id="ZB5070" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="ZB5070" available="false">
+<stock_quantity>0</stock_quantity>
 <price>135.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675999</categoryId>
@@ -23371,8 +23371,8 @@
 <param name="Габарити, см">55х70х25</param>
 <param name="Тип">Лежак</param>
 </offer>
-<offer id="ZB5079" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="ZB5079" available="false">
+<stock_quantity>0</stock_quantity>
 <price>855.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675999</categoryId>
@@ -23389,8 +23389,8 @@
 <param name="Тип">Лежак</param>
 <param name="Призначення">Для котів</param>
 </offer>
-<offer id="ZB5080" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="ZB5080" available="false">
+<stock_quantity>0</stock_quantity>
 <price>680.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675999</categoryId>
@@ -34266,7 +34266,7 @@
 <param name="Тематика">Повседневный</param>
 <param name="Кількість в упаковці, шт">1</param>
 <param name="Колір">Зелений</param>
-<param name="Сезон">Літо, Зима</param>
+<param name="Сезон">Зима, Літо</param>
 <param name="Тип">Бандана</param>
 <param name="Розмір">XS</param>
 <param name="EAN">1110000264223</param>
@@ -34291,7 +34291,7 @@
 <param name="Кількість в упаковці, шт">1</param>
 <param name="Колір">Зелений</param>
 <param name="Тварина">Собака</param>
-<param name="Сезон">Літо, Зима</param>
+<param name="Сезон">Зима, Літо</param>
 <param name="Тип">Бандана</param>
 <param name="Розмір">S</param>
 <param name="EAN">1110000264230</param>
@@ -34316,7 +34316,7 @@
 <param name="Кількість в упаковці, шт">1</param>
 <param name="Колір">Зелений</param>
 <param name="Тварина">Собака</param>
-<param name="Сезон">Літо, Зима</param>
+<param name="Сезон">Зима, Літо</param>
 <param name="Тип">Бандана</param>
 <param name="Розмір">M</param>
 <param name="EAN">1110000264247</param>
@@ -34341,7 +34341,7 @@
 <param name="Кількість в упаковці, шт">1</param>
 <param name="Колір">Зелений</param>
 <param name="Тварина">Собака</param>
-<param name="Сезон">Літо, Зима</param>
+<param name="Сезон">Зима, Літо</param>
 <param name="Тип">Бандана</param>
 <param name="Розмір">L</param>
 <param name="EAN">1110000264254</param>
@@ -34366,7 +34366,7 @@
 <param name="Кількість в упаковці, шт">1</param>
 <param name="Колір">Різнобарвний</param>
 <param name="Тварина">Собака</param>
-<param name="Сезон">Літо, Зима</param>
+<param name="Сезон">Зима, Літо</param>
 <param name="Тип">Бандана</param>
 <param name="Розмір">XS</param>
 <param name="EAN">1110000264278</param>
@@ -34391,7 +34391,7 @@
 <param name="Кількість в упаковці, шт">1</param>
 <param name="Колір">Різнобарвний</param>
 <param name="Тварина">Собака</param>
-<param name="Сезон">Літо, Зима</param>
+<param name="Сезон">Зима, Літо</param>
 <param name="Тип">Бандана</param>
 <param name="Розмір">S</param>
 <param name="EAN">1110000264339</param>
@@ -34416,7 +34416,7 @@
 <param name="Кількість в упаковці, шт">1</param>
 <param name="Колір">Різнобарвний</param>
 <param name="Тварина">Собака</param>
-<param name="Сезон">Літо, Зима</param>
+<param name="Сезон">Зима, Літо</param>
 <param name="Тип">Бандана</param>
 <param name="Розмір">M</param>
 <param name="EAN">1110000264346</param>
@@ -34441,7 +34441,7 @@
 <param name="Кількість в упаковці, шт">1</param>
 <param name="Колір">Різнобарвний</param>
 <param name="Тварина">Собака</param>
-<param name="Сезон">Літо, Зима</param>
+<param name="Сезон">Зима, Літо</param>
 <param name="Тип">Бандана</param>
 <param name="Розмір">XS</param>
 <param name="EAN">1110000264421</param>
@@ -34466,7 +34466,7 @@
 <param name="Кількість в упаковці, шт">1</param>
 <param name="Колір">Різнобарвний</param>
 <param name="Тварина">Собака</param>
-<param name="Сезон">Літо, Зима</param>
+<param name="Сезон">Зима, Літо</param>
 <param name="Тип">Бандана</param>
 <param name="Розмір">S</param>
 <param name="EAN">1110000264438</param>
@@ -34491,7 +34491,7 @@
 <param name="Кількість в упаковці, шт">1</param>
 <param name="Колір">Різнобарвний</param>
 <param name="Тварина">Собака</param>
-<param name="Сезон">Літо, Зима</param>
+<param name="Сезон">Зима, Літо</param>
 <param name="Тип">Бандана</param>
 <param name="Розмір">M</param>
 <param name="EAN">1110000264445</param>
@@ -35116,7 +35116,7 @@
 <param name="Кількість в упаковці, шт">1</param>
 <param name="Колір">Різнобарвний</param>
 <param name="Тварина">Собака</param>
-<param name="Сезон">Літо, Зима</param>
+<param name="Сезон">Зима, Літо</param>
 <param name="Тип">Бандана</param>
 <param name="Розмір">XS</param>
 <param name="EAN">1110000264988</param>
@@ -35141,7 +35141,7 @@
 <param name="Кількість в упаковці, шт">1</param>
 <param name="Колір">Різнобарвний</param>
 <param name="Тварина">Собака</param>
-<param name="Сезон">Літо, Зима</param>
+<param name="Сезон">Зима, Літо</param>
 <param name="Тип">Бандана</param>
 <param name="Розмір">S</param>
 <param name="EAN">1110000264995</param>
@@ -39835,7 +39835,7 @@
 <param name="Кількість в упаковці, шт">2</param>
 <param name="Колір">Чорний</param>
 <param name="Тварина">Собака</param>
-<param name="Сезон">Демісезон, Літо, Зима</param>
+<param name="Сезон">Зима, Демісезон, Літо</param>
 <param name="Тип">Взуття</param>
 <param name="Розмір">3.8 см</param>
 <param name="EAN">748960859855</param>
@@ -39866,7 +39866,7 @@
 <param name="Кількість в упаковці, шт">2</param>
 <param name="Колір">Чорний</param>
 <param name="Тварина">Собака</param>
-<param name="Сезон">Демісезон, Літо, Зима</param>
+<param name="Сезон">Зима, Демісезон, Літо</param>
 <param name="Тип">Взуття</param>
 <param name="Розмір">4.4 см</param>
 <param name="EAN">748960282530</param>
@@ -39897,7 +39897,7 @@
 <param name="Кількість в упаковці, шт">2</param>
 <param name="Колір">Чорний</param>
 <param name="Тварина">Собака</param>
-<param name="Сезон">Демісезон, Літо, Зима</param>
+<param name="Сезон">Зима, Демісезон, Літо</param>
 <param name="Тип">Взуття</param>
 <param name="Розмір">5.7 см</param>
 <param name="EAN">748960451943</param>
@@ -39928,7 +39928,7 @@
 <param name="Кількість в упаковці, шт">2</param>
 <param name="Колір">Червоний</param>
 <param name="Тварина">Собака</param>
-<param name="Сезон">Демісезон, Літо, Зима</param>
+<param name="Сезон">Зима, Демісезон, Літо</param>
 <param name="Тип">Взуття</param>
 <param name="Розмір">3.8 см</param>
 <param name="EAN">748960579050</param>
@@ -49766,7 +49766,7 @@
 <param name="Кількість в упаковці, шт">2</param>
 <param name="Колір">Чорний</param>
 <param name="Тварина">Собака</param>
-<param name="Сезон">Демісезон, Літо, Зима</param>
+<param name="Сезон">Зима, Демісезон, Літо</param>
 <param name="Тип">Взуття</param>
 <param name="Розмір">4.4 см</param>
 <param name="EAN">748960937805</param>
@@ -52973,7 +52973,7 @@
 <param name="Вид">Взуття</param>
 <param name="Кількість в упаковці, шт">4</param>
 <param name="Колір">Синій</param>
-<param name="Сезон">Демісезон, Літо, Зима</param>
+<param name="Сезон">Зима, Демісезон, Літо</param>
 <param name="Тип">Взуття</param>
 <param name="Розмір">3XS</param>
 <param name="EAN">7071652013291</param>
@@ -52998,7 +52998,7 @@
 <param name="Вид">Взуття</param>
 <param name="Кількість в упаковці, шт">4</param>
 <param name="Колір">Синій</param>
-<param name="Сезон">Демісезон, Літо, Зима</param>
+<param name="Сезон">Зима, Демісезон, Літо</param>
 <param name="Тип">Взуття</param>
 <param name="Розмір">XXS</param>
 <param name="EAN">7071652013307</param>
@@ -53023,7 +53023,7 @@
 <param name="Вид">Взуття</param>
 <param name="Кількість в упаковці, шт">4</param>
 <param name="Колір">Синій</param>
-<param name="Сезон">Демісезон, Літо, Зима</param>
+<param name="Сезон">Зима, Демісезон, Літо</param>
 <param name="Тип">Взуття</param>
 <param name="Розмір">L</param>
 <param name="EAN">7071652013345</param>
@@ -53052,7 +53052,7 @@
 <param name="Вид">Взуття|Шкарпетки</param>
 <param name="Кількість в упаковці, шт">4</param>
 <param name="Колір">Жовтогарячий</param>
-<param name="Сезон">Демісезон, Літо, Зима</param>
+<param name="Сезон">Зима, Демісезон, Літо</param>
 <param name="Розмір">XS</param>
 <param name="EAN">7071652132121</param>
 </offer>
@@ -53080,7 +53080,7 @@
 <param name="Вид">Взуття|Шкарпетки</param>
 <param name="Кількість в упаковці, шт">4</param>
 <param name="Колір">Жовтогарячий</param>
-<param name="Сезон">Демісезон, Літо, Зима</param>
+<param name="Сезон">Зима, Демісезон, Літо</param>
 <param name="Розмір">S</param>
 <param name="EAN">7071652132220</param>
 </offer>
@@ -53108,7 +53108,7 @@
 <param name="Вид">Взуття|Шкарпетки</param>
 <param name="Кількість в упаковці, шт">4</param>
 <param name="Колір">Жовтогарячий</param>
-<param name="Сезон">Демісезон, Літо, Зима</param>
+<param name="Сезон">Зима, Демісезон, Літо</param>
 <param name="Розмір">M</param>
 <param name="EAN">7071652132329</param>
 </offer>
@@ -53136,7 +53136,7 @@
 <param name="Вид">Взуття|Шкарпетки</param>
 <param name="Кількість в упаковці, шт">4</param>
 <param name="Колір">Жовтогарячий</param>
-<param name="Сезон">Демісезон, Літо, Зима</param>
+<param name="Сезон">Зима, Демісезон, Літо</param>
 <param name="Розмір">L</param>
 <param name="EAN">7071652132428</param>
 </offer>
@@ -53163,7 +53163,7 @@
 <param name="Вид">Взуття|Шкарпетки</param>
 <param name="Кількість в упаковці, шт">4</param>
 <param name="Колір">Жовтогарячий</param>
-<param name="Сезон">Демісезон, Літо, Зима</param>
+<param name="Сезон">Зима, Демісезон, Літо</param>
 <param name="Розмір">XS</param>
 <param name="EAN">7071652132435</param>
 </offer>
@@ -53190,7 +53190,7 @@
 <param name="Вид">Взуття|Шкарпетки</param>
 <param name="Кількість в упаковці, шт">4</param>
 <param name="Колір">Жовтогарячий</param>
-<param name="Сезон">Демісезон, Літо, Зима</param>
+<param name="Сезон">Зима, Демісезон, Літо</param>
 <param name="Розмір">S</param>
 <param name="EAN">7071652132534</param>
 </offer>
@@ -53217,7 +53217,7 @@
 <param name="Вид">Взуття|Шкарпетки</param>
 <param name="Кількість в упаковці, шт">4</param>
 <param name="Колір">Жовтогарячий</param>
-<param name="Сезон">Демісезон, Літо, Зима</param>
+<param name="Сезон">Зима, Демісезон, Літо</param>
 <param name="Розмір">M</param>
 <param name="EAN">7071652132633</param>
 </offer>
@@ -53245,7 +53245,7 @@
 <param name="Вид">Взуття</param>
 <param name="Кількість в упаковці, шт">4</param>
 <param name="Колір">Жовтогарячий</param>
-<param name="Сезон">Демісезон, Літо, Зима</param>
+<param name="Сезон">Зима, Демісезон, Літо</param>
 <param name="Тип">Взуття</param>
 <param name="Розмір">3XS</param>
 <param name="EAN">7071652041003</param>
@@ -55825,6 +55825,30 @@
 <param name="Вид">М&apos;які іграшки</param>
 <param name="EAN">035585459424</param>
 </offer>
+<offer id="TX41712" available="true">
+<stock_quantity>1</stock_quantity>
+<price>8250.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>4675996</categoryId>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41712-1.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41712-2.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41712-3.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41712-4.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41712-5.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41712-6.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41712-7.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41712-8.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41712-9.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41712-10.jpg</picture>
+<vendor>Palopa</vendor>
+<article>41712</article>
+<name>Сумка-переноска для собак Palopa Weda Серо-коричневый (41712)</name>
+<name_ua>Сумка-переноска для собак Palopa Weda Сіро-коричневий (41712)</name_ua>
+<description><![CDATA[<p><strong>Стильная и функциональная сумка-переноска Weda – комфорт и безопасность для вашего питомца</strong></p><p>Сумка Weda – идеальное решение для владельцев собак весом до 10 кг. Она сочетает стильный дизайн, продуманную эргономику и надежные материалы, обеспечивая максимальный комфорт и безопасность вашего питомца как в путешествиях, так и в повседневной жизни.</p><p><strong>Основные преимущества:</strong></p><ul><li>Удобство в переноске – регулируемый ремень и мягкая ручка позволяют носить сумку на плече или в руке без дискомфорта.</li><li>Оптимальная вентиляция – сетчатые вставки с застежкой-молнией гарантируют хорошую циркуляцию воздуха и обзор для собаки.</li><li>Комфорт для питомца – двусторонний съемный матрасик: одна сторона охлаждает, другая – согревает.</li></ul><p>Легко стирается при 40°C.</p><p>Максимальная безопасность – интегрированный короткий поводок с карабином надежно фиксирует собаку и предотвращает случайное выпрыгивание.</p><p>Практичность в использовании – удобный внешний карман для аксессуаров и дополнительное отделение с эластичными лентами для мелочей.</p><p>Легкость в уходе – материалы, отталкивающие воду и грязь, обеспечивают долговечность и простоту очистки.</p><p>Удобство в путешествиях – специальное крепление позволяет надежно зафиксировать сумку на чемодане для комфортной транспортировки.</p><p><strong>Характеристики:</strong></p><p>Размеры: 44 × 21 × 32 см.</p><p>Вес: 1,15 кг.</p><p>Материалы: 100% переработанный полиэстер, покрытие – полиуретан.</p><p>Сумка-переноска Weda – это не просто аксессуар, а забота о комфорте и безопасности вашего питомца в любом путешествии!</p>]]></description>
+<description_ua><![CDATA[<p><strong>Стильна та функціональна сумка-переноска Weda – комфорт і безпека для вашого улюбленця</strong></p><p>Сумка Weda – ідеальне рішення для власників собак вагою до 10 кг. Вона поєднує стильний дизайн, продуману ергономіку та надійні матеріали, забезпечуючи максимальний комфорт і безпеку вашого улюбленця як у подорожах, так і в повсякденному житті.</p><p><strong>Основні переваги:</strong></p><ul><li>Зручність у перенесенні – регульований ремінь і м’яка ручка дозволяють носити сумку на плечі або в руці без дискомфорту.</li><li>Оптимальна вентиляція – сітчасті вставки із застібкою-блискавкою гарантують хорошу циркуляцію повітря та огляд для собаки.</li><li>Комфорт для улюбленця – двосторонній знімний матрацик: одна сторона охолоджує, інша – зігріває.</li></ul><p>Легко переться при 40°C.</p><p>Максимальна безпека – інтегрований короткий повідець із карабіном надійно фіксує собаку та запобігає випадковому вискакуванню.</p><p>Практичність у використанні – зручна зовнішня кишеня для аксесуарів та додаткове відділення з еластичними стрічками для дрібниць.</p><p>Легкість у догляді – матеріали, що відштовхують воду та бруд, забезпечують довговічність і простоту очищення.</p><p>Зручність у подорожах – спеціальне кріплення дозволяє надійно фіксувати сумку на валізі для комфортного транспортування.</p><p><strong>Характеристики:</strong></p><p>Розміри: 44 × 21 × 32 см.</p><p>Вага: 1,15 кг.</p><p>Матеріали: 100% перероблений поліестер, покриття – поліуретан.</p><p>Сумка-переноска Weda – це не просто аксесуар, а турбота про комфорт і безпеку вашого улюбленця в будь-якій подорожі!</p>]]></description_ua>
+<param name="Тварина">Собака</param>
+<param name="EAN">4066239161215</param>
+</offer>
 <offer id="TX41732" available="true">
 <stock_quantity>1</stock_quantity>
 <price>197.00</price>
@@ -55874,7 +55898,7 @@
 <param name="Кількість в упаковці, шт">2</param>
 <param name="Колір">Жовтий</param>
 <param name="Тварина">Собака</param>
-<param name="Сезон">Демісезон, Літо, Зима</param>
+<param name="Сезон">Зима, Демісезон, Літо</param>
 <param name="Тип">Взуття</param>
 <param name="Розмір">4.4 см</param>
 <param name="EAN">748960081850</param>
@@ -55902,7 +55926,7 @@
 <param name="Кількість в упаковці, шт">2</param>
 <param name="Колір">Жовтий</param>
 <param name="Тварина">Собака</param>
-<param name="Сезон">Демісезон, Літо, Зима</param>
+<param name="Сезон">Зима, Демісезон, Літо</param>
 <param name="Тип">Взуття</param>
 <param name="Розмір">5.7 см</param>
 <param name="EAN">748960208295</param>
@@ -60197,6 +60221,30 @@
 <param name="Фасовка">150 г</param>
 <param name="Тварина">Собаки</param>
 <param name="EAN">4262437744858</param>
+</offer>
+<offer id="TX45467" available="true">
+<stock_quantity>1</stock_quantity>
+<price>444.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>4675022</categoryId>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX45467-2.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX45467-3.jpg</picture>
+<vendor>Chewies</vendor>
+<article>45467</article>
+<name>Мясные натуральные лакомства для собак Chewies 100% Косуля и Оленина Fleischstreifen Soft для всех возрастов 150 г (45467)</name>
+<name_ua>М&apos;ясні натуральні ласощі для собак Chewies 100% Козуля та Оленіна Fleischstreifen Soft 150 г (45467)</name_ua>
+<description><![CDATA[<p>С Мясными полосками Chewies Soft вы радуете свою собаку неотразимым угощением. 95 % бережно высушенного мяса дарят насыщенный вкус – идеально для маленьких моментов радости или как ценное поощрение каждый день.</p><p>Мягкая текстура делает их отличным выбором для щенков, взрослых собак и пожилых питомцев. Их легко разделять, поэтому они быстро станут любимым лакомством вашего хвостатика. Шесть вкусных сортов в размерах MINI и MAXI подходят для любого гурмана.</p><p>Chewies всегда ставит качество на первое место: 95 % мяса, без злаков, сахара, красителей и консервантов. Дополнены витамином С для поддержки иммунной системы и чаще всего монобелковые. Удобная упаковка с замком сохраняет свежесть.</p><p>Wau! Когда этот особый взгляд вашей собаки растопит сердце – пора для FLEISCHSTREIFEN SOFT.</p><ul><li>Баловать – это здорово, ведь счастливы становятся оба.</li><li>Chewies – NOT ONLY FOR CRAZY DOGS!</li></ul><p><strong>Преимущества:</strong></p><p><strong>Подходит для щенков и пожилых собак</strong></p><p>95 % мяса, богатого белком.</p><p><strong>Монобелковые варианты</strong></p><p><strong>Без сахара, красителей, ароматизаторов и консервантов</strong></p><p><strong>Беззерновые</strong></p><p><strong>С дополнительной дозой витамина С</strong></p><p><strong>Бережная воздушная сушка</strong></p><p><strong>(MINI &amp; MAXI)</strong></p><p><strong>Легко делятся</strong></p><p><strong>Упаковка с повторным закрыванием</strong></p><p>Без ГМО и тестирования на животных.</p>]]></description>
+<description_ua><![CDATA[<p>З М’ясними смужками Chewies Soft ви даруєте своєму собаці неймовірно смачний перекус. 95 % ніжно висушеного м’яса забезпечують насичений смак – ідеально для маленьких моментів задоволення або як улюблена винагорода кожного дня.</p><p>М’яка консистенція робить ці ласощі підходящими для цуценят, дорослих собак та навіть для сеньйорів. Їх легко ділити, тому вони швидко стануть улюбленими смаколиками вашого улюбленця. Шість смачних варіантів у розмірах MINI та MAXI дарують кожному собаці особливий досвід смаку.</p><p>Chewies завжди ставить якість на перше місце: 95 % м’яса, без зерна, цукру, барвників і консервантів. Збагачені вітаміном С для підтримки імунітету та переважно монопротеїнові. Зручна упаковка, що щільно закривається, зберігає свіжість.</p><p>Wau! Коли той особливий погляд вашого собаки торкається серця – час для FLEISCHSTREIFEN SOFT.</p><ul><li>Даруйте задоволення, адже воно робить щасливими обох.</li><li>Chewies – NOT ONLY FOR CRAZY DOGS!</li></ul><p><strong>Переваги:</strong></p><p><strong>Підходить для цуценят і літніх собак</strong></p><p>95 % м’яса, багатого на білок.</p><p><strong>Монопротеїнові варіанти</strong></p><p><strong>Без цукру, барвників, ароматизаторів і консервантів</strong></p><p><strong>Беззернові</strong></p><p><strong>З додатковою порцією вітаміну С</strong></p><p><strong>Ніжно висушені повітрям</strong></p><p><strong>(MINI &amp; MAXI)</strong></p><p><strong>Легко ділити</strong></p><p><strong>Упаковка багаторазового закривання</strong></p><p>Без ГМО та тестування на тваринах.</p>]]></description_ua>
+<param name="Розмір">Maxi</param>
+<param name="Вага">150 г</param>
+<param name="Розмір породи">Средние ; Крупные ; Миниатюрные ; Гигантские</param>
+<param name="Особливості">Натуральные ; Мясные</param>
+<param name="Інгредієнти">Оленина</param>
+<param name="Вид">Стріпси</param>
+<param name="Призначення">Для тренировок ; Для перекуса</param>
+<param name="Фасовка">150 г</param>
+<param name="Тварина">Собаки</param>
+<param name="EAN">4262437744865</param>
 </offer>
 <offer id="TX45468" available="true">
 <stock_quantity>1</stock_quantity>
