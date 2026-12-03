@@ -96837,9 +96837,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT24953" available="true">
+<offer id="HT24953" available="false">
 <price>1781.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="120">Міксери</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_63c4c256-4d35-11ec-89e9-dc4a3e701323.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/4_63c4c256-4d35-11ec-89e9-dc4a3e701323.jpg</picture>
@@ -102336,9 +102336,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT31999" available="true">
+<offer id="HT31999" available="false">
 <price>468.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="1768">Термоси</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/e84c28f67aa516ab.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/da1cf21618e20198.jpg</picture>
@@ -109840,9 +109840,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT34744" available="true">
+<offer id="HT34744" available="false">
 <price>4119.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="120">Міксери</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000162562.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000162564.jpg</picture>
@@ -116798,9 +116798,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT36016" available="true">
+<offer id="HT36016" available="false">
 <price>13675.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="87">Пилососи</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000184171.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000184173.jpg</picture>
@@ -128413,9 +128413,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT35695" available="false">
+<offer id="HT35695" available="true">
 <price>6037.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="84">Витяжки</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000178604.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000178606.jpg</picture>
