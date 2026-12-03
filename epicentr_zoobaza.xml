@@ -31675,9 +31675,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB5069" available="true">
+<offer id="ZB5069" available="false">
 <price>95.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="492">Будинки та лежаки для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/9521840213849107.jpg</picture>
 <name lang="ua">Матрац ЗооБаза Бебі 25х42 см</name>
@@ -31698,9 +31698,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB5070" available="true">
+<offer id="ZB5070" available="false">
 <price>124.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="492">Будинки та лежаки для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/9521840213849107.jpg</picture>
 <name lang="ua">Матрац ЗооБаза Бебі 35х50 см</name>
@@ -31793,9 +31793,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB5079" available="true">
+<offer id="ZB5079" available="false">
 <price>784.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="492">Будинки та лежаки для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/747e53dcf5e9fe31.jpg</picture>
 <name lang="ua">Лежак ЗооБаза Вінстон 43х43х10 см</name>
@@ -31818,9 +31818,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB5080" available="true">
+<offer id="ZB5080" available="false">
 <price>623.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="492">Будинки та лежаки для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/747e53dcf5e9fe31.jpg</picture>
 <name lang="ua">Лежак ЗооБаза Декс 43х43х10 см</name>
@@ -42167,9 +42167,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823118706772]]></param>
 </offer>
-<offer id="ZBxs4823118706901" available="true">
+<offer id="ZBxs4823118706901" available="false">
 <price>784.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="492">Будинки та лежаки для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/092d0362f9d3606f.jpg</picture>
 <name lang="ua">Лежак-килим ЗооБаза Вінстон шестикутний №1 43х43х10</name>
@@ -42864,9 +42864,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823118707502]]></param>
 </offer>
-<offer id="ZBxs4823118707991" available="true">
+<offer id="ZBxs4823118707991" available="false">
 <price>1003.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="492">Будинки та лежаки для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/092d0362f9d3606f.jpg</picture>
 <name lang="ua">Лежак-килим ЗооБаза Вінстон шестикутний №2 54х54х11</name>
@@ -42889,9 +42889,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823118707991]]></param>
 </offer>
-<offer id="ZBxs4823118708004" available="true">
+<offer id="ZBxs4823118708004" available="false">
 <price>1238.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="492">Будинки та лежаки для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/092d0362f9d3606f.jpg</picture>
 <name lang="ua">Лежак-килим ЗооБаза Вінстон шестикутний №3 69х69х12</name>
@@ -123681,9 +123681,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[7071652325899]]></param>
 </offer>
-<offer id="TX41712" available="false">
+<offer id="TX41712" available="true">
 <price>8395.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="493">Сумки, клітки та переноски для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41712-1.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41712-2.jpg</picture>
@@ -123714,9 +123714,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4066239161215]]></param>
 </offer>
-<offer id="TX45467" available="false">
+<offer id="TX45467" available="true">
 <price>392.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="7933">Ласощі для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX45467-3.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX45467-2.jpg</picture>
@@ -128090,9 +128090,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[6410329350696]]></param>
 </offer>
-<offer id="TX49686" available="false">
+<offer id="TX49686" available="true">
 <price>3349.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="5384">Поясні сумки</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX49686-1.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX49686-2.jpg</picture>
