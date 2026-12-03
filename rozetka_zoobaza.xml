@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-03 06:45">
+<yml_catalog date="2026-12-03 08:11">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -76601,7 +76601,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT14185" available="true">
-<stock_quantity>9</stock_quantity>
+<stock_quantity>8</stock_quantity>
 <price>3329.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>112986</categoryId>
@@ -76714,7 +76714,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT17324" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>2297.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -77257,7 +77257,7 @@
 <param name="Вага">75,9 кг</param>
 <param name="Висота">84.5 см</param>
 <param name="Глибина">60,5 см</param>
-<param name="Гарантія">12 місяців</param>
+<param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT19084" available="true">
 <stock_quantity>1</stock_quantity>
@@ -77544,7 +77544,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT19803" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>1655.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81227</categoryId>
@@ -78148,7 +78148,7 @@
 <param name="Вага">12,5 кг</param>
 <param name="Висота">4.9 см</param>
 <param name="Глибина">51 см</param>
-<param name="Гарантія">12 місяців</param>
+<param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT23201" available="true">
 <stock_quantity>14</stock_quantity>
@@ -78180,7 +78180,7 @@
 <param name="Вага">9,4 кг</param>
 <param name="Висота">5,4 см</param>
 <param name="Глибина">51 см</param>
-<param name="Гарантія">12 місяців</param>
+<param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT23215" available="true">
 <stock_quantity>38</stock_quantity>
@@ -78394,7 +78394,6 @@
 <categoryId>80140</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/701322.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/701323.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/701326.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/701327.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/701328.jpg</picture>
 <vendor>Minola</vendor>
@@ -79248,7 +79247,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT24854" available="true">
-<stock_quantity>23</stock_quantity>
+<stock_quantity>22</stock_quantity>
 <price>1377.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81229</categoryId>
@@ -79731,7 +79730,7 @@
 <param name="Вага">32,5 кг</param>
 <param name="Висота">82 см</param>
 <param name="Глибина">55,5 см</param>
-<param name="Гарантія">12 місяців</param>
+<param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT26369" available="true">
 <stock_quantity>3</stock_quantity>
@@ -79763,7 +79762,7 @@
 <param name="Вага">29,6 кг</param>
 <param name="Висота">85 см</param>
 <param name="Глибина">55,5 см</param>
-<param name="Гарантія">12 місяців</param>
+<param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT26383" available="true">
 <stock_quantity>3</stock_quantity>
@@ -79957,7 +79956,7 @@
 <param name="Вага">61,5 кг</param>
 <param name="Висота">85 см</param>
 <param name="Глибина">42,5 см</param>
-<param name="Гарантія">12 місяців</param>
+<param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT26980" available="true">
 <stock_quantity>13</stock_quantity>
@@ -81297,7 +81296,7 @@
 <param name="Вага">30,9 кг</param>
 <param name="Висота">86.5 см</param>
 <param name="Глибина">60 см</param>
-<param name="Гарантія">12 місяців</param>
+<param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT29706" available="true">
 <stock_quantity>1</stock_quantity>
@@ -81529,7 +81528,7 @@
 <param name="Вага">30,9 кг</param>
 <param name="Висота">86.5 см</param>
 <param name="Глибина">60 см</param>
-<param name="Гарантія">12 місяців</param>
+<param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT29834" available="true">
 <stock_quantity>2</stock_quantity>
@@ -81817,7 +81816,7 @@
 <param name="Вага">12,5 кг</param>
 <param name="Висота">4.8 см</param>
 <param name="Глибина">51 см</param>
-<param name="Гарантія">12 місяців</param>
+<param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT30068" available="true">
 <stock_quantity>23</stock_quantity>
@@ -81984,7 +81983,7 @@
 <param name="Вага">35,5 кг</param>
 <param name="Висота">86.5 см</param>
 <param name="Глибина">60 см</param>
-<param name="Гарантія">12 місяців</param>
+<param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT30220" available="true">
 <stock_quantity>5</stock_quantity>
@@ -82617,7 +82616,7 @@
 <param name="Тип сушіння">Конденсаційний</param>
 <param name="Висота">82 см</param>
 <param name="Глибина">55,5 см</param>
-<param name="Гарантія">12 місяців</param>
+<param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT30585" available="true">
 <stock_quantity>7</stock_quantity>
@@ -83079,7 +83078,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT30641" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>1867.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4631242</categoryId>
@@ -83270,7 +83269,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT30713" available="true">
-<stock_quantity>8</stock_quantity>
+<stock_quantity>7</stock_quantity>
 <price>48213.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80125</categoryId>
@@ -83299,7 +83298,7 @@
 <param name="Вага">55 кг</param>
 <param name="Висота">177 см</param>
 <param name="Глибина">54,5 см</param>
-<param name="Гарантія">12 місяців</param>
+<param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT30715" available="true">
 <stock_quantity>5</stock_quantity>
@@ -83579,7 +83578,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT30821" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>1708.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4626676</categoryId>
@@ -83668,7 +83667,7 @@
 <param name="Вага">85 кг</param>
 <param name="Висота">193,5 см</param>
 <param name="Глибина">55,1 см</param>
-<param name="Гарантія">12 місяців</param>
+<param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT30858" available="true">
 <stock_quantity>2</stock_quantity>
@@ -84016,10 +84015,10 @@
 <param name="Вага">26,9 кг</param>
 <param name="Висота">59,5 см</param>
 <param name="Глибина">57 см</param>
-<param name="Гарантія">12 місяців</param>
+<param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT31158" available="true">
-<stock_quantity>26</stock_quantity>
+<stock_quantity>24</stock_quantity>
 <price>22375.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -84717,7 +84716,7 @@
 <param name="Вага">68 кг</param>
 <param name="Висота">193,5 см</param>
 <param name="Глибина">54,5 см</param>
-<param name="Гарантія">12 місяців</param>
+<param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT31703" available="true">
 <stock_quantity>5</stock_quantity>
@@ -84747,7 +84746,7 @@
 <param name="Вага">14 кг</param>
 <param name="Висота">39 см</param>
 <param name="Глибина">34,9 см</param>
-<param name="Гарантія">12 місяців</param>
+<param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT31712" available="true">
 <stock_quantity>18</stock_quantity>
@@ -84804,7 +84803,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT31803" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>424.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -85544,29 +85543,6 @@
 <description_ua><![CDATA[<p>Термос із нержавіючої сталі Go місткістю 500 мл є чудовим вибором для любителів піших прогулянок і частих подорожей. Цей зручний термос підійде для будь-якого багажу, не займаючи багато місця, і, що найважливіше, він завжди забезпечить вас гарячим напоєм під час зимових походів або холодним напоєм у спекотне літо. Термос виготовлений з високоякісної нержавіючої сталі, яка міцна і стійка до механічних пошкоджень. Термос із вакуумною ізоляцією протягом кількох годин підтримує як високу, так і низьку температуру. Відповідний діаметр горлечка дає змогу додавати кубики льоду в напій. Щільно закритий стопор запобігає витоку та випадковому проливанню рідини. Вам слід звернути увагу на практичну кришку, яка виконує функцію чашки. А також є додаткова чашка. Термос дуже зручний завдяки неслизькому матеріалу, який робить його надійним і стійким у ваших руках.</p>]]></description_ua>
 <param name="Тип">Термос</param>
 <param name="Колір">Рожевий</param>
-<param name="Об`єм">0,5 л</param>
-<param name="Призначення">Універсальне</param>
-<param name="Матеріал корпусу">Нержавіюча сталь</param>
-<param name="Вага">0,4 кг</param>
-<param name="Розмір">26 х 9 х 9 см</param>
-<param name="Гарантія">12 місяців</param>
-</offer>
-<offer id="HT31999" available="true">
-<stock_quantity>1</stock_quantity>
-<price>517.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>4627638</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000013436_415393348.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000013436_415393354.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000013436_415393359.jpg</picture>
-<vendor>FLORINA</vendor>
-<article>5T5005_Wh GO</article>
-<name>Термос FLORINA 5T5005_Wh GO нерж 500мл белый (5T5005_Wh GO)</name>
-<name_ua>Термос FLORINA 5T5005_Wh GO нерж 500мл білий (5T5005_Wh GO)</name_ua>
-<description><![CDATA[<p>Термос из нержавеющей стали Go вместимостью 500 мл является отличным выбором для любителей пеших прогулок и частых путешествий. Этот удобный термос подойдет для любого багажа, не занимая много места, и, что самое важное, он всегда обеспечит вас горячим напитком во время зимних походов или холодным напитком в жаркое лето. Термос изготовлен из высококачественной нержавеющей стали, которая прочная и устойчивая к механическим повреждениям. Термос с вакуумной изоляцией в течение нескольких часов поддерживает как высокую, так и низкую температуру. Подходящий диаметр горлышка позволяет добавлять кубики льда в напиток. Плотно закрытый стопор предотвращает утечку и случайное проливание жидкости. Вам стоит обратить внимание на практичную крышку, которая выполняет функцию чашки. А также есть дополнительная чашка. Термос очень удобный благодаря нескользкому материалу, который делает его надежным и устойчивым в ваших руках.</p>]]></description>
-<description_ua><![CDATA[<p>Термос із нержавіючої сталі Go місткістю 500 мл є чудовим вибором для любителів піших прогулянок і частих подорожей. Цей зручний термос підійде для будь-якого багажу, не займаючи багато місця, і, що найважливіше, він завжди забезпечить вас гарячим напоєм під час зимових походів або холодним напоєм у спекотне літо. Термос виготовлений з високоякісної нержавіючої сталі, яка міцна і стійка до механічних пошкоджень. Термос із вакуумною ізоляцією протягом кількох годин підтримує як високу, так і низьку температуру. Відповідний діаметр горлечка дає змогу додавати кубики льоду в напій. Щільно закритий стопор запобігає витоку та випадковому проливанню рідини. Вам слід звернути увагу на практичну кришку, яка виконує функцію чашки. А також є додаткова чашка. Термос дуже зручний завдяки неслизькому матеріалу, який робить його надійним і стійким у ваших руках.</p>]]></description_ua>
-<param name="Тип">Термос</param>
-<param name="Колір">Нержавіюча сталь з білим</param>
 <param name="Об`єм">0,5 л</param>
 <param name="Призначення">Універсальне</param>
 <param name="Матеріал корпусу">Нержавіюча сталь</param>
@@ -86603,7 +86579,7 @@
 <param name="Вага">10,5 кг</param>
 <param name="Висота">5.1 см</param>
 <param name="Глибина">51 см</param>
-<param name="Гарантія">12 місяців</param>
+<param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT32198" available="true">
 <stock_quantity>1</stock_quantity>
@@ -87118,7 +87094,7 @@
 <param name="Розмір">19 х 9 см</param>
 </offer>
 <offer id="HT32469" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>2707.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80155</categoryId>
@@ -87507,7 +87483,7 @@
 <param name="Вага">12,5 кг</param>
 <param name="Висота">4.9 см</param>
 <param name="Глибина">51 см</param>
-<param name="Гарантія">12 місяців</param>
+<param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT32664" available="true">
 <stock_quantity>2</stock_quantity>
@@ -89237,7 +89213,7 @@
 <param name="Вага">35,5 кг</param>
 <param name="Висота">86.5 см</param>
 <param name="Глибина">60 см</param>
-<param name="Гарантія">12 місяців</param>
+<param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT33205" available="true">
 <stock_quantity>4</stock_quantity>
@@ -91481,39 +91457,6 @@
 <param name="Розмір">14,1 х 59,5 х 56,6 см</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
-<offer id="HT33876" available="true">
-<stock_quantity>1</stock_quantity>
-<price>16132.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80162</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000153131.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000153132.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000153133.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000153134.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000153135.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000153136.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000153137.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000153139.jpg</picture>
-<vendor>Whirlpool</vendor>
-<article>MBNA920X</article>
-<name>Микроволновая печь Whirlpool MBNA920X (MBNA920X)</name>
-<name_ua>Мікрохвильова піч Whirlpool MBNA920X (MBNA920X)</name_ua>
-<description><![CDATA[<p>ОписаниеВстраиваемая микроволновая печь Whirlpool MBNA920X Функция Jet StartЧрезвычайно быстрый нагрев. Функция Jet Start предлагает максимальную мощность в течение 30 секунд, обеспечивая идеальный температурный режим для разогрева еды с высоким содержанием воды, такой как бульоны или напитки. ГрильБыстрое приготовление на гриле, быстрая очистка. Мощный гриль обеспечит такие же результаты, как традиционный духовой шкаф. Функция JetDefrostТурбо разморозка. Используйте уникальную систему JetDefrost 3D для эффективной и быстрой разморозки. Объем 22 литраБольше места для приготовления кулинарных творений. Эта микроволновая печь Whirlpool имеет объем 22 л, что дает вам достаточно места для воплощения в жизнь новых рецептов. Кварцевый грильМногогранный опыт приготовления. Кварцевый гриль подогревает и готовит еду быстрее, чем традиционные инфракрасные грили. Он имеет высокую эффективность, уменьшает расходы энергии и очищается автоматически. 3D-технологияПриготовлено до совершенства. Революционная система 3D обеспечивает циркуляцию и трехмерное распределение тепла, так что вы всегда можете наслаждаться равномерно приготовленными блюдами одним нажатием кнопки. Блокировка от детейБезопасность в первую очередь. Эта модель микроволновой печи Whirlpool имеет систему блокировки от детей, чтобы предотвратить использование прибора без присмотра взрослых. Прозрачная дверцаТонированная дверца во время работы превращается из темно-черной в прозрачную для более легкого наблюдения за процессом приготовления, так что вы сможете четко видеть свои кулинарные шедевры. Эстетичность, которая привлекает внимание, добавляет оттенок роскоши на любой кухне.</p>]]></description>
-<description_ua><![CDATA[<p>ОписВбудована мікрохвильова піч Whirlpool MBNA920X Функція Jet StartНадзвичайно швидкий нагрів. Функція Jet Start пропонує максимальну потужність протягом 30 секунд, забезпечуючи ідеальний температурний режим для розігріву їжі з високим вмістом води, такої як бульйони або напої. ГрильШвидке приготування на грилі, швидке очищення. Потужний гриль забезпечить такі ж результати, як традиційна духова шафа. Функція JetDefrostТурбо розморозка. Використовуйте унікальну систему JetDefrost 3D для ефективної та швидкої розморозки. Об'єм 22 літриБільше місця для приготування кулінарних творінь. Ця мікрохвильова піч Whirlpool має об'єм 22 л, що дає вам достатньо місця для втілення в життя нових рецептів. Кварцовий грильБагатогранний досвід приготування. Кварцовий гриль підігріває та готує їжу швидше, ніж традиційні інфрачервоні грилі. Він має високу ефективність, зменшує витрати енергії та очищується автоматично. 3D-технологіяПриготовано до досконалості. Революційна система 3D забезпечує циркуляцію та тривимірний розподіл тепла, тож ви завжди можете насолоджуватися рівномірно приготовленими стравами одним натисканням кнопки. Блокування від дітейБезпека в першу чергу. Ця модель мікрохвильової печі Whirlpool має систему блокування від дітей, щоб запобігти використанню приладу без нагляду дорослих. Прозорі дверцятаТоновані дверцята під час роботи перетворюються з темно-чорних на прозорі для легшого спостереження за процесом приготування, тож ви зможете чітко бачити свої кулінарні шедеври. Естетичність, що привертає увагу додає відтінок розкоші на будь-якій кухні.</p>]]></description_ua>
-<param name="Тип">Мікрохвильова піч</param>
-<param name="Колір">Нержавіюча сталь з чорним</param>
-<param name="Об`єм">22 л</param>
-<param name="Керування">Механічне</param>
-<param name="Гриль">Кварцовий</param>
-<param name="Кількість рівнів">4</param>
-<param name="Тип НВЧ">Вбудована</param>
-<param name="Особливості">швидке розморожування, функція запам&apos;ятовування, технологія 3D-нагрів (2 випромінювачі)</param>
-<param name="Внутрішнє покриття">Емаль</param>
-<param name="Потужність">750Вт</param>
-<param name="Діаметр поворотного столу">25см</param>
-<param name="Розмір">38.2 х 59.5 х 32см</param>
-<param name="Гарантія">12 місяців</param>
-</offer>
 <offer id="HT33877" available="true">
 <stock_quantity>13</stock_quantity>
 <price>22900.00</price>
@@ -91546,7 +91489,7 @@
 <param name="Вага">29.5 кг</param>
 <param name="Висота">82 см</param>
 <param name="Глибина">55,5 см</param>
-<param name="Гарантія">12 місяців</param>
+<param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT33888" available="true">
 <stock_quantity>2</stock_quantity>
@@ -91629,7 +91572,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT33936" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>22582.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80141</categoryId>
@@ -93920,7 +93863,7 @@
 <param name="Тип варильної панелі">Індукційна</param>
 <param name="Висота">12 см</param>
 <param name="Глибина">60 см</param>
-<param name="Гарантія">12 місяців</param>
+<param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT34541" available="true">
 <stock_quantity>2</stock_quantity>
@@ -94376,34 +94319,7 @@
 <param name="Вага">57 кг</param>
 <param name="Висота">193,5 см</param>
 <param name="Глибина">54,5 см</param>
-<param name="Гарантія">12 місяців</param>
-</offer>
-<offer id="HT34744" available="true">
-<stock_quantity>1</stock_quantity>
-<price>4030.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80156</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000162561.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000162562.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000162564.jpg</picture>
-<vendor>CASTLE</vendor>
-<article>CM-04B</article>
-<name>Миксер CASTLE CM-04B тестомес планетарный (CM-04B)</name>
-<name_ua>Міксер CASTLE CM-04B тістоміс планетарний (CM-04B)</name_ua>
-<description><![CDATA[<p>Миксер Castle CM-04B — это стационарный кухонный прибор, предназначенный для взбивания, смешивания и замешивания теста. Модель отличается мощным двигателем 2000 и большой чашей объемом 5 л, что позволяет готовить порции теста или крема для всей семьи. Устройство обычно оснащено несколькими насадками — венчиками для взбивания, крюками для теста и смесителями. Миксер имеет несколько скоростных режимов и удобную импульсную функцию для точного контроля консистенции. Благодаря стильному дизайну и прочному корпусу Castle CM-04B сочетает практичность, надежность и современный вид, становясь удобным помощником на кухне.</p>]]></description>
-<description_ua><![CDATA[<p>Міксер Castle CM-04B — це стаціонарний кухонний прилад, призначений для збивання, змішування та замішування тіста. Модель відзначається потужним двигуном 2000 і великою чашею об’ємом 5 л, що дозволяє готувати порції тіста чи крему для всієї родини. Пристрій зазвичай оснащений кількома насадками — вінчиками для збивання, гачками для тіста та змішувачами. Міксер має кілька швидкісних режимів і зручну імпульсну функцію для точного контролю консистенції. Завдяки стильному дизайну та міцному корпусу Castle CM-04B поєднує практичність, надійність і сучасний вигляд, стаючи зручним помічником на кухні.</p>]]></description_ua>
-<param name="Тип">Міксер</param>
-<param name="Колір">Чорний з сріблястим</param>
-<param name="Кількість швидкостей">10</param>
-<param name="Насадка вінчик">Так</param>
-<param name="Насадка для тіста">Так</param>
-<param name="Керування">Механічне</param>
-<param name="Матеріал корпусу">Пластик + метал</param>
-<param name="Об&apos;єм чаші">5 л</param>
-<param name="Тип міксера">Стаціонарний</param>
-<param name="Потужність">2000 Вт</param>
-<param name="Вага">3,15 кг</param>
-<param name="Гарантія">12 місяців</param>
+<param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT34745" available="true">
 <stock_quantity>1</stock_quantity>
@@ -95165,7 +95081,7 @@
 <param name="Вага">37 кг</param>
 <param name="Висота">70 см</param>
 <param name="Глибина">65 см</param>
-<param name="Гарантія">12 місяців</param>
+<param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT34963" available="true">
 <stock_quantity>1</stock_quantity>
@@ -95194,7 +95110,7 @@
 <param name="Вага">27 кг</param>
 <param name="Висота">38,5 см</param>
 <param name="Глибина">46,8 см</param>
-<param name="Гарантія">12 місяців</param>
+<param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT34965" available="true">
 <stock_quantity>1</stock_quantity>
@@ -95219,7 +95135,7 @@
 <param name="Вага">31 кг</param>
 <param name="Висота">45,5 см</param>
 <param name="Глибина">56 см</param>
-<param name="Гарантія">12 місяців</param>
+<param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT34972" available="true">
 <stock_quantity>4</stock_quantity>
@@ -95272,7 +95188,7 @@
 <param name="Кількість програм">15</param>
 <param name="Висота">84,6 см</param>
 <param name="Глибина">50 см</param>
-<param name="Гарантія">12 місяців</param>
+<param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT34979" available="true">
 <stock_quantity>49</stock_quantity>
@@ -95299,7 +95215,7 @@
 <param name="Кількість програм">15</param>
 <param name="Висота">84 см</param>
 <param name="Глибина">50 см</param>
-<param name="Гарантія">12 місяців</param>
+<param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT34996" available="true">
 <stock_quantity>7</stock_quantity>
@@ -95651,7 +95567,7 @@
 <param name="Матеріал решіток">Чавун</param>
 <param name="Вага">13 кг</param>
 <param name="Глибина">51 см</param>
-<param name="Гарантія">12 місяців</param>
+<param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT35055" available="true">
 <stock_quantity>1</stock_quantity>
@@ -95682,7 +95598,7 @@
 <param name="Вага">37 кг</param>
 <param name="Висота">59,7 см</param>
 <param name="Глибина">56,4 см</param>
-<param name="Гарантія">12 місяців</param>
+<param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT35057" available="true">
 <stock_quantity>4</stock_quantity>
@@ -95713,7 +95629,7 @@
 <param name="Вага">41,5 кг</param>
 <param name="Висота">45,5 см</param>
 <param name="Глибина">54 см</param>
-<param name="Гарантія">12 місяців</param>
+<param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT35058" available="true">
 <stock_quantity>1</stock_quantity>
@@ -95764,7 +95680,7 @@
 <param name="Гарантія">14 днів</param>
 </offer>
 <offer id="HT35075" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>21775.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80125</categoryId>
@@ -96027,7 +95943,7 @@
 <param name="Гарантія">5 років</param>
 </offer>
 <offer id="HT35127" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>29119.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80164</categoryId>
@@ -96454,7 +96370,7 @@
 <param name="Вага">36 кг</param>
 <param name="Висота">59,7 см</param>
 <param name="Глибина">56,4 см</param>
-<param name="Гарантія">12 місяців</param>
+<param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT35191" available="true">
 <stock_quantity>2</stock_quantity>
@@ -96488,7 +96404,7 @@
 <param name="Вага">38 кг</param>
 <param name="Висота">59,7 см</param>
 <param name="Глибина">56,4 см</param>
-<param name="Гарантія">12 місяців</param>
+<param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT35198" available="true">
 <stock_quantity>3</stock_quantity>
@@ -96543,7 +96459,7 @@
 <param name="Вага">48.5 кг</param>
 <param name="Висота">84.6 см</param>
 <param name="Глибина">67,5 см</param>
-<param name="Гарантія">12 місяців</param>
+<param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT35200" available="true">
 <stock_quantity>1</stock_quantity>
@@ -96927,7 +96843,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35244" available="true">
-<stock_quantity>20</stock_quantity>
+<stock_quantity>19</stock_quantity>
 <price>239.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4672868</categoryId>
@@ -97141,7 +97057,7 @@
 <param name="Вага">47,5 кг</param>
 <param name="Висота">84.5 см</param>
 <param name="Глибина">67,5 см</param>
-<param name="Гарантія">12 місяців</param>
+<param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT35281" available="true">
 <stock_quantity>4</stock_quantity>
@@ -97254,7 +97170,7 @@
 <param name="Вага">37 кг</param>
 <param name="Висота">59,7 см</param>
 <param name="Глибина">56,4 см</param>
-<param name="Гарантія">12 місяців</param>
+<param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT35292" available="true">
 <stock_quantity>5</stock_quantity>
@@ -98022,7 +97938,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35354" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>364.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80148</categoryId>
@@ -99530,7 +99446,7 @@
 <param name="Вага">37 кг</param>
 <param name="Висота">59,7 см</param>
 <param name="Глибина">56,4 см</param>
-<param name="Гарантія">12 місяців</param>
+<param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT35461" available="true">
 <stock_quantity>1</stock_quantity>
@@ -100033,7 +99949,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35548" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>1039.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -100858,7 +100774,7 @@
 <param name="Гарантія">25 місяців</param>
 </offer>
 <offer id="HT35682" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>3601.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80140</categoryId>
@@ -101064,6 +100980,35 @@
 <param name="Керування">Кнопкове</param>
 <param name="Матеріал корпусу">Пластик</param>
 <param name="Потужність">900 Вт</param>
+<param name="Гарантія">12 місяців</param>
+</offer>
+<offer id="HT35695" available="true">
+<stock_quantity>1</stock_quantity>
+<price>5488.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>80140</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000178601.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000178602.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000178604.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000178605.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000178606.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000178607.jpg</picture>
+<vendor>Minola</vendor>
+<article>HTLS 6734 BL</article>
+<name>Вытяжка Minola HTLS 6734 BL 1100 LED GLASS (HTLS 6734 BL)</name>
+<name_ua>Витяжка Minola HTLS 6734 BL 1100 LED GLASS (HTLS 6734 BL)</name_ua>
+<description><![CDATA[<p>Вытяжка Minola HTLS 6734 BL 1000 LED Glass: стиль и эффективностьВытяжка Minola HTLS 6734 BL 1000 LED Glass является идеальным дополнением к современной кухне, сочетая в себе стильный дизайн и высокий уровень функциональности.</p><ul><li>Это телескопическое устройство обеспечивает отвод и циркуляцию воздуха с максимальной производительностью 1000 м³/ч, что делает его незаменимым помощником в борьбе с кухонными запахами и испарениями.</li><li>С диаметром воздуховода 150 мм вытяжка Minola легко интегрируется в любую кухонную среду, обеспечивая эффективную работу без лишнего шума.</li></ul><ul><li>Максимальный уровень шума составляет всего 64 дБ, что позволяет наслаждаться приготовлением еды без чрезмерного звукового фона.</li><li>Особенности и преимущества Minola HTLS 6734 BLОдной из ключевых особенностей этой модели является ее алюминиевый жировой фильтр, который эффективно задерживает частицы жира и предотвращает их оседание на кухонных поверхностях.</li></ul><ul><li>Благодаря простому кнопочному управлению и кулисным переключателям пользование вытяжкой становится удобным и интуитивно понятным.</li><li>Вытяжка Minola HTLS 6734 BL оснащена светодиодным освещением мощностью 1x2 Вт, что обеспечивает яркую и экономичную подсветку рабочей зоны.</li></ul><ul><li>Черный корпус со стеклянным декором добавляет элегантности и современности, а также легко вписывается в любой интерьер.</li><li>Благодаря трем скоростям работы вытяжка позволяет настроить интенсивность всасывания в соответствии с потребностями пользователя.</li></ul><ul><li>Один двигатель обеспечивает стабильную и эффективную работу устройства, а гарантия на 12 месяцев дает уверенность в надежности и долговечности.</li><li>Выбор в пользу качества и стиляВытяжка Minola HTLS 6734 BL 1000 LED Glass - это не только функциональное устройство, но и стильный элемент декора для вашей кухни.</li></ul><ul><li>Ее компактные размеры - ширина 59,5 см и высота 26,1 см - позволяют легко интегрировать ее в любое кухонное пространство, не занимая лишнего места.</li><li>Эта вытяжка идеально подходит для тех, кто ценит качество, эффективность и стиль в каждой детали.</li></ul><p>Выбирая Minola HTLS 6734 BL, вы выбираете современные технологии, качественные материалы и безупречный дизайн, что делает ее отличным выбором для вашей кухни.</p>]]></description>
+<description_ua><![CDATA[<p>Витяжка Minola HTLS 6734 BL 1000 LED Glass: стиль та ефективністьВитяжка Minola HTLS 6734 BL 1000 LED Glass є ідеальним доповненням до сучасної кухні, поєднуючи в собі стильний дизайн та високий рівень функціональності.</p><ul><li>Цей телескопічний пристрій забезпечує відведення та циркуляцію повітря з максимальною продуктивністю 1000 м³/год, що робить його незамінним помічником у боротьбі з кухонними запахами та випарами.</li><li>З діаметром повітропровода 150 мм, витяжка Minola легко інтегрується в будь-яке кухонне середовище, забезпечуючи ефективну роботу без зайвого шуму.</li></ul><ul><li>Максимальний рівень шуму становить всього 64 дБ, що дозволяє насолоджуватися приготуванням їжі без надмірного звукового фону.</li><li>Особливості та переваги Minola HTLS 6734 BLОднією з ключових особливостей цієї моделі є її алюмінієвий жировий фільтр, який ефективно затримує частинки жиру та запобігає їх осіданню на кухонних поверхнях.</li></ul><ul><li>Завдяки простому кнопковому керуванню та кулісним перемикачам, користування витяжкою стає зручним та інтуїтивно зрозумілим.</li><li>Витяжка Minola HTLS 6734 BL оснащена світлодіодним освітленням потужністю 1x2 Вт, що забезпечує яскраве та економічне підсвічування робочої зони.</li></ul><ul><li>Чорний корпус зі скляним декором додає елегантності та сучасності, а також легко вписується у будь-який інтер'єр.</li><li>Завдяки трьом швидкостям роботи, витяжка дозволяє налаштувати інтенсивність всмоктування відповідно до потреб користувача.</li></ul><ul><li>Один двигун забезпечує стабільну та ефективну роботу пристрою, а гарантія на 12 місяців дає впевненість у надійності та довговічності.</li><li>Вибір на користь якості та стилюВитяжка Minola HTLS 6734 BL 1000 LED Glass - це не лише функціональний пристрій, але й стильний елемент декору для вашої кухні.</li></ul><ul><li>Її компактні розміри - ширина 59,5 см та висота 26,1 см - дозволяють легко інтегрувати її у будь-який кухонний простір, не займаючи зайвого місця.</li><li>Ця витяжка ідеально підходить для тих, хто цінує якість, ефективність та стиль у кожній деталі.</li></ul><p>Вибираючи Minola HTLS 6734 BL, ви обираєте сучасні технології, якісні матеріали та бездоганний дизайн, що робить її відмінним вибором для вашої кухні.</p>]]></description_ua>
+<param name="Тип">Витяжка</param>
+<param name="Колір">Чорний</param>
+<param name="Кількість швидкостей">3</param>
+<param name="Керування">Механічне</param>
+<param name="Продуктивність">1000 куб.м/г</param>
+<param name="Тип конструкції">Вбудована</param>
+<param name="Кількість моторів">1</param>
+<param name="Матеріал корпусу">Метал</param>
+<param name="Висота">26,1 см</param>
+<param name="Глибина">47 см</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35701" available="true">
@@ -102039,7 +101984,7 @@
 <param name="Загальний об&apos;єм">46 л</param>
 <param name="Висота">53 см</param>
 <param name="Глибина">45,5 см</param>
-<param name="Гарантія">12 місяців</param>
+<param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35790" available="true">
 <stock_quantity>3</stock_quantity>
@@ -102066,7 +102011,7 @@
 <param name="Загальний об&apos;єм">43 л</param>
 <param name="Висота">53 см</param>
 <param name="Глибина">45,5 см</param>
-<param name="Гарантія">12 місяців</param>
+<param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35804" available="true">
 <stock_quantity>1</stock_quantity>
@@ -102622,7 +102567,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35859" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>15125.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80141</categoryId>
@@ -103295,7 +103240,7 @@
 <param name="Газ-контроль конфорок">Так</param>
 <param name="Електропідпал">Автоматичний</param>
 <param name="Матеріал решіток">Чавун</param>
-<param name="Гарантія">24 місяці</param>
+<param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35945" available="true">
 <stock_quantity>2</stock_quantity>
@@ -103931,37 +103876,6 @@
 <param name="Об`єм пилозбірника">0.26 л</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
-<offer id="HT36016" available="true">
-<stock_quantity>1</stock_quantity>
-<price>12432.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>4631256</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000184171.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000184172.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000184173.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000184174.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000184175.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000184176.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000184177.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000184178.jpg</picture>
-<vendor>SHARK</vendor>
-<article>PX250EUT</article>
-<name>Пылесос SHARK StainStriker HairPro Pet Stain &amp; Spot Cleaner PX250EUT (PX250EUT)</name>
-<name_ua>Порохотяг SHARK StainStriker HairPro Pet Stain &amp; Spot Cleaner PX250EUT (PX250EUT)</name_ua>
-<description><![CDATA[<p>Моющий пылесос SHARK StainStriker: чистота без компромиссовМоющий пылесос SHARK StainStriker HairPro Pet Stain &amp; Spot Cleaner PX250EUT является современным решением для обеспечения чистоты в вашем доме.</p><ul><li>Этот высокоэффективный прибор предназначен для влажной уборки и сбора жидкости, что идеально подходит для владельцев домашних животных и тех, кто ценит безупречную чистоту.</li><li>С мощностью 450 Вт пылесос обеспечивает эффективное всасывание, что позволяет справляться даже с самыми стойкими загрязнениями.</li></ul><p>Аквафильтр объемом 0.71 литра гарантирует, что все частицы пыли и грязи надежно удерживаются внутри, не давая им вернуться в воздух.</p><ul><li>Индикатор заполнения пылесборника вовремя сообщит о необходимости его очистки, что делает эксплуатацию устройства предельно удобной.</li><li>Удобство и функциональностьSHARK StainStriker оснащен емкостью для моющего средства объемом 2.1 литра, что позволяет проводить длительные уборки без необходимости частой дозаправки.</li></ul><ul><li>Регулятор мощности, расположенный на корпусе, позволяет подобрать оптимальный режим работы в зависимости от типа поверхности и уровня загрязнения.</li><li>В комплекте с пылесосом идут разные насадки и щетки, включая щелевую насадку, насадку для сбора шерсти, влажную щетку для ковров и насадку для сбора воды.</li></ul><p>Это делает устройство универсальным помощником в борьбе с разными видами загрязнений.</p><ul><li>Дополнительные насадки хранятся отдельно, что позволяет поддерживать порядок и экономить пространство.</li><li>Долговечность и надежностьПылесос выполнен в стильном голубом цвете, его размеры составляют 326 x 294 x 381 мм, а вес – 4.6 кг, что делает его достаточно компактным и легким для переноски.</li></ul><p>Эргономичная ручка для переноски обеспечивает дополнительное удобство при транспортировке.</p><ul><li>Длина шнура 4.5 метра позволяет свободно маневрировать в помещении, не ограничивая свободу действий.</li><li>Уровень шума в 87 дБ не создает дискомфорта при использовании, а специальный уловитель мелких вещей в насадке предотвращает их попадание в пылесборник.</li></ul><p>Гарантия на устройство составляет 60 месяцев, что свидетельствует о высоком качестве и надежности этого продукта. SHARK StainStriker HairPro Pet Stain &amp; Spot Cleaner PX250EUT - это оптимальное решение для тех, кто стремится к идеальной чистоте без лишних усилий.</p>]]></description>
-<description_ua><![CDATA[<p>Миючий пилосос SHARK StainStriker: чистота без компромісівМиючий пилосос SHARK StainStriker HairPro Pet Stain &amp; Spot Cleaner PX250EUT є сучасним рішенням для забезпечення чистоти у вашому будинку.</p><ul><li>Цей високоефективний прилад призначений для вологого прибирання та збору рідини, що ідеально підходить для власників домашніх тварин і тих, хто цінує бездоганну чистоту.</li><li>З потужністю в 450 Вт, пилосос забезпечує ефективне всмоктування, що дозволяє справлятися навіть із найстійкішими забрудненнями.</li></ul><p>Аквафільтр об'ємом 0.71 літра гарантує, що всі частинки пилу та бруду надійно утримуються всередині, не даючи їм повернутися в повітря.</p><ul><li>Індикатор заповнення пилозбірника вчасно повідомить необхідність його очищення, що робить експлуатацію пристрою гранично зручною.</li><li>Зручність та функціональністьSHARK StainStriker оснащений ємністю для миючого засобу об'ємом 2.1 літра, що дозволяє проводити тривалі збирання без необхідності частої дозаправки.</li></ul><ul><li>Регулятор потужності, розташований на корпусі, дозволяє підібрати оптимальний режим роботи в залежності від типу поверхні і рівня забруднення.</li><li>У комплекті з пилососом йдуть різні насадки та щітки, включаючи щілинну насадку, насадку для збирання вовни, вологу щітку для килимів та насадку для збирання води.</li></ul><p>Це робить пристрій універсальним помічником у боротьбі з різними видами забруднень.</p><ul><li>Додаткові насадки зберігаються окремо, що дозволяє підтримувати порядок та економити простір.</li><li>Довговічність та надійністьПилосос виконаний у стильному блакитному кольорі, його розміри становлять 326 x 294 x 381 мм, а вага – 4.6 кг, що робить його досить компактним та легким для перенесення.</li></ul><p>Ергономічна ручка для перенесення забезпечує додаткову зручність при транспортуванні.</p><ul><li>Довжина шнура 4.5 метра дозволяє вільно маневрувати в приміщенні, не обмежуючи свободу дій.</li><li>Рівень шуму в 87 дБ не створює дискомфорту при використанні, а спеціальний уловлювач дрібних речей у насадці запобігає їх попаданню в пилозбірник.</li></ul><p>Гарантія на пристрій складає 60 місяців, що свідчить про високу якість та надійність цього продукту. SHARK StainStriker HairPro Pet Stain &amp; Spot Cleaner PX250EUT - це оптимальне рішення для тих, хто прагне ідеальної чистоти без зайвих зусиль.</p>]]></description_ua>
-<param name="Тип">Порохотяг</param>
-<param name="Колір">Silver</param>
-<param name="Живлення">від мережі</param>
-<param name="Керування">Механічне</param>
-<param name="Матеріал корпусу">Пластик</param>
-<param name="Тип пилососа">Робот-пилосос</param>
-<param name="Вид прибирання">Вологе, збирання рідини</param>
-<param name="Об`єм пилозбірника">2 л</param>
-<param name="Довжина шнура">5 м</param>
-<param name="Потужність">450 Вт</param>
-<param name="Гарантія">60 міс</param>
-</offer>
 <offer id="HT36017" available="true">
 <stock_quantity>3</stock_quantity>
 <price>3653.00</price>
@@ -104203,7 +104117,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT36033" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>4812.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80140</categoryId>
@@ -105092,7 +105006,7 @@
 <param name="Загальний об&apos;єм">206 л</param>
 <param name="Висота">144 см</param>
 <param name="Глибина">54 см</param>
-<param name="Гарантія">12 місяців</param>
+<param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT36095" available="true">
 <stock_quantity>1</stock_quantity>
@@ -105318,7 +105232,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT36112" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>1959.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80180</categoryId>
@@ -105552,40 +105466,6 @@
 <param name="Вага">0.85 кг</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
-<offer id="HT36135" available="true">
-<stock_quantity>1</stock_quantity>
-<price>26875.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80124</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000186371.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000186372.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000186373.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000186374.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000186375.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000186376.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000186377.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000186378.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000186379.jpg</picture>
-<vendor>LG</vendor>
-<article>F2X5PS5W</article>
-<name>Стиральная машина LG F2X5PS5W (F2X5PS5W)</name>
-<name_ua>Пральна машина LG F2X5PS5W (F2X5PS5W)</name_ua>
-<description><![CDATA[<p>Стиральная машина LG F2X5PS5W — это современная узкая модель с фронтальной загрузкой, которая сочетает высокую эффективность стирки, интеллектуальные технологии и экономное потребление ресурсов.</p><ul><li>Благодаря загрузке до 8 кг белья и компактной глубине 47,5 см она станет отличным выбором для квартир и домов, где важно рационально использовать пространство без потери функциональности.</li><li>Модель оснащена инверторным двигателем Inverter Direct Drive с прямым приводом, который обеспечивает тихую работу, сниженный уровень вибрации и длительный срок службы.</li></ul><p>Технология AI DD автоматически определяет тип и вес тканей, подбирая оптимальные параметры стирки для более бережного ухода за вещами.</p><ul><li>Для быстрой и качественной очистки одежды предусмотрена функция TurboWash 360°, которая позволяет сократить продолжительность цикла без потери эффективности.</li><li>Технология Steam использует пар для более глубокой очистки тканей и уменьшения количества аллергенов, обеспечивая дополнительный комфорт во время стирки.</li></ul><p>Пользователям доступны 12 программ, среди которых AI Wash, быстрая стирка за 14 минут, TurboWash 39, режимы для спортивной одежды, шерсти, смешанных тканей и гипоаллергенная стирка.</p><ul><li>Функция «Добавить вещи» позволяет дозагрузить забытые вещи уже после запуска программы.</li><li>Благодаря поддержке LG ThinQ стиральной машиной можно управлять через Wi-Fi со смартфона, контролируя процесс стирки и используя дополнительные интеллектуальные возможности.</li></ul><p>Модель также оснащена системой контроля напряжения в диапазоне 174–400 В, автоматическим перезапуском после восстановления электропитания и разборным барабаном для более удобного обслуживания.</p><ul><li>Украинский язык панели управления и стильный черный люк делают использование еще комфортнее.</li><li>LG F2X5PS5W сочетает вместительный барабан на 58 литров, современные технологии ухода за одеждой, энергоэффективность класса А и удобное дистанционное управление, обеспечивая качественную стирку и комфортное использование каждый день.</li></ul>]]></description>
-<description_ua><![CDATA[<p>Пральна машина LG F2X5PS5W — це сучасна вузька модель із фронтальним завантаженням, яка поєднує високу ефективність прання, інтелектуальні технології та економне споживання ресурсів.</p><ul><li>Завдяки завантаженню до 8 кг білизни та компактній глибині 47,5 см вона стане чудовим вибором для квартир і будинків, де важливо раціонально використовувати простір без втрати функціональності.</li><li>Модель оснащена інверторним двигуном Inverter Direct Drive з прямим приводом, який забезпечує тиху роботу, зменшений рівень вібрації та тривалий термін служби.</li></ul><p>Технологія AI DD автоматично визначає тип і вагу тканин, підбираючи оптимальні параметри прання для більш дбайливого догляду за речами.</p><ul><li>Для швидкого та якісного очищення одягу передбачена функція TurboWash 360°, яка дозволяє скоротити тривалість циклу без втрати ефективності.</li><li>Технологія Steam використовує пару для глибшого очищення тканин і зменшення кількості алергенів, забезпечуючи додатковий комфорт під час прання.</li></ul><p>Користувачам доступні 12 програм, серед яких AI Wash, швидке прання за 14 хвилин, TurboWash 39, режими для спортивного одягу, вовни, змішаних тканин та гіпоалергенне прання.</p><ul><li>Функція «Додати речі» дозволяє дозавантажити забуті речі вже після запуску програми.</li><li>Завдяки підтримці LG ThinQ пральною машиною можна керувати через Wi-Fi зі смартфона, контролюючи процес прання та використовуючи додаткові інтелектуальні можливості.</li></ul><p>Модель також оснащена системою контролю напруги в діапазоні 174–400 В, автоматичним перезапуском після відновлення електроживлення та розбірним барабаном для зручнішого обслуговування.</p><ul><li>Українська мова панелі керування та стильний чорний люк роблять використання ще комфортнішим.</li><li>LG F2X5PS5W поєднує місткий барабан на 58 літрів, сучасні технології догляду за одягом, енергоефективність класу А та зручне дистанційне керування, забезпечуючи якісне прання та комфортне користування кожного дня.</li></ul>]]></description_ua>
-<param name="Тип">Пральна машина</param>
-<param name="Колір">Білий</param>
-<param name="Ширина">60 см</param>
-<param name="Керування">Електронно-механічне</param>
-<param name="Клас енергоспоживання">А</param>
-<param name="Макс. швидкість віджиму">1200 об/хв</param>
-<param name="Тип двигуна">Інверторний</param>
-<param name="Привід">Прямий</param>
-<param name="Кількість програм">12</param>
-<param name="Вага">59 кг</param>
-<param name="Висота">85 см</param>
-<param name="Глибина">47,5 см</param>
-<param name="Гарантія">12 місяців</param>
-</offer>
 <offer id="HT36138" available="true">
 <stock_quantity>2</stock_quantity>
 <price>477.00</price>
@@ -105654,41 +105534,6 @@
 <param name="Вага">10,8 кг</param>
 <param name="Висота">64 см</param>
 <param name="Глибина">6 см</param>
-<param name="Гарантія">24 місяці</param>
-</offer>
-<offer id="HT36141" available="true">
-<stock_quantity>1</stock_quantity>
-<price>20657.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80122</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000186991.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000186992.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000186993.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000186994.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000186995.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000186996.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000186997.jpg</picture>
-<vendor>Gorenje</vendor>
-<article>GK5C43SH</article>
-<name>Плита комбинированная Gorenje GK5C43SH (GK5C43SH)</name>
-<name_ua>Плита комбінована Gorenje GK5C43SH (GK5C43SH)</name_ua>
-<description><![CDATA[<p>Форма HomeMade. Каждый раз равномерное выпеканиеДуховые шкафы Gorenje известны своей инновационной округлой камерой, которая уже много лет отличает их от других духовок. Форма HomeMade создана по мотивам традиционной дровяной печи и обеспечивает лучшую циркуляцию воздуха, чем в моделях других производителей. Недавно форма HomeMade получила новый дизайн, а поток воздуха был улучшен благодаря обновленной конструкции нагревателя и оптимальному расположению вентиляционных отверстий. Это позволило обеспечить стабильную температуру по всей духовке. Ваши блюда больше никогда не будут пригорать с одной стороны, оставаясь сырыми с другой. Технология MultiAir. Идеально со всех сторонТехнология MultiAir обеспечивает оптимальную циркуляцию горячего воздуха в духовке. Благодаря удачному расположению вентиляционных отверстий на задней стенке и уникальной закругленной форме воздух равномерно распространяется по всей духовке. Вентилятор распределяет горячий воздух по духовке, обеспечивая равномерное пропекание со всех сторон. Динамичное движение воздуха позволяет готовить блюда на нескольких уровнях одновременно, не допуская смешивания вкусов и ароматов. Функция пиццы.</p><ul><li>Лучшая пицца в городе!</li><li>Эта программа с температурой выпекания 275°C была специально разработана, чтобы вы могли выпекать идеальную пиццу, фокаччу, лаваш и подобную выпечку!</li></ul><p>FrozenBake. Самый быстрый способ выпекания замороженных продуктовЭта эффективная программа выпекания идеально подходит для всех типов замороженных продуктов и полуфабрикатов. FastPreheat. Когда внезапно нахлынуло вдохновениеТемпература в духовых шкафах OptiBake достигает значения 200 °C всего за 4.5 минуты, а это на 30 % меньше времени, нужного для обычного разогрева. Благодаря этому наши модели — одни из самых быстрых на рынке. Очень удобно, когда вы готовите блюда, требующие предварительного разогрева духовки. Как только устройство разогреется, отобразится световой и прозвучит звуковой сигнал. Defrost. Простое и эффективное размораживаниеДуховые шкафы Gorenje отличаются своей функцией эффективного размораживания, которая равномерно разморозит любой глубоко замороженный продукт. Просто настройте время, а об остальном позаботится духовой шкаф! BigSpace. Больше пространства для свободы кулинарного творчестваНужно приготовить очень много еды? Инновационное решение позволило расширить внутреннее пространство, благодаря чему вы можете использовать всю ширину духового шкафа. Теперь на каждом противне больше места, а благодаря передовым технологиям блюда готовятся равномерно на всех уровнях. SuperSize. Справятся с любым количеством едыПлиты Gorenje имеют увеличенную площадь выпекания и используют большие противни. Однако инновационные решения позволили оптимизировать энергопотребление и обеспечить равномерное приготовление пищи независимо от ее количества. Внутреннее пространство духовки эффективно используется по всей ширине, а передовая технология обеспечивает равномерность приготовления на всех уровнях. AquaClean. Простая чисткаФункция AquaClean — это значительная помощь в очистке камеры духовки. Нужно лишь после каждого использования прибора наливать пол-литра воды в противень для выпекания и включать функцию AquaClean. Всего за 30 минут вы заметите результат чистки на внутренних поверхностях и противнях. Пятна и жир размягчаются, и их можно легко вытереть. BigSurface. Вдоволь места для каждой сковороды и кастрюлиУвеличение пространства для готовки и расстояния между конфорками обеспечивает вдоволь места для посуды любого размера. Стильный плоский дизайн позволяет легко перемещать посуду и использовать очень большие кастрюли без встряхиваний и нарушения равновесия. Газовые варочные поверхности. Дайте волю фантазииГотовить, как шеф-повар, может быть просто. Все, что для этого нужно, — ваша креативность, ведь об остальном позаботится плита Gorenje с газовой варочной поверхностью. BigSurface, мощные конфорки ChefBurners и другие современные функции помогут вам в самых отчаянных кулинарных экспериментах. Подключайте фантазию и удивляйте близких отличными блюдами собственного приготовления. SilverMatte. Невероятно стойкое и гладкое покрытиеКачество и тип эмали крайне важны для внешнего вида плиты и ее функционирования. SilverMatte — высокостойкий и прочный материал, который может выдерживать экстремальный жар. Лишенный микропор, он покрывает поверхности камеры духовки и противней, делая их устойчивыми к самым высоким температурам. Это покрытие способствует отражению высокой температуры и обеспечивает дополнительную изоляцию духовки, поэтому ее поверхность всегда остается стерильной и безопасной. StorageDrawer. Все нужное под рукойБольшинство кухонных плит оборудованы удобным просторным ящиком для хранения противней и другой кухонной утвари. Съемная стеклянная дверца. Легкий доступ — легкая чисткаСтекло дверцы вынимается без лишних усилий, так что вы сможете с легкостью его мыть и всегда отлично видеть все, что происходит в духовке.</p>]]></description>
-<description_ua><![CDATA[<p>Форма HomeMade. Щоразу рівномірне випіканняДухові шафи Gorenje відомі своєю інноваційною округлою камерою, яка вже багато років відрізняє їх від інших духовок. Форма HomeMade створена за мотивами традиційної дров’яної печі та забезпечує кращу циркуляцію повітря, ніж у моделях інших виробників. Нещодавно форма HomeMade отримала новий дизайн, а потік повітря було покращено завдяки оновленій конструкції нагрівача й оптимальному розташуванню вентиляційних отворів. Це дало змогу забезпечити стабільну температуру по всій духовці. Ваші страви більше ніколи не пригоратимуть з одного боку, залишаючись сирими з іншого. Технологія MultiAir. Ідеально з усіх боківТехнологія MultiAir забезпечує оптимальну циркуляцію гарячого повітря в духовці. Завдяки вдалому розташуванню вентиляційних отворів на задній стінці та унікальній заокругленій формі повітря рівномірно розповсюджується по всій духовці. Вентилятор розподіляє гаряче повітря по духовці, забезпечуючи рівномірне пропікання з усіх боків. Динамічний рух повітря дає змогу готувати страви на кількох рівнях одночасно, не допускаючи змішування смаків і ароматів. Функція піци.</p><ul><li>Найкраща піца в місті!</li><li>Ця програма з температурою випікання 275°C була спеціально розроблена, щоб ви могли випікати ідеальну піцу, фокаччу, лаваш і подібні випічки!</li></ul><p>FrozenBake. Найшвидший спосіб випікання заморожених продуктівЦя ефективна програма випікання ідеально підходить для всіх типів заморожених продуктів і напівфабрикатів. FastPreheat. Коли зненацька напало натхненняТемпература в духових шафах OptiBake досягає значення 200 °C усього за 4.5 хвилини, а це на 30 % менше часу, потрібного для звичайного розігрівання. Завдяки цьому наші моделі — одні з найшвидших на ринку. Дуже зручно, коли ви готуєте страви, що потребують попереднього розігрівання духовки. Щойно пристрій розігріється, відобразиться світловий і пролунає звуковий сигнал. Defrost. Просте та ефективне розморожуванняДухові шафи Gorenje вирізняються своєю функцією ефективного розморожування, яка рівномірно розморозить будь-який глибоко заморожений продукт. Просто налаштуйте час, а про решту подбає духова шафа! BigSpace. Більше простору для свободи кулінарної творчостіПотрібно приготувати дуже багато їжі? Інноваційне рішення дало змогу розширити внутрішній простір, завдяки чому ви можете використовувати всю ширину духової шафи. Тепер у кожному деку є більше місця, а завдяки передовим технологіям страви готуються рівномірно на всіх рівнях. SuperSize. Упораються із будь-якою кількістю їжіПлити Gorenje мають збільшену площу випікання та використовують великі дека. Проте інноваційні рішення дали змогу оптимізувати енергоспоживання та забезпечити рівномірне приготування їжі незалежно від її кількості. Внутрішній простір духовки ефективно використовується по всій ширині, а передова технологія забезпечує рівномірність приготування на всіх рівнях. AquaClean. Просте чищенняФункція AquaClean — це значна допомога в очищенні камери духовки. Потрібно лише після кожного використання приладу наливати півлітра води в деко для випікання та вмикати функцію AquaClean. Усього за 30 хвилин ви помітите результат чищення на внутрішніх поверхнях і деках. Плями та жир розм’якшуються, і їх можна легко витерти. BigSurface. Удосталь місця для кожної сковороди і каструліЗбільшення простору для готування та відстані між конфорками забезпечує вдосталь місця для посуду будь-якого розміру. Стильний плаский дизайн дає змогу легко переміщати посуд і використовувати дуже великі каструлі без струсів і порушення рівноваги. Газові варильні поверхні. Дайте волю фантазіїГотувати, як шеф-кухар, може бути просто. Усе, що для цього потрібно, — ваша креативність, адже про решту подбає плита Gorenje з газовою варильною поверхнею. BigSurface, потужні конфорки ChefBurners та інші сучасні функції допоможуть вам у найвідчайдушніших кулінарних експериментах. Підключайте фантазію та дивуйте близьких чудовими стравами власного приготування. SilverMatte. Неймовірно стійке та гладеньке покриттяЯкість і тип емалі вкрай важливі для зовнішнього вигляду плити та її функціонування. SilverMatte — високостійкий і міцний матеріал, який може витримувати екстремальний жар. Позбавлений мікропор, він покриває поверхні камери духовки та дек, роблячи їх стійкими до найвищих температур. Це покриття сприяє відбиванню високої температури й забезпечує додаткову ізоляцію духовки, тому її поверхня завжди залишається стерильною й безпечною. StorageDrawer. Усе потрібне під рукоюБільшість кухонних плит обладнана зручною просторою шухлядою для зберігання дек та іншого кухонного приладдя. Знімні скляні дверцята. Легкий доступ — легке чищенняСкло дверцят виймається без зайвих зусиль, тож ви зможете з легкістю їх мити і завжди чудово бачити все, що відбувається в духовці.</p>]]></description_ua>
-<param name="Тип">Плита комбінована</param>
-<param name="Колір">Сірий</param>
-<param name="Ширина">50 см</param>
-<param name="Керування">Механічне</param>
-<param name="Об&apos;єм духовки">70 л</param>
-<param name="Тип духової шафи">Електрична</param>
-<param name="Тип варильної панелі">Газова</param>
-<param name="Газ-контроль конфорок">Так</param>
-<param name="Гриль">Так</param>
-<param name="Конвекція">Так</param>
-<param name="Кількість конфорок">4</param>
-<param name="Матеріал решіток">Емальована сталь</param>
-<param name="Вага">42,9 кг</param>
-<param name="Висота">85 см</param>
-<param name="Глибина">59,5 см</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT36142" available="true">
@@ -106777,7 +106622,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT36221" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>4858.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80162</categoryId>
@@ -106974,7 +106819,7 @@
 <param name="Матеріал корпусу">Нержавіюча сталь, скло</param>
 </offer>
 <offer id="HT36231" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>31250.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80164</categoryId>
@@ -107146,7 +106991,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT36238" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>4322.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80162</categoryId>
@@ -107440,7 +107285,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT4888" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>1125.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80148</categoryId>
@@ -108253,7 +108098,7 @@
 <param name="EAN">5055037403374</param>
 </offer>
 <offer id="DB00004949" available="true">
-<stock_quantity>97</stock_quantity>
+<stock_quantity>96</stock_quantity>
 <price>506.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3439219</categoryId>
@@ -108349,7 +108194,7 @@
 <param name="EAN">4894512025752</param>
 </offer>
 <offer id="DB00004962" available="true">
-<stock_quantity>40</stock_quantity>
+<stock_quantity>38</stock_quantity>
 <price>506.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3439219</categoryId>
@@ -110306,7 +110151,7 @@
 <param name="EAN">100000160381</param>
 </offer>
 <offer id="DB00005460" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>26</stock_quantity>
 <price>375.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -110801,7 +110646,7 @@
 <param name="EAN">690100960801</param>
 </offer>
 <offer id="DB00006432" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>1079.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -111749,7 +111594,7 @@
 <param name="Вид тварин">Собаки/Коти</param>
 </offer>
 <offer id="DB00007171" available="true">
-<stock_quantity>62</stock_quantity>
+<stock_quantity>60</stock_quantity>
 <price>1394.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -111799,7 +111644,7 @@
 <param name="EAN">7898574025351</param>
 </offer>
 <offer id="DB00007175" available="true">
-<stock_quantity>27</stock_quantity>
+<stock_quantity>26</stock_quantity>
 <price>1108.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -111881,7 +111726,7 @@
 <param name="EAN">7898574024378</param>
 </offer>
 <offer id="DB00007180" available="true">
-<stock_quantity>66</stock_quantity>
+<stock_quantity>65</stock_quantity>
 <price>5040.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -111949,7 +111794,7 @@
 <param name="EAN">7898574024361</param>
 </offer>
 <offer id="DB00007184" available="true">
-<stock_quantity>42</stock_quantity>
+<stock_quantity>41</stock_quantity>
 <price>5324.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -112084,7 +111929,7 @@
 <param name="EAN">7898574024354</param>
 </offer>
 <offer id="DB00007192" available="true">
-<stock_quantity>82</stock_quantity>
+<stock_quantity>75</stock_quantity>
 <price>5184.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -112324,7 +112169,7 @@
 <param name="EAN">7898574027010</param>
 </offer>
 <offer id="DB00007214" available="true">
-<stock_quantity>16</stock_quantity>
+<stock_quantity>13</stock_quantity>
 <price>617.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -112436,7 +112281,7 @@
 <param name="EAN">7898574026044</param>
 </offer>
 <offer id="DB00007221" available="true">
-<stock_quantity>18</stock_quantity>
+<stock_quantity>17</stock_quantity>
 <price>1921.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -112891,7 +112736,7 @@
 <param name="EAN">8031398128078</param>
 </offer>
 <offer id="DB00007282" available="true">
-<stock_quantity>81</stock_quantity>
+<stock_quantity>80</stock_quantity>
 <price>617.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -113042,7 +112887,7 @@
 <param name="EAN">8031398128924</param>
 </offer>
 <offer id="DB00007294" available="true">
-<stock_quantity>21</stock_quantity>
+<stock_quantity>18</stock_quantity>
 <price>311.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -113074,7 +112919,7 @@
 <param name="EAN">8031398123134</param>
 </offer>
 <offer id="DB00007296" available="true">
-<stock_quantity>64</stock_quantity>
+<stock_quantity>63</stock_quantity>
 <price>311.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -113298,7 +113143,7 @@
 <param name="EAN">8031398252131</param>
 </offer>
 <offer id="DB00007320" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>573.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4632096</categoryId>
@@ -113314,7 +113159,7 @@
 <param name="EAN">8031398252087</param>
 </offer>
 <offer id="DB00007321" available="true">
-<stock_quantity>62</stock_quantity>
+<stock_quantity>61</stock_quantity>
 <price>573.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4632096</categoryId>
@@ -113346,7 +113191,7 @@
 <param name="EAN">8031398252117</param>
 </offer>
 <offer id="DB00007324" available="true">
-<stock_quantity>25</stock_quantity>
+<stock_quantity>23</stock_quantity>
 <price>573.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4632096</categoryId>
@@ -113652,7 +113497,7 @@
 <param name="EAN">8031398125558</param>
 </offer>
 <offer id="DB00007365" available="true">
-<stock_quantity>12</stock_quantity>
+<stock_quantity>11</stock_quantity>
 <price>554.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4626409</categoryId>
@@ -113898,7 +113743,7 @@
 <param name="EAN">4820266800895</param>
 </offer>
 <offer id="DB00007612" available="true">
-<stock_quantity>20</stock_quantity>
+<stock_quantity>39</stock_quantity>
 <price>680.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675022</categoryId>
@@ -114468,7 +114313,7 @@
 <param name="EAN">4820266800314</param>
 </offer>
 <offer id="DB00007664" available="true">
-<stock_quantity>72</stock_quantity>
+<stock_quantity>71</stock_quantity>
 <price>221.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675022</categoryId>
@@ -114498,7 +114343,7 @@
 <param name="EAN">4820266800239</param>
 </offer>
 <offer id="DB00007669" available="true">
-<stock_quantity>46</stock_quantity>
+<stock_quantity>45</stock_quantity>
 <price>146.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675022</categoryId>
@@ -114543,7 +114388,7 @@
 <param name="EAN">4820266800246</param>
 </offer>
 <offer id="DB00007674" available="true">
-<stock_quantity>21</stock_quantity>
+<stock_quantity>19</stock_quantity>
 <price>146.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675022</categoryId>
@@ -114811,7 +114656,7 @@
 <param name="EAN">4255636830842</param>
 </offer>
 <offer id="DB00007710" available="true">
-<stock_quantity>11</stock_quantity>
+<stock_quantity>10</stock_quantity>
 <price>1564.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4626659</categoryId>
@@ -116950,7 +116795,7 @@
 <param name="EAN">4255636810981</param>
 </offer>
 <offer id="DB00008726" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>506.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3439219</categoryId>
@@ -116966,7 +116811,7 @@
 <param name="EAN">4255636808841</param>
 </offer>
 <offer id="DB00008727" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>506.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3439219</categoryId>
@@ -116982,7 +116827,7 @@
 <param name="EAN">4255636808827</param>
 </offer>
 <offer id="DB00008728" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>506.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3439219</categoryId>
@@ -117013,7 +116858,7 @@
 <param name="EAN">4894512017566</param>
 </offer>
 <offer id="DB00009494" available="true">
-<stock_quantity>30</stock_quantity>
+<stock_quantity>29</stock_quantity>
 <price>6353.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -117708,7 +117553,7 @@
 <param name="EAN">4820266801472</param>
 </offer>
 <offer id="DB00010550" available="true">
-<stock_quantity>20</stock_quantity>
+<stock_quantity>47</stock_quantity>
 <price>760.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675022</categoryId>
@@ -117739,7 +117584,7 @@
 <param name="Фасовка">30х15 г</param>
 <param name="EAN">4820266801458</param>
 </offer>
-<offer id="DB00010656" available="true">
+<offer id="DB00010656" available="false">
 <stock_quantity>6</stock_quantity>
 <price>267.00</price>
 <currencyId>UAH</currencyId>
