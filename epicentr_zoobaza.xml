@@ -97942,9 +97942,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT27601" available="true">
+<offer id="HT27601" available="false">
 <price>80.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="1767">Тарілки</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000010137_7854325-1654087305.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000010137_7854322-1654087305.jpg</picture>
@@ -110234,9 +110234,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT34839" available="true">
+<offer id="HT34839" available="false">
 <price>4696.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="111">Електричні печі</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000163623.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000163622.jpg</picture>
@@ -111478,9 +111478,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT35137" available="true">
+<offer id="HT35137" available="false">
 <price>475.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="1715">Кришки для посуду</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000169391.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000169392.jpg</picture>
@@ -112606,9 +112606,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT35275" available="true">
+<offer id="HT35275" available="false">
 <price>3988.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="8750">Мультипечі</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171881.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171882.jpg</picture>
@@ -113376,9 +113376,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT35449" available="true">
+<offer id="HT35449" available="false">
 <price>4119.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="120">Міксери</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000174721.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000174722.jpg</picture>
@@ -113806,9 +113806,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT35529" available="true">
+<offer id="HT35529" available="false">
 <price>3493.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="119">Блендери</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000175721.jpg</picture>
 <name lang="ua">Блендер Zelmer ZHB4600</name>
@@ -115733,9 +115733,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT35831" available="true">
+<offer id="HT35831" available="false">
 <price>24957.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="161">Телевізори</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000180162.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000180163.jpg</picture>
@@ -124545,9 +124545,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT35274" available="false">
+<offer id="HT35274" available="true">
 <price>3637.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="119">Блендери</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171901.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171902.jpg</picture>
