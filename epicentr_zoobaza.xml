@@ -98373,9 +98373,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT29254" available="true">
+<offer id="HT29254" available="false">
 <price>2310.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="98">Електрочайники</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000009493_241268314.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/8_000009493_241268319.jpg</picture>
@@ -107192,9 +107192,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT33304" available="true">
+<offer id="HT33304" available="false">
 <price>4469.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="111">Електричні печі</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/7_000014741_290670569.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000014741_290670575.jpg</picture>
@@ -109840,9 +109840,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT34744" available="true">
+<offer id="HT34744" available="false">
 <price>4119.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="120">Міксери</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000162562.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000162564.jpg</picture>
@@ -110540,9 +110540,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT34911" available="true">
+<offer id="HT34911" available="false">
 <price>25300.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="95">Кавомашини</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000164842.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000164843.jpg</picture>
@@ -110838,9 +110838,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT35015" available="true">
+<offer id="HT35015" available="false">
 <price>1142.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="96">Кавомолки</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000167023.jpg</picture>
 <name lang="ua">Кавомолка FIRST Austria FA-5486-2-WI</name>
@@ -113376,9 +113376,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT35449" available="false">
+<offer id="HT35449" available="true">
 <price>4119.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="120">Міксери</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000174721.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000174722.jpg</picture>
@@ -115664,7 +115664,7 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
 <offer id="HT35819" available="true">
-<price>11344.00</price>
+<price>11193.00</price>
 <availability>in_stock</availability>
 <category code="1619">Бойлери</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000180524.jpg</picture>
@@ -115699,7 +115699,7 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
 <offer id="HT35820" available="true">
-<price>12362.00</price>
+<price>12100.00</price>
 <availability>in_stock</availability>
 <category code="1619">Бойлери</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000180536.jpg</picture>
@@ -131107,9 +131107,9 @@
 <param paramcode="5553" name="Максимальне навантаження (вага ТВ)">30</param>
 <param paramcode="6575" name="Тип кріплення" valuecode="deb36a9eca8e56ceae0559446a1d1585">фіксовані</param>
 </offer>
-<offer id="HT26759" available="false">
+<offer id="HT26759" available="true">
 <price>13097.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="77">Пральні машини</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000010012_62b2e720cd3c4.jpg</picture>
 <name lang="ua">Пральна машина Midea MFE06W60/ W-UA</name>
@@ -132574,9 +132574,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[9345719115494]]></param>
 </offer>
-<offer id="HT35818" available="false">
-<price>13736.00</price>
-<availability>out_of_stock</availability>
+<offer id="HT35818" available="true">
+<price>12932.00</price>
+<availability>in_stock</availability>
 <category code="1619">Бойлери</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000180545.jpg</picture>
 <name lang="ua">Водонагрівач TIKI GBF 100 UA</name>
