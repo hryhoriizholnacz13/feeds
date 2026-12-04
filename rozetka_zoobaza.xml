@@ -95067,6 +95067,30 @@
 <param name="Потужність">150 Вт</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
+<offer id="HT35015" available="true">
+<stock_quantity>1</stock_quantity>
+<price>1165.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>80143</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000167021.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000167022.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000167024.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000167025.jpg</picture>
+<vendor>FIRST</vendor>
+<article>FA-5486-2-WI</article>
+<name>Кофемолка FIRST Austria FA-5486-2-WI (FA-5486-2-WI)</name>
+<name_ua>Кавомолка FIRST Austria FA-5486-2-WI (FA-5486-2-WI)</name_ua>
+<description><![CDATA[<p>Электрическая кофемолка First FA-5486-2-WI – компактное и функциональное устройство для быстрого помола кофейных зерен в домашних условиях.</p><ul><li>Благодаря простому механическому управлению и мощности 200 Вт она позволяет за считанные секунды получить свежемолотый продукт для любимого напитка или использовать прибор для измельчения орехов, специй, трав или круп.</li><li>Мощный мотор 200 Вт обеспечивает эффективный помол кофе и других ингредиентов.</li><li>Ножевой (роторный) механизм с 4 лезвиями из нержавеющей стали гарантирует качественное и равномерное измельчение.• Емкость контейнера для зерен примерно 50 г – идеально для нескольких чашек кофе одновременно.• Съемный прозрачный резервуар с крышкой позволяет легко снимать и хранить молотый кофе.• Компактные размеры и современный дизайн в белом цвете подходят для любой кухни.• Простое механическое управление одной кнопкой/нажатием крышки.</li></ul>]]></description>
+<description_ua><![CDATA[<p>Електрична кавомолка First FA-5486-2-WI – компактний і функціональний пристрій для швидкого помелу кавових зерен у домашніх умовах.</p><ul><li>Завдяки простому механічному керуванню і потужності 200 Вт вона дозволяє за лічені секунди отримати свіжомелений продукт для улюбленого напою чи використати прилад для подрібнення горіхів, спецій, трав або круп.</li><li>Потужний мотор 200 Вт забезпечує ефективний помел кави та інших інгредієнтів.</li><li>Ножовий (ротаційний) механізм з 4 лезами з нержавіючої сталі гарантує якісне й рівномірне подрібнення.• Ємність контейнера для зерен приблизно 50 г – ідеально для кількох чашок кави одночасно.• Знімний прозорий резервуар із кришкою дозволяє легко знімати й зберігати мелену каву.• Компактні розміри та сучасний дизайн у білому кольорі підходять для будь-якої кухні.• Просте механічне управління однією кнопкою/натисканням кришки.</li></ul>]]></description_ua>
+<param name="Тип">Кавомолка</param>
+<param name="Колір">Нержавіюча сталь</param>
+<param name="Керування">Кнопкове</param>
+<param name="Матеріал корпусу">Пластик + метал</param>
+<param name="Місткість контейнера для зерен">50 г</param>
+<param name="Потужність">200 Вт</param>
+<param name="Вага">0.8 кг</param>
+<param name="Гарантія">24 місяці</param>
+</offer>
 <offer id="HT35017" available="true">
 <stock_quantity>3</stock_quantity>
 <price>371.00</price>
@@ -99028,7 +99052,6 @@
 <categoryId>80143</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000174431.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000174433.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000174434.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000174435.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000174436.jpg</picture>
 <vendor>FIRST</vendor>
@@ -103569,7 +103592,7 @@
 </offer>
 <offer id="HT36020" available="true">
 <stock_quantity>31</stock_quantity>
-<price>11413.00</price>
+<price>11738.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80125</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000184332.jpg</picture>
