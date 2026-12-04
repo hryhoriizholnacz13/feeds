@@ -110838,9 +110838,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT35015" available="false">
+<offer id="HT35015" available="true">
 <price>1142.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="96">Кавомолки</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000167023.jpg</picture>
 <name lang="ua">Кавомолка FIRST Austria FA-5486-2-WI</name>
@@ -116883,7 +116883,7 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
 <offer id="HT36020" available="true">
-<price>12554.00</price>
+<price>12912.00</price>
 <availability>in_stock</availability>
 <category code="78">Холодильники</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/224fab0a33e44438.jpg</picture>
