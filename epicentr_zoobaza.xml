@@ -131107,9 +131107,9 @@
 <param paramcode="5553" name="Максимальне навантаження (вага ТВ)">30</param>
 <param paramcode="6575" name="Тип кріплення" valuecode="deb36a9eca8e56ceae0559446a1d1585">фіксовані</param>
 </offer>
-<offer id="HT26759" available="true">
+<offer id="HT26759" available="false">
 <price>13097.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="77">Пральні машини</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000010012_62b2e720cd3c4.jpg</picture>
 <name lang="ua">Пральна машина Midea MFE06W60/ W-UA</name>
