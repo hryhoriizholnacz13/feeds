@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-07 18:49">
+<yml_catalog date="2026-12-07 20:05">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -92241,7 +92241,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT33217" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>18550.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80141</categoryId>
@@ -112205,31 +112205,6 @@
 <param name="Висота">50.9 см</param>
 <param name="Глибина">8,1 мм</param>
 <param name="Гарантія">12 місяців</param>
-</offer>
-<offer id="HT36260" available="true">
-<stock_quantity>1</stock_quantity>
-<price>2747.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80145</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000189901.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000189902.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000189903.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000189904.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000189905.jpg</picture>
-<vendor>Philips</vendor>
-<article>HD2637/90</article>
-<name>Тостер Philips HD2637/90 (HD2637/90)</name>
-<name_ua>Тостер Philips HD2637/90 (HD2637/90)</name_ua>
-<description><![CDATA[<p>Philips Viva Collection HD2637/90 — это популярный компактный тостер на два отделения с термоизолированным корпусом и функцией подогрева булочек. Он отличается увеличенными на 10% слотами и механизмом автоцентрирования для равномерного обжаривания ломтиков разной толщины.• Назначение: Быстрое приготовление хрустящих тостов из тонких или толстых ломтиков хлеба, а также подогрев выпечки.• Мощность и режимы: 950 Вт (номинальная мощность по данным официального сайта Philips), 7 степеней обжаривания, функции разморозки и повторного разогрева.• Конструкция и безопасность: Два широких отделения с автоцентрированием, встроенная решётка для булочек, высокий подъём тостов, кнопка отмены и съёмный лоток для крошек.• Габариты и материалы: Корпус из металла и пластика, который не нагревается; размеры 30 × 17,2 × 20,1 см, вес 1,49 кг, длина шнура 0,85 м.</p>]]></description>
-<description_ua><![CDATA[<p>Philips Viva Collection HD2637/90 — це популярний компактний тостер на два відділення з термоізольованим корпусом та функцією підігріву булочок. Він вирізняється збільшеними на 10% слотами та механізмом автоцентрування для рівномірного обсмажування скибок різної товщини.• Призначення: Швидке приготування хрустких тостів із тонких або товстих скибок хліба, а також підігрів випічки.• Потужність та режими: 950 Вт (номінальна потужність за даними офіційного сайту Philips), 7 ступенів обсмажування, функції розморожування та повторного розігріву.• Конструкція та безпека: Два широких відділення з автоцентруванням, вбудована решітка для булочок, високий підйом тостів, кнопка скасування та знімний лоток для крихт.• Габарити та матеріали: Корпус із металу й пластику, що не нагрівається; розміри 30 × 17,2 × 20,1 см, вага 1,49 кг, довжина шнура 0,85 м.</p>]]></description_ua>
-<param name="Тип">Тостер</param>
-<param name="Колір">Чорний з сріблястим</param>
-<param name="Керування">Механічне</param>
-<param name="Матеріал корпусу">Пластик + метал</param>
-<param name="Кількість порцій за одне завантаження">2</param>
-<param name="Потужність">900 Вт</param>
-<param name="Кількість режимів приготування тостів">7</param>
-<param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT36261" available="true">
 <stock_quantity>2</stock_quantity>
