@@ -30,7 +30,9 @@
 <category id="3985679" rz_id="3985679">Амуніція</category>
 <category id="437994" rz_id="437994">Краса та догляд</category>
 <category id="4625067" rz_id="4625067">Аксесуари</category>
+<category id="4625098" rz_id="4625098">Аксесуари МПТ</category>
 <category id="4626138" rz_id="4626138">Аксесуари МПТ</category>
+<category id="4626183" rz_id="4626183">Аксесуари МПТ</category>
 <category id="4626409" rz_id="4626409">Інструменти грумінгу</category>
 <category id="4626659" rz_id="4626659">Одяг для тварин</category>
 <category id="4626670" rz_id="4626670">Посуд</category>
@@ -70317,8 +70319,8 @@
 <param name="Тип упаковки">Мішок</param>
 <param name="EAN">3182550793612</param>
 </offer>
-<offer id="RC10020301" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC10020301" available="true">
+<stock_quantity>2</stock_quantity>
 <price>1345.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -70539,8 +70541,8 @@
 <param name="Тип упаковки">Паучі</param>
 <param name="EAN">9003579008218</param>
 </offer>
-<offer id="RC12270020" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC12270020" available="true">
+<stock_quantity>2</stock_quantity>
 <price>150.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -70635,8 +70637,8 @@
 <param name="Призначення">Ветеринарна дієта</param>
 <param name="EAN">3182550914628</param>
 </offer>
-<offer id="RC12430010" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC12430010" available="true">
+<stock_quantity>2</stock_quantity>
 <price>69.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -70658,8 +70660,8 @@
 <param name="Призначення">Ветеринарна дієта</param>
 <param name="EAN">9003579015889</param>
 </offer>
-<offer id="RC1255005" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC1255005" available="true">
+<stock_quantity>2</stock_quantity>
 <price>315.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -70821,8 +70823,8 @@
 <param name="Клас корму">Суперпреміум</param>
 <param name="EAN">9003579014905</param>
 </offer>
-<offer id="RC1505001" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC1505001" available="true">
+<stock_quantity>2</stock_quantity>
 <price>55.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -70953,8 +70955,8 @@
 <param name="Клас корму">Суперпреміум</param>
 <param name="EAN">9003579018910</param>
 </offer>
-<offer id="RC15290010" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC15290010" available="true">
+<stock_quantity>2</stock_quantity>
 <price>66.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -70975,8 +70977,8 @@
 <param name="Клас корму">Суперпреміум</param>
 <param name="EAN">9003579018996</param>
 </offer>
-<offer id="RC15440010" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC15440010" available="true">
+<stock_quantity>2</stock_quantity>
 <price>792.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -70997,8 +70999,8 @@
 <param name="Клас корму">Суперпреміум</param>
 <param name="EAN">9003579019030</param>
 </offer>
-<offer id="RC1593001" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC1593001" available="true">
+<stock_quantity>2</stock_quantity>
 <price>70.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -71088,8 +71090,8 @@
 <param name="Клас корму">Суперпреміум</param>
 <param name="EAN">3182550842969</param>
 </offer>
-<offer id="RC19500201" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC19500201" available="true">
+<stock_quantity>2</stock_quantity>
 <price>2080.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -71178,8 +71180,8 @@
 <param name="Тип упаковки">Паучі</param>
 <param name="EAN">9003579001448</param>
 </offer>
-<offer id="RC20410010" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC20410010" available="true">
+<stock_quantity>2</stock_quantity>
 <price>70.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -71202,8 +71204,8 @@
 <param name="Тип упаковки">Паучі</param>
 <param name="EAN">9003579001516</param>
 </offer>
-<offer id="RC21000159" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC21000159" available="true">
+<stock_quantity>2</stock_quantity>
 <price>770.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -71394,8 +71396,8 @@
 <param name="Тип упаковки">Мішок</param>
 <param name="EAN">3182550813020</param>
 </offer>
-<offer id="RC24380051" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC24380051" available="true">
+<stock_quantity>2</stock_quantity>
 <price>315.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -71490,8 +71492,8 @@
 <param name="Тип упаковки">Мішок</param>
 <param name="EAN">3182550725507</param>
 </offer>
-<offer id="RC249112019" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC249112019" available="true">
+<stock_quantity>2</stock_quantity>
 <price>4485.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -71562,8 +71564,8 @@
 <param name="Тип упаковки">Мішок</param>
 <param name="EAN">3182550724142</param>
 </offer>
-<offer id="RC25191201" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC25191201" available="true">
+<stock_quantity>2</stock_quantity>
 <price>4485.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -71586,8 +71588,8 @@
 <param name="Тип упаковки">Мішок</param>
 <param name="EAN">3182550724159</param>
 </offer>
-<offer id="RC2520004" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC2520004" available="true">
+<stock_quantity>2</stock_quantity>
 <price>235.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -72019,8 +72021,8 @@
 <param name="Клас корму">Суперпреміум</param>
 <param name="EAN">3182550704625</param>
 </offer>
-<offer id="RC25290409" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC25290409" available="true">
+<stock_quantity>2</stock_quantity>
 <price>2050.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -72061,8 +72063,8 @@
 <param name="Клас корму">Суперпреміум</param>
 <param name="EAN">3182550706940</param>
 </offer>
-<offer id="RC25320040" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC25320040" available="true">
+<stock_quantity>2</stock_quantity>
 <price>300.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -72126,8 +72128,8 @@
 <param name="Клас корму">Суперпреміум</param>
 <param name="EAN">3182550721622</param>
 </offer>
-<offer id="RC2534004" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC2534004" available="true">
+<stock_quantity>2</stock_quantity>
 <price>300.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -72388,8 +72390,8 @@
 <param name="Клас корму">Суперпреміум</param>
 <param name="EAN">3182550784412</param>
 </offer>
-<offer id="RC25490209" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC25490209" available="true">
+<stock_quantity>2</stock_quantity>
 <price>1065.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -72524,8 +72526,8 @@
 <param name="Клас корму">Суперпреміум</param>
 <param name="EAN">3182550758840</param>
 </offer>
-<offer id="RC2556100" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC2556100" available="true">
+<stock_quantity>2</stock_quantity>
 <price>5875.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -72662,8 +72664,8 @@
 <param name="Клас корму">Суперпреміум</param>
 <param name="EAN">3182550770941</param>
 </offer>
-<offer id="RC2558020" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC2558020" available="true">
+<stock_quantity>2</stock_quantity>
 <price>1280.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -72775,8 +72777,8 @@
 <param name="Клас корму">Суперпреміум</param>
 <param name="EAN">3182550805186</param>
 </offer>
-<offer id="RC25630209" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC25630209" available="true">
+<stock_quantity>2</stock_quantity>
 <price>1345.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -72797,8 +72799,8 @@
 <param name="Клас корму">Суперпреміум</param>
 <param name="EAN">3182550920391</param>
 </offer>
-<offer id="RC2566004" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC2566004" available="true">
+<stock_quantity>2</stock_quantity>
 <price>295.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -72843,8 +72845,8 @@
 <param name="Клас корму">Суперпреміум</param>
 <param name="EAN">3182550816533</param>
 </offer>
-<offer id="RC2566100" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC2566100" available="true">
+<stock_quantity>2</stock_quantity>
 <price>5875.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -72890,8 +72892,8 @@
 <param name="Тип упаковки">Мішок</param>
 <param name="EAN">3182550719797</param>
 </offer>
-<offer id="RC2590120" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC2590120" available="true">
+<stock_quantity>2</stock_quantity>
 <price>4485.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -73029,8 +73031,8 @@
 <param name="Призначення">Ветеринарна дієта</param>
 <param name="EAN">3182550799423</param>
 </offer>
-<offer id="RC27240350" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC27240350" available="true">
+<stock_quantity>2</stock_quantity>
 <price>1920.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -73298,8 +73300,8 @@
 <param name="Тип упаковки">Мішок</param>
 <param name="EAN">3182551055696</param>
 </offer>
-<offer id="RC30010400" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC30010400" available="true">
+<stock_quantity>2</stock_quantity>
 <price>1710.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -73348,8 +73350,8 @@
 <param name="Тип упаковки">Мішок</param>
 <param name="EAN">3182551055658</param>
 </offer>
-<offer id="RC3002080" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC3002080" available="true">
+<stock_quantity>2</stock_quantity>
 <price>415.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -73523,8 +73525,8 @@
 <param name="Тип упаковки">Мішок</param>
 <param name="EAN">3182550708203</param>
 </offer>
-<offer id="RC30060101" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC30060101" available="true">
+<stock_quantity>2</stock_quantity>
 <price>425.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -73747,8 +73749,8 @@
 <param name="Тип упаковки">Мішок</param>
 <param name="EAN">3182550707046</param>
 </offer>
-<offer id="RC3031150" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC3031150" available="true">
+<stock_quantity>2</stock_quantity>
 <price>4325.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -73772,8 +73774,8 @@
 <param name="Тип упаковки">Мішок</param>
 <param name="EAN">3182550707077</param>
 </offer>
-<offer id="RC3051005" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC3051005" available="true">
+<stock_quantity>2</stock_quantity>
 <price>315.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -73844,8 +73846,8 @@
 <param name="Тип упаковки">Мішок</param>
 <param name="EAN">3182550716925</param>
 </offer>
-<offer id="RC3059015" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC3059015" available="true">
+<stock_quantity>2</stock_quantity>
 <price>770.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -74042,8 +74044,8 @@
 <param name="Призначення">Ветеринарна дієта</param>
 <param name="EAN">3182550782159</param>
 </offer>
-<offer id="RC37140350" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC37140350" available="true">
+<stock_quantity>2</stock_quantity>
 <price>1300.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -74298,8 +74300,8 @@
 <param name="Призначення">Ветеринарна дієта</param>
 <param name="EAN">3182550939324</param>
 </offer>
-<offer id="RC39020251" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC39020251" available="true">
+<stock_quantity>2</stock_quantity>
 <price>2080.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -74387,8 +74389,8 @@
 <param name="Призначення">Ветеринарна дієта</param>
 <param name="EAN">3182550771269</param>
 </offer>
-<offer id="RC39060041" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC39060041" available="true">
+<stock_quantity>2</stock_quantity>
 <price>400.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -74431,8 +74433,8 @@
 <param name="Призначення">Ветеринарна дієта</param>
 <param name="EAN">3182550711166</param>
 </offer>
-<offer id="RC39090041" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC39090041" available="true">
+<stock_quantity>2</stock_quantity>
 <price>365.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -74738,8 +74740,8 @@
 <param name="Призначення">Ветеринарна дієта</param>
 <param name="EAN">3182550771719</param>
 </offer>
-<offer id="RC39271201" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC39271201" available="true">
+<stock_quantity>2</stock_quantity>
 <price>5400.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -74834,8 +74836,8 @@
 <param name="Призначення">Ветеринарна дієта</param>
 <param name="EAN">3182550771177</param>
 </offer>
-<offer id="RC3943004" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC3943004" available="true">
+<stock_quantity>2</stock_quantity>
 <price>340.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -74949,8 +74951,8 @@
 <param name="Призначення">Ветеринарна дієта</param>
 <param name="EAN">3182550731355</param>
 </offer>
-<offer id="RC3949004" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC3949004" available="true">
+<stock_quantity>2</stock_quantity>
 <price>340.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -75018,8 +75020,8 @@
 <param name="Призначення">Ветеринарна дієта</param>
 <param name="EAN">3182550764513</param>
 </offer>
-<offer id="RC39550200" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC39550200" available="true">
+<stock_quantity>2</stock_quantity>
 <price>1400.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -75257,8 +75259,8 @@
 <param name="Тип упаковки">Мішок</param>
 <param name="EAN">3182550799775</param>
 </offer>
-<offer id="RC39900101" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC39900101" available="true">
+<stock_quantity>2</stock_quantity>
 <price>470.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -75305,8 +75307,8 @@
 <param name="Тип упаковки">Мішок</param>
 <param name="EAN">3182550811620</param>
 </offer>
-<offer id="RC3991030" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC3991030" available="true">
+<stock_quantity>2</stock_quantity>
 <price>1280.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -75329,8 +75331,8 @@
 <param name="Тип упаковки">Мішок</param>
 <param name="EAN">3182550811637</param>
 </offer>
-<offer id="RC3995005" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC3995005" available="true">
+<stock_quantity>2</stock_quantity>
 <price>315.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -75469,8 +75471,8 @@
 <param name="Призначення">Ветеринарна дієта</param>
 <param name="EAN">3182550771283</param>
 </offer>
-<offer id="RC40080201" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC40080201" available="true">
+<stock_quantity>2</stock_quantity>
 <price>1500.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -75820,8 +75822,8 @@
 <param name="Призначення">Ветеринарна дієта</param>
 <param name="EAN">9003579027721</param>
 </offer>
-<offer id="RC40350011" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC40350011" available="true">
+<stock_quantity>2</stock_quantity>
 <price>69.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -76085,8 +76087,8 @@
 <param name="Призначення">Ветеринарна дієта</param>
 <param name="EAN">9003579027738</param>
 </offer>
-<offer id="RC40830010" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC40830010" available="true">
+<stock_quantity>2</stock_quantity>
 <price>66.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -76178,8 +76180,8 @@
 <param name="Призначення">Ветеринарна дієта</param>
 <param name="EAN">9003579027608</param>
 </offer>
-<offer id="RC40890019" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC40890019" available="true">
+<stock_quantity>2</stock_quantity>
 <price>67.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -76267,8 +76269,8 @@
 <param name="Клас корму">Суперпреміум</param>
 <param name="EAN">9003579311301</param>
 </offer>
-<offer id="RC4098002" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC4098002" available="true">
+<stock_quantity>2</stock_quantity>
 <price>150.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -76337,8 +76339,8 @@
 <param name="Клас корму">Суперпреміум</param>
 <param name="EAN">9003579003848</param>
 </offer>
-<offer id="RC41460010" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC41460010" available="true">
+<stock_quantity>2</stock_quantity>
 <price>66.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -76379,8 +76381,8 @@
 <param name="Клас корму">Суперпреміум</param>
 <param name="EAN">9003579003923</param>
 </offer>
-<offer id="RC4150001" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC4150001" available="true">
+<stock_quantity>2</stock_quantity>
 <price>66.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -76444,8 +76446,8 @@
 <param name="Клас корму">Суперпреміум</param>
 <param name="EAN">9003579311776</param>
 </offer>
-<offer id="RC41570019" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC41570019" available="true">
+<stock_quantity>2</stock_quantity>
 <price>68.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -76488,8 +76490,8 @@
 <param name="Клас корму">Суперпреміум</param>
 <param name="EAN">9003579000410</param>
 </offer>
-<offer id="RC41600049" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC41600049" available="true">
+<stock_quantity>2</stock_quantity>
 <price>340.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -76511,8 +76513,8 @@
 <param name="Призначення">Ветеринарна дієта</param>
 <param name="EAN">3182550917360</param>
 </offer>
-<offer id="RC41600209" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC41600209" available="true">
+<stock_quantity>2</stock_quantity>
 <price>1500.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -76581,8 +76583,8 @@
 <param name="Призначення">Ветеринарна дієта</param>
 <param name="EAN">3182550932998</param>
 </offer>
-<offer id="RC4221120" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC4221120" available="true">
+<stock_quantity>2</stock_quantity>
 <price>5400.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -76605,8 +76607,8 @@
 <param name="Призначення">Ветеринарна дієта</param>
 <param name="EAN">3182550933018</param>
 </offer>
-<offer id="RC42500041" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC42500041" available="true">
+<stock_quantity>2</stock_quantity>
 <price>200.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -76628,8 +76630,8 @@
 <param name="Призначення">Ветеринарна дієта</param>
 <param name="EAN">9003579311851</param>
 </offer>
-<offer id="RC4370020" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC4370020" available="true">
+<stock_quantity>2</stock_quantity>
 <price>1280.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -76721,8 +76723,8 @@
 <param name="Тип упаковки">Паучі</param>
 <param name="EAN">9003579001653</param>
 </offer>
-<offer id="RCR355476" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RCR355476" available="true">
+<stock_quantity>2</stock_quantity>
 <price>4485.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -76793,8 +76795,8 @@
 <param name="Призначення">Ветеринарна дієта</param>
 <param name="EAN">3182550771061</param>
 </offer>
-<offer id="RCR366871" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RCR366871" available="true">
+<stock_quantity>2</stock_quantity>
 <price>65.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -76816,8 +76818,8 @@
 <param name="Призначення">Ветеринарна дієта</param>
 <param name="EAN">9003579027820</param>
 </offer>
-<offer id="RCR373385" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RCR373385" available="true">
+<stock_quantity>2</stock_quantity>
 <price>3847.50</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -76931,8 +76933,8 @@
 <param name="Призначення">Ветеринарна дієта</param>
 <param name="EAN">9003579010365</param>
 </offer>
-<offer id="RCR439300" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RCR439300" available="true">
+<stock_quantity>2</stock_quantity>
 <price>69.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -77002,8 +77004,8 @@
 <param name="Призначення">Ветеринарна дієта</param>
 <param name="EAN">3182550771160</param>
 </offer>
-<offer id="RCR447741" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RCR447741" available="true">
+<stock_quantity>2</stock_quantity>
 <price>2435.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -77047,8 +77049,8 @@
 <param name="Призначення">Ветеринарна дієта</param>
 <param name="EAN">3182550919579</param>
 </offer>
-<offer id="RCR447831" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RCR447831" available="true">
+<stock_quantity>2</stock_quantity>
 <price>2400.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -77140,8 +77142,8 @@
 <param name="Призначення">Ветеринарна дієта</param>
 <param name="EAN">3182550914642</param>
 </offer>
-<offer id="RCR447970" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RCR447970" available="true">
+<stock_quantity>2</stock_quantity>
 <price>1650.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -77164,8 +77166,8 @@
 <param name="Призначення">Ветеринарна дієта</param>
 <param name="EAN">3182550906258</param>
 </offer>
-<offer id="RCR447972" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RCR447972" available="true">
+<stock_quantity>2</stock_quantity>
 <price>2950.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -77187,8 +77189,8 @@
 <param name="Призначення">Ветеринарна дієта</param>
 <param name="EAN">3182550787987</param>
 </offer>
-<offer id="RCR448000" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RCR448000" available="true">
+<stock_quantity>2</stock_quantity>
 <price>1075.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -77276,8 +77278,8 @@
 <param name="Вік собаки">Цуценята</param>
 <param name="EAN">3182550768641</param>
 </offer>
-<offer id="RCR448048" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RCR448048" available="true">
+<stock_quantity>2</stock_quantity>
 <price>3735.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -77391,8 +77393,8 @@
 <param name="Призначення">Ветеринарна дієта</param>
 <param name="EAN">3182550765398</param>
 </offer>
-<offer id="RCR448271" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RCR448271" available="true">
+<stock_quantity>2</stock_quantity>
 <price>705.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -77524,8 +77526,8 @@
 <param name="Тип упаковки">Мішок</param>
 <param name="EAN">3182550716826</param>
 </offer>
-<offer id="RCR448557" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RCR448557" available="true">
+<stock_quantity>2</stock_quantity>
 <price>1380.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -77616,8 +77618,8 @@
 <param name="Клас корму">Суперпреміум</param>
 <param name="EAN">3182550825948</param>
 </offer>
-<offer id="RCR448619" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RCR448619" available="true">
+<stock_quantity>2</stock_quantity>
 <price>2435.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -78043,37 +78045,6 @@
 <param name="Вага">0.9 кг</param>
 <param name="Розмір">25 х 23 х 15.5 см</param>
 <param name="Гарантія">12 місяців</param>
-</offer>
-<offer id="HT10416" available="true">
-<stock_quantity>1</stock_quantity>
-<price>3587.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80155</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000008891_2349438.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000008891_2349439.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000008891_2349440.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000008891_2349443.jpg</picture>
-<vendor>Zelmer</vendor>
-<article>ZHB6500</article>
-<name>Блендер Zelmer ZHB6500 (ZHB6500)</name>
-<name_ua>Блендер Zelmer ZHB6500 (ZHB6500)</name_ua>
-<description><![CDATA[<p>Максимум возможностей Если вам нужен универсальный помощник на кухне, но дорогую и большую кухонную машину вы пока не можете себе позволить, то вполне можно обойтись блендером. Zelmer ZHB6500 от европейского производителя имеет не только отличную техническую базу, но и расширенную комплектацию. Это означает, что в одном компактном приборе вы получите сразу много функций для разных кухонных процессов. Высокая мощность По этому параметру блендер Zelmer ZHB6500 бьет рекорды. Мощности в 1500 Вт будет достаточно для самой сложной задачи. Чтобы такой мощный мотор не создавал проблем, конструкция корпуса и элементов привода переработана и усилена. А сам современный двигатель отличается невысоким уровнем шума и сниженными вибрациями. Для точного контроля оборотов блендер имеет плавную регулировку. При такой мощности это обязательный атрибут для комфортной работы. Ведь избыток оборотов на старте может привести к разбрызгиванию продуктов по кухне. Комплект аксессуаров Но почему мы говорим о том, что блендер Zelmer ZHB6500 является универсальным помощником? Дело в том, что по количеству насадок и аксессуаров в комплекте эта модель одна из самых богатых! Кроме классической насадки на стальной ножке, вы получаете еще массу всего полезного. Например, насадка для взбивания пригодится при работе с кондитерскими изделиями. А еще насадка для пюре, которая не просто измельчает, а перетирает его. Такой эффект достигается, если вы протрете пюре через сито. Также в наборе есть два измельчителя: большой и мини. В большой блок вы можете установить диски для нарезки и шинковки, а также ножи для измельчения.</p>]]></description>
-<description_ua><![CDATA[<p>Максимум можливостей Якщо вам потрібен універсальний помічник на кухні, проте дорогу і велику кухонну машину ви поки не можете собі дозволити, то цілком можна обійтися блендером. Zelmer ZHB6500 від європейського виробника має не тільки відмінну технічну базу, але і розширену комплектацію. Це означає, що в одному компактному приладі ви отримаєте відразу багато функцій для різних кухонних процесів. Висока потужність За цим параметром блендер Zelmer ZHB6500 б'є рекорди. Потужності в 1500 Вт буде достатньо для найскладнішого завдання. Щоб такий потужний мотор не створював проблем, конструкція корпусу і елементів приводу перероблена і посилена. А сам сучасний двигун відрізняється невисоким рівнем шуму і зниженими вібраціями. Для точного контролю обертів блендер має плавне регулювання. При такій потужності це обов'язковий атрибут для комфортної роботи. Адже надлишок оборотів на старті може привести до розбризкування продуктів по кухні. Комплект аксесуарів Але чому ми говоримо про те, що блендер Zelmer ZHB6500 є універсальним помічником? Справа в тому, що за кількістю насадок і аксесуарів в комплекті ця модель одна з найбагатших! Крім класичної насадки на сталевій ніжці, ви отримує ще масу всього корисного. Наприклад, насадка для збивання стане в нагоді при роботі з кондитерськими виробами. А ще насадка для пюре, яка не просто подрібнює, а перетирає його. Такий ефект досягається, якщо ви протрете пюре через сито. Також в наборі є два подрібнювача: великий і міні. У великий блок ви можете встановити диски для нарізки і шинкування, а також ножі для подрібнення.</p>]]></description_ua>
-<param name="Тип">Блендер</param>
-<param name="Колір">Чорний з білим</param>
-<param name="Призначення">Побутове</param>
-<param name="Споживана потужність">1500 Вт</param>
-<param name="Ємність мірної склянки">700 мл</param>
-<param name="Кількість швидкостей">2</param>
-<param name="Матеріал занурювальної частини">Метал</param>
-<param name="Насадка вінчик">Так</param>
-<param name="Тип блендера">Занурювальний</param>
-<param name="Подрібнювач">Так</param>
-<param name="Ємність подрібнювача">1000 мл + 450 мл</param>
-<param name="Номінальна напруга">220 В</param>
-<param name="Матеріал корпусу">Пластик</param>
-<param name="Вага">0.88 кг</param>
-<param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT10419" available="true">
 <stock_quantity>1</stock_quantity>
@@ -79583,6 +79554,48 @@
 <param name="Розмір">8 х 49,5 х 49,5 см</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
+<offer id="HT19195" available="true">
+<stock_quantity>2</stock_quantity>
+<price>735.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>85432</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000009974_2748369511493333.jpg</picture>
+<vendor>Quantum</vendor>
+<article>QM-FL1010PB-18650</article>
+<name>Фонарь Quantum LED QM-FL1010PB 10W USB с аккумулятором 18650 (QM-FL1010PB-18650)</name>
+<name_ua>Ліхтар Quantum LED QM-FL1010PB 10W USB з акумулятором 18650 (QM-FL1010PB-18650)</name_ua>
+<description><![CDATA[<p>Специальный материал – анодированный алюминиевый сплав, что делает фонарик чрезвычайно устойчивым к ударам. Металлический клипс позволит пользоваться фонарём без помощи рук. Мощный CREE-светодиод XML T6 1P 10Вт очень эффективен и долговечен. Пять режимов освещения: максимальный, средний, низкий, стробоскопический, аварийный (режим SOS). Порт Micro USB позволяет заряжать аккумулятор и быть фонарю всегда готовым к использованию. Фонарь имеет регулируемый фокус и брызгозащищённый корпус. Также есть индикация зарядки аккумулятора. Модель переключателя: вкл./выкл., переключение функций – лёгким касанием или полным нажатием. Благодаря прочной тактической конструкции вы можете рассчитывать на фонарь в экстремальных условиях — это идеальный выбор для кемпинга, рыбалки, охоты и других видов активного отдыха. Фонарь упакован в картонную коробку. В этой упаковке аккумулятор питания не комплектуется.</p>]]></description>
+<description_ua><![CDATA[<p>Спеціальний матеріал – анодований алюмінієвий сплав, що робить ліхтарик надзвичайно стійким до ударів. Металева кліпса дозволить користуватися ліхтарем без залучення рук. Потужний CREE-світлодіод XML T6 1P 10Вт дуже ефективний та довговічний. П'ять режимів висвітлення: максимальний, середній, низький, стробоскопічний, аварійний (режим SOS). Порт Micro USB дозволяє заряджати акумулятор і бути ліхтареві завжди готовим до використання. Ліхтар має регульований фокус та бризкозахищений корпус. Також є індикація заряджання акумулятора. Модель перемикача: увк./вимк., перемикання функцій – легким дотиком або повним натисканням. Завдяки міцній тактичній конструкції ви можете розраховувати на ліхтар у екстремальних умовах – це ідеальний вибір для кемпінгу, рибальства, мисливства та інших видів активного відпочинку. Ліхтар упакований у картонну коробку. У цій упаковці акумулятор живлення не комплектується.</p>]]></description_ua>
+<param name="Тип">Ліхтар</param>
+<param name="Колір">Чорний</param>
+<param name="Живлення">Від USB</param>
+<param name="Матеріал корпусу">Метал</param>
+<param name="Час роботи на одному заряді">до 4 год</param>
+<param name="Вага">127 г</param>
+<param name="Розмір">35 x 35 x 144 мм</param>
+<param name="Гарантія">12 місяців</param>
+</offer>
+<offer id="HT19199" available="true">
+<stock_quantity>1</stock_quantity>
+<price>621.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>85432</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000009978_4920614.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000009978_4026e1a.jpg</picture>
+<vendor>Quantum</vendor>
+<article>QM-BC1032</article>
+<name>Фонарь Quantum LED QM-BC1032 Heleper 10W zoom+COB с USB (QM-BC1032)</name>
+<name_ua>Ліхтар Quantum LED QM-BC1032 Heleper 10W zoom+COB з USB (QM-BC1032)</name_ua>
+<description><![CDATA[<ul><li>Многофункциональный ручной фонарь QM-FL1032 Helper питается встроенным литий-ионным аккумулятором 18650 и обеспечивает отличное освещение с помощью мощного LED XHP50 и 2-х цветного COB - диода.</li><li>Фонарь можно использовать в 4-х режимах освещения: LED – мощный и низкий световой поток и COB – белый или красный свет.</li></ul><p>Четыре режима работы и возможность регулировки фокуса является его преимуществом. Переключение между режимами освещения происходит последовательным нажатием на выключатель.</p><ul><li>Металлический клипс позволит пользоваться фонарём без помощи рук.</li><li>Фонарь можно заряжать от кабеля USB, входящего в комплект.</li></ul><p>Благодаря защите от перезарядки аккумулятора будет обеспечено его длительное использование в безопасном режиме. Индикатор заряда аккумулятора находится в кнопке выключателя. Это идеальный выбор для путешествий, кемпинга, рыбалки, охоты и других видов активного отдыха.</p>]]></description>
+<description_ua><![CDATA[<ul><li>Багатофункціональний ручний ліхтар QM-FL1032 Helper живиться вбудованим літій-іонним акумулятором 18650 і забезпечує чудове освітлення за допомогою потужного LED XHP50 та 2-х колірного COB - діода.</li><li>Ліхтар можна використовувати в 4-х режимах освітлення: LED – потужний та низький світловий потік та COB – біле або червоне світло.</li></ul><p>Чотири режими роботи та можливість регулювання фокуса є його перевагою. Перемикання між режимами освітлення відбувається послідовним натисканням на вимикач.</p><ul><li>Металева кліпса дозволить користуватися ліхтарем без залучення рук.</li><li>Ліхтар можна заряджати від кабелю USB, що входить до комплекту.</li></ul><p>Завдяки захисту від перезаряджання акумулятора, буде забезпечено його довготривале використання в безпечному режимі. Індикатор заряду акумулятора знаходиться в кнопці вимикача. Це ідеальний вибір для подорожей, кемпінгу, рибальства, мисливства й інших видів активного відпочинку.</p>]]></description_ua>
+<param name="Тип">Ліхтар</param>
+<param name="Живлення">Від USB</param>
+<param name="Матеріал корпусу">Алюміній</param>
+<param name="Час роботи на одному заряді">до 3 год</param>
+<param name="Вага">115 г</param>
+<param name="Розмір">34 х 27 х 135 мм</param>
+<param name="Гарантія">6 місяців</param>
+</offer>
 <offer id="HT19217" available="true">
 <stock_quantity>9</stock_quantity>
 <price>1471.00</price>
@@ -79645,6 +79658,31 @@
 <param name="Висота">85 см</param>
 <param name="Глибина">47,5 см</param>
 <param name="Гарантія">12 місяців</param>
+</offer>
+<offer id="HT19436" available="true">
+<stock_quantity>2</stock_quantity>
+<price>257.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>85432</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000010214_4100681.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000010214_4100681-1.jpg</picture>
+<vendor>Quantum</vendor>
+<article>QM-FL1040</article>
+<name>Фонарь Quantum LED QM-FL1040 Minik 3W с USB (QM-FL1040)</name>
+<name_ua>Ліхтар Quantum LED QM-FL1040 Minik 3W з USB (QM-FL1040)</name_ua>
+<description><![CDATA[<p>Ручной фонарь QM-FL1040 Minik black питается встроенным литий-ионным аккумулятором 14500 и обеспечивает отличное освещение с помощью мощного LED XPE - диода. Фонарь можно использовать в трёх режимах освещения: мощный и низкий световой поток, либо режим мерцающего белого света. Переключение между режимами освещения происходит последовательным нажатием на выключатель. Фонарь комплектуется шнуром для удобного использования. Изделие можно заряжать от кабеля USB, входящего в комплект. Благодаря защите от перезарядки аккумулятора будет обеспечено его длительное использование в безопасном режиме. Индикатор заряда аккумулятора находится под кнопкой выключателя. Это идеальный выбор для путешествий, кемпинга, рыбалки и других видов активного отдыха.</p>]]></description>
+<description_ua><![CDATA[<p>Ручний ліхтар QM-FL1040 Minik black живиться вбудованим літій-іонним акумулятором 14500 і забезпечує чудове освітлення за допомогою потужного LED XPE - діода. Ліхтар можна використовувати в трьох режимах освітлення: потужний та низький світловий потік, або режим мерехтливого білого світла. Перемикання між режимами освітлення відбувається послідовним натисканням на вимикач. Ліхтар комплектується шнуром для зручного використання. Виріб можна заряджати від кабелю USB, що входить до комплекту. Завдяки захисту від перезаряджання акумулятора, буде забезпечено його довготривале використання в безпечному режимі. Індикатор заряду акумулятора знаходиться під кнопкою вимикача. Це ідеальний вибір для подорожей, кемпінгу, рибальства й інших видів активного відпочинку.</p>]]></description_ua>
+<param name="Тип">Ліхтар</param>
+<param name="Колір">Чорний</param>
+<param name="Живлення">Від USB</param>
+<param name="Час зарядки">2,5 год</param>
+<param name="Матеріал корпусу">Пластик</param>
+<param name="Роз&apos;єм USB">microUSB</param>
+<param name="Ємність акумулятора">400 мАгод</param>
+<param name="Час роботи на одному заряді">120 хв</param>
+<param name="Вага">32 г</param>
+<param name="Розмір">26 х 28 х 98 мм</param>
+<param name="Гарантія">6 місяців</param>
 </offer>
 <offer id="HT19511" available="true">
 <stock_quantity>4</stock_quantity>
@@ -79859,40 +79897,13 @@
 <param name="Вага">0,8 кг</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
-<offer id="HT19827" available="true">
-<stock_quantity>1</stock_quantity>
-<price>19375.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80131</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000010608_268238366_1.jpg</picture>
-<vendor>Midea</vendor>
-<article>D100-20ED6 D</article>
-<name>Водонагреватель Midea PRIME плоский сухой тэн D100-20ED6 (D100-20ED6 D)</name>
-<name_ua>Водонагрівач Midea PRIME плаский сухий тен D100-20ED6 (D100-20ED6 D)</name_ua>
-<description><![CDATA[<ul><li>Midea PRIME D100-20ED6(D) 100 л – это водонагреватель с двойным резервуаром, в каждом из которых есть свой сухой тэн, благодаря этой структуре он может поместиться в любом тесном пространстве.</li><li>Этот водонагреватель можно установить как вертикально, так и горизонтально.</li><li>Благодаря двусторонней системе с двумя нагревательными элементами время ожидания нагрева значительно сократится.</li><li>Режим нагрева можно переключать между одним и двумя баками.</li><li>Металлическую панель управления можно поворачивать в соответствии с направлением установки бака, чтобы вам было удобно и комфортно управлять водонагревателем.</li></ul><ul><li>Секрет этой уникальной гибкости кроется в симметричной квадратной форме панели.</li><li>Инновационный слой титан-сапфировой эмали способствует повышению прочности бака для воды, эффективно противостоит коррозии и ржавчине, снижая накопление накипи.</li></ul><ul><li>У бойлера Midea PRIME D100-20ED6(D) 3-х слойная технология изготовления бака: 1 слой - стальная пластина высокого уровня обезуглероживания2 слой - Микропорошковый высоко адгезионный слой3 слой – Запечённый при высокой температуре (850°C)Колбы под ТЭНы имеют покрытие Ti+ Sapphir, которое обладает высокой устойчивостью к коррозии и накипи, обеспечивая лучшие показатели нагрева.</li><li>С помощью главной ручки 3-в-1 и светодиодного дисплея вы можете настроить температуру нагрева точно в соответствии с вашими потребностями и наслаждаться душем, когда горит индикатор «Готов».</li><li>Изготовлен тэн из нержавеющей стали SUS316L с покрытием.</li><li>Ti+ SapphirEnamel, нагревательный элемент которого имеет высокую устойчивость к коррозии и накипи, что обеспечивает лучшие показатели нагрева.</li><li>Благодаря приложению Smart Life и соединению бойлера с WI-FI вы можете управлять дистанционно и комфортно наслаждаться душем в нужное время Основные преимущества водонагревателя: Предотвращение сухого нагрева Корпус с защитой IPX4Предохранительный клапан для сброса давления 7.5 бар Автоматическая защита от перегрева ELCB - автоматический выключатель утечки на землю Уникальная конструкция разделения нагревателя и корпуса обеспечивает безопасность благодаря отсутствию контакта между водой и электричеством.</li><li>Антикоррозийная защита и защита от накипи Нагревательные элементы можно легко заменить самостоятельно.</li></ul>]]></description>
-<description_ua><![CDATA[<ul><li>Midea PRIME D100-20ED6(D) 100 л – це водонагрівач із подвійним резервуаром, у кожному з яких є свій сухий тен, завдяки цій структурі він може поміститись у будь-якому тісному просторі.</li><li>Цей водонагрівач можна встановити як вертикально, так і горизонтально.</li><li>Завдяки двосторонній системі з двома нагрівальними елементами час очікування нагрівання значно знизиться.</li><li>Режим нагрівання можна перемикати між одним та двома баками.</li><li>Металеву панель управління можна повертати відповідно до напрямку установки бака, щоб вам було зручно та комфортно керувати водонагрівачем.</li></ul><ul><li>Секрет цієї унікальної гнучкості криється у симетричній квадратній формі панелі.</li><li>Інноваційний шар титан-сапфірової емалі сприяє підвищенню міцності бака для води, ефективно протистоїть корозії та іржі, знижуючи накопичення накипу.</li></ul><ul><li>У бойлера Midea PRIME D100-20ED6(D) є 3-х шарова технологія виготовлення бака: 1 шар - сталева пластина високого рівня зневуглецювання2 шар - Мікропорошковий високо адгезійний шар3 шар – Запечений за високої температури (850°C)Колби під ТЕНи мають покриття Ti+ Sapphir, які мають високу стійкість до корозії та накипу, забезпечуючи найкращі показники нагріву.</li><li>За допомогою головної ручки 3-в-1 та світлодіодного дисплея ви можете налаштувати температуру нагріву точно відповідно до ваших потреб та насолоджуватися душем, коли горить індикатор «Готовий».</li><li>Виготовлений тен із нержавіючої сталі SUS316L з покриттям.</li><li>Ti+ SapphirEnamel, нагрівальний елемент якого має високу стійкість до корозії та накипу, що забезпечує найкращі показники нагріву.</li><li>Завдяки додатку Smart Life та з'єднанню бойлера з WI-FI, ви можете керувати дистанційно та комфортно насолоджувалися душем у потрібний час Основні переваги водонагрівача: Запобігання сухому нагріванню Корпус із захистом IPX4Запобіжний клапан для скидання тиску 7.5 бар Автоматичний захист від перегріву ELCB - автоматичний вимикач витоку на землю Унікальна конструкція поділу нагрівача та корпусу забезпечує безпеку завдяки відсутності контакту між водою та електрикою.</li><li>Антикорозійний захист та захист від накипу Нагрівальні елементи можна замінити самостійно легко.</li></ul>]]></description_ua>
-<param name="Тип">Водонагрівач</param>
-<param name="Колір">Білий</param>
-<param name="Споживана потужність">2000 Вт</param>
-<param name="Тип управління">Електронне</param>
-<param name="Номінальна напруга">220-230 В</param>
-<param name="Регулятор температури">На корпусі</param>
-<param name="Максимальна температура нагріву">до 75°C</param>
-<param name="Встановлення">Вертикальне/Горизонтальне</param>
-<param name="Матеріал корпусу">Нержавіюча сталь</param>
-<param name="Час нагріву">3,5 год</param>
-<param name="Кількість ТЕНів">2</param>
-<param name="Об&apos;єм баку">100 л</param>
-<param name="Тип нагрівального елемента">Сухий ТЕН</param>
-<param name="Вага">41 кг</param>
-<param name="Розмір">108.7 х 56.9 х 33.1 см</param>
-<param name="Гарантія">24 місяці</param>
-</offer>
 <offer id="HT19828" available="true">
 <stock_quantity>1</stock_quantity>
 <price>15932.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80131</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000010606_-18003.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000010606_-18004.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000010606_-18005.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000010606_-18006.jpg</picture>
 <vendor>Midea</vendor>
@@ -81124,7 +81135,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT23889" available="true">
-<stock_quantity>10</stock_quantity>
+<stock_quantity>8</stock_quantity>
 <price>4712.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80142</categoryId>
@@ -81152,7 +81163,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT23892" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>6000.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80142</categoryId>
@@ -81243,7 +81254,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT24024" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>1072.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>437994</categoryId>
@@ -84616,6 +84627,33 @@
 <param name="Розмір">36 х 32 х 32 см</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
+<offer id="HT30009" available="true">
+<stock_quantity>5</stock_quantity>
+<price>5486.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>80153</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000011443_39372253_w640_h640_elektricheskaya-sokovyzhimalka-rodnichok.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000011443_4659304005_w640_h640_sokovyzhimalka-rodnichok-cbpp-301.jpg</picture>
+<vendor>Родничок</vendor>
+<article>СВП-301М</article>
+<name>Соковыжималка Родничок СВП-301М (СВП-301М)</name>
+<name_ua>Соковитискач Родничок СВП-301М (СВП-301М)</name_ua>
+<description><![CDATA[<p>Соковыжималка Родничок СВПП-301М - предназначена для отжима соков с помощью метода центрифуги. Принцип работы один из самых эффективных, так как сок, полученный таким методом, не нужно дополнительно процеживать от мякоти. Сок вытекает прямо в ёмкость, а мякоть отделяется и попадает в специальный резервуар. Но тем не менее соковыжималка Родничок СВПП-301М больше предназначена для приготовления соков из сочных фруктов и ягод. Из фруктов, которые менее сочные, лучше производить сок методом пастеризации. В данной модели Родничок СВПП-301М отсутствуют дополнительные лезвия для шинковки фруктов и овощей. После каждого отжима сока необходимо промывать составные части соковыжималки и центрифугу. Для мытья и обслуживания необходимо разобрать устройство. Для начала пластиковую ручку отгибаем назад и снимаем верхний кожух со сливом для сока, затем снимаем центрифугу из нержавеющей стали и открепляем ёмкость для жмыха. После мойки и просушки соковыжималка Родничок СВПП-301М собирается в обратном порядке. Для удобства в нижней части предусмотрено место для хранения кабеля питания. После отжима соков их в основном употребляют сразу или в течение 2-х часов, также их можно прокипятить и разлить по банкам. Корпус изготовлен из высокопрочного пластика, центрифуга изготовлена из нержавеющей стали высокого качества. При длительной работе следует делать перерывы для охлаждения электромотора от перегрева. Производится в Украине в городе Николаев.</p>]]></description>
+<description_ua><![CDATA[<p>Соковижималка Родничок СВПП-301М - призначена для віджиму соків за допомогою методу центрифуги. Принцип роботи один з найефективніших, так як сік отриманий таким методом непотрібно додатково проціджувати від м'якоті. Сік витікає прямо в ємність, а м'якоть відділяється і потрапляє в спеціальний резервуар. Але тим не менше соковижималка Родничок СВПП-301М більше призначена для приготування соків з соковитих фруктів і ягід. З фруктів, які менш соковиті краще виробляти сік методом пастеризації. У даній моделі Родничок СВПП-301М відсутні додаткові леза для шинкування фруктів і овочів. Після кожної вичавки соку, необхідно промивати складові частини соковижималки і центрифугу. Для миття і обслуговування, необхідно розібрати пристрій. Для початку пластикову ручку відгинаємо назад і знімаємо верхній кожух із зливом для соку, далі знімаємо центрифугу з нержавіючої сталі і відкріпляєм ємність для макухи. Після мийки і просушування соковижималка Родничок СВПП-301М збирається в зворотному порядку. Для зручності в нижній частині передбачено місце для зберігання кабелю живлення. Після віджимання соків їх в основному споживають відразу або протягом 2-х годин, також їх можна прокип'ятити і розлити по банках. Корпус виготовлений з високоміцного пластика, центрифуга виготовлена з нержавіючої сталі високої якості. При тривалій роботі слід робити перерви для охолодження електромотора від перегріву. Виробляється в Україні в місті Миколаїв.</p>]]></description_ua>
+<param name="Тип">Соковитискач</param>
+<param name="Колір">Білий</param>
+<param name="Призначення">Побутове</param>
+<param name="Споживана потужність">250 Вт</param>
+<param name="Стан">Новий</param>
+<param name="Тип управління">Електромеханічне</param>
+<param name="Кількість швидкостей">1</param>
+<param name="Номінальна напруга">220 В</param>
+<param name="Матеріал корпусу">Пластик</param>
+<param name="Об&apos;єм ємності для соку">0,5 л</param>
+<param name="Вага">6.5 кг</param>
+<param name="Розмір">255 х 300 х 300 см</param>
+<param name="Гарантія">12 місяців</param>
+</offer>
 <offer id="HT30026" available="true">
 <stock_quantity>7</stock_quantity>
 <price>1145.00</price>
@@ -85386,25 +85424,6 @@
 <param name="Призначення">Для пилососа</param>
 <param name="Матеріал корпусу">Папір</param>
 </offer>
-<offer id="HT30477" available="true">
-<stock_quantity>1</stock_quantity>
-<price>312.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>4626138</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000011913_378753008.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000011913_378753011.jpg</picture>
-<vendor>СЛОН</vendor>
-<article>S-01 C-II c</article>
-<name>Мешок для пылесоса одноразовый СЛОН S-01 C-II c к Samsung (S-01 C-II c)</name>
-<name_ua>Мішок для пилососа одноразовий СЛОН S-01 C-II c до Samsung (S-01 C-II c)</name_ua>
-<description><![CDATA[<p>Мешок-пылесборник для пылесоса, фильтр СЛОН одноразовый (S-01 C-II) предназначен для использования в жилых помещениях (квартира, дом…) Чтобы избежать разрыва бумажного мешочка, нужна осторожная эксплуатация: Не зажимать бумажный фильтр-мешочек при закрытии крышки пылесборного отсека пылесоса. Во время уборки оберегать бумажный мешочек от повреждения влажными, раскаленными, острыми и другими предметами, способными вызвать разрыв бумажного мешка. Следить за заполнением бумажного мешка (следить за показателем на корпусе пылесоса или следить за уменьшением силы всасывания пылесоса во время эксплуатации. Заметное снижение силы всасывания пылесоса означает, что мешочек заполнился мусором). Своевременно заменяйте заполненный мешочек на новый. Заполненный, использованный фильтр нельзя использовать дважды. Время эксплуатации одного фильтра зависит от вида и количества убираемого мусора. Например: быстрое загрязнение фильтра ощущается во время уборки мелкодисперсной пыли (цементная пыль при строительных работах, мелкая пыль, которая заносится обувью с улицы). При уборке в жилом помещении со средним загрязнением фильтр способен выдерживать около 1-1,5 месяца эксплуатации. Во время уборки больших помещений с повышенным загрязнением бумажные фильтры необходимо менять чаще.</p>]]></description>
-<description_ua><![CDATA[<p>Мішок пилозбірник для пилососу, фільтр СЛОН одноразовий (S-01 C-II) призначений для використання в житлових приміщеннях (квартира, будинок…) Що би уникнути розриву паперового мішечка, потрібна обережна експлуатація: Не затискати паперовий фільтр-мішечок при закритті кришки пилозбірного відсіку порохотяга. Під час прибирання оберігати паперовий мішечок від пошкодження вологими, розпеченими, гострими та іншими предметами, здатними спричинити розрив паперового мішка. Слідкувати за заповненням паперового мішка (слідкувати за показником на корпусі порохотягу чи слідкувати за зменшенням сили всмоктування порохотяга під час експлуатації. Помітне зниження сили всмоктування порохотяга означає, що мішечок заповнився сміттям). Своєчасно замінюйте заповнений мішечок на новий. Заповнений, використаний фільтр не можна використовувати двічі. Час експлуатації одного фільтра залежить від виду та кількості прибираємого сміття. Наприклад: швидке забруднення фільтра відчувається під час прибирання дрібнодисперсного пороху (цементний порох при будівельних роботах, дрібний порох, що заноситься взуттям з вулиці). При прибиранні у жилому приміщенні із середнім забрудненням фільтр здатен витримувати біля 1-1,5 місяця експлуатації. Під час прибирання великих приміщень з підвищенним забрудненням, паперові фільтри необхідно міняти частіше.</p>]]></description_ua>
-<param name="Тип">Мішок д/пилососа о/р</param>
-<param name="Колір">Бежевий</param>
-<param name="Призначення">Для пилососа</param>
-<param name="Матеріал корпусу">Папір</param>
-<param name="Вага">0.1 кг</param>
-</offer>
 <offer id="HT30479" available="true">
 <stock_quantity>1</stock_quantity>
 <price>312.00</price>
@@ -85477,6 +85496,22 @@
 <param name="Вага">10.2 кг</param>
 <param name="Розмір">58 х 44,7 х 40,7 см</param>
 <param name="Гарантія">24 місяці</param>
+</offer>
+<offer id="HT30511" available="true">
+<stock_quantity>1</stock_quantity>
+<price>141.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>4625098</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000011946_335102631.jpg</picture>
+<vendor>Bubble ice</vendor>
+<name>Средство от накипи для чайников и кофеварок Bubble ice 20гр</name>
+<name_ua>Засіб від накипу для чайників та кавоварок Bubble ice 20гр</name_ua>
+<description><![CDATA[<p>Средство Bubble iceдля удаления накипи в кофеварках (кофемашинах), чайниках, кастрюлях, соковарках, утюгах и не только, удаляет накипь с металлических и керамических нагревательных элементов, а также с других поверхностей, на которых образуется накипь. Не содержит вредных для здоровья химически активных веществ. Средство от накипи - это концентрат химически активных веществ, которые оказывают разрушительное действие на структуру накипи, тем самым удаляют её. Универсальное средство от накипи легко удаляет любые отложения с тэнов и стенок чайников и кофеварок. Специальный состав растворяет накипь без остатка, полностью очищает нагревательные элементы, значительно улучшает работу бытовой техники, увеличивает срок её службы. Средство не токсично. Применение: Для удаления накипи необходимо наполнить ёмкость водой. Высыпать пакетик со средством и в зависимости от степени загрязнения обработать его: при сильном и среднем загрязнении - кипятить 30 минут при слабом загрязнении - выдержать в горячей воде без кипячения 30 минут. При кипячении или выдерживании в горячей воде накипь будет активно удаляться со стенок и нагревательного элемента. После охлаждения дать раствору отстояться 15 минут и вылить. Хорошо прополоскать, залить водой и вскипятить. Ёмкость готова к использованию. Этот способ очистки от накипи подойдёт для электрических чайников и кофеварок со спиральным и дисковым нагревателем. Меры предосторожности: хранить в недоступном для детей месте во время использования средства - защищать руки резиновыми перчатками в случае попадания в глаза или на слизистую полость рта - промыть большим количеством воды.</p>]]></description>
+<description_ua><![CDATA[<p>Засіб Bubble iceдля видалення накипу в кавоварках (кавомашинах), чайниках, каструлях, соковарках, прасках і не тільки, видаляє накип з металевих та керамічних нагрівальних елементів, а також з інших поверхонь, на яких утворюється накип. Не містить шкідливих для здоров'я хімічно активних речовин. Засіб від накипу - це концентрат хімічно активних речовин, які завдають руйнівної дії структурі накипу, тим самим видаляють його. Універсальний засіб від накипу легко видаляє будь-які відкладення з тенів і стінок чайників і кавоварок. Спеціальний склад розчиняє накип без залишку, повністю очищає нагрівальні елементи, значно покращує роботу побутової техніки, збільшує термін її служби. Засіб не токсичний. Застосування: Для видалення накипу необхідно наповнити ємність водою. Висипати пакетик із засобом та залежно від ступеня забруднення обробити його: за умов сильного та середнього забруднення - кип'ятити 30 хвилин за умови слабкого забруднення - витримати у гарячій воді без кип'ятіння 30 хвилин. Під час кип'ятіння або витримування в гарячій воді накип буде активно видалятися зі стінок і нагрівального елемента. Після охолодження дати розчину відстоятись 15 хвилин і вилити. Добре прополоскати, залити водою і закип'ятити. Ємність готова до використання. Цей спосіб очищення від накипу підійде для електричних чайників і кавоварок зі спіральним та дисковим нагрівачем. Запобіжні заходи: зберігати в недоступному для дітей місці під час використання засобу - захищати руки гумовими рукавичками у разі попадання в очі або на слизову порожнину рота - промити великою кількістю води.</p>]]></description_ua>
+<param name="Тип">Засіб від накипу для чайників та кавоварок</param>
+<param name="Призначення">Для чайників, кавоварок</param>
+<param name="Вага">20 г</param>
+<param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT30518" available="true">
 <stock_quantity>1</stock_quantity>
@@ -86516,6 +86551,51 @@
 <param name="Матеріал корпусу">Поліуретан</param>
 <param name="Вага">0,14 кг</param>
 <param name="Розмір">4 х 7,6 х 7,6 см</param>
+<param name="Гарантія">12 місяців</param>
+</offer>
+<offer id="HT30790" available="true">
+<stock_quantity>7</stock_quantity>
+<price>292.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>4626183</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000012226_2115469506_2115469506.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000012226_2115519161_2115519161.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000012226_2115519202_2115519202.jpg</picture>
+<vendor>Bubble ice</vendor>
+<article>Електрозахист Bubbleice</article>
+<name>Сушилка для обуви Bubble ice Электрозащита (Електрозахист Bubbleice)</name>
+<name_ua>Сушарка для взуття Bubble ice Електрозахист (Електрозахист Bubbleice)</name_ua>
+<description><![CDATA[<p>Одна из самых надёжных моделей серии электрических сушилок для обуви. Оборудована электронной защитой от перегорания, перегрева в случае нестабильной работы электросети, короткого замыкания, скачков напряжения. Обеспечивает равномерную и должную просушку всех видов и типов обуви. Уход и просушка обуви продлевают срок службы обуви, что гарантирует соответствующий внешний вид и поддерживает должную гигиену. Даже самая качественная обувь в сырую погоду может впитывать влагу, когда на улице непогода, слякоть, дождь, снег и влажность воздуха повышена. Электрическая бытовая сушилка для обуви с электронной защитой качественно за 1-4 часа просушит обувь и устранит появление неприятного запаха, чувства дискомфорта, если поверхность внутри обуви не является сухой. Электронная защита от перегрева и короткого замыкания однозначно позволяет выделить эту модель из ассортимента всех сушилок для обуви как самую надёжную! Универсальная сушилка для обуви с электронной защитой позволит устранить влагу из любой обуви и в любом месте, где есть доступ к розетке. Устройство работает от сети 220 В, имеет мощность 8 Вт. Рабочая температура на поверхности нагревателя до 60 градусов. Сушилка для обуви электрическая бытовая позволит: быстро высушить обувь; избежать её деформации; устранить из обуви посторонний запах. Электросушилка с электронной защитой — самый выгодный и самый безопасный вариант для покупки. Обычная просушка иногда занимает больше времени, а с помощью такого удивительного устройства можно уложиться за несколько часов. Сухая обувь — это здоровье ваше, ваших детей и близких. Ноги должны быть всегда в сухости и тепле, и электросушилка поможет в этом.</p>]]></description>
+<description_ua><![CDATA[<p>Одна з найнадійніших моделей серії електричних сушарок для взуття. Обладнана електронним захистом від перегоряння, перегрівання у разі нестабільної роботи електромережі, короткого замикання, стрибків напруги. Забезпечує рівномірне та належне просушування всіх видів і типів взуття. Догляд і просушування взуття продовжує термін служби взуття, що гарантує відповідний зовнішній вигляд підтримує належну гігієну. Навіть найякісніше взуття в сиру погоду, може поглинати вологість, коли на вулиці негода, сльота, дощ, сніг і вологість повітря підвищена. Електрична побутова сушарка для взуття з електронним захистом якісно за 1-4 години просушить взуття і усуне появу неприємного запаху, почуття дискомфорту, якщо поверхня всередині взуття не є сухою. Електронний захист від перегрівання та короткого замикання однозначно дає змогу виділити цю модель з асортименту всіх сушарок для взуття, як найнадійніший! Універсальна сушилка для взуття з електронним захистом дасть змогу усунути вологу з будь-якого взуття та в будь-якому місці, де є доступ до розетки. Пристрій працює від мережі 220 В, має потужність 8 Вт. Робоча температура на поверхні нагрівача до 60 градусів. Сушарка для взуття електрична побутова дасть змогу: швидко висушити взуття; уникнути його деформації; усунути з взуття сторонній запах. Електросушарка з електронним захистом найвигідніший і найбезпечніший варіант для купівлі. Звичайне просушування іноді займає більше часу, а за допомогою такого дивовижного пристрою можна укластися за кілька годин. Сухе взуття — це здоров'я ваше, ваших дітей і рідних. Ноги мають завжди бути в сухості та теплі і електросушарка допоможе в цьому.</p>]]></description_ua>
+<param name="Тип">Сушарка для взуття</param>
+<param name="Колір">Чорний</param>
+<param name="Призначення">Побутове</param>
+<param name="Споживана потужність">8 Вт</param>
+<param name="Номінальна напруга">220 В</param>
+<param name="Живлення">від мережі</param>
+<param name="Матеріал корпусу">Пластик</param>
+<param name="Гарантія">12 місяців</param>
+</offer>
+<offer id="HT30791" available="true">
+<stock_quantity>10</stock_quantity>
+<price>450.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>4626183</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000012227_13352063.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000012227_13352046.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000012227_13352089.jpg</picture>
+<vendor>Bubble ice</vendor>
+<name>Сушилка для обуви Bubble ice Ультрафиолет</name>
+<name_ua>Сушарка для взуття Bubble ice Ультрафіолет</name_ua>
+<description><![CDATA[<p>Электросушилка для обуви «Ультрафиолет» оснащена ультрафиолетовыми излучателями, что является её изюминкой. Все мы знакомы с подобной технологией и не раз о ней слышали, но для многих новинкой окажется её использование в сушке обуви. Параллельно с сушкой обуви ультрафиолетовые лучи обрабатывают поверхность от бактерий и различных микроорганизмов, не позволяя им развиваться. При постоянном использовании данного устройства вы забудете о грибке и плохом запахе раз и навсегда. Ультрафиолетовые излучатели работают в щадящем режиме, что позволяет вам высушивать обувь из самых деликатных тканей, не повреждают кожу, замшу или мех. Стандартная температура предотвращает разрушение как самого материала, так и склеек или швов, давая вашей обуви возможность прослужить вам намного дольше. Сушилка для обуви «Ультрафиолет» с ультрафиолетом является наиболее оптимальным приспособлением на рынке ухода за обувью, сохраняя в себе известную простоту в использовании в сочетании с успешным результатом работы с любыми материалами. Сделайте вашу обувь готовой к любым испытаниям завтрашнего дня!</p>]]></description>
+<description_ua><![CDATA[<p>Електросушарка для взуття «Ультрафіолет» оснащена ультрафіолетовими випромінювачами, що є його родзинкою. Всі ми знайомі з подібною технологією і не раз про неї чули, але для багатьох новинку виявиться її використання в сушінні взуття. Паралельно з висушуванням взуття, ультрафіолетові промені обробляють поверхню від бактерій та різноманітних мікроорганізмів, не дозволяючи їм розвиватися. При постійному використанні даного пристрою, ви забудете про грибок і поганий запах раз і назавжди. Ультрафіолетові випромінювачі працюють у щадному режимі, що дозволяє вам висушувати взуття з найделікатніших тканин, не пошкоджують шкіру, замшу або хутро. Стандартна температура запобігає руйнуванню як самого матеріалу, так і склейок або швів, надаючи вашому взуттю можливість прослужити вам набагато довше. Сушарка для взуття «Ультрафіолет» з ультрафіолетом є найбільш оптимальним пристосуванням на ринку догляду за взуттям, зберігаючи в собі відому простоту у використанні в комбінації з успішним результатом роботи з будь-якими матеріалами. Зробіть ваше взуття готовим до будь-яких випробувань завтрашнього дня!</p>]]></description_ua>
+<param name="Тип">Сушарка для взуття</param>
+<param name="Колір">Білий</param>
+<param name="Споживана потужність">8 Вт</param>
+<param name="Номінальна напруга">220 В</param>
+<param name="Живлення">від мережі</param>
+<param name="Вага">0,3 кг</param>
+<param name="Розмір">3,5 х 15,5 х 7 см</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT30801" available="true">
@@ -97588,7 +97668,7 @@
 <param name="Максимальний вага, кг">0.3 кг</param>
 </offer>
 <offer id="HT34519" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>20375.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -101116,7 +101196,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35244" available="true">
-<stock_quantity>18</stock_quantity>
+<stock_quantity>15</stock_quantity>
 <price>239.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4672868</categoryId>
@@ -104336,37 +104416,6 @@
 <param name="Потужність">1000 Вт</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
-<offer id="HT35493" available="true">
-<stock_quantity>1</stock_quantity>
-<price>1476.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80155</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000175151.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000175152.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000175154.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000175155.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000175156.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000175157.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000175158.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000175159.jpg</picture>
-<vendor>Rotex</vendor>
-<article>RTB1090-B</article>
-<name>Блендер Rotex RTB1090-B MasterPower (RTB1090-B)</name>
-<name_ua>Блендер Rotex RTB1090-B MasterPower (RTB1090-B)</name_ua>
-<description><![CDATA[<p>Rotex RTB1090-B MasterPower: мощность и функциональность Представляем вашему вниманию блендер Rotex RTB1090-B MasterPower - воплощение мощности и универсальности в одном устройстве. Этот погружной блендер является идеальным решением для тех, кто ценит качество и надежность в приготовлении пищи.</p><ul><li>Благодаря мощности в 1000 Вт он справляется с разными задачами на кухне, будь то взбивание, измельчение или смешивание ингредиентов.</li><li>Продуманная конструкция и комплектация Rotex RTB1090-B MasterPower оснащен погружной частью из металла, что обеспечивает долговечность и стойкость к износу.</li></ul><p>В комплекте с блендером идут измельчитель объемом 0.5 литра и мерный стакан на 0.7 литра, что позволяет готовить блюда любой сложности. Также в набор входит венчик, который идеально подходит для взбивания кремов и теста.</p><ul><li>Все элементы комплектации удобно хранить и использовать благодаря продуманной конструкции.</li><li>Дополнительные функции и преимущества Этот блендер предлагает ряд дополнительных функций, включая плавную регулировку скорости, которая позволяет точно контролировать процесс приготовления.</li></ul><p>Петля для подвешивания обеспечивает удобство хранения, а мерная чаша помогает точно дозировать ингредиенты.</p><ul><li>Материал чаши выполнен из высококачественного пластика, что обеспечивает легкость и удобство в использовании.</li><li>Rotex RTB1090-B MasterPower - это не просто блендер, это многофункциональный кухонный помощник, который станет незаменимым в вашей кулинарной практике.</li></ul><p>С гарантией на 12 месяцев вы можете быть уверены в его надежности и долговечности. Это устройство идеально подходит для ежедневного использования, удовлетворяя потребности как начинающих, так и опытных кулинаров.</p>]]></description>
-<description_ua><![CDATA[<p>Rotex RTB1090-B MasterPower: потужність та функціональність Представляємо вашій увазі блендер Rotex RTB1090-B MasterPower - втілення потужності та універсальності в одному пристрої. Цей занурювальний блендер є ідеальним рішенням для тих, хто цінує якість та надійність у приготуванні їжі.</p><ul><li>Завдяки потужності в 1000 Вт, він справляється з різними завданнями на кухні, чи це збивання, подрібнення або змішування інгредієнтів.</li><li>Продумана конструкція та комплектація Rotex RTB1090-B MasterPower оснащений занурювальною частиною з металу, що забезпечує довговічність та стійкість до зносу.</li></ul><p>У комплекті з блендером йдуть подрібнювач об'ємом 0.5 літра та мірна склянка на 0.7 літра, що дозволяє готувати страви будь-якої складності. Також у набір входить віночок, який ідеально підходить для збивання кремів та тіста.</p><ul><li>Всі елементи комплектації зручно зберігати та використовувати завдяки продуманій конструкції.</li><li>Додаткові функції та переваги Цей блендер пропонує низку додаткових функцій, включаючи плавне регулювання швидкості, що дозволяє точно контролювати процес приготування.</li></ul><p>Петля для підвішування забезпечує зручність зберігання, а мірна чаша допомагає точно дозувати інгредієнти.</p><ul><li>Матеріал чаші виконаний з високоякісного пластику, що забезпечує легкість та зручність у використанні.</li><li>Rotex RTB1090-B MasterPower - це не просто блендер, це багатофункціональний кухонний помічник, який стане незамінним у вашій кулінарній практиці.</li></ul><p>З гарантією на 12 місяців, ви можете бути впевнені у його надійності та довговічності. Цей пристрій ідеально підходить для щоденного використання, задовольняючи потреби як початківців, так і досвідчених кулінарів.</p>]]></description_ua>
-<param name="Тип">Блендер</param>
-<param name="Колір">Чорний</param>
-<param name="Ємність мірної склянки">700 мл</param>
-<param name="Кількість швидкостей">2</param>
-<param name="Матеріал занурювальної частини">Нержавіюча сталь</param>
-<param name="Тип блендера">Занурювальний</param>
-<param name="Ємність подрібнювача">500 мл</param>
-<param name="Керування">Механічне</param>
-<param name="Матеріал корпусу">Пластик</param>
-<param name="Потужність">1000 Вт</param>
-<param name="Гарантія">12 місяців</param>
-</offer>
 <offer id="HT35497" available="true">
 <stock_quantity>8</stock_quantity>
 <price>2270.00</price>
@@ -106708,7 +106757,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35764" available="true">
-<stock_quantity>8</stock_quantity>
+<stock_quantity>7</stock_quantity>
 <price>1039.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80697</categoryId>
@@ -106802,30 +106851,6 @@
 <param name="Матеріал корпусу">Пластик</param>
 <param name="Кількість температурних режимів">2</param>
 <param name="Потужність">1200 Вт</param>
-<param name="Гарантія">12 місяців</param>
-</offer>
-<offer id="HT35772" available="true">
-<stock_quantity>1</stock_quantity>
-<price>7694.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80125</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000178961.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000178962.jpg</picture>
-<vendor>FIRST</vendor>
-<article>FA-5173-1-BA</article>
-<name>Холодильник-минибар FIRST Austria FA-5173-1-BA черный (FA-5173-1-BA)</name>
-<name_ua>Холодильник-мінібар FIRST Austria FA-5173-1-BA чорний (FA-5173-1-BA)</name_ua>
-<description><![CDATA[<ul><li>Бесшумное охлаждение: усовершенствованная термоэлектрическая система работает без компрессора, обеспечивая полностью тихую среду в спальнях, офисах или гостиницах.</li><li>Эффективная работа: Мини-бар поддерживает постоянную прохладную температуру от 6 до 8 °C (при температуре окружающей среды от 23 до 25 °C) для надежного хранения ваших напитков.</li><li>Гибкое внутреннее пространство: 28 литров полезного объема, энергосберегающее светодиодное внутреннее освещение и четыре уровня регулировки высоты благодаря легкосъемной стеклянной полке обеспечивают организованное хранение.</li><li>Практичное удобство: устойчивая к пятнам поверхность и легкая для очистки внутренняя часть делают уход и обслуживание этого компактного прибора чрезвычайно простыми.</li><li>Этот компактный мини-холодильник впечатляет своим простым матово-черным дизайном, который безупречно вписывается в современные жилые пространства, студенческие общежития, гостиничные номера или офисы.</li></ul><ul><li>Благодаря двусторонней дверной петле, двум регулируемым дверным отделениям и высоте всего 48 см это легкое устройство можно гибко разместить в любом уголке или во время кемпинга, не занимая ценного места.</li><li>Размеры Ш40 x В48 x Г43 см Поверхность Пластиковая дверца (матовая)Уровень шума [дБ]Тихий ≤ 22Класс энергоэффективности Класс ЕАксессуары2 полки на дверце, 1 стеклянная полка, 2 резиновые ножки для монтажа на пол, комплект левых петель Технология охлаждения Термоэлектрический теплообменник с трубчатой спиралью Длина кабеля [см]130Внутреннее освещение Светодиодное Переносная дверная петля Да</li></ul>]]></description>
-<description_ua><![CDATA[<ul><li>Безшумне охолодження: вдосконалена термоелектрична система працює без компресора, забезпечуючи повністю тихе середовище в спальнях, офісах чи готелях.</li><li>Ефективна робота: Міні-бар підтримує постійну прохолодну температуру від 6 до 8 °C (за температури навколишнього середовища від 23 до 25 °C) для надійного зберігання ваших напоїв.</li><li>Гнучкий внутрішній простір: 28 літрів корисного об'єму, енергозберігаюче світлодіодне внутрішнє освітлення та чотири рівні регулювання висоти завдяки легкознімній скляній полиці забезпечують організоване зберігання.</li><li>Практична зручність: стійка до плям поверхня та легка для очищення внутрішня частина роблять догляд та обслуговування цього компактного приладу надзвичайно простим.</li><li>Цей компактний міні-холодильник вражає своїм простим матово-чорним дизайном, який бездоганно вписується в сучасні житлові простори, студентські гуртожитки, готельні номери чи офіси.</li></ul><ul><li>Завдяки двосторонній дверній петлі, двом регульованим дверним відділенням та висоті всього 48 см, цей легкий пристрій можна гнучко розмістити в будь-якому куточку або під час кемпінгу, не займаючи цінного місця.</li><li>Розміри Ш40 x В48 x Г43 см Поверхня Пластикові двері (матові)Рівень шуму [дБ]Тиха ≤ 22Клас енергоефективності Клас ЕАксесуари2 полиці на дверцятах, 1 скляна полиця, 2 гумові ніжки для монтажу на підлогу, комплект лівих петель Технологія охолодження Термоелектричний теплообмінник з трубчастою спіраллю Довжина кабелю [см]130Внутрішнє освітлення Світлодіодний Переносна дверна петля Так</li></ul>]]></description_ua>
-<param name="Тип">Холодильник-мінібар</param>
-<param name="Колір">Чорний</param>
-<param name="Об`єм">40 л</param>
-<param name="Ширина">41 см</param>
-<param name="Керування">Механічне</param>
-<param name="Система охолодження">Статична</param>
-<param name="Тип компресора">Звичайний</param>
-<param name="Висота">56 см</param>
-<param name="Глибина">45 см</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35773" available="true">
@@ -107536,7 +107561,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35839" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>21844.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80122</categoryId>
@@ -111544,30 +111569,6 @@
 <param name="Вага">1.6 кг</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
-<offer id="HT36193" available="true">
-<stock_quantity>1</stock_quantity>
-<price>50625.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>4674585</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000188531.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000188532.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000188533.jpg</picture>
-<vendor>IEETek</vendor>
-<article>Singo 2000Plus</article>
-<name>Зарядная станция IEETek Singo 2000Plus (Singo 2000Plus)</name>
-<name_ua>Зарядна станція IEETek Singo 2000Plus (Singo 2000Plus)</name_ua>
-<description><![CDATA[<p>Тип аккумуляторов: Литий-железо-фосфатные (LiFePO4)Выходная мощность (общая), Вт: 2400Страна производитель товара Китай Страна регистрации бренда Китай Емкость зарядной станции, кВт/ч1.920Назначение Для всего дома, Для ноутбуков, Для персональных компьютеров, Для роутеров, Для телевизоров, Для холодильников Тип аккумуляторов Литий-железо-фосфатные (LiFePO4)Количество циклов зарядки4000Выходные интерфейсы USB Type A, USB Type C, AC-разъем, DC-разъем, Гнездо прикуривателя, 1 x XT60Количество портов USB Type A3Количество портов USB Type C2Количество розеток4Входные интерфейсы DC-разъем, AC-разъем Выходная мощность (общая), Вт2400Тип зарядки станции Зарядка от автомобиля, Зарядка от солнечной панели, От сети Особенности Приложение IOS/Android, С фонариком, С ручкой, Быстрая зарядка батареи, Функция ИБП (UPS)Выходная сила тока, А1.5 А 2.5 А 3 А 5 АВыходное напряжение, В12 В 15 В 20 В 5 В 9 ВМаксимальная мощность устройств (X-Boost), Вт4800Функции зарядки Power Delivery, Сквозная зарядка, Стандартная, Qi стандарт Одновременно заряжаемых устройств13Форма выходного сигнала Чистая синусоида Входной ток, А15Защита от Обратного тока, Пониженного напряжения, Короткого замыкания, Избыточного напряжения на выходе, Избыточного напряжения на входе, Чрезмерной разрядки, Перегрева, Перезарядки, Перегрузки Время зарядки от солнечной панел4 ч Время зарядки от сети 220 В1.2 ч Рабочая температура, °C0-40 зарядка -15-40 разрядка °CИндикация С дисплеем С индикатором уровня заряда Цвет Черно-серый Размеры356 x 355 x 226 мм Вес21 кг Характеристики разъемов1 x XT60 4 x AC-разъем 2 x DC-разъем 3 x USB Type A 2 x USB Type C Гнездо прикуривателя Комплектация Зарядная станция Сетевой кабель Кабель зарядки от авто Кабель XT60 / MС4 Руководство по эксплуатаци Фонарик.</p>]]></description>
-<description_ua><![CDATA[<p>Тип акумуляторів: Літій-залізо-фосфатні (LiFePO4)Вихідна потужність (загальна), Вт: 2400Країна виробник товару Китай Країна реєстрації бренду Китай Місткість зарядної станції, кВт/год1.920Призначення Для всього будинку, Для ноутбуків, Для персональних комп'ютерів, Для роутерів, Для телевізорів, Для холодильників Тип акумуляторів Літій-залізо-фосфатні (LiFePO4)Кількість циклів зарядки4000Вихідні інтерфейси USB Type A, USB Type C, AC-роз'єм, DC-роз'єм, Гніздо прикурювача, 1 x XT60Кількість портів USB Type A3Кількість портів USB Type C2Кількість розеток4Вхідні інтерфейси DC-роз'єм, AC-роз'єм Вихідна потужність (загальна), Вт2400Тип заряджання станції Заряджання від автомобіля, Заряджання від сонячної панелі, Від мережі Особливості Додаток IOS/Android, З ліхтариком, З ручкою, Швидке заряджання батареї, Функція ДБЖ (UPS)Вихідна сила струму, А1.5 А 2.5 А 3 А 5 АВихідна напруга, В12 В 15 В 20 В 5 В 9 ВМаксимальна потужність пристроїв (X-Boost), Вт4800Функції зарядки Power Delivery, Наскрізне заряджання, Стандартна, Qi стандарт Одночасно заряджуваних пристроїв13Форма вихідного сигналу Чиста синусоїда Вхідний струм, А15Захист від Зворотного струму, Зниженої напруги, Короткого замикання, Надлишкової напруги на виході, Надлишкової напруги на вході, Надмірної розрядки, Перегрівання, Перезаряджання, Перенавантаження Час заряджання від сонячної панел4 год Час заряджання від мережі 220 В1.2 год Робоча температура, °C0-40 зарядка -15-40 розрядка °CІндикація З дисплеєм З індикатором рівня заряду Колір Чорно-сірий Розміри356 x 355 x 226 мм Вага21 кг Характеристики роз'ємів1 x XT60 4 x AC-роз'єм 2 x DC-роз'єм 3 x USB Type A 2 x USB Type C Гніздо прикурювача Комплектація Зарядна станція Мережевий кабель Кабель зарядки від авто Кабель XT60 / MС4 Посібник з експлуатаці Ліхтарик.</p>]]></description_ua>
-<param name="Тип">Зарядна станція</param>
-<param name="Колір">Чорний</param>
-<param name="Час зарядки">1,5 год</param>
-<param name="Ширина">35,5 см</param>
-<param name="Матеріал корпусу">Пластик</param>
-<param name="Джерело живлення">Мережа</param>
-<param name="Ємність акумулятора">1920 Вт/год</param>
-<param name="Вага">21 кг</param>
-<param name="Гарантія">36 місяців</param>
-</offer>
 <offer id="HT36194" available="true">
 <stock_quantity>1</stock_quantity>
 <price>95551.00</price>
@@ -114215,7 +114216,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT36365" available="true">
-<stock_quantity>15</stock_quantity>
+<stock_quantity>14</stock_quantity>
 <price>18313.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -115784,7 +115785,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT36430" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>24038.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
