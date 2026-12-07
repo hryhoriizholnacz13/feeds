@@ -99311,9 +99311,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_k_t">компл.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT30209" available="true">
+<offer id="HT30209" available="false">
 <price>15359.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="81">Кухонні плити</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000011644_356787107.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000011644_417852146.jpg</picture>
@@ -107256,9 +107256,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT33306" available="true">
+<offer id="HT33306" available="false">
 <price>722.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="2788">Фени</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000014743_315207037.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000014743_315207044.jpg</picture>
