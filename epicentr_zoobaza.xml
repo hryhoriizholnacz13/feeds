@@ -100312,9 +100312,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT30914" available="true">
+<offer id="HT30914" available="false">
 <price>612.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="98">Електрочайники</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000012348_RKT91-GS-1.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000012348_RKT91-GS-3.jpg</picture>
@@ -101048,9 +101048,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT31803" available="false">
+<offer id="HT31803" available="true">
 <price>372.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="98">Електрочайники</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000013240_444187335.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000013240_444187337.jpg</picture>
@@ -102974,9 +102974,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT32116" available="true">
+<offer id="HT32116" available="false">
 <price>8292.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="82">Духові шафи</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000013553_5828491028_5828491028.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000013553_5828491029_5828491029.jpg</picture>
