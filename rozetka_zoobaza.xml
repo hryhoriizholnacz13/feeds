@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-07 14:19">
+<yml_catalog date="2026-12-07 14:53">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -70874,9 +70874,8 @@
 <price>66.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC1518001-1.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC1518001-2.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC1518001-3.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC1518001-2.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC1518001-4.jpg</picture>
 <vendor>Royal Canin</vendor>
 <article>1518001</article>
@@ -70895,10 +70894,9 @@
 <price>66.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC15190010-1.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC15190010-4.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC15190010-2.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC15190010-3.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC15190010-4.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC15190010-5.jpg</picture>
 <vendor>Royal Canin</vendor>
 <article>15190010</article>
@@ -76824,7 +76822,6 @@
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RCR373385-1.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RCR373385-2.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RCR373385-3.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RCR373385-4.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RCR373385-5.jpg</picture>
@@ -77967,7 +77964,7 @@
 <param name="EAN">3182551101744</param>
 </offer>
 <offer id="HT10000" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>775.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -78857,7 +78854,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT17115" available="true">
-<stock_quantity>19</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>431.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -83135,7 +83132,7 @@
 <param name="Гарантія">14 днів</param>
 </offer>
 <offer id="HT28017" available="true">
-<stock_quantity>15</stock_quantity>
+<stock_quantity>12</stock_quantity>
 <price>717.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80250</categoryId>
@@ -85886,7 +85883,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT30623" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>1853.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81667</categoryId>
@@ -86872,32 +86869,6 @@
 <param name="Кількість температурних режимів">7</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
-<offer id="HT30914" available="true">
-<stock_quantity>2</stock_quantity>
-<price>656.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80160</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000012348_RKT91-GS-1.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000012348_RKT91-GS-3.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000012348_RKT91-GS-4.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000012348_RKT91-GS-5.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000012348_RKT91-GS-6.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/7_000012348_RKT91-GS-7.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/8_000012348_RKT91-GS-8.jpg</picture>
-<vendor>Rotex</vendor>
-<article>RKT91-GS</article>
-<name>Чайник Rotex RKT91-GS (RKT91-GS)</name>
-<name_ua>Чайник Rotex RKT91-GS (RKT91-GS)</name_ua>
-<description><![CDATA[<p>Электрочайник Rotex RKT91-GS впечатляет высокой мощностью 1500 Вт и большой емкостью 1,8 литра. Оснащенный закрытым нагревательным элементом из нержавеющей стали, он гарантирует безопасность благодаря защите от перегрева и автоотключению при отсутствии воды или во время закипания. Удобные функции, такие как индикатор уровня воды и автоматическое отключение, делают пользование максимально комфортным. Поворотная база на 360 градусов, LED подсветка и прозрачный корпус из прочного стекла добавляют стиль и практичность этому электрочайнику.</p>]]></description>
-<description_ua><![CDATA[<p>Електрочайник Rotex RKT91-GS вражає високою потужністю 1500 Вт та великою ємністю 1,8 літра. Забезпечений закритим нагрівальним елементом з нержавіючої сталі, він гарантує безпеку завдяки захисту від перегріву та автовідключенню при відсутності води чи під час закипання. Зручні функції, такі як індикатор рівня води та автоматичне відключення, роблять користування максимально комфортним. Поворотна база на 360 градусів, LED підсвічування та прозорий корпус із міцного скла додають стиль та практичність цьому електрочайнику.</p>]]></description_ua>
-<param name="Тип">Чайник</param>
-<param name="Споживана потужність">1500 Вт</param>
-<param name="Номінальна напруга">220-240 В</param>
-<param name="Матеріал корпусу">Скло</param>
-<param name="Нагрівальний елемент">Дисковий</param>
-<param name="Об&apos;єм чайника">1,8 л</param>
-<param name="Гарантія">12 місяців</param>
-</offer>
 <offer id="HT30915" available="true">
 <stock_quantity>3</stock_quantity>
 <price>29963.00</price>
@@ -87534,7 +87505,7 @@
 <param name="Гарантія">3 місяці</param>
 </offer>
 <offer id="HT31364" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>2839.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81229</categoryId>
@@ -88111,6 +88082,35 @@
 <param name="Кількість насадок">2</param>
 <param name="Іонізація">Так</param>
 <param name="Вага">0,79 кг</param>
+<param name="Гарантія">12 місяців</param>
+</offer>
+<offer id="HT31803" available="true">
+<stock_quantity>1</stock_quantity>
+<price>424.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>80160</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000013240_444187331.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000013240_444187332.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000013240_444187334.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000013240_444187335.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000013240_444187337.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/7_000013240_444187338.jpg</picture>
+<vendor>Rotex</vendor>
+<article>RKT09-A</article>
+<name>Чайник Rotex RKT09-A (RKT09-A)</name>
+<name_ua>Чайник Rotex RKT09-A (RKT09-A)</name_ua>
+<description><![CDATA[<p>Представленный электрочайник ROTEX RKT09-A — надежный помощник на каждой кухне. Благодаря мощности 1500 Вт и емкости 1,8 литра он быстро и эффективно нагревает воду до нужной температуры. Закрытый нагревательный элемент из нержавеющей стали обеспечивает долговечность и безопасность использования. Электрочайник оборудован защитой от перегрева и автоотключением как при отсутствии воды, так и при закипании, что обеспечивает дополнительный уровень безопасности. Индикатор включения позволяет легко контролировать состояние прибора. Поворотная база на 360° с корпусом из нержавеющей стали обеспечивает удобство в использовании и элегантный внешний вид. ROTEX RKT09-A — идеальный выбор для тех, кто ценит качество, безопасность и удобство в ежедневном приготовлении чая и других горячих напитков.</p>]]></description>
+<description_ua><![CDATA[<p>Представлений електрочайник ROTEX RKT09-A — надійний помічник у кожній кухні. Завдяки потужності 1500 Вт і ємності 1,8 літра він швидко й ефективно нагріває воду до потрібної температури. Закритий нагрівальний елемент з нержавіючої сталі забезпечує довговічність та безпеку використання. Електрочайник обладнаний захистом від перегріву і автовідключенням як при відсутності води, так і при закипанні, що забезпечує додатковий рівень безпеки. Індикатор включення дозволяє легко контролювати стан приладу. Поворотна база на 360° з корпусом з нержавіючої сталі забезпечує зручність у використанні та елегантний зовнішній вигляд. ROTEX RKT09-A — ідеальний вибір для тих, хто цінує якість, безпеку і зручність в щоденному приготуванні чаю та інших гарячих напоїв.</p>]]></description_ua>
+<param name="Тип">Чайник</param>
+<param name="Колір">Нержавіюча сталь</param>
+<param name="Призначення">Побутове</param>
+<param name="Споживана потужність">1500 Вт</param>
+<param name="Номінальна напруга">220-240 В</param>
+<param name="Матеріал корпусу">Нержавіюча сталь + пластик</param>
+<param name="Нагрівальний елемент">Дисковий</param>
+<param name="Об&apos;єм чайника">1,8 л</param>
+<param name="Вага">0.5 кг</param>
+<param name="Розмір">24 х 22 х 15 см</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT31817" available="true">
@@ -89422,38 +89422,6 @@
 <param name="Розмір">12 х 26 х 6</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
-<offer id="HT32116" available="true">
-<stock_quantity>1</stock_quantity>
-<price>7538.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80141</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000013553_5828491028_5828491028.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000013553_5828491029_5828491029.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000013553_5828491031_5828491031.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000013553_5828491032_5828491032.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000013553_5828491034_5828491034.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000013553_5828491036_5828491036.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/7_000013553_5828491038_5828491038.jpg</picture>
-<vendor>KUMTEL</vendor>
-<article>EKO B66-SF3 MT BLACK</article>
-<name>Духовой шкаф KUMTEL EKO B66-SF3 BLACK (EKO B66-SF3 MT BLACK)</name>
-<name_ua>Духова шафа KUMTEL EKO B66-SF3 BLACK (EKO B66-SF3 MT BLACK)</name_ua>
-<description><![CDATA[<p>Электрический духовой шкаф B66-SF3 (MT) – хорошее решение и для повседневных блюд, и для смелых экспериментов. Максимальная температура – 240 градусов, однако вы можете готовить и при низком нагреве, который нужен, например, для безе или сушки овощей и фруктов. Следите за процессом, не открывая дверцу: яркая подсветка не даст пропустить, когда пирожки поднимутся и подрумянятся. Функция таймера позволит легко подать обед в самое подходящее время. Таймер даст вам знать, когда блюдо будет готово.</p>]]></description>
-<description_ua><![CDATA[<p>Електрична духова шафа B66-SF3 (MT) – гарне рішення і для повсякденних страв, і для сміливих експериментів. Максимальна температура – 240 градусів, проте ви можете готувати і при низькому нагріванні, яке потрібно, наприклад, для безе або сушіння овочів та фруктів. Слідкуйте за процесом, не відкриваючи дверцят: яскраве підсвічування не дасть пропустити, коли пиріжки піднімуться і зарум'яняться. Функція таймера дозволить легко подати обід у найкращий час. Таймер дасть вам знати, коли страва буде готова.</p>]]></description_ua>
-<param name="Тип">Духова шафа</param>
-<param name="Колір">Чорний</param>
-<param name="Тип управління">Механічне</param>
-<param name="Ширина">59.5 см</param>
-<param name="Об&apos;єм духовки">56 л</param>
-<param name="Тип духової шафи">Електрична</param>
-<param name="Максимальна температура нагріву">240 °C</param>
-<param name="Клас енергоспоживання">А+</param>
-<param name="Конвекція">Так</param>
-<param name="Технологія чищення">Емаль легкого очищення</param>
-<param name="Висота">59,5 см</param>
-<param name="Глибина">57,5 см</param>
-<param name="Гарантія">12 місяців</param>
-</offer>
 <offer id="HT32134" available="true">
 <stock_quantity>3</stock_quantity>
 <price>1734.00</price>
@@ -90447,7 +90415,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT32470" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>1165.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81226</categoryId>
@@ -99695,33 +99663,6 @@
 <param name="Колір">Black/Gray</param>
 <param name="Діагональ екрана">14&quot;</param>
 </offer>
-<offer id="HT35052" available="true">
-<stock_quantity>1</stock_quantity>
-<price>781.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>81226</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000167492.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000167493.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000167495.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000167496.jpg</picture>
-<vendor>Saturn</vendor>
-<article>ST-HC7423</article>
-<name>Бритва Saturn ST-HC7423 (ST-HC7423)</name>
-<name_ua>Бритва Saturn ST-HC7423 (ST-HC7423)</name_ua>
-<description><![CDATA[<p>Бритва SATURN-ST-HC7423 — электрическая бритва с тремя подвижными головками, предназначенная для качественного и безопасного бритья.</p><ul><li>Конструкция и функционал модели позволяют обеспечить максимальное удобство использования и более плавный, лёгкий ход бритья.</li><li>Это устройство поможет быстро привести себя в порядок и зарядиться уверенностью на весь день!</li><li>Головка с плавающими лезвиями Электробритва оснащена головкой с тремя адаптивными лезвиями, которые легко прилегают к изгибам лица и шеи, срезая волоски, растущие в разном направлении, с первого раза, плавно и безболезненно даже в труднодоступных местах.</li><li>Чистое, гладкое и комфортное бритьё!</li><li>Самозатачивающиеся ножи Лезвия бритвы самозатачиваются, а значит не тупятся во время использования.</li><li>Они изготовлены из качественной легированной стали и мгновенно срезают щетину.</li><li>Длительное время автономной работы Полный заряд встроенного аккумулятора обеспечивает 180 минут работы - такое время гарантирует многократное использование без подзарядки.</li><li>С помощью USB-кабеля, предусмотренного в комплекте, зарядить прибор можно всего за 2 часа.</li><li>Удобное использование Эргономичный дизайн и матовая нескользящая ручка обеспечивают удобное и уверенное удержание прибора в руке, а также оптимальный угол наклона для наиболее эффективного удаления щетины.</li><li>Простое обслуживание Конструкция бритвенной головки и режущей сетки позволяет легко очищать бритву после каждого использования.</li><li>Просто раскройте режущую головку, промойте водой и высушите</li></ul>]]></description>
-<description_ua><![CDATA[<p>Бритва SATURN-ST-HC7423 — електрична бритва з трьома рухомими голівками, призначена для якісного та безпечного гоління.</p><ul><li>Конструкція та функціонал моделі дозволяють забезпечити максимальну зручність використання та більш плавний, легкий хід гоління.</li><li>Цей пристрій допоможе швидко привести себе в порядок і зарядитися впевненістю на весь день!</li><li>Голівка з плаваючими лезами Електробритва оснащена головкою з трьома адаптивними лезами, які легко прилягають до вигинів обличчя та шиї, зрізуючи волоски, що ростуть у різному напрямку, з першого разу, плавно і безболісно навіть у важкодоступних місцях.</li><li>Чисте, гладке та комфортне гоління!</li><li>Самозаточувані ножі Леза бритви самозаточуються, а значить не затуплюються під час використання.</li><li>Вони виготовлені з якісної легованої сталі та миттєво зрізають щетинки.</li><li>Тривалий час автономної роботи Повний заряд вбудованого акумулятора забезпечує 180 хвилин роботи - такий час гарантує багаторазове використання без підзарядки.</li><li>За допомогою USB-кабелю, передбаченого в комплекті, підзарядити прилад можна лише за 2 години.</li><li>Зручне використання Ергономічний дизайн та матова нековзна ручка забезпечують зручне та впевнене утримання приладу в руці, а також оптимальний кут нахилу для найбільш ефективного видалення щетини.</li><li>Просте обслуговування Конструкція голівки для гоління та ріжучої сітки дозволяє легко очищати бритву після кожного використання.</li><li>Просто розкрийте ріжучу головку, промийте водою та висушіть</li></ul>]]></description_ua>
-<param name="Тип">Бритва</param>
-<param name="Колір">Чорний</param>
-<param name="Живлення">Акумулятор / від мережі</param>
-<param name="Кількість головок / сіток">3</param>
-<param name="Система гоління">Роторна</param>
-<param name="Тип гоління">Сухе</param>
-<param name="Тип тримера">Для бороди</param>
-<param name="Час зарядки">1,5 год</param>
-<param name="Керування">Механічне</param>
-<param name="Час роботи на одному заряді">180 хв</param>
-<param name="Гарантія">24 місяці</param>
-</offer>
 <offer id="HT35053" available="true">
 <stock_quantity>1</stock_quantity>
 <price>1357.00</price>
@@ -101522,7 +101463,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35285" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>450.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -104990,7 +104931,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35596" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>16375.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -115393,38 +115334,6 @@
 <param name="Висота">85 см</param>
 <param name="Глибина">60 см</param>
 </offer>
-<offer id="HT36413" available="true">
-<stock_quantity>1</stock_quantity>
-<price>28419.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80124</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000189021.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000189022.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000189023.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000189024.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000189025.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000189026.jpg</picture>
-<vendor>Whirlpool</vendor>
-<article>BI WMWG 71483E EU N</article>
-<name>Стиральная машина Whirlpool BI WMWG 71483E EU N (BI WMWG 71483E EU N)</name>
-<name_ua>Пральна машина Whirlpool BI WMWG 71483E EU N (BI WMWG 71483E EU N)</name_ua>
-<description><![CDATA[<p>Встраиваемая стиральная машина Whirlpool BI WMWG 71483E EU N — практичное решение для современной кухни или ванной комнаты с загрузкой до 7 кг и максимальной скоростью отжима 1400 об/мин.</p><ul><li>Фронтальная загрузка и встроенная конструкция позволяют гармонично интегрировать технику в мебель, сохраняя целостный вид интерьера.</li><li>Модель оснащена 15 программами стирки для различных типов тканей и потребностей.</li></ul><p>Среди них программы для хлопка, синтетики, шерсти, деликатных, спортивных и цветных вещей, а также специальные режимы Эко 40–60, 20°C и быстрая стирка 30 минут.</p><ul><li>Программа для одеял и пуховых вещей обеспечивает дополнительные возможности для ухода за объёмными изделиями.</li><li>Фирменные технологии 6th Sense и FreshCare помогают оптимизировать процесс стирки и поддерживать свежесть белья.</li></ul><p>Функции Clean+, интенсивной стирки и отложенного запуска позволяют адаптировать работу машины в соответствии с потребностями пользователя.</p><ul><li>Класс стирки A обеспечивает эффективную очистку белья, а класс отжима B — качественное удаление лишней влаги.</li><li>Whirlpool BI WMWG 71483E EU N сочетает функциональность, продуманное управление и возможность полностью интегрировать стиральную машину в интерьер.</li></ul><p>Уровень шума составляет 46 дБ при стирке и 72 дБ при отжиме, а блокировка от детей повышает безопасность использования.</p>]]></description>
-<description_ua><![CDATA[<p>Вбудована пральна машина Whirlpool BI WMWG 71483E EU N — практичне рішення для сучасної кухні або ванної кімнати із завантаженням до 7 кг та максимальною швидкістю віджимання 1400 об/хв.</p><ul><li>Фронтальне завантаження та вбудована конструкція дозволяють гармонійно інтегрувати техніку в меблі, зберігаючи цілісний вигляд інтер'єру.</li><li>Модель оснащена 15 програмами прання для різних типів тканин і потреб.</li></ul><p>Серед них програми для бавовни, синтетики, вовни, делікатних, спортивних і кольорових речей, а також спеціальні режими Еко 40–60, 20°C та швидке прання 30 хвилин.</p><ul><li>Програма для ковдр і пухових речей забезпечує додаткові можливості для догляду за об'ємними виробами.</li><li>Фірмові технології 6th Sense та FreshCare допомагають оптимізувати процес прання та підтримувати свіжість білизни.</li></ul><p>Функції Clean+, інтенсивного прання та відкладеного запуску дозволяють адаптувати роботу машини відповідно до потреб користувача.</p><ul><li>Клас прання A забезпечує ефективне очищення білизни, а клас віджимання B — якісне видалення зайвої вологи.</li><li>Whirlpool BI WMWG 71483E EU N поєднує функціональність, продумане керування та можливість повністю інтегрувати пральну машину в інтер'єр.</li></ul><p>Рівень шуму становить 46 дБ під час прання та 72 дБ під час віджимання, а блокування від дітей підвищує безпеку використання.</p>]]></description_ua>
-<param name="Тип">Пральна машина</param>
-<param name="Колір">Білий</param>
-<param name="Ширина">59,5 см</param>
-<param name="Керування">Механічне</param>
-<param name="Клас енергоспоживання">А++</param>
-<param name="Макс. швидкість віджиму">1400 об/хв</param>
-<param name="Максимальне завантаження">7 кг</param>
-<param name="Тип двигуна">Асинхронний</param>
-<param name="Тип пральної машини">Вбудована</param>
-<param name="Кількість програм">15</param>
-<param name="Вага">66 кг</param>
-<param name="Висота">81,5 см</param>
-<param name="Глибина">54,5 см</param>
-<param name="Гарантія">36 місяців</param>
-</offer>
 <offer id="HT36414" available="true">
 <stock_quantity>2</stock_quantity>
 <price>31625.00</price>
@@ -115703,38 +115612,6 @@
 <param name="Вага">53 кг</param>
 <param name="Висота">84 см</param>
 <param name="Глибина">45 см</param>
-<param name="Гарантія">12 місяців</param>
-</offer>
-<offer id="HT36427" available="true">
-<stock_quantity>1</stock_quantity>
-<price>18319.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80124</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000187822.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000187823.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000187824.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000187825.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000187827.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000187828.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000187829.jpg</picture>
-<vendor>Indesit</vendor>
-<article>TI512EMTUA</article>
-<name>Стиральная машина Indesit TI512EMTUA (TI512EMTUA)</name>
-<name_ua>Пральна машина Indesit TI512EMTUA (TI512EMTUA)</name_ua>
-<description><![CDATA[<p>Бренд - Indesit; Тип стиральной машины - Автоматические; Максимальная загрузка, кг - 5 кг; Максимальная скорость отжима - 1000 об / мин; Расход воды за цикл - 41 л; Количество программ стирки - 15;Класс стирки - А; Класс отжима (остаточное содержание влаги) - B (45-53%);Класс энергопотребления - A;Дисплей - LED-индикация; Цвет корпуса - Белый; Тип загрузки - Вертикальная; Управление - Электронное; Уровень шума при отжиме, дБ - 73 дБ; Функции - Дозагрузка белья, Дополнительное полоскание, Отсрочка старта, Регулировка скорости отжима, Регулировка температуры; Защита и контроль - Защита от детей, Защита от перепадов напряжения; Глубина - 51-60 см; Тип двигателя - Инверторный; Максимальная загрузка белья - От 5 до 6 кг; Ширина - Менее 40 см; Высота - 86-91 см; Ширина, см - 40;Высота, см - 90;Глубина, см - 60;Сфера применения - Для дома (бытовая);Сегментация по габаритам - Узкие (сторона 40-49 см);Программы - Быстрая стирка, Деликатная стирка, Джинсы, Синтетика, Смешанные ткани, Спорт, Хлопок, ЭКО Хлопок, Цветные ткани, Шерсть;</p>]]></description>
-<description_ua><![CDATA[<p>Бренд - Indesit; Тип пральної машини - Автоматичні; Максимальне завантаження, кг - 5 кг; Максимальна швидкість віджиму - 1000 об / хв; Витрата води за цикл - 41 л; Кількість програм прання - 15;Клас прання - А; Клас віджиму (залишковий вміст вологи) - B (45-53%);Клас енергоспоживання - A;Дисплей - LED-індикація; Колір корпусу - Білий; Тип завантаження - Вертикальна; Управління - Електронне; Рівень шуму при віджиманні, дБ - 73 дБ; Функції - Дозавантаження білизни, Додаткове полоскання, Відстрочка старту, Регулювання швидкості віджиму, Регулювання температури; Захист і контроль - Захист від дітей, Захист від перепадів напруги; Глибина - 51-60 см; Тип двигуна - Інверторний; Максимальне завантаження білизни - Від 5 до 6 кг; Ширина - Менше 40 см; Висота - 86-91 см; Ширина, см - 40;Висота, см - 90;Глибина, см - 60;Сфера застосування - Для будинку (побутова);Сегментація за габаритами - Вузькі (сторона 40-49 см);Програми - Швидке прання, Делікатне прання, Джинси, Синтетика, Змішані тканини, Спорт, Бавовна, ЕСО Бавовна, Кольорові тканини, Вовна;</p>]]></description_ua>
-<param name="Тип">Пральна машина</param>
-<param name="Колір">Білий</param>
-<param name="Ширина">40 см</param>
-<param name="Керування">Електронно-механічне</param>
-<param name="Клас енергоспоживання">А</param>
-<param name="Макс. швидкість віджиму">1000 об/хв</param>
-<param name="Максимальне завантаження">5 кг</param>
-<param name="Тип пральної машини">Вертикальна</param>
-<param name="Двигун">Інверторний</param>
-<param name="Вага">49 кг</param>
-<param name="Висота">90 см</param>
-<param name="Глибина">60 см</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT36428" available="true">
@@ -116627,7 +116504,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT9988" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>450.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
