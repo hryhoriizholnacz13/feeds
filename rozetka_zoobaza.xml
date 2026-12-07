@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-03 08:11">
+<yml_catalog date="2026-12-07 14:19">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -11890,8 +11890,8 @@
 <param name="Тип упаковки">Паучі</param>
 <param name="Основні інгредієнти">Качка</param>
 </offer>
-<offer id="ZB4262" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="ZB4262" available="false">
+<stock_quantity>0</stock_quantity>
 <price>66.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -12053,8 +12053,8 @@
 <param name="Призначення">Основне годування</param>
 <param name="Основні інгредієнти">Яловичина</param>
 </offer>
-<offer id="ZB4270" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="ZB4270" available="false">
+<stock_quantity>0</stock_quantity>
 <price>5612.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -12121,8 +12121,8 @@
 <param name="Призначення">Основне годування</param>
 <param name="Основні інгредієнти">Риба</param>
 </offer>
-<offer id="ZB4273" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="ZB4273" available="false">
+<stock_quantity>0</stock_quantity>
 <price>2242.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -80506,34 +80506,6 @@
 <param name="Глибина">52 см</param>
 <param name="Гарантія">36 місяців</param>
 </offer>
-<offer id="HT23197" available="true">
-<stock_quantity>1</stock_quantity>
-<price>15925.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80225</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000010223_6754127-1600778398.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000010223_6754131-1600778398.jpg</picture>
-<vendor>Whirlpool</vendor>
-<article>GOFL 629/WH</article>
-<name>Варочная поверхность Whirlpool GOFL 629/WH (GOFL 629/WH)</name>
-<name_ua>Варильна поверхня Whirlpool GOFL 629/WH (GOFL 629/WH)</name_ua>
-<description><![CDATA[<p>Очень быстрое кипячение Пламя непосредственно нагревает кастрюлю, сводя к минимуму дисперсию и увеличивая скорость приготовления. Передние элементы управления Простое и интуитивно понятное управление, легкий доступ. Элементы управления расположены на передней панели варочной панели, что гарантирует легкость и простоту использования. Максимальная мощность 3500 Вт Варочная панель Whirlpool оснащена высокоэффективной горелкой чрезвычайной мощностью 3.5 кВт, которая гарантирует отличную производительность. 4 газовые горелки Эта варочная панель Whirlpool оснащена 4 конфорками для мгновенного и точного контроля температуры.</p>]]></description>
-<description_ua><![CDATA[<p>Дуже швидке кип'ятіння Полум'я безпосередньо нагріває каструлю, зводячи до мінімуму дисперсію і збільшуючи швидкість приготування. Передні елементи управління Просте і інтуїтивно зрозуміле управління, легкий доступ. Елементи управління розташовані на передній панелі варильної панелі, що гарантує легкість і простоту використання. Максимальна потужність 3500 Вт Варильна панель Whirlpool оснащена високоефективним пальником надзвичайною потужністю 3.5 кВт, яка гарантує відмінну продуктивність. 4 газові пальники Ця варильна панель Whirlpool оснащена 4 конфорками для миттєвого і точного контролю температури.</p>]]></description_ua>
-<param name="Тип">Варильна поверхня</param>
-<param name="Колір">Білий</param>
-<param name="Тип управління">Механічне</param>
-<param name="Ширина">59 см</param>
-<param name="Кількість конфорок / зон нагріву">4</param>
-<param name="Матеріал основи панелі">Загартоване скло</param>
-<param name="Тип варильної панелі">Газова</param>
-<param name="Газ-контроль конфорок">Так</param>
-<param name="Електропідпал">Так</param>
-<param name="Матеріал решіток">Чавун</param>
-<param name="Вага">12,5 кг</param>
-<param name="Висота">4.9 см</param>
-<param name="Глибина">51 см</param>
-<param name="Гарантія">36 місяців</param>
-</offer>
 <offer id="HT23201" available="true">
 <stock_quantity>14</stock_quantity>
 <price>19363.00</price>
@@ -85054,7 +85026,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT30349" available="true">
-<stock_quantity>1</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>5559.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80155</categoryId>
@@ -86094,7 +86066,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT30637" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>4282.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4631249</categoryId>
@@ -90836,6 +90808,7 @@
 <currencyId>UAH</currencyId>
 <categoryId>80225</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000014082_396232910.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_00014082_396232911.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000014082_396232913.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000014082_396232916.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000014082_396232917.jpg</picture>
@@ -95218,7 +95191,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT33888" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>6575.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80155</categoryId>
@@ -97691,6 +97664,26 @@
 <param name="Глибина">46 см</param>
 <param name="Гарантія">36 місяців</param>
 </offer>
+<offer id="HT34526" available="true">
+<stock_quantity>1</stock_quantity>
+<price>2094.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>185692</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000160081.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000160084.jpg</picture>
+<vendor>Dogrular</vendor>
+<article>Silvia 15030</article>
+<name>Доска гладильная Dogrular Silvia 15030 (Silvia 15030)</name>
+<name_ua>Дошка для прасування Dogrular Silvia 15030 (Silvia 15030)</name_ua>
+<description><![CDATA[<p>Прочность и практичность Гладильная поверхность доски SILVIA 112*36 см достаточно широкая для того, чтобы во время глажки не приходилось много раз передвигать белье.</p><ul><li>Основа - металлический моноблок с перфорацией, который не отражается на одежде и не деформируется со временем.</li><li>Удобство использования Плавная регулировка высоты от 76 до 100 см создает удобные условия глажки для людей разного роста.</li></ul><ul><li>Устойчивые ножки снабжены пластиковыми вставками, которые предотвращают скольжение и повреждение напольного покрытия.</li><li>Компактность Доска легко и быстро складывается и раскладывается, не занимает много места при хранении и практична в использовании.</li><li>Надежность и безопасность Гладильная доска SILVIA изготовлена из высококачественных материалов, благодаря чему имеет длительный срок эксплуатации.</li></ul><p>Большая площадка для утюга имеет силиконовые вставки, которые помогут предотвратить возможные повреждения подошвы утюга.</p><ul><li>Специальное электростатическое напыление краски не подвергается воздействию ультрафиолета и коррозии.</li><li>Качественный чехол Чехол из 100% хлопка с антипригарным покрытием на войлочной подкладке, который идет в комплекте с гладильной доской SILVIA, легко снять, постирать и надеть обратно.</li></ul>]]></description>
+<description_ua><![CDATA[<p>Міцність і практичність Прасувальна поверхня дошки SILVIA 112*36 см досить широка для того, щоб під час прасування не доводилося багато разів пересувати білизну.</p><ul><li>Основа - металевий моноблок із перфорацією, що не відбивається на одязі та не деформується з часом.</li><li>Зручність використання Плавне регулювання висоти від 76 до 100 см створює зручні умови прасування для людей різного зросту.</li></ul><ul><li>Стійкі ніжки забезпечені пластиковими вставками, які запобігають ковзанню і пошкодженню підлогового покриття.</li><li>Компактність Дошка легко і швидко складається і розкладається, не займає багато місця під час зберігання і практична у використанні.</li><li>Надійність і безпека Прасувальна дошка SILVIA виготовлена з високоякісних матеріалів, завдяки чому має тривалий термін експлуатації.</li></ul><p>Великий майданчик для праски має силіконові вставки, які допоможуть запобігти можливим пошкодженням підошви праски.</p><ul><li>Спеціальне електростатичне напилення фарби не піддається впливу ультрафіолету та корозії.</li><li>Якісний чохол Чохол зі 100% бавовни з антипригарним покриттям на повстяній підкладці, що йде в комплекті з прасувальною дошкою SILVIA, легко зняти, випрати й одягнути назад.</li></ul>]]></description_ua>
+<param name="Тип">Дошка для прасування</param>
+<param name="Колір">Рожевий</param>
+<param name="Ширина">36 см</param>
+<param name="Встановлення">Підлогове</param>
+<param name="Матеріал корпусу">Метал</param>
+<param name="Висота">57 см</param>
+</offer>
 <offer id="HT34539" available="true">
 <stock_quantity>4</stock_quantity>
 <price>19150.00</price>
@@ -99270,7 +99263,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT34979" available="true">
-<stock_quantity>49</stock_quantity>
+<stock_quantity>50</stock_quantity>
 <price>20688.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -104334,7 +104327,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35482" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>19188.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -109253,8 +109246,25 @@
 <param name="Встановлення">Настільний</param>
 <param name="Розмір">120 х 42 см</param>
 </offer>
+<offer id="HT36023" available="true">
+<stock_quantity>1</stock_quantity>
+<price>2659.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>185692</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000184301.jpg</picture>
+<vendor>AlexValex</vendor>
+<article>AV-SL11036</article>
+<name>Доска гладильная AlexValex Slider AV-SL11036 основа металлизированная сетка 36110 см (AV-SL11036)</name>
+<name_ua>Дошка для прасування AlexValex Slider AV-SL11036 основа металізована сітка 36110 см (AV-SL11036)</name_ua>
+<description><![CDATA[<p>Гладильная доска Alex Valex Slider — это практичное решение для ежедневного ухода за одеждой и домашним текстилем. Благодаря прочной конструкции, продуманной эргономике и качественным материалам она обеспечивает комфортную глажку как обычным утюгом, так и парогенератором.</p><ul><li>Оптимальный размер гладильной поверхности позволяет легко гладить рубашки, платья, постельное белье и другие большие вещи.</li><li>Модель сочетает надежность, функциональность и компактность.</li></ul><p>Основа из металлической сетки способствует эффективному прохождению пара, а возможность регулировки высоты помогает настроить доску под рост пользователя.</p><ul><li>В сложенном виде гладильная доска занимает минимум места, что делает ее удобной для хранения даже в небольших квартирах.</li><li>Основа из металлической сетки Гладильная доска оснащена основой из металлической сетки, которая обеспечивает свободную циркуляцию воздуха и пара во время глажки.</li></ul><p>Это способствует более быстрому высыханию ткани, предотвращает накопление конденсата и делает процесс глажки более эффективным. Металлическая конструкция также отличается высокой прочностью и стойкостью к деформациям при длительном использовании.</p>]]></description>
+<description_ua><![CDATA[<p>Прасувальна дошка Alex Valex Slider — це практичне рішення для щоденного догляду за одягом та домашнім текстилем. Завдяки міцній конструкції, продуманій ергономіці та якісним матеріалам вона забезпечує комфортне прасування як звичайною праскою, так і парогенератором.</p><ul><li>Оптимальний розмір прасувальної поверхні дозволяє легко прасувати сорочки, сукні, постільну білизну та інші великі речі.</li><li>Модель поєднує надійність, функціональність і компактність.</li></ul><p>Основа з металевої сітки сприяє ефективному проходженню пари, а можливість регулювання висоти допомагає налаштувати дошку під зріст користувача.</p><ul><li>У складеному вигляді прасувальна дошка займає мінімум місця, що робить її зручною для зберігання навіть у невеликих квартирах.</li><li>Основа з металевої сітки Прасувальна дошка оснащена основою з металевої сітки, яка забезпечує вільну циркуляцію повітря та пари під час прасування.</li></ul><p>Це сприяє швидшому висиханню тканини, запобігає накопиченню конденсату та робить процес прасування більш ефективним. Металева конструкція також відзначається високою міцністю та стійкістю до деформацій при тривалому використанні.</p>]]></description_ua>
+<param name="Тип">Дошка для прасування</param>
+<param name="Ширина">36 см</param>
+<param name="Встановлення">Підлогове</param>
+<param name="Висота">57 см</param>
+</offer>
 <offer id="HT36024" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>2596.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>185692</categoryId>
