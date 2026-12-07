@@ -53021,9 +53021,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[748960913021]]></param>
 </offer>
-<offer id="TX30907" available="true">
+<offer id="TX30907" available="false">
 <price>1300.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7373">Повідці для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30907-1.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30907-2.jpg</picture>
@@ -57105,9 +57105,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[6410329344251]]></param>
 </offer>
-<offer id="TX31652" available="true">
+<offer id="TX31652" available="false">
 <price>2422.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7376">Шлейки для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX31652-2.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX31652-3.jpg</picture>
@@ -63049,9 +63049,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4019008712125]]></param>
 </offer>
-<offer id="TX39575" available="true">
+<offer id="TX39575" available="false">
 <price>2002.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX39575-1.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX39575-2.jpg</picture>
@@ -101048,9 +101048,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT31803" available="true">
+<offer id="HT31803" available="false">
 <price>372.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="98">Електрочайники</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000013240_444187335.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000013240_444187337.jpg</picture>
@@ -105354,9 +105354,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT32922" available="true">
+<offer id="HT32922" available="false">
 <price>42735.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="78">Холодильники</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000014359_57_4000.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000014359_1778652_zoom.jpg</picture>
@@ -112209,9 +112209,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT35221" available="true">
+<offer id="HT35221" available="false">
 <price>2338.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="116">М&apos;ясорубки</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000170114.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000170116.jpg</picture>
@@ -125870,9 +125870,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[7071652041010]]></param>
 </offer>
-<offer id="TX40591" available="true">
+<offer id="TX40591" available="false">
 <price>3167.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7376">Шлейки для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX40591-2.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX40591-3.jpg</picture>
@@ -127997,9 +127997,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[6410329349645]]></param>
 </offer>
-<offer id="TX49170" available="true">
+<offer id="TX49170" available="false">
 <price>1589.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX49170-2.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX49170-3.jpg</picture>
