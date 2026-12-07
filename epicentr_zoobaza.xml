@@ -14556,9 +14556,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB4262" available="true">
+<offer id="ZB4262" available="false">
 <price>67.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="4844">Корм для котів</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB4262-1.jpg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/13/1024x768l80mc0/56424941975932.jpg</picture>
@@ -14759,9 +14759,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB4270" available="true">
+<offer id="ZB4270" available="false">
 <price>6489.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="4842">Корм для собак</category>
 <picture>https://www.zoobaza.com.ua/content/images/21/1024x768l80mc0/77431009113538.jpg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/21/1024x768l80mc0/23793312109596.jpg</picture>
@@ -14838,9 +14838,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB4273" available="true">
+<offer id="ZB4273" available="false">
 <price>2358.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="4842">Корм для собак</category>
 <picture>https://www.zoobaza.com.ua/content/images/24/1024x768l80mc0/26022272549015.jpg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/24/1024x768l80mc0/54156331596457.jpg</picture>
