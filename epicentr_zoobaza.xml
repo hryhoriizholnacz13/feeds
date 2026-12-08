@@ -129607,9 +129607,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT6934" available="false">
+<offer id="HT6934" available="true">
 <price>3699.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="101">Мультиварки</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000001358_4660694.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000001358_4660668.jpg</picture>
