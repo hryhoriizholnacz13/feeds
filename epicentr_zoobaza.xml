@@ -105787,9 +105787,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT33169" available="true">
+<offer id="HT33169" available="false">
 <price>654.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="1715">Кришки для посуду</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000014606_228_2817_0_1_IKBQJc.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000014606_228_2817_0_1_gmPfPV.jpg</picture>
