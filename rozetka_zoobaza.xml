@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-08 19:08">
+<yml_catalog date="2026-12-08 20:05">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -78444,7 +78444,6 @@
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000000791_4657297.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/7_000000791_REPC72-B-8.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/8_000000791_REPC72-B-9.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/9_000000791_REPC72-B-1.jpg</picture>
 <vendor>Rotex</vendor>
 <article>REPC72-B</article>
 <name>Мультиварка-скороварка Rotex REPC72-B (REPC72-B)</name>
@@ -103412,7 +103411,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT35546" available="true">
-<stock_quantity>19</stock_quantity>
+<stock_quantity>18</stock_quantity>
 <price>1039.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -114794,6 +114793,37 @@
 <param name="Відстрочка старту">Так</param>
 <param name="Об&apos;єм чаші">5 л</param>
 <param name="Вага">5,7 кг</param>
+<param name="Гарантія">24 місяці</param>
+</offer>
+<offer id="HT6934" available="true">
+<stock_quantity>1</stock_quantity>
+<price>3627.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>112986</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_a1f31260-bb10-11e8-b785-8c89a59571bd.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000001358_4660694.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000001358_4660668.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000001358_4660671.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000001358_REPC76-B-6.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/7_000001358_REPC76-B-7.jpg</picture>
+<vendor>Rotex</vendor>
+<article>REPC76-B</article>
+<name>Мультиварка-скороварка Rotex REPC76-B (REPC76-B)</name>
+<name_ua>Мультиварка-скороварка Rotex REPC76-B (REPC76-B)</name_ua>
+<description><![CDATA[<p>Мультиварка Rotex REPC76-B позволит реализовать все Ваши кулинарные фантазии и приготовить настоящие шедевры. С ее помощью Вы сможете готовить быстрее благодаря возможности приготовления под давлением. Благодаря Rotex REPC76-B Вы сможете приготовить суп, кашу, плов, холодец, джем, йогурт, сделать выпечку, а также приготовить на пару, обжарить и потушить продукты. Мультиварка имеет 17 автоматических программ, а также имеет функцию "свой рецепт". С помощью функции отсрочки старта можно установить время начала работы мультиварки. Чаша мультиварки объемом 5 л имеет антипригарное керамическое покрытие, стойкое к царапинам и препятствующее пригоранию продуктов. С помощью мультиварки Rotex REPC76-B Вы с легкостью приготовите любимые блюда и при этом сэкономите время. В комплекте с мультиваркой есть мерный стаканчик для измерения продуктов, стаканчики для приготовления йогурта и ложка для перемешивания.</p>]]></description>
+<description_ua><![CDATA[<p>Мультиварка Rotex REPC76-B дозволить реалізувати всі Ваші кулінарні фантазії і приготувати справжні шедеври. З її допомогою Ви зможете готувати швидше завдяки можливості приготування під тиском. Завдяки Rotex REPC76-B Ви зможете приготувати суп, кашу, плов, холодець, джем, йогурт, зробити випічку, а також приготувати на пару, посмажити і тушкувати продукти. Мультиварка має 17 автоматичних програм, а також має функцію "свій рецепт". За допомогою функції відстрочка старту можна встановити час початку роботи мультиварки. Чаша мультиварки об'ємом 5 л має антипригарне керамічне покриття, стійке до подряпин і перешкоджає пригорянню продуктів. За допомогою мультиварки Rotex REPC76-B Ви з легкістю приготуєте улюблені страви і при цьому заощадите час. У комплекті з мультиваркою є мірний стаканчик для вимірювання продуктів, стаканчики для приготування йогурту і ложка для перемішування.</p>]]></description_ua>
+<param name="Тип">Мультиварка-скороварка</param>
+<param name="Колір">Чорний з сріблястим</param>
+<param name="Призначення">Побутове</param>
+<param name="Споживана потужність">900 Вт</param>
+<param name="Тип управління">Електронне</param>
+<param name="Покриття чаші">Подвійне керамічне</param>
+<param name="Матеріал корпусу">Нержавіюча сталь + пластик</param>
+<param name="Кількість програм приготування">17</param>
+<param name="Відстрочка старту">Так</param>
+<param name="Об&apos;єм чаші">5 л</param>
+<param name="Вага">4,56 кг</param>
+<param name="Розмір">33 х 35 х 33 см</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT7126" available="true">
