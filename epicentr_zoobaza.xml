@@ -49386,9 +49386,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4019008548175]]></param>
 </offer>
-<offer id="TX30112" available="true">
+<offer id="TX30112" available="false">
 <price>3773.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30112-1.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30112-2.jpg</picture>
@@ -75651,9 +75651,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4250990421804]]></param>
 </offer>
-<offer id="TX45663" available="true">
+<offer id="TX45663" available="false">
 <price>7941.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX45663-1.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX45663-2.jpg</picture>
@@ -94223,9 +94223,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT13812" available="true">
+<offer id="HT13812" available="false">
 <price>5494.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="116">М&apos;ясорубки</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000006985_141825866.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000006985_31448537142282.jpg</picture>
@@ -96412,9 +96412,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT23894" available="true">
+<offer id="HT23894" available="false">
 <price>7109.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="111">Електричні печі</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000005158_59993333.jpg</picture>
 <name lang="ua">Духовка Rotex ROT854-CB</name>
@@ -96590,9 +96590,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT24432" available="true">
+<offer id="HT24432" available="false">
 <price>104.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="124">Аксесуари до техніки для приготування їжі</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000077381.jpg</picture>
 <name lang="ua">Кришка для НВЧ MAXPRO D-250 25 см з клапаном</name>
@@ -99647,9 +99647,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT30468" available="true">
+<offer id="HT30468" available="false">
 <price>255.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="93">Аксесуари до техніки для догляду за домом</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/0329cd11fc69b0f8.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/28a1ad6802be91fd.jpg</picture>
@@ -100081,9 +100081,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT30777" available="true">
+<offer id="HT30777" available="false">
 <price>4469.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="8750">Мультипечі</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000012212_ZAF5501W-1-600x601.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000012212_zaf5501w-packshot3-1685953241-600x600-1.jpg</picture>
