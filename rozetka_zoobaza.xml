@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-08 12:50">
+<yml_catalog date="2026-12-08 16:05">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -77920,7 +77920,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT12242" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>2859.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80155</categoryId>
@@ -78256,7 +78256,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT13811" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>5155.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80176</categoryId>
@@ -78345,7 +78345,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT13816" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>6875.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80176</categoryId>
@@ -79327,27 +79327,6 @@
 <param name="Розмір">35 x 35 x 144 мм</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
-<offer id="HT19199" available="true">
-<stock_quantity>1</stock_quantity>
-<price>621.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>85432</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000009978_4920614.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000009978_4026e1a.jpg</picture>
-<vendor>Quantum</vendor>
-<article>QM-BC1032</article>
-<name>Фонарь Quantum LED QM-BC1032 Heleper 10W zoom+COB с USB (QM-BC1032)</name>
-<name_ua>Ліхтар Quantum LED QM-BC1032 Heleper 10W zoom+COB з USB (QM-BC1032)</name_ua>
-<description><![CDATA[<ul><li>Многофункциональный ручной фонарь QM-FL1032 Helper питается встроенным литий-ионным аккумулятором 18650 и обеспечивает отличное освещение с помощью мощного LED XHP50 и 2-х цветного COB - диода.</li><li>Фонарь можно использовать в 4-х режимах освещения: LED – мощный и низкий световой поток и COB – белый или красный свет.</li></ul><p>Четыре режима работы и возможность регулировки фокуса является его преимуществом. Переключение между режимами освещения происходит последовательным нажатием на выключатель.</p><ul><li>Металлический клипс позволит пользоваться фонарём без помощи рук.</li><li>Фонарь можно заряжать от кабеля USB, входящего в комплект.</li></ul><p>Благодаря защите от перезарядки аккумулятора будет обеспечено его длительное использование в безопасном режиме. Индикатор заряда аккумулятора находится в кнопке выключателя. Это идеальный выбор для путешествий, кемпинга, рыбалки, охоты и других видов активного отдыха.</p>]]></description>
-<description_ua><![CDATA[<ul><li>Багатофункціональний ручний ліхтар QM-FL1032 Helper живиться вбудованим літій-іонним акумулятором 18650 і забезпечує чудове освітлення за допомогою потужного LED XHP50 та 2-х колірного COB - діода.</li><li>Ліхтар можна використовувати в 4-х режимах освітлення: LED – потужний та низький світловий потік та COB – біле або червоне світло.</li></ul><p>Чотири режими роботи та можливість регулювання фокуса є його перевагою. Перемикання між режимами освітлення відбувається послідовним натисканням на вимикач.</p><ul><li>Металева кліпса дозволить користуватися ліхтарем без залучення рук.</li><li>Ліхтар можна заряджати від кабелю USB, що входить до комплекту.</li></ul><p>Завдяки захисту від перезаряджання акумулятора, буде забезпечено його довготривале використання в безпечному режимі. Індикатор заряду акумулятора знаходиться в кнопці вимикача. Це ідеальний вибір для подорожей, кемпінгу, рибальства, мисливства й інших видів активного відпочинку.</p>]]></description_ua>
-<param name="Тип">Ліхтар</param>
-<param name="Живлення">Від USB</param>
-<param name="Матеріал корпусу">Алюміній</param>
-<param name="Час роботи на одному заряді">до 3 год</param>
-<param name="Вага">115 г</param>
-<param name="Розмір">34 х 27 х 135 мм</param>
-<param name="Гарантія">6 місяців</param>
-</offer>
 <offer id="HT19217" available="true">
 <stock_quantity>9</stock_quantity>
 <price>1471.00</price>
@@ -79852,7 +79831,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT22561" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>1211.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80180</categoryId>
@@ -80437,35 +80416,6 @@
 <param name="Вага">5,1 кг</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
-<offer id="HT23348" available="true">
-<stock_quantity>1</stock_quantity>
-<price>2675.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80140</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000009385_297507922.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000009385_297507923.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000009385_297507924.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000009385_297507925.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000009385_297507926.jpg</picture>
-<vendor>Minola</vendor>
-<article>HPL 612 WH</article>
-<name>Вытяжка Minola HPL 612 WH (HPL 612 WH)</name>
-<name_ua>Витяжка Minola HPL 612 WH (HPL 612 WH)</name_ua>
-<description><![CDATA[<p>Плоская кухонная вытяжка Minola HPL 612 WH оборудована одним двигателем мощностью 80 Вт. Максимальная производительность устройства в режиме отвода воздуха составляет 450 м³/ч, что позволяет эффективно удалять испарения, нежелательные запахи и копоть, которые образуются в процессе приготовления пищи. Дизайн вытяжки Вытяжка плоской формы напоминает встраиваемую, но она намного компактнее. Несмотря на это, устройство не уступает своими характеристиками и качеством вытяжкам других типов. Небольшая высота позволяет легко вмонтировать эту модель под навесной шкаф. Благодаря этим свойствам вытяжка практически незаметна на кухне, поэтому можно сказать, что она просто создана для маленьких помещений. Часть конструкции устройства, которая должна быть скрыта от глаз, полностью прячется в шкафу, а рабочая часть остается на виду и органично дополняет общий дизайн. Открытая часть вытяжки изготовлена из окрашенного металла белого цвета. Этот материал, помимо визуальной привлекательности, очень легок в уходе и имеет высокую стойкость к внешним воздействиям. Механическое управление Механический переключатель управления расположен сбоку. На нем находятся кнопки переключения скоростей и включения/выключения освещения. Освещение Вытяжка для кухни оборудована LED-лампой мощностью 1.5 Вт. Именно светодиодные лампы являются лучшим выбором для дополнительного освещения кухонной поверхности, поскольку они позволяют существенно снизить расходы на электроэнергию, а также имеют высокую светоотдачу. Алюминиевые фильтры Кухонная вытяжка Minola HPL 612 WH оборудована двумя защитными алюминиевыми жировыми фильтрами. Они изготовлены из нескольких слоев алюминиевой сетки, что обеспечивает надежную защиту двигателя и других деталей прибора от попадания жира и грязи. Очистку алюминиевых фильтров следует проводить каждые 2-3 месяца вручную в мыльном растворе или в посудомоечной машине. Вытяжка может работать в двух режимах Режим отвода воздуха Режим рециркуляции Скорости работы устройства Вытяжка имеет три скорости работы разной производительности. Уровень шума устройства составляет 56–63 дБ, что считается комфортным значением. На первой скорости работы вытяжка обеспечивает минимальную производительность и шум и используется при малой интенсивности испарений; Вторая скорость средней производительности используется чаще всего и подходит для очистки воздуха при приготовлении пищи на двух конфорках одновременно; Третья скорость работы с максимальной производительностью и уровнем шума используется при высокой концентрации испарений, гари и дыма, которые образуются в процессе интенсивного приготовления пищи.</p>]]></description>
-<description_ua><![CDATA[<p>Плоска кухонна витяжка Minola HPL 612 WH обладнана одним двигуном потужністю 80 Вт. Максимальна продуктивність пристрою в режимі відведення повітря становить 450 м³/год, що дозволяє ефективно видаляти випари, небажані запахи та кіптяву, які утворюються в процесі приготування їжі. Дизайн витяжки Витяжка плоскої форми нагадує вбудовану, але вона набагато компактніша. Незважаючи на це, пристрій не поступається своїми характеристиками та якістю витяжкам інших типів. Невелика висота дозволяє легко вмонтувати цю модель під навісну шафу. Завдяки цим властивостям витяжка є практично непомітною на кухні, тому можна сказати, що вона просто створена для маленьких приміщень. Частина конструкції пристрою, яка має бути прихована від очей, повністю ховається у шафі, а робоча частина залишається на виду та органічно доповнює загальний дизайн. Відкрита частина витяжки виготовлена з фарбованого металу білого кольору. Цей матеріал, крім візуальної привабливості, дуже легкий у догляді і має високу стійкість до зовнішніх впливів. Механічне управління Механічний перемикач керування розташований збоку. На ньому знаходяться кнопки перемикання швидкостей та увімкнення/вимкнення освітлення. Освітлення Витяжка для кухні обладнана LED-лампою потужністю 1.5 Вт. Саме світлодіодні лампи є найкращим вибором для додаткового освітлення кухонної поверхні, оскільки вони дозволяють суттєво знизити витрати на електроенергію, а також мають високу світловіддачу. Алюмінієві фільтри Кухонна витяжка Minola HPL 612 WH обладнана двома захисними алюмінієвими жировими фільтрами. Вони виготовлені з кількох шарів алюмінієвої сітки, що забезпечує надійний захист двигуна та інших деталей приладу від потрапляння жиру та бруду. Очищення алюмінієвих фільтрів слід проводити кожні 2-3 місяці вручну в мильному розчині або в посудомийній машині. Витяжка може працювати у двох режимах Режим відведення повітря Режим рециркуляції Швидкості роботи пристрою Витяжка має три швидкості роботи різної продуктивності. Рівень шуму пристрою становить 56–63 дБ, що вважається комфортним значенням. На першій швидкості роботи витяжка забезпечує мінімальну продуктивність та шум і використовується при малій інтенсивності випарів; Друга швидкість середньої продуктивності використовується найчастіше і підходить для очищення повітря при готуванні їжі на двох конфорках одночасно; Третя швидкість роботи з максимальною продуктивністю та рівнем шуму використовується при високій концентрації випарів, гару та диму, які утворюються в процесі інтенсивного приготування їжі.</p>]]></description_ua>
-<param name="Тип">Витяжка</param>
-<param name="Колір">Білий</param>
-<param name="Тип управління">Кнопкове</param>
-<param name="Кількість швидкостей">3</param>
-<param name="Ширина">59.5 см</param>
-<param name="Продуктивність">450 куб.м/г</param>
-<param name="Тип конструкції">Плоска</param>
-<param name="Кількість моторів">1</param>
-<param name="Матеріал корпусу">Метал</param>
-<param name="Вага">3,8 кг</param>
-<param name="Розмір">8.5 х 59.5 х 44 см</param>
-<param name="Гарантія">12 місяців</param>
-</offer>
 <offer id="HT23349" available="true">
 <stock_quantity>5</stock_quantity>
 <price>3737.00</price>
@@ -80680,39 +80630,6 @@
 <param name="Тип нагрівального елемента">Мокрий ТЕН</param>
 <param name="Вага">16,8 кг</param>
 <param name="Розмір">54,4 x 35 x 35 см</param>
-<param name="Гарантія">36 місяців</param>
-</offer>
-<offer id="HT23625" available="true">
-<stock_quantity>1</stock_quantity>
-<price>5494.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80131</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000001568_8eaa8e4be09aead78bfc229ff7551923.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000001568_401166371.jpg</picture>
-<vendor>Artel</vendor>
-<article>ART-WH-1.5-50 WHITE</article>
-<name>Водонагреватель Artel ART-WH-1.5-50 WHITE (ART-WH-1.5-50 WHITE)</name>
-<name_ua>Водонагрівач Artel ART-WH-1.5-50 WHITE (ART-WH-1.5-50 WHITE)</name_ua>
-<description><![CDATA[<p>Электрический водонагреватель ARTEL ART-WH-1.5-50 предназначен для вертикальной установки. В корпусе цилиндрической формы размещается стальной бак с эмалевым покрытием и открытым медным ТЭНом. Имеет вынесенный наружу регулятор температуры и внешний механический термометр. ARTEL ART-WH-1.5-50 обеспечит Вас теплой водой круглосуточно. Даже в случае отключения электроэнергии качественная теплоизоляция сохраняет горячую воду в течение длительного времени. Этого объема вполне достаточно для семьи из 2 человек.</p>]]></description>
-<description_ua><![CDATA[<p>Електричний водонагрівач ARTEL ART-WH-1.5-50 призначений для вертикальної установки. У корпусі циліндричної форми розміщується сталевий бак з емалевим покриттям та відкритим мідним ТЕНом. Має винесений назовні регулятор температури та зовнішній механічний термометр. ARTEL ART-WH-1.5-50 забезпечить Вас теплою водою цілодобово. Навіть у разі відключення електроенергії якісна теплоізоляція зберігає гарячу воду протягом тривалого часу. Цього обсягу цілком достатньо для сім'ї із 2 осіб.</p>]]></description_ua>
-<param name="Тип">Водонагрівач</param>
-<param name="Колір">Білий</param>
-<param name="Призначення">Побутове</param>
-<param name="Споживана потужність">1500 Вт</param>
-<param name="Номінальна напруга">220 В</param>
-<param name="Регулятор температури">На корпусі</param>
-<param name="Ширина">45 см</param>
-<param name="Максимальна температура нагріву">до 75°C</param>
-<param name="Встановлення">Вертикальне</param>
-<param name="Тип керування">Механічне</param>
-<param name="Матеріал корпусу">Сталь</param>
-<param name="Кількість ТЕНів">1</param>
-<param name="Нагрівальний елемент">Відкритий</param>
-<param name="Об&apos;єм баку">50 л</param>
-<param name="Тип нагрівального елемента">Мокрий ТЕН</param>
-<param name="Вага">16 кг</param>
-<param name="Висота">61 см</param>
-<param name="Глибина">47 см</param>
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT23626" available="true">
@@ -81278,7 +81195,7 @@
 </offer>
 <offer id="HT24842" available="true">
 <stock_quantity>10</stock_quantity>
-<price>1522.00</price>
+<price>1450.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81229</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_bb4a1a83-ef22-11e9-b867-8c89a59571bd.jpg</picture>
@@ -81707,7 +81624,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT25990" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>4679.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4631249</categoryId>
@@ -82681,7 +82598,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT27573" available="true">
-<stock_quantity>41</stock_quantity>
+<stock_quantity>31</stock_quantity>
 <price>126.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4627031</categoryId>
@@ -83370,7 +83287,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT29403" available="true">
-<stock_quantity>7</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>1959.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80143</categoryId>
@@ -83590,7 +83507,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT29624" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>1145.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81227</categoryId>
@@ -83618,7 +83535,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT29634" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>6000.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>237815</categoryId>
@@ -84683,7 +84600,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT30353" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>37494.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80125</categoryId>
@@ -84845,7 +84762,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT30426" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>973.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -84952,7 +84869,7 @@
 <param name="Матеріал корпусу">Тканина</param>
 </offer>
 <offer id="HT30476" available="true">
-<stock_quantity>7</stock_quantity>
+<stock_quantity>6</stock_quantity>
 <price>312.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4626138</categoryId>
@@ -86165,7 +86082,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT30820" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>1754.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4626676</categoryId>
@@ -86180,25 +86097,6 @@
 <description_ua><![CDATA[<p>Набір ножів MaxMark з 9 предметів із підставкою, з відділеннями для ножів, які відкриваються, як віяло, й обертається на 360°. Склад набору: Сікач (Сокирка): 165х2.5 мм Ніж «Шеф-кухар»: 203х2.5 мм Ніж для нарізування: 203х2.5 мм Ніж стандартний: 127х2.0 мм Ніж для чищення овочів: 90х2.0 мм Керамічна овочечистка Точило: 310 мм Ножиці: 255x4.0 мм Підставка, з відділеннями для ножів, які відкриваються, як віяло, й обертається на 360°.</p>]]></description_ua>
 <param name="Тип">Набір ножів</param>
 <param name="Колір">Чорний</param>
-<param name="Призначення">Побутове</param>
-<param name="Матеріал корпусу">Нержавіюча сталь + пластик</param>
-<param name="Гарантія">12 місяців</param>
-</offer>
-<offer id="HT30821" available="true">
-<stock_quantity>1</stock_quantity>
-<price>1708.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>4626676</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000012263_143447848.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000012263_7698479-1644575917.jpg</picture>
-<vendor>Maxmark</vendor>
-<article>MK-K09</article>
-<name>Набор ножей Maxmark MK-K09 (MK-K09)</name>
-<name_ua>Набір ножів Maxmark MK-K09 (MK-K09)</name_ua>
-<description><![CDATA[<p>Набор ножей MaxMark из 6 предметов с деревянной подставкой. Состав набора: Нож «Шеф-повар»: 203х2.5 мм Нож для нарезки: 203х2.5 мм Нож для хлеба (Зубчатый): 203х2.5 мм Нож стандартный: 127х2,0 мм Нож для чистки овощей: 90х2.0 мм Деревянная подставка.</p>]]></description>
-<description_ua><![CDATA[<p>Набір ножів MaxMark із 6 предметів із дерев'яною підставкою. Склад набору: Ніж «Шеф-кухар»: 203х2.5 мм Ніж для нарізання: 203х2.5 мм Ніж для хліба (Зубчастий): 203х2.5 мм Ніж стандартний: 127х2,0 мм Ніж для чищення овочів: 90х2.0 мм Дерев'яна підставка.</p>]]></description_ua>
-<param name="Тип">Набір ножів</param>
-<param name="Колір">Коричневий</param>
 <param name="Призначення">Побутове</param>
 <param name="Матеріал корпусу">Нержавіюча сталь + пластик</param>
 <param name="Гарантія">12 місяців</param>
@@ -87442,7 +87340,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT31703" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>9475.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80162</categoryId>
@@ -87741,7 +87639,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT31944" available="true">
-<stock_quantity>7</stock_quantity>
+<stock_quantity>6</stock_quantity>
 <price>31688.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80125</categoryId>
@@ -88056,6 +87954,28 @@
 <param name="Матеріал покриття">Антипригарне</param>
 <param name="Діаметр">24 см</param>
 <param name="Вага">0,48 кг</param>
+</offer>
+<offer id="HT31981" available="true">
+<stock_quantity>12</stock_quantity>
+<price>543.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>4626754</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000013418_412204636.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000013418_412204637.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000013418_Patelnia-z-powloka-nieprzywierajaca-Florina-Jagoda.jpg</picture>
+<vendor>FLORINA</vendor>
+<article>1P0356 JAGODA</article>
+<name>Сковорода FLORINA 1P0356 JAGODA 26см без крышки (1P0356 JAGODA)</name>
+<name_ua>Сковорідка FLORINA 1P0356 JAGODA 26см без кришки (1P0356 JAGODA)</name_ua>
+<description><![CDATA[<p>Сковорода Florina Jagoda диаметром 26 см – ваш надёжный помощник для приготовления завтраков. Идеальная для яичницы, блинов или драников, эта сковорода позволяет создать вкусные блюда с лёгкостью. Изготовленная из лёгкого и прочного алюминия, сковорода Jagoda сочетает удобство в использовании и высокое качество. Её антипригарное покрытие гарантирует, что ваши блюда не пригорят и не прилипнут, а также делает процесс очистки чрезвычайно простым. Удобная ручка гарантирует комфорт во время приготовления, а универсальность сковороды позволяет использовать её на керамических, электрических и газовых плитах. Выбирая Florina Jagoda, вы получаете не только надёжный кухонный инструмент, но и возможность наслаждаться вкусными блюдами каждое утро!</p>]]></description>
+<description_ua><![CDATA[<p>Сковорода Florina Jagoda діаметром 26 см – ваш надійний помічник для приготування сніданків. Ідеальна для яєчні, млинців чи дерунів, ця сковорода дозволяє створити смачні страви з легкістю. Виготовлена з легкого та міцного алюмінію, сковорода Jagoda поєднує зручність у використанні та високу якість. Її антипригарне покриття гарантує, що ваші страви не пригорять і не прилипнуть, а також робить процес очищення надзвичайно простим. Зручна ручка гарантує комфорт під час приготування, а універсальність сковороди дозволяє використовувати її на керамічних, електричних та газових плитах. Обираючи Florina Jagoda, ви отримуєте не лише надійний кухонний інструмент, але й можливість насолоджуватись смачними стравами щоранку!</p>]]></description_ua>
+<param name="Тип">Сковорідка</param>
+<param name="Колір">Чорний</param>
+<param name="Призначення">Універсальне</param>
+<param name="Матеріал корпусу">Алюміній</param>
+<param name="Матеріал покриття">Антипригарне</param>
+<param name="Діаметр">26 см</param>
+<param name="Вага">0,75 кг</param>
 </offer>
 <offer id="HT31982" available="true">
 <stock_quantity>13</stock_quantity>
@@ -88479,7 +88399,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT32069" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>3832.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4631249</categoryId>
@@ -88727,7 +88647,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT32080" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>2403.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81227</categoryId>
@@ -88834,6 +88754,38 @@
 <param name="Кількість насадок">1</param>
 <param name="Вага">0,4 кг</param>
 <param name="Розмір">12 х 26 х 6</param>
+<param name="Гарантія">12 місяців</param>
+</offer>
+<offer id="HT32116" available="true">
+<stock_quantity>1</stock_quantity>
+<price>7538.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>80141</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000013553_5828491028_5828491028.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000013553_5828491029_5828491029.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000013553_5828491031_5828491031.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000013553_5828491032_5828491032.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000013553_5828491034_5828491034.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000013553_5828491036_5828491036.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/7_000013553_5828491038_5828491038.jpg</picture>
+<vendor>KUMTEL</vendor>
+<article>EKO B66-SF3 MT BLACK</article>
+<name>Духовой шкаф KUMTEL EKO B66-SF3 BLACK (EKO B66-SF3 MT BLACK)</name>
+<name_ua>Духова шафа KUMTEL EKO B66-SF3 BLACK (EKO B66-SF3 MT BLACK)</name_ua>
+<description><![CDATA[<p>Электрический духовой шкаф B66-SF3 (MT) – хорошее решение и для повседневных блюд, и для смелых экспериментов. Максимальная температура – 240 градусов, однако вы можете готовить и при низком нагреве, который нужен, например, для безе или сушки овощей и фруктов. Следите за процессом, не открывая дверцу: яркая подсветка не даст пропустить, когда пирожки поднимутся и подрумянятся. Функция таймера позволит легко подать обед в самое подходящее время. Таймер даст вам знать, когда блюдо будет готово.</p>]]></description>
+<description_ua><![CDATA[<p>Електрична духова шафа B66-SF3 (MT) – гарне рішення і для повсякденних страв, і для сміливих експериментів. Максимальна температура – 240 градусів, проте ви можете готувати і при низькому нагріванні, яке потрібно, наприклад, для безе або сушіння овочів та фруктів. Слідкуйте за процесом, не відкриваючи дверцят: яскраве підсвічування не дасть пропустити, коли пиріжки піднімуться і зарум'яняться. Функція таймера дозволить легко подати обід у найкращий час. Таймер дасть вам знати, коли страва буде готова.</p>]]></description_ua>
+<param name="Тип">Духова шафа</param>
+<param name="Колір">Чорний</param>
+<param name="Тип управління">Механічне</param>
+<param name="Ширина">59.5 см</param>
+<param name="Об&apos;єм духовки">56 л</param>
+<param name="Тип духової шафи">Електрична</param>
+<param name="Максимальна температура нагріву">240 °C</param>
+<param name="Клас енергоспоживання">А+</param>
+<param name="Конвекція">Так</param>
+<param name="Технологія чищення">Емаль легкого очищення</param>
+<param name="Висота">59,5 см</param>
+<param name="Глибина">57,5 см</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT32134" available="true">
@@ -89563,7 +89515,7 @@
 <param name="Підтримка відеовикликів">Так</param>
 </offer>
 <offer id="HT32374" available="true">
-<stock_quantity>11</stock_quantity>
+<stock_quantity>10</stock_quantity>
 <price>2890.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>651392</categoryId>
@@ -90553,7 +90505,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT32714" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>22094.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80123</categoryId>
@@ -91752,7 +91704,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT33190" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>212.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4627150</categoryId>
@@ -92127,7 +92079,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT33252" available="true">
-<stock_quantity>7</stock_quantity>
+<stock_quantity>6</stock_quantity>
 <price>1324.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81667</categoryId>
@@ -93044,7 +92996,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT33573" available="true">
-<stock_quantity>7</stock_quantity>
+<stock_quantity>6</stock_quantity>
 <price>24644.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80125</categoryId>
@@ -95241,7 +95193,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT34155" available="true">
-<stock_quantity>8</stock_quantity>
+<stock_quantity>7</stock_quantity>
 <price>788.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4626772</categoryId>
@@ -95262,7 +95214,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT34156" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>881.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4626772</categoryId>
@@ -95282,7 +95234,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT34157" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>973.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4626772</categoryId>
@@ -95302,7 +95254,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT34158" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>1059.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4626772</categoryId>
@@ -95405,7 +95357,7 @@
 <param name="Матеріал корпусу">Скло</param>
 </offer>
 <offer id="HT34188" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>28782.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -95533,7 +95485,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT34239" available="true">
-<stock_quantity>10</stock_quantity>
+<stock_quantity>8</stock_quantity>
 <price>3481.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81089</categoryId>
@@ -95564,7 +95516,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT34240" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>3402.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81089</categoryId>
@@ -96328,7 +96280,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT34405" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>874.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80143</categoryId>
@@ -96778,12 +96730,14 @@
 <param name="Максимальний вага, кг">0.3 кг</param>
 </offer>
 <offer id="HT34519" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>20375.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000160043.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000160044.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000160046.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000160047.jpg</picture>
 <vendor>Samsung</vendor>
 <article>WW80FG3M05AWLF</article>
 <name>Стиральная машина Samsung WW80FG3M05AWLF (WW80FG3M05AWLF)</name>
@@ -97138,7 +97092,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT34642" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>22625.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -97224,35 +97178,6 @@
 <param name="Довжина шнура">5 м</param>
 <param name="Потужність">1000 Вт</param>
 <param name="Вага">7 кг</param>
-<param name="Гарантія">12 місяців</param>
-</offer>
-<offer id="HT34656" available="true">
-<stock_quantity>1</stock_quantity>
-<price>33338.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80124</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000161475.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000161477.jpg</picture>
-<vendor>Samsung</vendor>
-<article>WW11DG5B2FAELE</article>
-<name>Стиральная машина Samsung WW11DG5B2FAELE (WW11DG5B2FAELE)</name>
-<name_ua>Пральна машина Samsung WW11DG5B2FAELE (WW11DG5B2FAELE)</name_ua>
-<description><![CDATA[<p>Представляем вам новую автоматическую стиральную машину Samsung WW11DG5B25AELE, сочетающую в себе технологии и экологичность. Эта модель с фронтальной загрузкой имеет впечатляющую вместимость 11 кг и соответствует стандартам экологичности класса A.</p><ul><li>Благодаря стильному белому цвету она станет отличным дополнением к любому интерьеру.</li><li>Samsung WW11DG5B25AELE оснащена множеством инновационных функций, таких как программа гигиенической стирки с паром, которая эффективно удаляет до 99,9% бактерий и аллергенов.</li></ul><p>Функция Bubble Soak позволяет справиться с самыми сложными пятнами, такими как кровь, вино или трава, благодаря активным пузырькам воздуха.</p><ul><li>А технология инверторного мотора обеспечивает тихую работу и пониженное энергопотребление.</li><li>Эта стиральная машина не только эффективна, но и экологична.</li></ul><p>Благодаря программе Less Microfiber вы можете уменьшить выбросы микропластика до 54%. Функция SmartThings AI Energy следит за потреблением энергии в реальном времени, что позволяет вам контролировать расходы. Выбирая Samsung WW11DG5B25AELE, вы получаете надёжного помощника в быту, который заботится о вашем здоровье и окружающей среде.</p>]]></description>
-<description_ua><![CDATA[<p>Представляємо вам нову автоматичну пральну машину Samsung WW11DG5B25AELE, яка поєднує в собі технології та екологічність. Ця модель з фронтальним завантаженням має вражаючу потужність 11 кг і відповідає стандартам екологічності класу A.</p><ul><li>Завдяки стильному білому кольору, вона стане чудовим доповненням до будь-якого інтер'єру.</li><li>Samsung WW11DG5B25AELE оснащена безліччю інноваційних функцій, таких як програма гігієнічного прання з парою, що ефективно видаляє до 99,9% бактерій і алергенів.</li></ul><p>Функція Bubble Soak дозволяє впоратися з найбільш складними плямами, такими як кров, вино чи трава, завдяки активним бульбашкам повітря.</p><ul><li>А технологія інверторного мотора забезпечує тиху роботу та знижене енергоспоживання.</li><li>Ця пральна машина не лише ефективна, але й екологічна.</li></ul><p>Завдяки програмі Less Microfiber, ви можете зменшити викиди мікропластика до 54%. Функція SmartThings AI Energy слідкує за споживанням енергії в реальному часі, що дозволяє вам контролювати витрати. Обираючи Samsung WW11DG5B25AELE, ви отримуєте надійного помічника у побуті, який дбає про ваше здоров’я та навколишнє середовище.</p>]]></description_ua>
-<param name="Тип">Пральна машина</param>
-<param name="Колір">Білий</param>
-<param name="Тип управління">Сенсорний дисплей</param>
-<param name="Ширина">60 см</param>
-<param name="Керування">Сенсорне</param>
-<param name="Клас енергоспоживання">А</param>
-<param name="Споживання води">54 л</param>
-<param name="Макс. швидкість віджиму">1400 об/хв</param>
-<param name="Максимальне завантаження">11 кг</param>
-<param name="Тип пральної машини">Автомат</param>
-<param name="Двигун">Інверторний</param>
-<param name="Кількість програм">15</param>
-<param name="Висота">85 см</param>
-<param name="Глибина">55 см</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT34659" available="true">
@@ -97417,34 +97342,6 @@
 <param name="Вага">4,23 кг</param>
 <param name="Висота">5.7 см</param>
 <param name="Гарантія">25 місяців</param>
-</offer>
-<offer id="HT34726" available="true">
-<stock_quantity>1</stock_quantity>
-<price>31063.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80125</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000162172.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000162173.jpg</picture>
-<vendor>Samsung</vendor>
-<article>RB34C600ESA</article>
-<name>Холодильник Samsung RB34C600ESA (RB34C600ESA)</name>
-<name_ua>Холодильник Samsung RB34C600ESA (RB34C600ESA)</name_ua>
-<description><![CDATA[<p>Холодильник с нижней морозильной камерой Samsung RB34C600ESA — это стильный и функциональный прибор, который сочетает современный дизайн с удобными технологиями для хранения продуктов.</p><ul><li>Его объём 344 л (≈230 л холодильная камера + 114 л морозильная) позволяет комфортно использовать его в домохозяйстве из 2–4 человек.</li><li>Основные преимущества Технология SpaceMax: благодаря тонким стенкам внутренний объём увеличивается без увеличения внешних габаритов.</li></ul><p>No Frost (Total No Frost): не требует ручной разморозки — удобно и экономно в использовании. All-Around Cooling: равномерное охлаждение по всему объему, которое помогает дольше сохранять свежесть продуктов. Smart WiFi / SmartThings: возможность подключения к сети и управления основными функциями через приложение.</p><ul><li>Тихий режим работы ( 35 дБ) — комфортно для жилых помещений.</li><li>Технические характеристики Общий объём: 344 л.</li></ul><p>Объём холодильника: 230 л; морозильника: 114 л. Энергетический класс: E, годовое потребление 254 кВт·ч. Уровень шума: 35 дБ (А). Габариты: высота 1853 мм, ширина 595 мм, глубина 658 мм. Тип установки: отдельно стоящий, морозильная камера снизу. Инверторный компрессор (цифровой), позволяющий уменьшить энергопотребление и повысить надёжность.</p><ul><li>Идеально для семьи среднего размера (2–4 человека), которые ищут современный холодильник с большим объёмом и дополнительными “умными” функциями.</li><li>Для кухонь со стандартными шкафами, поскольку глубина соответствует стандарту 60 см.</li><li>Для тех, кто ценит технологии — WiFi-управление, автоматическое охлаждение, No Frost.</li><li>Если хотите решение «на годы» — инверторный компрессор и известный бренд повышают долговечность.</li></ul>]]></description>
-<description_ua><![CDATA[<p>Холодильник з нижньою морозильною камерою Samsung RB34C600ESA — це стильний та функціональний прилад, який поєднує сучасний дизайн із зручними технологіями для зберігання продуктів.</p><ul><li>Його об’єм 344 л (≈230 л холодильна камера + 114 л морозильна) дозволяє комфортно використовувати його в домогосподарстві з 2–4 осіб.</li><li>Основні переваги Технологія SpaceMax: завдяки тонким стінкам внутрішній об'єм збільшується без збільшення габаритів зовнішніх.</li></ul><p>No Frost (Total No Frost): не вимагає ручного розморожування — зручно й економно у використанні. All-Around Cooling: рівномірне охолодження по всьому об’єму, що допомагає довше зберігати свіжість продуктів. Smart WiFi / SmartThings: можливість підключення до мережі та управління основними функціями через додаток.</p><ul><li>Тихий режим роботи ( 35 дБ) — комфортно для житлових приміщень.</li><li>Технічні характеристики Загальний об’єм: 344 л.</li></ul><p>Об’єм холодильника: 230 л; морозильника: 114 л. Енергетичний клас: E, річне споживання 254 кВт·год. Рівень шуму: 35 дБ (А). Габарити: висота 1853 мм, ширина 595 мм, глибина 658 мм. Тип установки: окремо стоячий, морозильна камера знизу. Інверторний компресор (цифровий), що дозволяє зменшити енергоспоживання та підвищити надійність.</p><ul><li>Ідеально для сім’ї середнього розміру (2–4 особи), які шукають сучасний холодильник із великим об’ємом і додатковими “розумними” функціями.</li><li>Для кухонь із стандартними шафами, оскільки глибина відповідає 60 см стандарту.</li><li>Для тих, хто цінує технології — WiFi-управління, автоматичне охолодження, No Frost.</li><li>Якщо хочете рішення «на роки» — інверторний компресор і відомий бренд підвищують довговічність.</li></ul>]]></description_ua>
-<param name="Тип">Холодильник</param>
-<param name="Колір">нержавійна</param>
-<param name="Ширина">59,5 см</param>
-<param name="Клас енергоспоживання">А+</param>
-<param name="Об&apos;єм морозильної камери">112 л</param>
-<param name="Система охолодження">NoFrost</param>
-<param name="Тип компресора">Поршневий</param>
-<param name="Об&apos;єм холодильної камери">228 л</param>
-<param name="Автономне збереження холоду">10 год</param>
-<param name="Загальний об&apos;єм">340 л</param>
-<param name="Вага">64 кг</param>
-<param name="Висота">185,3 см</param>
-<param name="Глибина">65,7 см</param>
-<param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT34728" available="true">
 <stock_quantity>1</stock_quantity>
@@ -98480,7 +98377,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT34996" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>19294.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80125</categoryId>
@@ -99595,36 +99492,6 @@
 <param name="Роздільна здатність відео">Full HD (1920х1080)</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
-<offer id="HT35175" available="true">
-<stock_quantity>3</stock_quantity>
-<price>21125.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80124</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000168901.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000168902.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000168903.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000168904.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000168905.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000168906.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000168907.jpg</picture>
-<vendor>LG</vendor>
-<article>F2Y2NS3WE</article>
-<name>Стиральная машина LG F2Y2NS3WE (F2Y2NS3WE)</name>
-<name_ua>Пральна машина LG F2Y2NS3WE (F2Y2NS3WE)</name_ua>
-<description><![CDATA[<ul><li>Стиральная машина LG — современная модель с интеллектуальными технологиями, обеспечивающими эффективную и бережную стирку для разных типов тканей.</li><li>Машина оснащена надёжным двигателем Inverter Direct Drive, который отличается тихой работой, сниженной вибрацией и долгим сроком службы.</li></ul><ul><li>Фирменная технология 6 Motion автоматически подбирает оптимальные движения барабана в соответствии с типом белья, повышая качество стирки и уменьшая износ тканей.</li><li>Функция стирки паром Steam эффективно удаляет аллергены, бактерии и сложные загрязнения, обеспечивая глубокую очистку и дополнительную гигиену.</li></ul><ul><li>Пузырьковая внутренняя поверхность барабана вместе с 6 рёбрами из нержавеющей стали, расположенными в шахматном порядке, способствует бережной стирке даже деликатных вещей.</li><li>Модель поддерживает LG ThinQ (Wi-Fi), что позволяет управлять стиральной машиной дистанционно, контролировать работу и загружать дополнительные программы.</li></ul><ul><li>Для стабильной работы предусмотрены технология контроля напряжения (174–400 В) и система контроля пенообразования.</li><li>Загрузочный люк диаметром 30 см с углом открытия 150° обеспечивает удобную загрузку белья.</li></ul><ul><li>Бак изготовлен из сверхпрочного ABS-пластика, а разборная конструкция барабана упрощает обслуживание.</li><li>Стиральная машина LG сочетает инновационные технологии, высокую энергоэффективность и удобное управление, обеспечивая надёжный результат стирки каждый день.</li></ul>]]></description>
-<description_ua><![CDATA[<ul><li>Пральна машина LG — сучасна модель з інтелектуальними технологіями, що забезпечують ефективне та дбайливе прання для різних типів тканин.</li><li>Машина оснащена надійним двигуном Inverter Direct Drive, який відрізняється тихою роботою, зменшеними вібраціями та довгим строком служби.</li></ul><ul><li>Фірмова технологія 6 Motion автоматично підбирає оптимальні рухи барабана відповідно до типу білизни, підвищуючи якість прання та зменшуючи зношування тканин.</li><li>Функція прання парою Steam ефективно видаляє алергени, бактерії та складні забруднення, забезпечуючи глибоке очищення і додаткову гігієну.</li></ul><ul><li>Бульбашкова внутрішня поверхня барабана разом із 6 ребрами з неіржавної сталі, розташованими у шаховому порядку, сприяє дбайливому пранню навіть делікатних речей.</li><li>Модель підтримує LG ThinQ (Wi-Fi), що дозволяє керувати пральною машиною дистанційно, контролювати роботу та завантажувати додаткові програми.</li></ul><ul><li>Для стабільної роботи передбачена технологія контролю напруги (174–400 В) та система контролю піноутворення.</li><li>Завантажувальний люк діаметром 30 см із кутом відкриття 150° забезпечує зручне завантаження білизни.</li></ul><ul><li>Бак виготовлений із надміцного ABS-пластику, а розбірна конструкція барабана спрощує обслуговування.</li><li>Пральна машина LG поєднує інноваційні технології, високу енергоефективність і зручне керування, забезпечуючи надійний результат прання щодня.</li></ul>]]></description_ua>
-<param name="Тип">Пральна машина</param>
-<param name="Колір">Білий</param>
-<param name="Ширина">60 см</param>
-<param name="Керування">Електронне</param>
-<param name="Макс. швидкість віджиму">1200 об/хв</param>
-<param name="Тип пральної машини">Автомат</param>
-<param name="Двигун">Інверторний</param>
-<param name="Вага">66 кг</param>
-<param name="Висота">85 см</param>
-<param name="Глибина">54 см</param>
-<param name="Гарантія">12 місяців</param>
-</offer>
 <offer id="HT35186" available="true">
 <stock_quantity>3</stock_quantity>
 <price>245.00</price>
@@ -99736,7 +99603,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT35198" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>37688.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -100726,7 +100593,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35295" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>4097.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80142</categoryId>
@@ -101078,7 +100945,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35334" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>4328.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81089</categoryId>
@@ -101399,30 +101266,6 @@
 <param name="Живлення">Від батарейок</param>
 <param name="Тип ваг">Кухонні</param>
 <param name="Керування">Електронне</param>
-<param name="Матеріал корпусу">Скло</param>
-<param name="Максимальне навантаження, кг">5 кг</param>
-<param name="Елементи живлення в комплекті">Так</param>
-<param name="Гарантія">24 місяці</param>
-</offer>
-<offer id="HT35351" available="true">
-<stock_quantity>4</stock_quantity>
-<price>417.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80148</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000173181.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000173182.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000173183.jpg</picture>
-<vendor>Saturn</vendor>
-<article>ST-KS7834</article>
-<name>Весы кухонные Saturn ST-KS7834 (ST-KS7834)</name>
-<name_ua>Ваги кухонні Saturn ST-KS7834 (ST-KS7834)</name_ua>
-<description><![CDATA[<p>Индикатор низкого уровня заряда батареи: Да Индикатор нагрузки: Да Градация, г: 1ЖК-дисплей: Да Максимальный вес, кг: 5Сенсорное управление: Да Тип питания: 2 батареи AAAУправление: сенсорное.</p>]]></description>
-<description_ua><![CDATA[<p>Індикатор низького рівня заряду батареї: Так Індикатор навантаження: Так Градація, г: 1РК-дисплей: Так Максимальна вага, кг: 5Сенсорне управління: Так Тип живлення: 2 батареї AAAУправління: сенсорне.</p>]]></description_ua>
-<param name="Тип">Ваги кухонні</param>
-<param name="Колір">Коричневий</param>
-<param name="Живлення">Від батарейок</param>
-<param name="Тип ваг">Кухонні</param>
-<param name="Керування">Сенсорне</param>
 <param name="Матеріал корпусу">Скло</param>
 <param name="Максимальне навантаження, кг">5 кг</param>
 <param name="Елементи живлення в комплекті">Так</param>
@@ -101832,34 +101675,6 @@
 <description_ua><![CDATA[<p>Міксер Saturn ST-FP1041 Red — це компактний та доступний ручний кухонний пристрій, призначений для базових задач зі збивання та замішування тіста.</p><ul><li>Завдяки ергономічному дизайну в біло-червоному кольорі, він зручно лежить у руці та займає мінімум місця на кухні.</li><li>Основні характеристики Тип: Ручний міксер для побутового використання.</li><li>Потужність: 200 Вт, що достатньо для приготування кремів, соусів та рідкого тіста.</li><li>Режими швидкості: 5 варіантів регулювання для точного контролю процесу змішування.</li><li>Матеріали: Корпус виготовлений з міцного пластику, а насадки — з металу.</li><li>Комплектація та зручність Насадки: До набору входять 2 вінчики для збивання (яєць, вершків) та 2 гаки для замішування щільнішого тіста.</li><li>Кнопка від'єднання: Спеціальна кнопка дозволяє безпечно та швидко витягти насадки після роботи.</li><li>Ергономіка: Пристрій має закриту ручку для надійного хвату.</li></ul>]]></description_ua>
 <param name="Тип">Міксер</param>
 <param name="Колір">Білий з червоним</param>
-<param name="Кількість швидкостей">5</param>
-<param name="Насадка вінчик">Так</param>
-<param name="Насадка для тіста">Так</param>
-<param name="Керування">Механічне</param>
-<param name="Матеріал корпусу">Пластик</param>
-<param name="Кількість насадок">2</param>
-<param name="Тип міксера">Ручний</param>
-<param name="Потужність">200 Вт</param>
-<param name="Гарантія">24 місяці</param>
-</offer>
-<offer id="HT35380" available="true">
-<stock_quantity>3</stock_quantity>
-<price>563.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80156</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000173491.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000173492.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000173493.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000173494.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000173495.jpg</picture>
-<vendor>Saturn</vendor>
-<article>ST-FP1060</article>
-<name>Миксер Saturn ST-FP1060 (ST-FP1060)</name>
-<name_ua>Міксер Saturn ST-FP1060 (ST-FP1060)</name_ua>
-<description><![CDATA[<p>Удобный и быстрый миксер ST-FP1060 для ваших кулинарных идей!</p><ul><li>Мотор мощностью 200 Вт быстро справится с поставленной задачей, а лаконичный дизайн понравится каждой хозяйке!</li><li>Управление5 скоростей и турборежим обеспечивают отличный контроль управления, что бы вы ни готовили.</li><li>Насадки Благодаря 2 наборам аксессуаров из нержавеющей стали – венчики для жидкого теста, теста для пирогов, яиц и взбитых сливок и спирали для легкого приготовления теста для пиццы или хлеба – ручной миксер станет отличным помощником в любом рецепте.</li><li>Комфортное использование Специальная форма миксера позволяет ставить его на стол таким образом, чтобы в перерыве рабочие поверхности оставались чистыми.</li></ul>]]></description>
-<description_ua><![CDATA[<p>Зручний та швидкий міксер ST-FP1060 для ваших кулінарних ідей!</p><ul><li>Мотор потужністю 200 Вт швидко впорається з поставленим завданням, а лаконічний дизайн сподобається кожній господині!</li><li>Управління5 швидкостей і турборежим забезпечують чудовий контроль управління, що б ви не готували.</li><li>Насадки Завдяки 2 наборам аксесуарів з нержавіючої сталі – віночки для рідкого тіста, тіста для пирогів, яєць та збитих вершків та спіралі для легкого приготування тіста для піци чи хліба – ручний міксер стане чудовим помічником у будь-якому рецепті.</li><li>Комфортне використання Спеціальна форма міксера дозволяє ставити його на стіл таким чином, щоб у перерві робочі поверхні залишалися чистими.</li></ul>]]></description_ua>
-<param name="Тип">Міксер</param>
-<param name="Колір">Білий з жовтим</param>
 <param name="Кількість швидкостей">5</param>
 <param name="Насадка вінчик">Так</param>
 <param name="Насадка для тіста">Так</param>
@@ -102374,7 +102189,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT35409" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>1463.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80176</categoryId>
@@ -103381,12 +103196,13 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35482" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>19188.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000175322.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000175323.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000175326.jpg</picture>
 <vendor>Samsung</vendor>
 <article>WW70FG3M05AWLF</article>
 <name>Стиральная машина Samsung WW70FG3M05AWLF (WW70FG3M05AWLF)</name>
@@ -104044,7 +103860,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35596" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>16375.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -104075,9 +103891,13 @@
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000176821.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000176822.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000176823.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000176824.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000176825.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000176826.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000176827.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000176828.jpg</picture>
 <vendor>Samsung</vendor>
 <article>WW90CGC0EDAELE</article>
 <name>Стиральная машина Samsung WW90CGC0EDAELE (WW90CGC0EDAELE)</name>
@@ -105100,35 +104920,6 @@
 <param name="DVB-S">Так</param>
 <param name="Діагональ екрана">32&quot;</param>
 <param name="Гарантія">24 місяці</param>
-</offer>
-<offer id="HT35713" available="true">
-<stock_quantity>1</stock_quantity>
-<price>83650.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80125</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000178421.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000178423.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000178424.jpg</picture>
-<vendor>Whirlpool</vendor>
-<article>WHGF 6534 X4E</article>
-<name>Холодильник Whirlpool WHGF 6534 X4E (WHGF 6534 X4E)</name>
-<name_ua>Холодильник Whirlpool WHGF 6534 X4E (WHGF 6534 X4E)</name_ua>
-<description><![CDATA[<p>Многодверный холодильник Whirlpool WHGF 6534 X4E — это современное и вместительное решение для хранения продуктов, которое сочетает инновационные технологии, удобство использования и стильный дизайн.</p><ul><li>Общий объем холодильника составляет 376 л, а морозильной камеры — 154 л, что позволяет комфортно размещать большое количество продуктов для всей семьи.</li><li>Благодаря системе No Frost в холодильном и морозильном отделениях больше не нужно беспокоиться о размораживании — холод распределяется равномерно, предотвращая образование инея.</li></ul><ul><li>Инверторный компрессор обеспечивает стабильную работу, сниженный уровень шума (37 дБ) и энергоэффективность, соответствующую классу D (А++).</li><li>Холодильник оснащен электронным управлением и внешним дисплеем, что позволяет удобно контролировать настройки.</li></ul><ul><li>Внутри холодильной камеры предусмотрены 3 стеклянные полки, 6 дверных корзин и 2 контейнера для овощей, а также зона свежести для хранения продуктов с оптимальным уровнем влажности.</li><li>Морозильная камера расположена снизу и имеет 6 секций для удобной сортировки продуктов.</li></ul><ul><li>Функция быстрой заморозки позволяет быстро сохранить свежесть и полезные свойства продуктов.</li><li>Среди дополнительных преимуществ — LED-подсветка, скрытые горизонтальные ручки, а также фирменная технология 6th Sense, которая автоматически оптимизирует работу холодильника в зависимости от загрузки и температурных изменений.</li><li>Холодильник выполнен в стильном серебристом цвете, имеет габариты 182 × 90.8 × 70.5 см и подходит для отдельной установки.</li></ul><ul><li>Whirlpool WHGF 6534 X4E — это сочетание вместительности, технологичности и комфорта в ежедневном использовании.</li><li>Его конструкция и функциональность делают его отличным выбором для современной кухни.</li></ul>]]></description>
-<description_ua><![CDATA[<p>Багатодверний холодильник Whirlpool WHGF 6534 X4E — це сучасне та містке рішення для зберігання продуктів, яке поєднує інноваційні технології, зручність використання та стильний дизайн.</p><ul><li>Загальний об’єм холодильника становить 376 л, а морозильної камери — 154 л, що дозволяє комфортно розміщувати велику кількість продуктів для всієї родини.</li><li>Завдяки системі No Frost у холодильному та морозильному відділеннях більше не потрібно турбуватися про розморожування — холод розподіляється рівномірно, запобігаючи утворенню інею.</li></ul><ul><li>Інверторний компресор забезпечує стабільну роботу, знижений рівень шуму (37 дБ) та енергоефективність, що відповідає класу D (А++).</li><li>Холодильник оснащений електронним керуванням і зовнішнім дисплеєм, що дозволяє зручно контролювати налаштування.</li></ul><ul><li>Усередині холодильної камери передбачено 3 скляні полиці, 6 дверних кошиків та 2 контейнери для овочів, а також зона свіжості для зберігання продуктів з оптимальним рівнем вологості.</li><li>Морозильна камера розташована знизу та має 6 секцій для зручного сортування продуктів.</li></ul><ul><li>Функція швидкого замороження дозволяє швидко зберегти свіжість і корисні властивості продуктів.</li><li>Серед додаткових переваг — LED-освітлення, приховані горизонтальні ручки, а також фірмова технологія 6th Sense, яка автоматично оптимізує роботу холодильника залежно від навантаження та температурних змін.</li><li>Холодильник виконаний у стильному сріблястому кольорі, має габарити 182 × 90.8 × 70.5 см і підходить для окремого встановлення.</li></ul><ul><li>Whirlpool WHGF 6534 X4E — це поєднання місткості, технологічності та комфорту у щоденному використанні.</li><li>Його конструкція та функціональність роблять його відмінним вибором для сучасної кухні.</li></ul>]]></description_ua>
-<param name="Тип">Холодильник</param>
-<param name="Колір">Сріблястий</param>
-<param name="Ширина">90.8 см</param>
-<param name="Керування">Електронне</param>
-<param name="Клас енергоспоживання">Е</param>
-<param name="Об&apos;єм морозильної камери">154 л</param>
-<param name="Система охолодження">NoFrost</param>
-<param name="Тип компресора">Інверторний</param>
-<param name="Об&apos;єм холодильної камери">376 л</param>
-<param name="Автономне збереження холоду">11 год</param>
-<param name="Загальний об&apos;єм">530 л</param>
-<param name="Висота">182.5 см</param>
-<param name="Глибина">70,5 см</param>
-<param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35715" available="true">
 <stock_quantity>1</stock_quantity>
@@ -106498,7 +106289,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35824" available="true">
-<stock_quantity>33</stock_quantity>
+<stock_quantity>32</stock_quantity>
 <price>17563.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -106824,40 +106615,6 @@
 <param name="Матеріал решіток">Емальована сталь</param>
 <param name="Глибина">51 см</param>
 <param name="Гарантія">12 місяців</param>
-</offer>
-<offer id="HT35860" available="true">
-<stock_quantity>1</stock_quantity>
-<price>14263.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80141</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000180871.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000180872.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000180874.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000180875.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000180876.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000180877.jpg</picture>
-<vendor>Gorenje</vendor>
-<article>BO6635E01B</article>
-<name>Духовой шкаф Gorenje BO6635E01B (BO6635E01B)</name>
-<name_ua>Духова шафа Gorenje BO6635E01B (BO6635E01B)</name_ua>
-<description><![CDATA[<ul><li>Функция пиццы Лучшая пицца в городе Эта программа с температурой выпечки до 300°C специально разработана, чтобы помочь вам испечь идеальную пиццу, фокаччу, буханки и подобные деликатесы, испечённые в духовке.</li><li>Для простого и безопасного использования противней в духовке Плавно движущиеся телескопические направляющие обеспечивают отличную видимость процесса приготовления, а также более безопасное и простое обращение с противнями в духовке.</li></ul><p>В зависимости от модели духовки Gorenje OptiBake оснащены выдвижными на ¾ телескопическими направляющими на одном или двух уровнях.</p><ul><li>В качестве дополнительной опции мы также предлагаем одноуровневые гибкие телескопические направляющие, которые можно легко вставить на нужный уровень.</li><li>Для самой вкусной золотистой корочки Функция «Запеканка» позволяет добиться идеальной золотисто-коричневой корочки на лазанье, мясе, картофельном гратене и других блюдах, приготовленных в запеканке.</li><li>Двойной нагреватель для хрустящей корочки со всех сторон Наилучшие результаты выпечки достигаются при сочетании нагревателей большего и меньшего размера, причём последний расположен внутри большего.</li></ul><ul><li>Продуманное расположение нагревателей обеспечивает оптимальное распределение тепла и отличные результаты выпечки, благодаря чему продукты становятся хрустящими снаружи и нежными внутри.</li><li>Самый быстрый способ испечь замороженные лакомства Эта эффективная программа выпечки — идеальный выбор для всех замороженных продуктов и полуфабрикатов.</li><li>Объём 77 л Готовы к рецептам XXL?</li></ul><p>Инновационное дизайнерское решение позволяет увеличить внутреннее пространство и полностью использовать ширину духовки.</p><ul><li>На каждом противне остаётся больше места, а передовые технологии обеспечивают равномерное приготовление блюд на всех уровнях.</li><li>Для очень нежных и сочных блюд Эта функция обеспечивает лёгкую, медленную и равномерную выпечку.</li></ul><p>Благодаря этому влага удерживается внутри, а продукты остаются очень нежными и сочными.</p><ul><li>Подходит для приготовления мяса, рыбы или выпечки на одном уровне.</li><li>Эффективное управление теплом Система DynamiCooling эффективно охлаждает духовку (или корпус) снаружи, предотвращая любые повреждения, вызванные высокой температурой.</li></ul><p>В духовках с системой DynamiCooling+ термодатчики регулируют охлаждение внешних стенок духовки до достижения температуры 60°C.</p><ul><li>Это особенно удобно в духовках с функцией пиролитической очистки, которые работают при очень высоких температурах.</li><li>Очень тихая работа Лишь лёгкое касание, и дверца духовки открывается или закрывается плавно и бесшумно.</li><li>Быстрый доступ и лёгкая очистка Стеклянные панели дверцы духовки легко снимаются, что облегчает их очистку и обеспечивает отличный обзор внутреннего пространства духовки.</li><li>Для вдохновения в последнюю минуту Духовки OptiBake достигают температуры до 200°C всего за 5 минут, что экономит 30% времени, необходимого для стандартного предварительного разогрева, и делает их одними из самых быстрых духовок на рынке.</li></ul><p>Это очень удобно для рецептов, требующих предварительного нагрева духовки. Световой и звуковой сигнал сообщит вам о достижении нужной температуры.</p>]]></description>
-<description_ua><![CDATA[<ul><li>Функція піци Найкраща піца в місті Ця програма з температурою випікання до 300°C спеціально розроблена, щоб допомогти вам спекти ідеальну піцу, фокачу, буханки та подібні делікатеси, випечені в духовці.</li><li>Для простого та безпечного використання дек у духовці Плавно рухомі телескопічні направляючі забезпечують чудову видимість процесу приготування, а також більш безпечне та просте поводження з деками в духовці.</li></ul><p>Залежно від моделі духовки Gorenje OptiBake оснащені висувними на ¾ телескопічними направляючими на одному або двох рівнях.</p><ul><li>Як додаткову опцію ми також пропонуємо одноярусні гнучкі телескопічні направляючі, які можна легко вставити на потрібний рівень.</li><li>Для найсмачнішої золотистої скоринки Функція «Запіканка» дозволяє досягти ідеальної золотисто-коричневої скоринки на лазаньї, м’ясі, картопляному гратені та інших стравах, приготованих у запіканці.</li><li>Подвійний нагрівач для хрусткої скоринки з усіх боків Найкращі результати випікання досягаються при поєднанні нагрівачів більшого та меншого розміру, причому останній розташований всередині більшого.</li></ul><ul><li>Продумане розташування нагрівачів забезпечує оптимальний розподіл тепла та чудові результати випікання, завдяки чому продукти стають хрусткими зовні та ніжними всередині.</li><li>Найшвидший спосіб спекти заморожені ласощі Ця ефективна програма випікання — ідеальний вибір для всіх заморожених продуктів і напівфабрикатів.</li><li>Об’єм 77 л Готові до рецептів XXL?</li></ul><p>Інноваційне дизайнерське рішення дозволяє збільшити внутрішній простір та повністю використовувати ширину духовки.</p><ul><li>На кожному деку залишається більше місця, а передові технології забезпечують рівномірне приготування страв на всіх рівнях.</li><li>Для дуже ніжних і соковитих страв Ця функція забезпечує легке, повільне та рівномірне випікання.</li></ul><p>Завдяки цьому волога утримується всередині, а продукти залишаються дуже ніжними та соковитими.</p><ul><li>Підходить для приготування м’яса, риби або випічки на одному рівні.</li><li>Ефективне управління теплом Система DynamiCooling ефективно охолоджує духовку (або корпус) зовні, запобігаючи будь-яким пошкодженням, спричиненим високою температурою.</li></ul><p>У духовках із системою DynamiCooling+ термодатчики регулюють охолодження зовнішніх стінок духовки до досягнення температури 60°C.</p><ul><li>Це особливо зручно в духовках із функцією піролітичного очищення, які працюють при дуже високих температурах.</li><li>Дуже тиха робота Лише легкий дотик, і дверцята духовки відкриваються або закриваються плавно та безшумно.</li><li>Швидкий доступ і легке очищення Скляні панелі дверцят духовки легко знімаються, що полегшує їхнє очищення та забезпечує чудовий огляд внутрішнього простору духовки.</li><li>Для натхнення в останню хвилину Духовки OptiBake досягають температури до 200°C всього за 5 хвилин, що економить 30% часу, необхідного для стандартного попереднього розігріву, і робить їх одними з найшвидших духовок на ринку.</li></ul><p>Це дуже зручно для рецептів, що потребують попереднього нагріву духовки. Світловий та звуковий сигнал повідомить вас про досягнення потрібної температури.</p>]]></description_ua>
-<param name="Тип">Духова шафа</param>
-<param name="Колір">Чорний</param>
-<param name="Ширина">60 см</param>
-<param name="Керування">Механічне</param>
-<param name="Об&apos;єм духовки">61 л</param>
-<param name="Тип гриля">Електричний</param>
-<param name="Клас енергоспоживання">А</param>
-<param name="Конвекція">Так</param>
-<param name="Потужність">2900 Вт</param>
-<param name="Внутрішнє покриття">Термостійка емаль</param>
-<param name="Діапазон температур">40°-250° С</param>
-<param name="Кількість шибок в дверцятах">2</param>
-<param name="Наявність гриля">Так</param>
-<param name="Висота">59,5 см</param>
-<param name="Глибина">58 см</param>
-<param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35863" available="true">
 <stock_quantity>3</stock_quantity>
@@ -108280,7 +108037,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT36028" available="true">
-<stock_quantity>18</stock_quantity>
+<stock_quantity>16</stock_quantity>
 <price>843.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80071</categoryId>
@@ -108302,6 +108059,7 @@
 <price>56050.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80125</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000182742.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000182743.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000182744.jpg</picture>
 <vendor>Whirlpool</vendor>
@@ -108780,7 +108538,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT36046" available="true">
-<stock_quantity>13</stock_quantity>
+<stock_quantity>12</stock_quantity>
 <price>1291.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4634449</categoryId>
@@ -109323,7 +109081,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT36086" available="true">
-<stock_quantity>13</stock_quantity>
+<stock_quantity>14</stock_quantity>
 <price>4832.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80131</categoryId>
@@ -109351,7 +109109,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT36087" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>5363.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80131</categoryId>
@@ -109885,7 +109643,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT36128" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>16813.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -110414,7 +110172,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT36185" available="true">
-<stock_quantity>1</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>8069.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80247</categoryId>
@@ -110750,7 +110508,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT36207" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>4625.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80225</categoryId>
@@ -111223,7 +110981,7 @@
 <param name="Матеріал корпусу">Скло</param>
 </offer>
 <offer id="HT36229" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>523.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4626898</categoryId>
@@ -111413,7 +111171,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT36238" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>4322.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80162</categoryId>
@@ -112193,7 +111951,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT36316" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>9344.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80141</categoryId>
@@ -113121,7 +112879,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT36366" available="true">
-<stock_quantity>15</stock_quantity>
+<stock_quantity>14</stock_quantity>
 <price>21013.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -113151,7 +112909,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT36367" available="true">
-<stock_quantity>14</stock_quantity>
+<stock_quantity>13</stock_quantity>
 <price>19394.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -113278,7 +113036,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT36371" available="true">
-<stock_quantity>10</stock_quantity>
+<stock_quantity>9</stock_quantity>
 <price>21550.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -113531,43 +113289,6 @@
 <param name="Розмір">430 x 734 x 70 мм</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
-<offer id="HT36382" available="true">
-<stock_quantity>1</stock_quantity>
-<price>16032.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80037</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000188601.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000188602.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000188603.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000188604.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000188605.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000188607.jpg</picture>
-<vendor>Kivi</vendor>
-<article>43U7000MB</article>
-<name>Телевизор Kivi 43U7000MB (43U7000MB)</name>
-<name_ua>Телевізор Kivi 43U7000MB (43U7000MB)</name_ua>
-<description><![CDATA[<p>ТВ KIVI QLED 43U7000MB: преимущество в каждой детали Телевизор KIVI QLED 43U7000MB является сочетанием современных технологий и элегантного дизайна.</p><ul><li>С диагональю 43 дюйма и разрешением 3840 x 2160 (4K UHD) этот телевизор обеспечивает невероятную чёткость и детализацию изображения, что делает его идеальным выбором для ценителей качественного контента.</li><li>Широкоэкранный формат 16:9 позволяет насладиться любимыми фильмами и сериалами в полном объёме, а высокая контрастность 10000:1 добавляет глубину и насыщенность каждому кадру.</li></ul><ul><li>Частота развёртки 60 Гц обеспечивает плавность движения, что особенно важно для динамичных сцен.</li><li>Технологии и функции, которые поражают ТВ KIVI QLED 43U7000MB оснащён Smart TV на базе операционной системы Android, что открывает доступ к множеству приложений и потоковых сервисов.</li></ul><p>Поддержка HDR технологии улучшает качество изображения, делая его более ярким и насыщенным.</p><ul><li>Мощный Quad-Core процессор обработки изображения гарантирует быструю и стабильную работу устройства.</li><li>Технология QLED с подсветкой Direct LED обеспечивает равномерное освещение и улучшенную передачу цветов.</li></ul><ul><li>Разнообразие разъёмов, включая HDMI 2.0, USB, LAN (Ethernet), композитный (AV), оптический (цифровой), антенный вход (RF), аудиовыход для наушников и CI, позволяет подключать различные устройства и аксессуары.</li><li>Беспроводные коммуникации, такие как Bluetooth версии 5.0, DLNA и Wi-Fi, делают взаимодействие с телевизором ещё удобнее.</li></ul><ul><li>Встроенные тюнеры DVB-T, DVB-C, DVB-T2 и аналоговый обеспечивают разнообразие возможностей приёма телевизионного сигнала.</li><li>Звук и управление: полное погружение ТВ KIVI QLED 43U7000MB оснащён аудиосистемой конфигурации 2.0 с суммарной мощностью динамиков в 20 Вт.</li></ul><ul><li>Звуковые эффекты Dolby Audio и Sound Surround создают объёмное звуковое сопровождение, которое полностью погружает в происходящее на экране.</li><li>Функции телетекста, игровой режим, автопоиск каналов, HDMI-CEC и родительский контроль делают использование телевизора простым и интуитивно понятным.</li></ul><ul><li>Голосовое управление позволяет быстро находить нужный контент и менять настройки без использования пульта дистанционного управления.</li><li>Встроенная память объёмом 8 Гб и оперативная память 1.5 Гб обеспечивают достаточное пространство для хранения и быструю работу приложений.</li></ul><ul><li>Энергоэффективность класса A и потребление электроэнергии в обычном режиме 70 Вт делают телевизор экономичным выбором.</li><li>Габариты без подставки составляют 555 x 960 x 83 мм, а с подставкой – 625 x 960 x 235 мм.</li></ul><p>Комплектация включает телевизор, пульт дистанционного управления, 2 батареи ААА, 4 винта, композитный адаптер, руководство пользователя и гарантийный талон. Стандарт крепления VESA 300 x 300 позволяет легко установить телевизор на стену. Гарантия на устройство составляет 12 месяцев.</p>]]></description>
-<description_ua><![CDATA[<p>ТБ KIVI QLED 43U7000MB: перевага в кожній деталі Телевізор KIVI QLED 43U7000MB є поєднанням сучасних технологій та елегантного дизайну.</p><ul><li>З діагоналлю 43 дюйми та роздільною здатністю 3840 x 2160 (4K UHD), цей телевізор забезпечує неймовірну чіткість і деталізацію зображення, що робить його ідеальним вибором для цінителів якісного контенту.</li><li>Широкоекранний формат 16:9 дозволяє насолодитися улюбленими фільмами та серіалами в повному обсязі, а висока контрастність 10000:1 додає глибину та насиченість кожному кадру.</li></ul><ul><li>Частота розгортки 60 Гц забезпечує плавність руху, що особливо важливе для динамічних сцен.</li><li>Технології та функції, які вражають ТБ KIVI QLED 43U7000MB оснащений Smart TV на базі операційної системи Android, що відкриває доступ до безлічі додатків і потокових сервісів.</li></ul><p>Підтримка HDR технології покращує якість зображення, роблячи його більш яскравим та насиченим.</p><ul><li>Потужний Quad-Core процесор обробки зображення гарантує швидку та стабільну роботу пристрою.</li><li>Технологія QLED з підсвічуванням Direct LED забезпечує рівномірне освітлення та покращену передачу кольорів.</li></ul><ul><li>Різноманітність роз'ємів, включаючи HDMI 2.0, USB, LAN (Ethernet), композитний (AV), оптичний (цифровий), антенний вхід (RF), аудіовиход для навушників та CI, дозволяє підключати різні пристрої та аксесуари.</li><li>Бездротові комунікації, такі як Bluetooth версії 5.0, DLNA та Wi-Fi, роблять взаємодію з телевізором ще зручнішим.</li></ul><ul><li>Вбудовані тюнери DVB-T, DVB-C, DVB-T2 та аналоговий забезпечують різноманітність можливостей прийому телевізійного сигналу.</li><li>Звук та управління: повне занурення ТБ KIVI QLED 43U7000MB оснащений аудіосистемою конфігурації 2.0 з сумарною потужністю динаміків в 20 Вт.</li></ul><ul><li>Звукові ефекти Dolby Audio та Sound Surround створюють об'ємний звуковий супровід, який повністю занурює у те, що відбувається на екрані.</li><li>Функції телетексту, ігровий режим, автопошук каналів, HDMI-CEC та батьківський контроль роблять використання телевізора простим та інтуїтивно зрозумілим.</li></ul><ul><li>Керування голосом дозволяє швидко знаходити потрібний контент та змінювати налаштування без використання пульта дистанційного керування.</li><li>Вбудована пам'ять об'ємом 8 Гб та оперативна пам'ять 1.5 Гб забезпечують достатній простір для зберігання та швидку роботу додатків.</li></ul><ul><li>Енергоефективність класу A та споживання електроенергії у звичайному режимі 70 Вт роблять телевізор економічним вибором.</li><li>Габарити без підставки становлять 555 x 960 x 83 мм, а з підставкою – 625 x 960 x 235 мм.</li></ul><p>Комплектація включає телевізор, пульт дистанційного керування, 2 батареї ААА, 4 гвинти, композитний адаптер, посібник користувача та гарантійний талон. Стандарт кріплення VESA 300 x 300 дозволяє легко встановити телевізор на стіну. Гарантія на пристрій складає 12 місяців.</p>]]></description_ua>
-<param name="Тип">Телевізор</param>
-<param name="Колір">Чорний</param>
-<param name="Bluetooth">Так</param>
-<param name="Wi-Fi">Так</param>
-<param name="Об&apos;єм оперативної пам&apos;яті">1,5 Гб</param>
-<param name="Операційна система">Android</param>
-<param name="Роздільна здатність відео">4K (3840 x 2160)</param>
-<param name="DVB-C">Так</param>
-<param name="DVB-T2">Так</param>
-<param name="SmartTV">Так</param>
-<param name="Потужність динаміків">20 Вт</param>
-<param name="DVB-T">Так</param>
-<param name="Аналоговий">Так</param>
-<param name="Частота розгортки екрана">60 Гц</param>
-<param name="Вбудована пам&apos;ять">8 Гб</param>
-<param name="Діагональ екрана">43&quot;</param>
-<param name="Вага">6,9 кг</param>
-<param name="Розмір">555 x 960 x 83 мм</param>
-<param name="Гарантія">12 місяців</param>
-</offer>
 <offer id="HT36384" available="true">
 <stock_quantity>3</stock_quantity>
 <price>23750.00</price>
@@ -113761,7 +113482,7 @@
 <param name="Гарантія">25 місяців</param>
 </offer>
 <offer id="HT36392" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>12182.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80141</categoryId>
@@ -113850,7 +113571,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT36398" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>16819.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -114543,33 +114264,6 @@
 <param name="Глибина">56,5 см</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
-<offer id="HT36429" available="true">
-<stock_quantity>1</stock_quantity>
-<price>23000.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80124</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000190432.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000190437.jpg</picture>
-<vendor>Samsung</vendor>
-<article>WW90FG3M05AWLF</article>
-<name>Стиральная машина Samsung WW90FG3M05AWLF (WW90FG3M05AWLF)</name>
-<name_ua>Пральна машина Samsung WW90FG3M05AWLF (WW90FG3M05AWLF)</name_ua>
-<description><![CDATA[<p>Стиральная машина Samsung WW90FG3M05AWLF: надёжность и инновации Стиральная машина SAMSUNG WW90FG3M05AWLF является отличным сочетанием современных технологий и практичного дизайна, предлагая пользователям надёжное и эффективное решение для стирки.</p><ul><li>Этот автоматический агрегат отличается высокой производительностью и широким спектром функций, что делает его идеальным выбором для любого дома.</li><li>Передовые технологии и множество программ Стиральная машина оснащена 12 различными программами стирки, включая такие важные режимы, как стирка паром, постельное бельё, хлопок, синтетика, полоскание + отжим, цветное, слив/отжим, гигиеническая очистка паром, микс, эко 40-60, быстрая стирка.</li></ul><ul><li>Такая многофункциональность позволяет подобрать оптимальный режим для любого типа ткани и уровня загрязнения, обеспечивая бережное обращение с вещами и их долговечность.</li><li>Максимальная загрузка машины составляет 9 кг, что позволяет эффективно справляться с большими объёмами белья.</li></ul><ul><li>Благодаря инверторному двигателю, стиральная машина демонстрирует высокую энергоэффективность (класс энергопотребления A) и надёжность, а также пониженный уровень шума во время работы, не превышающий 76 дБ.</li><li>Удобство и безопасность в использовании Стиральная машина SAMSUNG WW90FG3M05AWLF оснащена интуитивно понятной системой управления, включающей механическое управление с дисплеем, функцией отложенного старта, индикацией оставшегося времени и хода программы.</li></ul><ul><li>Эти функции делают процесс стирки максимально удобным и позволяют пользователю оптимально планировать своё время.</li><li>Дополнительные функции, такие как самоочистка барабана и стирка с паром, обеспечивают не только высочайший уровень гигиены, но и продлевают срок службы устройства.</li></ul><ul><li>Защита от перепадов напряжения и блокировка от детей делают эксплуатацию машины безопасной и надёжной в любом доме.</li><li>Элегантный белый цвет и компактные габариты (высота 85 см, ширина 59,5 см, глубина 52 см) позволяют устройству легко вписаться в интерьер любой ванной или кухни.</li></ul><ul><li>Вес машины составляет 64 кг, что делает её устойчивой и надёжной в эксплуатации.</li><li>Стиральная машина SAMSUNG WW90FG3M05AWLF предлагается с 36-месячной гарантией, что подчёркивает доверие производителя к качеству своей продукции и обеспечивает пользователям дополнительное спокойствие при её использовании.</li></ul>]]></description>
-<description_ua><![CDATA[<p>Пральна машина Samsung WW90FG3M05AWLF: надійність та інновації Пральна машина SAMSUNG WW90FG3M05AWLF є чудовим поєднанням сучасних технологій та практичного дизайну, пропонуючи користувачам надійне та ефективне рішення для прання.</p><ul><li>Цей автоматичний агрегат відрізняється високою продуктивністю та широким спектром функцій, що робить його ідеальним вибором для будь-якого будинку.</li><li>Передові технології та безліч програм Пральна машина оснащена 12 різними програмами прання, включаючи такі важливі режими, як прання пором, постільна білизна, бавовна, синтетика, ополіскування + віджим, кольорове, слив/віджим, гігієнічне очищення пором, мікс, еко 40-60, швидке прання.</li></ul><ul><li>Така багатофункціональність дозволяє підібрати оптимальний режим для будь-якого типу тканини та рівня забруднення, забезпечуючи дбайливе поводження з речами та їх довговічність.</li><li>Максимальне завантаження машини складає 9 кг, що дає змогу ефективно справлятися з великими обсягами білизни.</li></ul><ul><li>Завдяки інверторному двигуну, пральна машина демонструє високу енергоефективність (клас енергоспоживання A) та надійність, а також знижений рівень шуму під час роботи, що не перевищує 76 дБ.</li><li>Зручність та безпека у використанні Пральна машина SAMSUNG WW90FG3M05AWLF оснащена інтуїтивно зрозумілою системою управління, що включає механічне управління з дисплеєм, функцією відкладеного старту, індикацією часу, що залишився, і ходу програми.</li></ul><ul><li>Ці функції роблять процес прання максимально зручним та дозволяють користувачеві оптимально планувати свій час.</li><li>Додаткові функції, такі як самоочищення барабана та прання з парою, забезпечують не тільки найвищий рівень гігієни, але й продовжують термін служби пристрою.</li></ul><ul><li>Захист від перепадів напруги та блокування від дітей роблять експлуатацію машини безпечною та надійною у будь-якому будинку.</li><li>Елегантний білий колір та компактні габарити (висота 85 см, ширина 59,5 см, глибина 52 см) дозволяють пристрою легко вписатися в інтер'єр будь-якої ванної або кухні.</li></ul><ul><li>Вага машини становить 64 кг, що робить її стійкою та надійною в експлуатації.</li><li>Пральна машина SAMSUNG WW90FG3M05AWLF пропонується з 36-місячною гарантією, що наголошує на довірі виробника до якості своєї продукції та забезпечує користувачам додатковий спокій при її використанні.</li></ul>]]></description_ua>
-<param name="Тип">Пральна машина</param>
-<param name="Колір">Білий</param>
-<param name="Ширина">59,5 см</param>
-<param name="Керування">Механічно-сенсорне</param>
-<param name="Клас енергоспоживання">А</param>
-<param name="Макс. швидкість віджиму">1400 об/хв</param>
-<param name="Максимальне завантаження">9 кг</param>
-<param name="Тип пральної машини">Фронтальна</param>
-<param name="Двигун">Інверторний</param>
-<param name="Вага">64 кг</param>
-<param name="Висота">85 см</param>
-<param name="Глибина">50.2 см</param>
-<param name="Гарантія">36 місяців</param>
-</offer>
 <offer id="HT36430" available="true">
 <stock_quantity>4</stock_quantity>
 <price>24038.00</price>
@@ -114831,6 +114525,7 @@
 <currencyId>UAH</currencyId>
 <categoryId>80148</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000007504_1705614.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000007504_shop_property_file_353742_4527.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000007504_SZelmer-Studio-2-010.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000007504_SZelmer-Studio-2-008.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000007504_SZelmer-Studio-2-006.jpg</picture>
@@ -115316,7 +115011,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT9339" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>1384.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81227</categoryId>
