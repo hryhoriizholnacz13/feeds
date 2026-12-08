@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-08 08:05">
+<yml_catalog date="2026-12-08 12:05">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -77851,7 +77851,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT10007" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>1079.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -77945,7 +77945,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT12172" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>2919.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80155</categoryId>
@@ -78312,7 +78312,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT13811" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>5155.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80176</categoryId>
@@ -78340,7 +78340,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT13812" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>5354.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80176</categoryId>
@@ -78367,7 +78367,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT13813" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>7069.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80176</categoryId>
@@ -78399,7 +78399,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT13815" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>5360.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80176</categoryId>
@@ -78458,7 +78458,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT13837" available="true">
-<stock_quantity>18</stock_quantity>
+<stock_quantity>17</stock_quantity>
 <price>1278.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81229</categoryId>
@@ -78516,7 +78516,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT14185" available="true">
-<stock_quantity>7</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>3329.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>112986</categoryId>
@@ -79000,7 +79000,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT18486" available="true">
-<stock_quantity>22</stock_quantity>
+<stock_quantity>21</stock_quantity>
 <price>596.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81229</categoryId>
@@ -80942,7 +80942,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT23889" available="true">
-<stock_quantity>8</stock_quantity>
+<stock_quantity>6</stock_quantity>
 <price>4712.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80142</categoryId>
@@ -80970,7 +80970,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT23892" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>6000.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80142</categoryId>
@@ -81438,7 +81438,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT24854" available="true">
-<stock_quantity>20</stock_quantity>
+<stock_quantity>10</stock_quantity>
 <price>1377.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81229</categoryId>
@@ -82288,7 +82288,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT26858" available="true">
-<stock_quantity>9</stock_quantity>
+<stock_quantity>7</stock_quantity>
 <price>7463.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -83080,7 +83080,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT28087" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>1033.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80145</categoryId>
@@ -83430,30 +83430,6 @@
 <param name="Розмір">22 x 17 x 21 см</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
-<offer id="HT29242" available="true">
-<stock_quantity>1</stock_quantity>
-<price>1317.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80160</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000007432_28993777.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000007432_Kettle-Zelmer-ZCK7617B-2.jpg</picture>
-<vendor>Zelmer</vendor>
-<article>ZCK7617B</article>
-<name>Чайник Zelmer ZCK7617B (ZCK7617B)</name>
-<name_ua>Чайник Zelmer ZCK7617B (ZCK7617B)</name_ua>
-<description><![CDATA[<p>Электрочайник Zelmer ZCK7617B изготовлен из высококачественного пластика, который не деформируется при нагреве, и имеет стильный дизайн. Его черный цвет и современный форм-фактор создают элегантный вид, идеальный как для современного офиса, так и для уютной кухни. Это устройство легко справляется с любой задачей, обеспечивая мгновения наслаждения безупречным напитком. Оно оснащено поворотным основанием, которое позволяет удобно вращать чайник в любом направлении, и автоматически выключается при снятии с подставки для безопасного использования. Кроме того, чайник имеет кнопку для открытия крышки, которая активируется одним простым движением, что делает эксплуатацию безопасной и удобной. Есть также индикатор процесса нагрева, который расположен возле кнопки включения. Он светится во время нагрева и выключается при достижении кипения воды. Съемный фильтр для удаления отложений кальция обеспечивает чистоту напитка, а шкала объема с одной стороны позволяет удобно отслеживать уровень воды в чайнике.</p>]]></description>
-<description_ua><![CDATA[<p>Електрочайник Zelmer ZCK7617B виготовлений з високоякісного пластику, що не деформується під час нагрівання, і має стильний дизайн. Його чорний колір і сучасний форм-фактор створюють елегантний вигляд, ідеальний як для сучасного офісу, так і для затишної кухні. Цей пристрій легко справляється з будь-яким завданням, забезпечуючи миті хвилини насолоди бездоганним напоєм. Він оснащений поворотною основою, що дозволяє зручно обертати чайник у будь-якому напрямку, і автоматично вимикається при знятті з підставки для безпечного використання. Крім того, чайник має кнопку для відкриття кришки, яка активується одним простим рухом, що робить експлуатацію безпечною і зручною. Є також індикатор процесу нагріву, який розташований біля кнопки включення. Він світиться під час нагрівання і вимикається при досягненні кипіння води. Знімний фільтр для видалення відкладень кальцію забезпечує чистоту напою, а шкала об'єму з одного боку дозволяє зручно відстежувати рівень води в чайнику.</p>]]></description_ua>
-<param name="Тип">Чайник</param>
-<param name="Колір">Чорний</param>
-<param name="Призначення">Побутове</param>
-<param name="Споживана потужність">2200 Вт</param>
-<param name="Матеріал корпусу">Пластик</param>
-<param name="Нагрівальний елемент">Дисковий</param>
-<param name="Об&apos;єм чайника">1,7 л</param>
-<param name="Вага">0.82 кг</param>
-<param name="Розмір">22.3 x 17 x 21 см</param>
-<param name="Гарантія">24 місяці</param>
-</offer>
 <offer id="HT29299" available="true">
 <stock_quantity>29</stock_quantity>
 <price>126.00</price>
@@ -83776,7 +83752,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT29624" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>1145.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81227</categoryId>
@@ -83804,7 +83780,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT29634" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>6000.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>237815</categoryId>
@@ -84412,7 +84388,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT30009" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>5486.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80153</categoryId>
@@ -85029,7 +85005,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT30426" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>973.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -85784,7 +85760,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT30632" available="true">
-<stock_quantity>7</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>1662.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4634449</categoryId>
@@ -86262,7 +86238,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT30786" available="true">
-<stock_quantity>39</stock_quantity>
+<stock_quantity>38</stock_quantity>
 <price>346.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4674121</categoryId>
@@ -86305,7 +86281,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT30790" available="true">
-<stock_quantity>7</stock_quantity>
+<stock_quantity>6</stock_quantity>
 <price>292.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4626183</categoryId>
@@ -86929,7 +86905,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT31197" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>5063.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80176</categoryId>
@@ -87332,28 +87308,6 @@
 <param name="Розмір">58 х 44 х 36,2 см</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
-<offer id="HT31388" available="true">
-<stock_quantity>4</stock_quantity>
-<price>3375.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>4631249</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000012825_421048758.jpg</picture>
-<vendor>CASTLE</vendor>
-<article>CW-101B</article>
-<name>Пылесос CASTLE CW-101B (CW-101B)</name>
-<name_ua>Порохотяг CASTLE CW-101B (CW-101B)</name_ua>
-<description><![CDATA[<p>Пылесос CASTLE CW-101B обеспечивает возможность выполнить уборку с высокой производительностью. А все благодаря тому, что эта техника имеет мощность 2000 Вт и всасывает загрязнения с большой силой. Так вы сможете убрать любые участки, особо не утруждая себя.</p>]]></description>
-<description_ua><![CDATA[<p>Пилосос CASTLE CW-101B забезпечує можливість здійснити прибирання з високою продуктивністю. А все завдяки тому, що ця техніка має потужність 2000 Вт та всмоктує забруднення з великою силою. Так ви зможете прибрати будь-які ділянки, особливо не обтяжуючи себе.</p>]]></description_ua>
-<param name="Тип">Порохотяг</param>
-<param name="Колір">Синій</param>
-<param name="Споживана потужність">2000 Вт</param>
-<param name="Живлення">від мережі</param>
-<param name="Керування">На корпусі</param>
-<param name="Тип пилососа">Для сухого прибирання з мішком</param>
-<param name="Вид прибирання">Сухе</param>
-<param name="Об`єм пилозбірника">3 л</param>
-<param name="Гарантія">12 місяців</param>
-</offer>
 <offer id="HT31400" available="true">
 <stock_quantity>3</stock_quantity>
 <price>1781.00</price>
@@ -87412,7 +87366,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT31419" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>3276.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80176</categoryId>
@@ -92713,7 +92667,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT33335" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>4997.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81089</categoryId>
@@ -93358,38 +93312,6 @@
 <param name="Матеріал корпусу">Пластик</param>
 <param name="Час роботи на одному заряді">60 хв</param>
 <param name="Вага">0.313 кг</param>
-<param name="Гарантія">24 місяці</param>
-</offer>
-<offer id="HT33597" available="true">
-<stock_quantity>1</stock_quantity>
-<price>12194.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80225</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000015035_179389549.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000015035_179389551.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_00015035_179389553.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000015035_179389554.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000015035_179389555.jpg</picture>
-<vendor>Samsung</vendor>
-<article>NA64H3030AK/WT</article>
-<name>Варочная поверхность Samsung NA64H3030AK/WT (NA64H3030AK/WT)</name>
-<name_ua>Варильна поверхня Samsung NA64H3030AK/WT (NA64H3030AK/WT)</name_ua>
-<description><![CDATA[<p>Мощный нагрев для быстрого приготовления Невероятная мощность конфорок 4 конфорки обеспечивают впечатляющую мощность. Так что вы сможете быстрее приготовить еду близким или просто вскипятить воду. Утроенная мощность для приготовления еды Тройной ряд пламени Газовая конфорка с тройным рядом пламени обеспечивает интенсивный нагрев, благодаря чему вы сможете быстрее приготовить блюда и сохранить их вкусовые качества. Конфорка идеально подходит для быстрого обжаривания на больших сковородах и сковороде вок. Удобное перемещение Удобная решетка Продуманная решетка позволяет легко и безопасно передвигать посуду. Даже тяжелые кастрюли и сковороды можно передвигать, не поднимая. Безопасное приготовление на сковороде вок Вок-решетка Специально разработанная решетка вока позволяет готовить более эффективно и безопасно. Конструкция Круглая конструкция плотно прилегает к горелке, поэтому ваш вок остается стабильным, а тепло быстро и равномерно распределяется.</p>]]></description>
-<description_ua><![CDATA[<p>Потужний нагрів для швидкого приготування Неймовірна потужність конфорок 4 конфорки забезпечують вражаючу потужність. Так що ви зможете швидше приготувати їжу близьким або просто закип'ятити воду. Потроєна потужність для приготування їжі Потрійний ряд полум'я Газова конфорка з потрійним рядом полум'я забезпечує інтенсивний нагрів, завдяки чому ви зможете швидше приготувати страви і зберегти їх смакові якості. Конфорка ідеально підходить для швидкого обсмажування на великих сковородах і сковороді вок. Зручне переміщення Зручна решітка Продумана решітка дозволяє легко і безпечно пересувати посуд. Навіть важкі каструлі і сковороди можна пересувати, не піднімаючи. Безпечне приготування на сковороді вок Вок-решітка Спеціально розроблена решітка вока дозволяє готувати більш ефективно і безпечно. Конструкція Кругла конструкція щільно прилягає до пальника, тому ваш вок залишається стабільним, а тепло швидко і рівномірно розподіляється.</p>]]></description_ua>
-<param name="Тип">Варильна поверхня</param>
-<param name="Колір">Чорний</param>
-<param name="Споживана потужність">8800 Вт</param>
-<param name="Тип управління">Механічне</param>
-<param name="Ширина">60 см</param>
-<param name="Кількість конфорок / зон нагріву">4</param>
-<param name="Матеріал основи панелі">Загартоване скло</param>
-<param name="Тип варильної панелі">Газова</param>
-<param name="Газ-контроль конфорок">Так</param>
-<param name="Електропідпал">Автоматичний</param>
-<param name="Матеріал решіток">Чавун</param>
-<param name="Вага">16.1 кг</param>
-<param name="Висота">5 см</param>
-<param name="Глибина">52 см</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT33598" available="true">
@@ -95822,7 +95744,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT34239" available="true">
-<stock_quantity>11</stock_quantity>
+<stock_quantity>10</stock_quantity>
 <price>3481.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81089</categoryId>
@@ -96617,7 +96539,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT34405" available="true">
-<stock_quantity>12</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>874.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80143</categoryId>
@@ -97067,7 +96989,7 @@
 <param name="Максимальний вага, кг">0.3 кг</param>
 </offer>
 <offer id="HT34519" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>20375.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -98583,7 +98505,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT34971" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>16700.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -98790,7 +98712,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35003" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>20475.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80125</categoryId>
@@ -98818,7 +98740,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35011" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>5996.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4674720</categoryId>
@@ -99888,7 +99810,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35175" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>21125.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -100842,36 +100764,12 @@
 <param name="Глибина">74,5 см</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
-<offer id="HT35284" available="true">
-<stock_quantity>1</stock_quantity>
-<price>450.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80160</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171912.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171913.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171914.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171915.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171916.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171917.jpg</picture>
-<vendor>Rotex</vendor>
-<article>RKT24-G</article>
-<name>Чайник Rotex RKT24-G Termo (RKT24-G)</name>
-<name_ua>Чайник Rotex RKT24-G Termo (RKT24-G)</name_ua>
-<description><![CDATA[<ul><li>Rotex — украинский бренд с международными стандартами качества, миссия которого: делать доступной современную, надежную и функциональную бытовую технику.</li><li>Гарантия качества и надежности, сервисное обслуживание европейского уровня – важные составляющие работы компании.</li><li>Питание - 220-240В, 50Гц, мощность 1500 Вт, Емкость 1,8 л, Cool Touch, защита от ожогов, закрытый нагревательный элемент из нержавеющей стали, поворотная база 360*, автоотключение при отсутствии воды, индикатор включения, корпус двойная стенка (нерж сталь покрыта пластиком), цвет пластика: серый.</li></ul><ul><li>Гарантия – 1 год.</li><li>Характеристика: Автоматическое отключение при закипании Защита от перегрева при включении без воды Сool touch, защита от ожогов Гарантия: 12 месяцев Цвет: серый.</li></ul><p>Материал корпуса: нержавеющая сталь, покрытая пластиком (Cool-Touch)Объем, л:1.8Особенности: двойные стенки Подсветка: нет Мощность, Вт:1500Тип: электрочайник.</p>]]></description>
-<description_ua><![CDATA[<ul><li>Rotex — український бренд із міжнародними стандартами якості, місія якого: робити доступною сучасну, надійну та функціональну побутову техніку.</li><li>Гарантія якості та надійності, сервісне обслуговування європейського рівня – важливі складові роботи компанії.</li><li>Живлення - 220-240В, 50Гц, потужність 1500 Вт, Ємність 1,8 л, Cool Touch, захист від опіків, закритий нагрівальний елемент з нержавіючої сталі, поворотна база 360*, автовідключення при відсутності води, індикатор включення, корпус подвійна стінка (нерж сталь покрита пластиком), колір пластику: сірий.</li></ul><ul><li>Гарантія – 1 рік.</li><li>Характеристика: Автоматичне відключення під час закипання Захист від перегріву при включенні без води Сool touch, захист від опіків Гарантія: 12 місяців Колір: сірий.</li></ul><p>Матеріал корпусу: нержавіюча сталь, вкрита пластиком (Cool-Touch)Об'єм, л:1.8Особливості: подвійні стінки Підсвічування: ні Потужність, Вт:1500Тип: електрочайник.</p>]]></description_ua>
-<param name="Тип">Чайник</param>
-<param name="Колір">Сірий</param>
-<param name="Керування">Механічне</param>
-<param name="Матеріал корпусу">Пластик + метал</param>
-<param name="Об&apos;єм чайника">1,8 л</param>
-<param name="Потужність">1500 Вт</param>
-<param name="Гарантія">12 місяців</param>
-</offer>
 <offer id="HT35285" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>450.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171921.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171922.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171923.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171924.jpg</picture>
@@ -101394,7 +101292,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35334" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>4328.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81089</categoryId>
@@ -102477,7 +102375,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35402" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>722.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80161</categoryId>
@@ -103951,7 +103849,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT35546" available="true">
-<stock_quantity>20</stock_quantity>
+<stock_quantity>19</stock_quantity>
 <price>1039.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -104360,7 +104258,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35596" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>16375.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -104738,7 +104636,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35647" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>31688.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80125</categoryId>
@@ -105519,39 +105417,6 @@
 <param name="Висота">423 мм</param>
 <param name="Глибина">59 мм</param>
 <param name="Гарантія">12 місяців</param>
-</offer>
-<offer id="HT35723" available="true">
-<stock_quantity>1</stock_quantity>
-<price>68250.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80037</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000178781.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000178782.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000178783.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000178784.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000178785.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000178786.jpg</picture>
-<vendor>Hisense</vendor>
-<article>75E8Q Smart TV</article>
-<name>Телевизор Hisense 75E8Q Smart TV (75E8Q Smart TV)</name>
-<name_ua>Телевізор Hisense 75E8Q Smart TV (75E8Q Smart TV)</name_ua>
-<description><![CDATA[<p>Кристально чистый сияющий цвет Погружайтесь в настоящую феерию цвета, которая превращается в тончайшие полутона и оттенки на экране телевизора Hisense. Разработанный на базе технологии Mini-LED, он прорисовывает все детали изображения на уровне каждого пикселя, обеспечивая невероятную яркость оттенков, глубокие тени и высокую насыщенность черного.</p><ul><li>А это совершенно новый опыт просмотра кинематографического качества.</li><li>AI-интеллект за каждой деталью Наслаждайтесь неизменно живым, ярким и детализированным изображением, что бы вы ни смотрели.</li></ul><p>Работая подобно настоящему режиссеру, технология Hi-View AI Engine задействует мощные алгоритмы машинного обучения для повышения качества изображения до максимального формата, приближенного к разрешению 4K.</p><ul><li>Смотрите ли вы потоковые каналы, любимые фильмы или спортивные прямые трансляции – картинка будет максимально четкой и детализированной для настоящего удовольствия.</li><li>Триумфальный игровой опыт Побеждайте с выдающейся скоростью благодаря режиму Game Mode PRO в телевизоре Hisense, который поддерживает частоту обновления до 144 Гц и лучшие игровые настройки.</li></ul><ul><li>Играйте быстрее, реагируйте без промедления и сокрушайте любого соперника, как бы ни сгущались события – а для полной персонализации игрового процесса используйте интегрированную игровую панель.</li><li>Мощные басы для больших впечатлений Почувствуйте больше деталей звучания, которое приобретает невероятную глубину, мощность и выразительность благодаря встроенному в телевизор сабвуферу.</li></ul><p>Прорабатывая больше низких частот, он создаст невероятную звуковую картину, в которой четко слышны тончайшие ноты, тихий шепот и взрывные эффекты. самая большая палитра оттенков Технология QLED Colour прорисовывает изображение в захватывающей палитре цветов, объединяющей более миллиарда оттенков. Забудьте о тусклом изображении, которое теряет яркость и выразительность во время просмотра.</p><ul><li>Каждый кадр превратится в самый насыщенный цвет от тонкого и едва уловимого до яркого и поражающего своей реалистичностью.</li><li>Захватывающий эффект кинозала Погружайтесь в новый опыт просмотра, который дарит невероятные впечатления благодаря настоящей феерии звука и потрясающему изображению, оживающему сцена за сценой.</li></ul><p>Поддержка технологий Dolby Vision HDR и Dolby Atmos обеспечит по-настоящему кинематографический эффект для впечатлений большого кинозала в гостиной. Эти технологии теперь доступны и в телевизорах Hisense для захватывающего погружения в сцены, которые вы сможете почувствовать, словно погружаясь в события.</p><ul><li>А это впечатляющий уровень яркости, еще более глубокий контраст и улучшенная детализация каждого кадра, дополненные невероятно мощным объемным звучанием, погружающим в действие.</li><li>Больше четкости.</li></ul><p>Более яркие эмоции Для максимальной реалистичности сцен новые телевизоры Hisense сгладят резкие рывки и движения, сохраняя живую динамику. Задействовав передовую технологию MEMC (оценка и компенсация движения) и снижение 3D-шума, они уберут любые размытия, чтобы каждая сцена сохраняла безупречную четкость, плавность и выразительность.</p><ul><li>Увидьте больше деталей, смотрите ли вы большие спортивные матчи или погружаетесь в захватывающее прохождение миссий.</li><li>Режиссерская подача без обработки Выбирайте режим режиссера для просмотра фильмов в их оригинальной подаче без оптимизации разрешения, частоты кадров, соотношения сторон, цвета и качества звука.</li></ul><ul><li>Так вы сможете почувствовать собственную атмосферу каждой сцены и мельчайшего кадра, чтобы уловить особый замысел режиссера.</li><li>Насыщенный цвет.</li></ul><p>Живые детали Комплексная поддержка всех технологий HDR, включая Dolby Vision IQ, HDR 10+ Adaptive, HDR 10 и HLG, обеспечит кинематографический контраст для всего, что вы смотрите.</p><ul><li>Гибко управляя динамическим диапазоном для любого контента, этот телевизор подарит впечатления домашнего кинотеатра, смотрите ли вы фильмы, спортивные трансляции или любимые сериалы.</li><li>Умное масштабирование до 4KТехнологии продвинулись дальше для сохранения невероятной реалистичности сцен с помощью мощного искусственного интеллекта Hisense TV.</li></ul><ul><li>Динамически повышая четкость любого контента до формата, приближенного к 4K, этот телевизор обеспечит захватывающую детализацию как для современных киноновинок, так и для легендарных фильмов, потокового контента и игр.</li><li>Живая атмосфера игры Когда вы смотрите спортивные игры, Hisense TV включает интеллектуальный спортивный режим, который создает атмосферу стадиона в гостиной.</li></ul><ul><li>Успейте заметить все движения игроков и наслаждайтесь живым реалистичным звучанием, где отчетливо слышны все возгласы судей и гул болельщиков на трибунах, будто вы находитесь в самом центре событий.</li><li>Полная персонализация гейминга Выбирайте лучшие игровые настройки на панели Game Bar, которая позволит управлять производительностью в режиме реального времени.</li></ul><p>Регулируйте частоту кадров, соотношение сторон и другие параметры, а также отслеживайте все детали миссий, наслаждаясь захватывающим игровым процессом на экране телевизора Hisense.</p>]]></description>
-<description_ua><![CDATA[<p>Кришталево чистий сяючий колір Занурюйтесь у справжню феєрію кольору, що перетворюється на найтонші півтони і відтінки на екрані телевізора Hisense. Розроблений на базі технології Mini-LED, він промалює всі деталі зображення на рівні кожного пікселя, забезпечуючи неймовірну яскравість відтінків, глибокі тіні та високу насиченість чорного.</p><ul><li>А це зовсім новий досвід перегляду кінематографічної якості.</li><li>AI-інтелект за кожною деталлю Насолоджуйтеся незмінно живим, яскравим і деталізованим зображенням, щоб ви не переглядали.</li></ul><p>Працюючи подібно до справжнього режисера, технологія Hi-View AI Engine задіює потужні алгоритми машинного навчання для підвищення якості зображення до максимального формату наближеного до 4K дозволу.</p><ul><li>Чи переглядаєте ви потокові канали, улюблені фільми чи спортивні живі трансляції – картинка буде максимально чіткою та деталізованою для справжньої насолоди.</li><li>Тріумфальний досвід гри Перемагайте з видатною швидкістю завдяки режиму Game Mode PRO у телевізорі Hisense, що підтримує частоту оновлення до 144 Гц та найкращі ігрові налаштування.</li></ul><ul><li>Грайте швидше, реагуйте без зволікань і руйнуйте будь-якого супротивника, на скільки не згущувалися події – а для повної персоналізації ігрового процесу використовуйте інтегровану ігрову панель.</li><li>Потужні баси для великих вражень Відчуйте більше деталей звучання, що набуває неймовірної глибини, потужності та виразності завдяки вбудованому в телевізор сабвуферу.</li></ul><p>Проробляючи більше низьких частот, він створить неймовірну звукову картину, в якій чітко чути найтонші ноти, тихий шепіт і вибухові ефекти. найбільша палітра відтінків Технологія QLED Colour промальовує зображення у захоплюючій палітрі кольорів, що об'єднує понад мільярд відтінків. Забудьте про тьмяне зображення, що втрачає яскравість і виразність під час перегляду.</p><ul><li>Кожен кадр перетвориться в самому насиченому кольорі від тонкого і ледве вловимого до яскравого і вражаючого своєю реалістичністю.</li><li>Захоплюючий ефект кінозалу Занурюйтесь у новий досвід перегляду, який дарує неймовірні враження, завдяки справжній феєрії звуку та приголомшливому зображенню, що оживає сцена за сценою.</li></ul><p>Підтримка технологій Dolby Vision HDR та Dolby Atmos забезпечить по-справжньому кінематографічний ефект для вражень великого кінозалу у вітальні. Ці технології тепер доступні і в телевізорах Hisense для захоплюючого занурення в сцени, які ви зможете відчути, наче занурюючись у події.</p><ul><li>А це вражаючий рівень яскравості, ще глибший контраст та покращена деталізація кожного кадру, доповнені неймовірно потужним об'ємним звучанням, що занурює у дійство.</li><li>Більше чіткості.</li></ul><p>Яскравіші емоції Для максимальної реалістичності сцен нові телевізори Hisense згладять різкі ривки і рухи, зберігаючи живу динаміку. Задіявши передову технологію MEMC (оцінка та компенсація руху) та зниження 3D-шуму, вони приберуть будь-які розмиття, щоб кожна сцена зберігала бездоганну чіткість, плавність та виразність.</p><ul><li>Побачте більше деталей, чи ви переглядаєте великі спортивні матчі або занурюєтеся в захоплююче проходження місій.</li><li>Режисерська подача без обробки Вибирайте режим режисера для перегляду фільмів у їхній оригінальній подачі без оптимізації роздільної здатності, частоти кадрів, співвідношення сторін, кольору та якості звуку.</li></ul><ul><li>Так ви зможете відчути власну атмосферу кожної сцени та найменшого кадру, щоб уловити особливий задум режисера.</li><li>Насичений колір.</li></ul><p>Живі деталі Комплексна підтримка всіх технологій HDR, включаючи Dolby Vision IQ, HDR 10+ Adaptive, HDR 10 та HLG, забезпечить кінематографічний контраст для всього, що ви дивитеся.</p><ul><li>Гнучко керуючи динамічним діапазоном для будь-якого контенту, цей телевізор подарує враження домашнього кінотеатру, переглядаєте фільми, спортивні трансляції або улюблені серіали.</li><li>Розумне масштабування до 4KТехнології просунулися далі для збереження неймовірної реалістичності сцен за допомогою потужного штучного інтелекту Hisense TV.</li></ul><ul><li>Динамічно підвищуючи чіткість будь-якого контенту до формату наближеного до 4K, цей телевізор забезпечить захоплюючу деталізацію як для сучасних кіноновинок, так і для легендарних фільмів, потокового контенту та ігор.</li><li>Жива атмосфера гри Коли ви переглядаєте спортивні ігри, Hisense TV включає інтелектуальний спортивний режим, що створює атмосферу стадіону у вітальні.</li></ul><ul><li>Встигніть помітити всі рухи гравців і насолоджуйтеся живим реалістичним звучанням, де виразно чути всі вигуки суддів і гуркіт вболівальників на трибунах, ніби ви знаходитесь в самому центрі подій.</li><li>Повна персоналізація геймінгу Вибирайте найкращі ігрові налаштування на панелі Game Bar, яка дозволить керувати продуктивністю в режимі реального часу.</li></ul><p>Регулюйте частоту кадрів, співвідношення сторін та інші параметри, а також відстежуйте всі деталі місій, насолоджуючись захоплюючим ігровим процесом на екрані телевізора Hisense.</p>]]></description_ua>
-<param name="Тип">Телевізор</param>
-<param name="Колір">Чорний</param>
-<param name="Bluetooth">Так</param>
-<param name="Wi-Fi">Так</param>
-<param name="Об&apos;єм оперативної пам&apos;яті">3 ГБ</param>
-<param name="Роздільна здатність відео">4K (3840 x 2160)</param>
-<param name="DVB-C">Так</param>
-<param name="DVB-S2">Так</param>
-<param name="DVB-T2">Так</param>
-<param name="SmartTV">Так</param>
-<param name="Частота розгортки екрана">120 Гц</param>
-<param name="DVB-S">Так</param>
-<param name="Вбудована пам&apos;ять">8 Гб</param>
-<param name="Діагональ екрана">75&quot;</param>
-<param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35724" available="true">
 <stock_quantity>10</stock_quantity>
@@ -106554,7 +106419,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35809" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>35750.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80125</categoryId>
@@ -106580,7 +106445,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35810" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>35750.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80125</categoryId>
@@ -107635,32 +107500,6 @@
 <param name="Встановлення">Підлогове</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
-<offer id="HT35893" available="true">
-<stock_quantity>2</stock_quantity>
-<price>2065.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80156</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000181291.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000181293.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000181294.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000181295.jpg</picture>
-<vendor>MPM</vendor>
-<article>MMR-20Z/C</article>
-<name>Миксер MPM MMR-20Z/C (MMR-20Z/C)</name>
-<name_ua>Міксер MPM MMR-20Z/C (MMR-20Z/C)</name_ua>
-<description><![CDATA[<p>Миксер MPM MMR-22Z/C - это мощный и универсальный прибор для вашей кухни.</p><ul><li>С его помощью вы с лёгкостью сможете взбить тесто, смешать сложные ингредиенты или приготовить вкусную сметану или крем.</li><li>Этот миксер рассчитан на стационарное использование и имеет конструкцию, которая предусматривает взбивание и замешивание в специальной пластиковой чаше.</li></ul><ul><li>В комплекте вы получаете две чаши объёмом 3 литра каждая, что делает его идеальным выбором для больших кулинарных проектов.</li><li>Благодаря мощности 750 Вт и наличию различных насадок, таких как венчик и крюки для теста, этот миксер легко справляется с любыми задачами на кухне.</li></ul><ul><li>Кроме того, он имеет турборежим и защиту двигателя от перегрева, что обеспечивает безопасность его эксплуатации.</li><li>Миксер MPM MMR-22Z/C поставляется в чёрном цвете, имеет вес 2.03 кг и комплектуется всем необходимым для начала работы: венчиками, крюками для теста.</li><li>Не упускайте возможность заказать этот функциональный и надёжный миксер, чтобы ваши кулинарные эксперименты стали ещё приятнее и проще!</li></ul>]]></description>
-<description_ua><![CDATA[<p>Міксер MPM MMR-22Z/C - це потужний та універсальний прилад для вашої кухні.</p><ul><li>З його допомогою ви з легкістю зможете взбити тісто, змішати складні інгредієнти або приготувати смачну сметану чи крем.</li><li>Цей міксер розрахований на стаціонарне використання і має конструкцію, яка передбачає збивання та замішування у спеціальній пластиковій чаші.</li></ul><ul><li>У комплекті ви отримуєте дві чаші об'ємом 3 літри кожна, що робить його ідеальним вибором для великих кулінарних проектів.</li><li>Завдяки потужності 750 Вт і наявності різних насадок, таких як вінчик і гаки для тіста, цей міксер легко справляється з будь-якими завданнями на кухні.</li></ul><ul><li>Крім того, він має турборежим і захист двигуна від перегріву, що забезпечує безпеку його експлуатації.</li><li>Міксер MPM MMR-22Z/C поставляється в чорному кольорі, має вагу 2.03 кг і комплектується всім необхідним для початку роботи: вінчиками, гаками для тіста.</li><li>Не втрачайте можливість замовити цей функціональний і надійний міксер, щоб ваші кулінарні експерименти стали ще приємнішими та простішими!</li></ul>]]></description_ua>
-<param name="Тип">Міксер</param>
-<param name="Колір">Чорний</param>
-<param name="Кількість швидкостей">2</param>
-<param name="Керування">Механічне</param>
-<param name="Матеріал корпусу">Пластик</param>
-<param name="Об&apos;єм чаші">3 л</param>
-<param name="Кількість насадок">2</param>
-<param name="Тип міксера">З чашею</param>
-<param name="Потужність">750Вт</param>
-<param name="Гарантія">12 місяців</param>
-</offer>
 <offer id="HT35897" available="true">
 <stock_quantity>38</stock_quantity>
 <price>265.00</price>
@@ -108400,7 +108239,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT36000" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>2707.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81229</categoryId>
@@ -109185,7 +109024,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT36046" available="true">
-<stock_quantity>30</stock_quantity>
+<stock_quantity>13</stock_quantity>
 <price>1291.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4634449</categoryId>
@@ -109642,33 +109481,6 @@
 <param name="Потужність">2700 Вт</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
-<offer id="HT36075" available="true">
-<stock_quantity>1</stock_quantity>
-<price>4738.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>81089</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185291.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185292.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185293.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185295.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185296.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185297.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185298.jpg</picture>
-<vendor>Philips</vendor>
-<article>NA120/00</article>
-<name>Мультипечь-фритюрница Philips NA120/00 (NA120/00)</name>
-<name_ua>Мультипіч-фритюрниця Philips NA120/00 (NA120/00)</name_ua>
-<description><![CDATA[<ul><li>Больше, чем мультипечь.</li><li>Это мультипечь Philips Ovi.</li><li>До 90% меньше добавленного жира Технология RapidAir – циркуляция горячего воздуха12-в-1 функций приготовления500+ рецептов в приложении HomeIDНа 50% быстрее и на 70% энергоэффективнее по сравнению с духовкой L размер — 4 порции (4.2 л)Технология RapidAir Технология RapidAir с уникальным запатентованным дизайном «starfish» (морская звезда) обеспечивает быструю циркуляцию горячего воздуха для приготовления вкусной еды, хрустящей сверху и нежной внутри, практически без масла.12 функций приготовления До 90% меньше добавленного жира Приготовление полезных и вкусных блюд с корочкой и без добавления жира, а только благодаря движению горячего воздуха.</li><li>Компактная конструкция идеально подойдет для любой кухни Контейнер 4.2 л вмещает до 500 г картофеля фри, 6 куриных голеней или 500 г овощей.</li><li>HomeIDВаш кулинарный партнер для бесконечного вдохновения.</li></ul><p>Добавьте мультипечь в приложение HomeID и получите доступ к 500+ пошаговых рецептов.</p>]]></description>
-<description_ua><![CDATA[<ul><li>Більше, ніж мультипіч.</li><li>Це мультипіч Philips Ovi.</li><li>До 90% менше доданого жиру Технологія RapidAir – циркуляція гарячого повітря12-в-1 функцій приготування500+ рецептів у застосунку HomeIDНа 50% швидше та на 70% енергоефективніше в порівнянні з духовкою L розмір — 4 порції (4.2 л)Технологія RapidAir Технологія RapidAir з унікальним запатентованим дизайном «starfish» (морська зірка) забезпечує швидку циркуляцію гарячого повітря для приготування смачної їжі, хрусткої зверху та ніжної усередині, практично без олії.12 функцій приготування До 90% менше доданого жиру Приготування корисних і смачних страв зі скоринкою і без додавання жиру, а тільки завдяки руху гарячого повітря.</li><li>Компактна конструкція ідеально підійде для будь-якої кухні Контейнер 4.2 л вміщає до 500 г картоплі фрі, 6 курячих гомілок або 500 г овочів.</li><li>HomeIDВаш кулінарний партнер для нескінченного натхнення.</li></ul><p>Додайте мультипіч у застосунок HomeID та отримайте доступ до 500+ покрокових рецептів.</p>]]></description_ua>
-<param name="Тип">Мультипіч-фритюрниця</param>
-<param name="Колір">Чорний</param>
-<param name="Покриття чаші">Антипригарне</param>
-<param name="Керування">Механічне</param>
-<param name="Матеріал корпусу">Пластик + метал</param>
-<param name="Температура нагріву">80 - 200°C</param>
-<param name="Потужність">1500 Вт</param>
-<param name="Гарантія">24 місяці</param>
-</offer>
 <offer id="HT36079" available="true">
 <stock_quantity>13</stock_quantity>
 <price>26625.00</price>
@@ -109699,7 +109511,7 @@
 <param name="Глибина">59 см</param>
 </offer>
 <offer id="HT36083" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>3283.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81234</categoryId>
@@ -110373,35 +110185,6 @@
 <param name="Висота">185 см</param>
 <param name="Глибина">59,5 см</param>
 <param name="Гарантія">24 місяці</param>
-</offer>
-<offer id="HT36135" available="true">
-<stock_quantity>1</stock_quantity>
-<price>28125.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80124</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000186373.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000186374.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000186377.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000186379.jpg</picture>
-<vendor>LG</vendor>
-<article>F2X5PS5W</article>
-<name>Стиральная машина LG F2X5PS5W (F2X5PS5W)</name>
-<name_ua>Пральна машина LG F2X5PS5W (F2X5PS5W)</name_ua>
-<description><![CDATA[<p>Стиральная машина LG F2X5PS5W — это современная узкая модель с фронтальной загрузкой, которая сочетает высокую эффективность стирки, интеллектуальные технологии и экономное потребление ресурсов.</p><ul><li>Благодаря загрузке до 8 кг белья и компактной глубине 47,5 см она станет отличным выбором для квартир и домов, где важно рационально использовать пространство без потери функциональности.</li><li>Модель оснащена инверторным двигателем Inverter Direct Drive с прямым приводом, который обеспечивает тихую работу, сниженный уровень вибрации и длительный срок службы.</li></ul><p>Технология AI DD автоматически определяет тип и вес тканей, подбирая оптимальные параметры стирки для более бережного ухода за вещами.</p><ul><li>Для быстрой и качественной очистки одежды предусмотрена функция TurboWash 360°, которая позволяет сократить продолжительность цикла без потери эффективности.</li><li>Технология Steam использует пар для более глубокой очистки тканей и уменьшения количества аллергенов, обеспечивая дополнительный комфорт во время стирки.</li></ul><p>Пользователям доступны 12 программ, среди которых AI Wash, быстрая стирка за 14 минут, TurboWash 39, режимы для спортивной одежды, шерсти, смешанных тканей и гипоаллергенная стирка.</p><ul><li>Функция «Добавить вещи» позволяет дозагрузить забытые вещи уже после запуска программы.</li><li>Благодаря поддержке LG ThinQ стиральной машиной можно управлять через Wi-Fi со смартфона, контролируя процесс стирки и используя дополнительные интеллектуальные возможности.</li></ul><p>Модель также оснащена системой контроля напряжения в диапазоне 174–400 В, автоматическим перезапуском после восстановления электропитания и разборным барабаном для более удобного обслуживания.</p><ul><li>Украинский язык панели управления и стильный черный люк делают использование еще комфортнее.</li><li>LG F2X5PS5W сочетает вместительный барабан на 58 литров, современные технологии ухода за одеждой, энергоэффективность класса А и удобное дистанционное управление, обеспечивая качественную стирку и комфортное использование каждый день.</li></ul>]]></description>
-<description_ua><![CDATA[<p>Пральна машина LG F2X5PS5W — це сучасна вузька модель із фронтальним завантаженням, яка поєднує високу ефективність прання, інтелектуальні технології та економне споживання ресурсів.</p><ul><li>Завдяки завантаженню до 8 кг білизни та компактній глибині 47,5 см вона стане чудовим вибором для квартир і будинків, де важливо раціонально використовувати простір без втрати функціональності.</li><li>Модель оснащена інверторним двигуном Inverter Direct Drive з прямим приводом, який забезпечує тиху роботу, зменшений рівень вібрації та тривалий термін служби.</li></ul><p>Технологія AI DD автоматично визначає тип і вагу тканин, підбираючи оптимальні параметри прання для більш дбайливого догляду за речами.</p><ul><li>Для швидкого та якісного очищення одягу передбачена функція TurboWash 360°, яка дозволяє скоротити тривалість циклу без втрати ефективності.</li><li>Технологія Steam використовує пару для глибшого очищення тканин і зменшення кількості алергенів, забезпечуючи додатковий комфорт під час прання.</li></ul><p>Користувачам доступні 12 програм, серед яких AI Wash, швидке прання за 14 хвилин, TurboWash 39, режими для спортивного одягу, вовни, змішаних тканин та гіпоалергенне прання.</p><ul><li>Функція «Додати речі» дозволяє дозавантажити забуті речі вже після запуску програми.</li><li>Завдяки підтримці LG ThinQ пральною машиною можна керувати через Wi-Fi зі смартфона, контролюючи процес прання та використовуючи додаткові інтелектуальні можливості.</li></ul><p>Модель також оснащена системою контролю напруги в діапазоні 174–400 В, автоматичним перезапуском після відновлення електроживлення та розбірним барабаном для зручнішого обслуговування.</p><ul><li>Українська мова панелі керування та стильний чорний люк роблять використання ще комфортнішим.</li><li>LG F2X5PS5W поєднує місткий барабан на 58 літрів, сучасні технології догляду за одягом, енергоефективність класу А та зручне дистанційне керування, забезпечуючи якісне прання та комфортне користування кожного дня.</li></ul>]]></description_ua>
-<param name="Тип">Пральна машина</param>
-<param name="Колір">Білий</param>
-<param name="Ширина">60 см</param>
-<param name="Керування">Електронно-механічне</param>
-<param name="Клас енергоспоживання">А</param>
-<param name="Макс. швидкість віджиму">1200 об/хв</param>
-<param name="Тип двигуна">Інверторний</param>
-<param name="Привід">Прямий</param>
-<param name="Кількість програм">12</param>
-<param name="Вага">59 кг</param>
-<param name="Висота">85 см</param>
-<param name="Глибина">47,5 см</param>
-<param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT36138" available="true">
 <stock_quantity>2</stock_quantity>
@@ -111100,6 +110883,7 @@
 <categoryId>81089</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000188491.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000188492.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000188493.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000188494.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000188495.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000188496.jpg</picture>
@@ -112029,8 +111813,12 @@
 <price>29625.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000190052.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000190053.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000190054.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000190055.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000190056.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000190057.jpg</picture>
 <vendor>LG</vendor>
 <article>F2X5FS5W</article>
 <name>Стиральная машина LG F2X5FS5W (F2X5FS5W)</name>
@@ -112684,36 +112472,6 @@
 <param name="Глибина">52,2 см</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
-<offer id="HT36318" available="true">
-<stock_quantity>2</stock_quantity>
-<price>15188.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80163</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000190451.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000190452.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000190453.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000190454.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000190455.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000190456.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000190457.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000190458.jpg</picture>
-<vendor>Kenwood</vendor>
-<article>KHC29A.R0SI</article>
-<name>Кухонная машина Kenwood KHC29A.R0SI (KHC29A.R0SI)</name>
-<name_ua>Кухонна машина Kenwood KHC29A.R0SI (KHC29A.R0SI)</name_ua>
-<description><![CDATA[<p>Кухонная машина Prospero Plus — идеальный комбайн, если у вас мало места на кухне или вы только начинаете готовить. Усовершенствованная технология планетарной системы смешивания обеспечивает более высокую эффективность. Кухонная машина оснащена 3 приводами, что позволяет не только смешивать, взбивать и месить, но также использовать её как кухонный комбайн, мясорубку, блендер, центробежную соковыжималку или даже как соковыжималку для цитрусовых.</p><ul><li>А встроенные весы позволяют легко и точно взвешивать ингредиенты.</li><li>Встроенные весы с точностью до 1 грамма Встроенные весы EasyWeigh делают взвешивание лёгким и точным - с точностью до 1 гр.</li></ul><ul><li>Взвешивайте ингредиенты непосредственно в чаше или в насадке, например, в блендере или в кухонном комбайне.</li><li>Рабочая чаша 4,3 л В комплект поставки кухонной машины Kenwood входит большая чаша объёмом 4,3 л, благодаря которой использование большого количества ингредиентов больше не является проблемой.</li></ul><p>Чаша изготовлена из нержавеющей стали и чрезвычайно проста в использовании. Готовьте вкусные блюда для всей семьи и большой компании друзей.</p><ul><li>Ёмкость чаши достаточно велика, чтобы за раз взбить 10 яичных белков, замесить почти 1,5 кг более лёгкого теста или 900 г плотного теста.</li><li>Мощность до 1000 Вт в компактной машине Благодаря надёжному двигателю мощностью 1000 Вт планетарная кухонная машина Kenwood является простым и универсальным устройством.</li></ul><p>Набор насадок и практичных функций, таких как шесть настроек скорости, функция импульса и три привода, позволяют приготовить широкое разнообразие блюд и десертов.3 насадки из нержавеющей стали, которые можно мыть в посудомоечной машине: К-образная насадка – её дизайнерская форма является секретом идеальных результатов.</p><ul><li>Она позволит вам приготовить вкусные пирожные, например, бисквитные или песочные, печенье, конфеты, разнообразные начинки, пюре и многие другие блюда.</li><li>Венчик – непревзойдённый во взбивании сливок и приготовлении безе, суфле, пирожных, соусов и майонеза.</li></ul><p>Он аэрирует массы, придавая им лёгкую и пышную консистенцию.</p><ul><li>Смесь смешивается равномерно, независимо от количества ингредиентов.</li><li>Крюк для теста – быстро и эффективно замешивает тесто, например, для домашней пасты, пиццы, хлеба или пончиков.</li></ul><ul><li>Предотвращает чрезмерный подъём теста во время замешивания.</li><li>Мясорубка Благодаря прочной металлической конструкции корпуса мясорубка легко измельчает мясо, рыбу, твёрдый сыр, фрукты и овощи.</li></ul><p>Она поможет вам приготовить домашние паштеты, муссы, сосиски и разнообразные начинки.</p><ul><li>Насадка оснащена тремя решётками с диаметром отверстий: 3 мм, 4,5 мм и 8 мм и прочными стальными лезвиями.</li><li>Соковыжималка для цитрусовых Благодаря цитрус-прессу объёмом 600 мл.</li></ul><ul><li>Вы можете быстро и без усилий приготовить полезный свежевыжатый сок из цитрусовых: апельсинов, мандаринов, лимонов, лаймов, грейпфрута или помело.</li><li>Соковыжималка входит в комплект Используйте соковыжималку для приготовления ежедневной порции свежих соков из фруктов и овощей.</li></ul><p>Её чрезвычайно легко использовать и чистить.</p><ul><li>Отдельный контейнер для сока помогает поддерживать прибор в чистоте.</li><li>Стеклянный блендер 1,2 лЁмкость до 1,2 л и 4 лезвия из нержавеющей стали позволяют готовить большие порции, включая: освежающий фруктовый коктейль или овощной сок, смузи, пюре, соусы, супы, кремы или детские блюда.</li></ul><p>Кроме того, блендер легко и быстро крошит лёд.</p><ul><li>Изготовлен из стекла ThermoResist, устойчивого к высоким и низким температурам.</li><li>Кухонный комбайн объёмом 1,4 л Универсальный кухонный комбайн станет вашим верным помощником в самых сложных и трудоёмких кухонных задачах.</li></ul><p>Вы можете быстро и без усилий нарезать, измельчить или натереть как твёрдые, так и мягкие ингредиенты.</p><ul><li>Кухонный комбайн оснащён ножом для измельчения и набором из 3 режущих дисков из нержавеющей стали для измельчения и натирания.</li><li>Брызговик Крышка против брызг из стойкого к повреждениям и помутнению тритана идеально прилегает к чаше и голове кухонной машины, предотвращая разбрызгивание.</li></ul><p>Встроенное легко открывающееся окошко позволяет удобно добавлять ингредиенты во время работы.</p>]]></description>
-<description_ua><![CDATA[<p>Кухонна машина Prospero Plus — ідеальний комбайн, якщо у вас мало місця на кухні або ви тільки починаєте готувати. Вдосконалена технологія планетарної системи змішування забезпечує більш високу ефективність. Кухонна машина оснащена 3 приводами, що дозволяє не тільки змішувати, збивати і місити, але також може використовуватися її як кухонний комбайн, м'ясорубка, блендер, відцентрова соковижималка або навіть як соковижималка для цитрусових.</p><ul><li>А вбудовані ваги дозволяють легко і точно зважувати інгредієнти.</li><li>Вбудовані ваги з точністю до 1 граму Вбудовані ваги EasyWeigh роблять зважування легким і точним - з точністю до 1 гр.</li></ul><ul><li>Зважуйте інгредієнти безпосередньо в чаші або у насадці, наприклад, у блендері чи у кухонному комбайні.</li><li>Робоча чаша 4,3 л До комплекту постачання кухонної машини Kenwood входить велика чаша об'ємом 4,3 л, завдяки якій використання великої кількості інгредієнтів більше не є проблемою.</li></ul><p>Чаша виготовлена з нержавіючої сталі і надзвичайно проста у використанні. Готуйте смачні страви для всієї родини та великої компанії друзів.</p><ul><li>Ємність чаші достатньо велика, щоб за раз збити 10 яєчних білків, замісити майже 1,5 кг більш легкого тіста або 900 г щільного тіста.</li><li>Потужність до 1000 Вт в компактній машині Завдяки надійному двигуну потужністю 1000 Вт планетарна кухонна машина Kenwood є простим і універсальним пристроєм.</li></ul><p>Набір насадок і практичних функцій, таких як шість налаштувань швидкості, функція імпульсу та три приводи, дозволяють приготувати широке різноманіття страв і десертів.3 насадки з нержавіючої сталі, які можна мити в посудомийній машині: К-подібна насадка – її дизайнерська форма є секретом ідеальних результатів.</p><ul><li>Вона дозволить вам приготувати смачні тістечка, наприклад, бісквітні або пісочні, печиво, цукерки, різноманітні начинки, пюре та багато інших страв.</li><li>Вінчик – неперевершений у збиванні вершків і приготуванні безе, суфле, тістечок, соусів і майонезу.</li></ul><p>Він аерує маси, надаючи їм легку і пухку консистенцію.</p><ul><li>Суміш змішується рівномірно, незалежно від кількості інгредієнтів.</li><li>Гак для тіста – швидко та ефективно замішує тісто, наприклад, для домашньої пасти, піци, хліба чи пончиків.</li></ul><ul><li>Запобігає надмірному підйому тіста під час замішування.</li><li>М'ясорубка Завдяки міцній металевій конструкції корпусу, м'ясорубка легко подрібнює м'ясо, рибу, твердий сир, фрукти і овочі.</li></ul><p>Вона допоможе вам приготувати домашні паштети, муси, сосиски та різноманітні начинки.</p><ul><li>Насадка оснащена трьома решітками з діаметром отворів: 3 мм, 4,5 мм і 8 мм і міцними сталевими лезами.</li><li>Соковижималка для цитрусових Завдяки цитрус-пресу об'ємом 600 мл.</li></ul><ul><li>Ви можете швидко і без зусиль приготувати корисний свіжовичавлений сік з цитрусових: апельсинів, мандаринів, лимонів, лаймів, грейпфруту або помело.</li><li>Соковижималка входить у комплект Використовуйте соковижималку для приготування щоденної порції свіжих соків з фруктів і овочів.</li></ul><p>Її надзвичайно легко використовувати та чистити.</p><ul><li>Окремий контейнер для соку допомагає підтримувати прилад в чистоті.</li><li>Скляний блендер 1,2 л Ємність до 1,2 л і 4 леза з нержавіючої сталі дозволяють готувати великі порції, включаючи: освіжаючий фруктовий коктейль або овочевий сік, смузі, пюре, соуси, супи, креми або дитячі страви.</li></ul><p>Крім того, блендер легко та швидко кришить лід.</p><ul><li>Виготовлений зі скла ThermoResist, стійкого до високих і низьких температур.</li><li>Кухонний комбайн об'ємом 1,4 л Універсальний кухонний комбайн стане вашим вірним помічником у найскладніших і трудомістких кухонних завданнях.</li></ul><p>Ви можете швидко та без зусиль нарізати, подрібнити або натерти як тверді, так і м’які інгредієнти.</p><ul><li>Кухонний комбайн оснащений ножем для подрібнення та набором з 3 ріжучих дисків з нержавіючої сталі для подрібнення та натирання.</li><li>Бризковик Кришка проти бризок із стійкого до пошкоджень і тьмяності тритану ідеально прилягає до чаші та голови кухонної машини, запобігаючи розбризкуванню.</li></ul><p>Вбудоване віконце, що легко відкривається, дозволяє зручно додавати інгредієнти під час роботи.</p>]]></description_ua>
-<param name="Тип">Кухонна машина</param>
-<param name="Колір">Сірий</param>
-<param name="Кількість швидкостей">5</param>
-<param name="Ширина">26 см</param>
-<param name="Керування">Механічне</param>
-<param name="Матеріал корпусу">Метал та пластик</param>
-<param name="Ємність чаші">4,3 л</param>
-<param name="Потужність">1000 Вт</param>
-<param name="Вага">9.8 кг</param>
-<param name="Гарантія">24 місяці</param>
-</offer>
 <offer id="HT36319" available="true">
 <stock_quantity>1</stock_quantity>
 <price>27538.00</price>
@@ -112777,7 +112535,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT36322" available="true">
-<stock_quantity>10</stock_quantity>
+<stock_quantity>9</stock_quantity>
 <price>2654.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80161</categoryId>
@@ -114516,7 +114274,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT36404" available="true">
-<stock_quantity>64</stock_quantity>
+<stock_quantity>63</stock_quantity>
 <price>411.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -115825,7 +115583,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT9339" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>1384.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81227</categoryId>
@@ -118176,7 +117934,7 @@
 <param name="EAN">4894512022836</param>
 </offer>
 <offer id="DB00005454" available="true">
-<stock_quantity>15</stock_quantity>
+<stock_quantity>13</stock_quantity>
 <price>406.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -118847,7 +118605,7 @@
 <param name="EAN">690100044303</param>
 </offer>
 <offer id="DB00006442" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>1220.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -119314,7 +119072,7 @@
 <param name="Вид тварин">Собаки</param>
 <param name="EAN">7898574027416</param>
 </offer>
-<offer id="DB00007148" available="true">
+<offer id="DB00007148" available="false">
 <stock_quantity>3</stock_quantity>
 <price>833.00</price>
 <currencyId>UAH</currencyId>
@@ -119332,7 +119090,7 @@
 <param name="EAN">7898574026211</param>
 </offer>
 <offer id="DB00007149" available="true">
-<stock_quantity>20</stock_quantity>
+<stock_quantity>19</stock_quantity>
 <price>1897.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -119366,7 +119124,7 @@
 <param name="EAN">7898574026228</param>
 </offer>
 <offer id="DB00007151" available="true">
-<stock_quantity>11</stock_quantity>
+<stock_quantity>10</stock_quantity>
 <price>1880.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -119451,7 +119209,7 @@
 <param name="EAN">7898574026983</param>
 </offer>
 <offer id="DB00007156" available="true">
-<stock_quantity>93</stock_quantity>
+<stock_quantity>91</stock_quantity>
 <price>855.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -119553,7 +119311,7 @@
 <param name="EAN">7898574026242</param>
 </offer>
 <offer id="DB00007165" available="true">
-<stock_quantity>76</stock_quantity>
+<stock_quantity>75</stock_quantity>
 <price>855.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -119570,7 +119328,7 @@
 <param name="EAN">7898574026990</param>
 </offer>
 <offer id="DB00007166" available="true">
-<stock_quantity>12</stock_quantity>
+<stock_quantity>11</stock_quantity>
 <price>1880.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -119734,7 +119492,7 @@
 <param name="EAN">7898574024071</param>
 </offer>
 <offer id="DB00007178" available="true">
-<stock_quantity>30</stock_quantity>
+<stock_quantity>29</stock_quantity>
 <price>1418.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -119750,7 +119508,7 @@
 <param name="EAN">7898574024118</param>
 </offer>
 <offer id="DB00007179" available="true">
-<stock_quantity>74</stock_quantity>
+<stock_quantity>73</stock_quantity>
 <price>1439.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -119767,7 +119525,7 @@
 <param name="EAN">7898574024378</param>
 </offer>
 <offer id="DB00007180" available="true">
-<stock_quantity>64</stock_quantity>
+<stock_quantity>63</stock_quantity>
 <price>5040.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -119852,7 +119610,7 @@
 <param name="EAN">7898574024309</param>
 </offer>
 <offer id="DB00007185" available="true">
-<stock_quantity>75</stock_quantity>
+<stock_quantity>74</stock_quantity>
 <price>1594.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -119919,7 +119677,7 @@
 <param name="EAN">7898574024019</param>
 </offer>
 <offer id="DB00007189" available="true">
-<stock_quantity>86</stock_quantity>
+<stock_quantity>85</stock_quantity>
 <price>1470.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -119953,7 +119711,7 @@
 <param name="EAN">7898574027140</param>
 </offer>
 <offer id="DB00007191" available="true">
-<stock_quantity>68</stock_quantity>
+<stock_quantity>67</stock_quantity>
 <price>1509.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -119987,7 +119745,7 @@
 <param name="EAN">7898574024293</param>
 </offer>
 <offer id="DB00007193" available="true">
-<stock_quantity>97</stock_quantity>
+<stock_quantity>96</stock_quantity>
 <price>1822.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -120104,7 +119862,7 @@
 <param name="Розмір">S</param>
 </offer>
 <offer id="DB00007204" available="true">
-<stock_quantity>67</stock_quantity>
+<stock_quantity>65</stock_quantity>
 <price>819.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -120152,7 +119910,7 @@
 <param name="EAN">7898574027126</param>
 </offer>
 <offer id="DB00007207" available="true">
-<stock_quantity>27</stock_quantity>
+<stock_quantity>25</stock_quantity>
 <price>796.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -120168,7 +119926,7 @@
 <param name="EAN">7898574025184</param>
 </offer>
 <offer id="DB00007209" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>848.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -120280,7 +120038,7 @@
 <param name="EAN">7898574029243</param>
 </offer>
 <offer id="DB00007218" available="true">
-<stock_quantity>55</stock_quantity>
+<stock_quantity>54</stock_quantity>
 <price>766.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -120296,7 +120054,7 @@
 <param name="EAN">7898574026471</param>
 </offer>
 <offer id="DB00007219" available="true">
-<stock_quantity>50</stock_quantity>
+<stock_quantity>41</stock_quantity>
 <price>766.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -120312,7 +120070,7 @@
 <param name="EAN">7898574026808</param>
 </offer>
 <offer id="DB00007220" available="true">
-<stock_quantity>92</stock_quantity>
+<stock_quantity>91</stock_quantity>
 <price>766.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -120344,7 +120102,7 @@
 <param name="EAN">7898574026457</param>
 </offer>
 <offer id="DB00007222" available="true">
-<stock_quantity>25</stock_quantity>
+<stock_quantity>23</stock_quantity>
 <price>1921.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -120733,7 +120491,7 @@
 <param name="EAN">8031398000886</param>
 </offer>
 <offer id="DB00007276" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>617.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -120783,7 +120541,7 @@
 <param name="EAN">8031398128078</param>
 </offer>
 <offer id="DB00007282" available="true">
-<stock_quantity>74</stock_quantity>
+<stock_quantity>73</stock_quantity>
 <price>617.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -120868,7 +120626,7 @@
 <param name="EAN">8031398067469</param>
 </offer>
 <offer id="DB00007289" available="true">
-<stock_quantity>18</stock_quantity>
+<stock_quantity>17</stock_quantity>
 <price>649.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -120885,7 +120643,7 @@
 <param name="EAN">8031398067483</param>
 </offer>
 <offer id="DB00007290" available="true">
-<stock_quantity>40</stock_quantity>
+<stock_quantity>38</stock_quantity>
 <price>421.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -120918,7 +120676,7 @@
 <param name="EAN">8031398125404</param>
 </offer>
 <offer id="DB00007293" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>333.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -120934,7 +120692,7 @@
 <param name="EAN">8031398128924</param>
 </offer>
 <offer id="DB00007294" available="true">
-<stock_quantity>16</stock_quantity>
+<stock_quantity>15</stock_quantity>
 <price>311.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -120966,7 +120724,7 @@
 <param name="EAN">8031398123134</param>
 </offer>
 <offer id="DB00007296" available="true">
-<stock_quantity>59</stock_quantity>
+<stock_quantity>55</stock_quantity>
 <price>311.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -121174,7 +120932,7 @@
 <param name="EAN">8031398253695</param>
 </offer>
 <offer id="DB00007319" available="true">
-<stock_quantity>27</stock_quantity>
+<stock_quantity>24</stock_quantity>
 <price>573.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4632096</categoryId>
@@ -121190,7 +120948,7 @@
 <param name="EAN">8031398252131</param>
 </offer>
 <offer id="DB00007320" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>573.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4632096</categoryId>
@@ -121206,7 +120964,7 @@
 <param name="EAN">8031398252087</param>
 </offer>
 <offer id="DB00007321" available="true">
-<stock_quantity>57</stock_quantity>
+<stock_quantity>55</stock_quantity>
 <price>573.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4632096</categoryId>
@@ -121238,7 +120996,7 @@
 <param name="EAN">8031398252117</param>
 </offer>
 <offer id="DB00007324" available="true">
-<stock_quantity>20</stock_quantity>
+<stock_quantity>18</stock_quantity>
 <price>573.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4632096</categoryId>
@@ -121254,7 +121012,7 @@
 <param name="EAN">8031398252124</param>
 </offer>
 <offer id="DB00007326" available="true">
-<stock_quantity>87</stock_quantity>
+<stock_quantity>86</stock_quantity>
 <price>554.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -121352,7 +121110,7 @@
 <param name="EAN">8031398252728</param>
 </offer>
 <offer id="DB00007340" available="true">
-<stock_quantity>51</stock_quantity>
+<stock_quantity>50</stock_quantity>
 <price>512.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -121512,7 +121270,7 @@
 <param name="EAN">8031398123455</param>
 </offer>
 <offer id="DB00007362" available="true">
-<stock_quantity>59</stock_quantity>
+<stock_quantity>58</stock_quantity>
 <price>549.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>196466</categoryId>
@@ -121576,7 +121334,7 @@
 <param name="EAN">8031398125510</param>
 </offer>
 <offer id="DB00007370" available="true">
-<stock_quantity>60</stock_quantity>
+<stock_quantity>59</stock_quantity>
 <price>2170.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -121774,7 +121532,7 @@
 <param name="EAN">4820266800871</param>
 </offer>
 <offer id="DB00007610" available="true">
-<stock_quantity>19</stock_quantity>
+<stock_quantity>17</stock_quantity>
 <price>400.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675022</categoryId>
@@ -121790,7 +121548,7 @@
 <param name="EAN">4820266800895</param>
 </offer>
 <offer id="DB00007612" available="true">
-<stock_quantity>35</stock_quantity>
+<stock_quantity>33</stock_quantity>
 <price>680.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675022</categoryId>
@@ -121838,7 +121596,7 @@
 <param name="EAN">4820266800949</param>
 </offer>
 <offer id="DB00007615" available="true">
-<stock_quantity>22</stock_quantity>
+<stock_quantity>20</stock_quantity>
 <price>550.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675022</categoryId>
@@ -122360,7 +122118,7 @@
 <param name="EAN">4820266800314</param>
 </offer>
 <offer id="DB00007664" available="true">
-<stock_quantity>63</stock_quantity>
+<stock_quantity>59</stock_quantity>
 <price>221.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675022</categoryId>
@@ -122390,7 +122148,7 @@
 <param name="EAN">4820266800239</param>
 </offer>
 <offer id="DB00007669" available="true">
-<stock_quantity>39</stock_quantity>
+<stock_quantity>36</stock_quantity>
 <price>146.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675022</categoryId>
@@ -123699,7 +123457,7 @@
 <param name="EAN">4820266800031</param>
 </offer>
 <offer id="DB00008282" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>341.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>301871</categoryId>
@@ -124970,7 +124728,7 @@
 <param name="EAN">8031398125527</param>
 </offer>
 <offer id="DB00010063" available="true">
-<stock_quantity>15</stock_quantity>
+<stock_quantity>13</stock_quantity>
 <price>358.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -125363,7 +125121,7 @@
 <param name="EAN">8031398253794</param>
 </offer>
 <offer id="DB00010337" available="true">
-<stock_quantity>22</stock_quantity>
+<stock_quantity>19</stock_quantity>
 <price>816.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
