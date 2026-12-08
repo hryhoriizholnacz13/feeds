@@ -98342,9 +98342,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT29242" available="true">
+<offer id="HT29242" available="false">
 <price>1300.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="98">Електрочайники</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000007432_Kettle-Zelmer-ZCK7617B-2.jpg</picture>
 <name lang="ua">Чайник Zelmer ZCK7617B</name>
@@ -100689,9 +100689,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT31388" available="true">
+<offer id="HT31388" available="false">
 <price>3438.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="87">Пилососи</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000012825_421048758.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000012825_421048760.jpg</picture>
@@ -112671,9 +112671,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT35284" available="true">
+<offer id="HT35284" available="false">
 <price>399.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="98">Електрочайники</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171912.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171913.jpg</picture>
@@ -114906,9 +114906,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT35723" available="true">
+<offer id="HT35723" available="false">
 <price>75075.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="161">Телевізори</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000178783.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000178784.jpg</picture>
@@ -118410,9 +118410,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT36318" available="true">
+<offer id="HT36318" available="false">
 <price>16707.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="9128">Кухонні машини</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000190451.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000190452.jpg</picture>
