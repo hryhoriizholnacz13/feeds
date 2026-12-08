@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-08 06:50">
+<yml_catalog date="2026-12-08 08:05">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -1050,11 +1050,11 @@
 <currencyId>UAH</currencyId>
 <categoryId>4675996</categoryId>
 <picture>https://www.zoobaza.com.ua/content/images/22/1208x800l80mc0/15868802332302.jpeg</picture>
-<picture>https://www.zoobaza.com.ua/content/images/22/1208x800l80mc0/55664793081666.jpeg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/22/1208x800l80mc0/45458269076068.jpeg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/22/1024x994l80mc0/49502279860025.jpeg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3471-1.jpg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/22/1208x800l80mc0/49685940271155.jpeg</picture>
+<picture>https://www.zoobaza.com.ua/content/images/22/1208x800l80mc0/55664793081666.jpeg</picture>
 <vendor>ЗооБаза</vendor>
 <article>303615</article>
 <name>Сумка-переноска ЗооБаза Лежебока 23х40х34 синий (303615)</name>
@@ -24184,7 +24184,6 @@
 <price>43680.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675999</categoryId>
-<picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/3.png?v=1769083836</picture>
 <picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/1.png?v=1769083836</picture>
 <picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/4_dd31b649-a2df-44fb-b645-5fc94cc12ed3.png?v=1769034324</picture>
 <picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/5_f9c482ca-b293-4a99-87bb-f932757ec262.png?v=1769034324</picture>
@@ -24225,10 +24224,8 @@
 <categoryId>4675999</categoryId>
 <picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/9.png?v=1769118368</picture>
 <picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/8_728c1c45-7372-4573-a9ae-ab8eb16e84bc.png?v=1769118368</picture>
-<picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/10_817193ba-82bc-4d1f-aac6-aa580a5426fe.png?v=1769118368</picture>
 <picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/11_ac3eca4f-89ca-4265-8715-b2ec32f8f22d.png?v=1769118368</picture>
 <picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/12_cceaa383-c57b-45d4-b832-20e9f8fde4b8.png?v=1769118368</picture>
-<picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/7.png?v=1769034323</picture>
 <vendor>PAWEAREA</vendor>
 <name>Лежак-диван PAWEAREA Heritage Leather Bed L 76х106х20 зеленый</name>
 <name_ua>Лежак-диван PAWEAREA Heritage Leather Bed L 76х106х20 зелений</name_ua>
@@ -24289,7 +24286,6 @@
 <price>24440.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675999</categoryId>
-<picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/3.png?v=1769083836</picture>
 <picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/1.png?v=1769083836</picture>
 <picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/4_dd31b649-a2df-44fb-b645-5fc94cc12ed3.png?v=1769034324</picture>
 <picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/5_f9c482ca-b293-4a99-87bb-f932757ec262.png?v=1769034324</picture>
@@ -24330,10 +24326,8 @@
 <categoryId>4675999</categoryId>
 <picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/9.png?v=1769118368</picture>
 <picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/8_728c1c45-7372-4573-a9ae-ab8eb16e84bc.png?v=1769118368</picture>
-<picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/10_817193ba-82bc-4d1f-aac6-aa580a5426fe.png?v=1769118368</picture>
 <picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/11_ac3eca4f-89ca-4265-8715-b2ec32f8f22d.png?v=1769118368</picture>
 <picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/12_cceaa383-c57b-45d4-b832-20e9f8fde4b8.png?v=1769118368</picture>
-<picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/7.png?v=1769034323</picture>
 <vendor>PAWEAREA</vendor>
 <name>Лежак-диван PAWEAREA Heritage Leather Bed M 56х66х18 зеленый</name>
 <name_ua>Лежак-диван PAWEAREA Heritage Leather Bed M 56х66х18 зелений</name_ua>
@@ -78698,7 +78692,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT17115" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>6</stock_quantity>
 <price>431.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -80772,7 +80766,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT23625" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>5494.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80131</categoryId>
@@ -83215,35 +83209,6 @@
 <param name="Розмір">10 х 10 х 5 см</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
-<offer id="HT28374" available="true">
-<stock_quantity>1</stock_quantity>
-<price>6113.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80154</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_357b695a-7b8a-11e8-ac10-8c89a59571bd.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_357b695a-7b8a-11e8-ac10-8c89a59571bd.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_357b695a-7b8a-11e8-ac10-8c89a59571bd.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_357b695a-7b8a-11e8-ac10-8c89a59571bd.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000001114_362851708.jpg</picture>
-<vendor>Gorenje</vendor>
-<article>BM1600WG</article>
-<name>Хлебопечь Gorenje BM1600WG (BM1600WG)</name>
-<name_ua>Хлібопіч Gorenje BM1600WG (BM1600WG)</name_ua>
-<description><![CDATA[<p>Для утреннего угощения Предлагаем вам просыпаться не от звука назойливого будильника, а благодаря аромату свежеиспеченного хлеба. С функцией отложенного старта до 15 часов вы можете подстроить время приготовления таким образом, чтобы утром побаловать себя свежей выпечкой. Просто заранее добавьте необходимые ингредиенты в хлебопечку, выберите нужную программу и время отсрочки старта. Для ваших потребностей Gorenje заботится о тех, кому необходимо употреблять безглютеновую выпечку. Специальная программа настроена таким образом, чтобы обеспечить отличные результаты, ведь выпечка без глютена требует больше времени для расстойки теста и более длительного выпекания. Максимальный вес хлеба-1600 г Теперь выпекать хлеб для всей семьи намного проще. С новой моделью хлебопечи от Gorenje вес хлеба может достигать 1600 г, что удобно для большой семьи. Радуйте близких ароматной выпечкой каждый день. Умеренная, средняя, тёмная? Выбирай необходимую степень подрумянивания и наслаждайся свежеиспечённым хлебом с хрустящей корочкой. До 1 часа После окончания программы приготовления ваша хлебопечь ещё будет удерживать изделие в тепле в течение часа. 16 установленных программ приготовления Можно выбрать среди программ выпечки цельнозернового хлеба, французского, белого и других автоматических программ, специально установленных для удобного использования. До 15 часов Поместите все ингредиенты в ведёрко хлебопечки, установите желаемое время начала приготовления в зависимости от того, когда вы хотите получить свежую выпечку.</p>]]></description>
-<description_ua><![CDATA[<p>Для вранішнього частування Пропонуємо вам прокидатись не від звуку настирливого будильника, а завдяки аромату свіжоспеченого хліба. З функцією відкладеного старту до 15 годин, ви можете підлаштувати час приготування таким чином, щоб вранці побалувати себе свіжою випічкою. Просто заздалегідь додайте необхідні інгредієнти в хлібопічку, виберіть потрібну програму і час відстрочки старту. Для ваших потреб Gorenje піклується про тих, кому необхідно споживати безглютенову випічку. Спеціальна програма налаштована таким чином, щоб забезпечити відмінні результати, адже випічка без глютену потребує більше часу для відстоювання тіста та довшого випікання. Максимальна вага хлібини-1600 г Відтепер випікати хліб для всієї родини набагато простіше. З новою моделлю хлібопічки від Gorenje вага хлібини може досягати 1600 г, що зручно для великої родини. Радуйте рідних ароматною випічкою кожен день. Помірна, середня, темна? Обирай необхідну ступінь підрум'янення та насолоджуйся свіжоспеченим хлібом з хрусткою скоринкою. До 1 години Після закінчення програми приготування ваша хлібопіч ще утримуватиме виріб у теплі протягом години. 16 встановлених програм приготування Можна обрати серед програм випікання цільнозернового хліба, французького, білого та інших автоматичних програм, спеціально встановлених для зручного користування. До 15 годин Помістіть всі інгредієнти у відерце хлібопічки, встановіть бажаний час початку приготування в залежності від того, коли ви бажаєте отримати свіжу випічку.</p>]]></description_ua>
-<param name="Тип">Хлібопіч</param>
-<param name="Колір">Білий</param>
-<param name="Призначення">Побутове</param>
-<param name="Споживана потужність">850 Вт</param>
-<param name="Тип управління">Кнопкове</param>
-<param name="Матеріал корпусу">Пластик</param>
-<param name="Кількість програм приготування">16</param>
-<param name="Відстрочка старту">До 15 годин</param>
-<param name="Максимальна вага випічки">1600 г</param>
-<param name="Вага">7,2 кг</param>
-<param name="Розмір">30.7 х 41 х 26.8 см</param>
-<param name="Гарантія">24 місяці</param>
-</offer>
 <offer id="HT28375" available="true">
 <stock_quantity>4</stock_quantity>
 <price>4381.00</price>
@@ -83735,31 +83700,6 @@
 <param name="Кількість температурних режимів">6</param>
 <param name="Вага">1.52 кг</param>
 <param name="Розмір">26,8 х 16,4 х 17,8 см</param>
-<param name="Гарантія">12 місяців</param>
-</offer>
-<offer id="HT29546" available="true">
-<stock_quantity>1</stock_quantity>
-<price>728.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>3495687</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000010978_lr-027-84_1.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000010978_225957974.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000010978_225957979.jpg</picture>
-<vendor>MPM</vendor>
-<article>LR-027-86</article>
-<name>Машинка для удаления катышков MPM LR-027-86 (LR-027-86)</name>
-<name_ua>Машинка для видалення катишків MPM LR-027-86 (LR-027-86)</name_ua>
-<description><![CDATA[<p>Позаботьтесь о своей одежде и наслаждайтесь ее хорошим состоянием в течение долгих лет. Многие материалы быстро сваливаются, и на них появляются непривлекательные узелки. Благодаря машинке для одежды LR-027-86 вы можете забыть об этом. Обновление одежды Машинка LR-027-86 — это компактное устройство, которое служит для стрижки ворса и узелков, разглаживает материал и устраняет его сваливание.</p><ul><li>Устройство подходит для всех видов тканей, а три высоты стрижки позволяют настроить длину стрижки для каждого материала.</li><li>С машинкой LR-027-86 ваша одежда будет выглядеть как новая дольше.</li></ul><p>Функции служит для стрижки ворса и узелков разглаживает материал и устраняет сваливание подходит для всех видов тканей 3 уровня регулировки высоты стрижки аккумуляторное питание, встроенное зарядное устройство.</p>]]></description>
-<description_ua><![CDATA[<p>Подбайте про свій одяг і насолоджуйтеся його хорошим станом протягом довгих років. Багато матеріалів швидко звалюються і на них з'являються непривабливі вузлики. Завдяки машинці для одягу LR-027-86 ви можете забути про це. Оновлення одягу Машинка LR-027-86 — це компактний пристрій, який служить для стрижки ворсу і вузликів, вигладжує матеріал і усуває його звалювання.</p><ul><li>Пристрій підходить для всіх видів тканин, а три висоти стрижки дозволяють налаштувати довжину стрижки для кожного матеріалу.</li><li>З машинкою LR-027-86 ваш одяг виглядатиме як новий довше.</li></ul><p>Функції служить для стрижки ворсу і вузликів вигладжує матеріал і усуває звалювання підходить для всіх видів тканин 3 рівні регулювання висоти стрижки акумуляторне живлення, вбудований зарядний пристрій.</p>]]></description_ua>
-<param name="Тип">Машинка для видалення катишків</param>
-<param name="Колір">Білий з чорним</param>
-<param name="Споживана потужність">4 Вт</param>
-<param name="Час зарядки">2 год</param>
-<param name="Матеріал корпусу">Пластик</param>
-<param name="Джерело живлення">Акумулятор</param>
-<param name="Час роботи на одному заряді">30 хв</param>
-<param name="Вага">0,32 кг</param>
-<param name="Розмір">12 × 13,5 × 7 см</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT29550" available="true">
@@ -87525,7 +87465,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT31433" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>788.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80145</categoryId>
@@ -87640,7 +87580,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT31549" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>1496.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80156</categoryId>
@@ -88747,7 +88687,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT32067" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>4858.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4631249</categoryId>
@@ -90977,7 +90917,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT32747" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>1933.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4626766</categoryId>
@@ -91833,27 +91773,6 @@
 <param name="Підключення">Bluetooth</param>
 <param name="Час роботи на одному заряді">4 год</param>
 <param name="Гарантія">6 місяців</param>
-</offer>
-<offer id="HT33169" available="true">
-<stock_quantity>1</stock_quantity>
-<price>695.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>4626772</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000014606_228_2817_0_1_IKBQJc.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000014606_228_2817_0_1_gmPfPV.jpg</picture>
-<vendor>Maxmark</vendor>
-<article>MK-S3701</article>
-<name>Ковш Maxmark MK-S3701 (MK-S3701)</name>
-<name_ua>Ковш Maxmark MK-S3701 (MK-S3701)</name_ua>
-<description><![CDATA[<p>Ковш с крышкой Maxmark MK-S3701 является идеальным выбором для тех, кто ценит высокое качество и удобство в процессе приготовления пищи. Этот ковш имеет объем 1,5 литра и диаметр 16 см, что позволяет удобно готовить порционные блюда, супы или соусы. Изготовленный из нержавеющей стали, он гарантирует долговечность и устойчивость к коррозии, что делает его надежным инструментом на кухне. Стальная ручка обеспечивает удобное удержание и позволяет безопасно использовать ковш во время готовки. Ковш также оснащен специальным отверстием для подвеса, которое позволяет удобно хранить его на кухне. Благодаря крышке этот ковш также обеспечивает сохранение тепла и ускоряет процесс приготовления пищи. Ковш Maxmark совместим со всеми типами плит, в частности газовыми, индукционными и электрическими, что делает его универсальным в использовании. Идеальный для повседневного пользования, он станет надежным помощником в приготовлении разнообразных блюд.</p>]]></description>
-<description_ua><![CDATA[<p>Ківш з кришкою Maxmark MK-S3701 є ідеальним вибором для тих, хто цінує високу якість та зручність у процесі приготування їжі. Цей ківш має об'єм 1,5 літра та діаметр 16 см, що дозволяє зручно готувати порційні страви, супи або соуси. Виготовлений з нержавіючої сталі, він гарантує довговічність і стійкість до корозії, що робить його надійним інструментом на кухні. Сталева ручка забезпечує зручне тримання і дозволяє безпечно використовувати ківш під час готування. Ківш також оснащений спеціальним отвором для підвісу, що дозволяє зручно зберігати його на кухні. Завдяки кришці, цей ківш також забезпечує збереження тепла і прискорює процес приготування їжі. Ківш Maxmark сумісний з усіма типами плит, зокрема газовими, індукційними та електричними, що робить його універсальним у використанні. Ідеальний для повсякденного користування, він стане надійним помічником у приготуванні різноманітних страв.</p>]]></description_ua>
-<param name="Тип">Ковш</param>
-<param name="Колір">Нержавіюча сталь</param>
-<param name="Об`єм">1.5 л</param>
-<param name="Матеріал корпусу">Нержавіюча сталь</param>
-<param name="Діаметр">16 см</param>
-<param name="Розмір">10,5 х 16 см</param>
-<param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT33170" available="true">
 <stock_quantity>6</stock_quantity>
@@ -105469,7 +105388,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35712" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>11550.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80037</categoryId>
@@ -110456,7 +110375,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT36135" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>28125.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -111954,7 +111873,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT36238" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>4322.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80162</categoryId>
