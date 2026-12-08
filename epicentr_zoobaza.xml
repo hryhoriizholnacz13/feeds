@@ -95800,9 +95800,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT23348" available="true">
+<offer id="HT23348" available="false">
 <price>2909.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="84">Витяжки</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000009385_297507925.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000009385_297507926.jpg</picture>
@@ -96144,9 +96144,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT23625" available="true">
+<offer id="HT23625" available="false">
 <price>6044.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="1619">Бойлери</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000001568_401166368.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000001568_401166370.jpg</picture>
@@ -100257,9 +100257,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT30821" available="true">
+<offer id="HT30821" available="false">
 <price>1705.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="3300">Набори ножів</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000012263_143447848.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000012263_7698479-1644575917.jpg</picture>
@@ -102001,9 +102001,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT31983" available="true">
+<offer id="HT31983" available="false">
 <price>626.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="1758">Сковорідки</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000013420_f_auto2.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000013420_f_auto1.jpg</picture>
@@ -102974,9 +102974,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT32116" available="false">
+<offer id="HT32116" available="true">
 <price>8292.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="82">Духові шафи</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000013553_5828491028_5828491028.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000013553_5828491029_5828491029.jpg</picture>
@@ -119093,9 +119093,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT36382" available="true">
+<offer id="HT36382" available="false">
 <price>17635.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="161">Телевізори</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000188602.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000188604.jpg</picture>
@@ -119550,9 +119550,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT4887" available="true">
+<offer id="HT4887" available="false">
 <price>1066.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="108">Ваги кухонні</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/36261955ad50fa26.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/7911ac761f74650a.jpg</picture>
