@@ -113347,9 +113347,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT35448" available="true">
+<offer id="HT35448" available="false">
 <price>1142.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="96">Кавомолки</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000174435.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000174436.jpg</picture>
@@ -123894,9 +123894,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT23690" available="false">
+<offer id="HT23690" available="true">
 <price>4950.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="1619">Бойлери</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_dbb1028f-286a-11e9-b847-8c89a59571bd.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000001755_411663512.jpg</picture>
