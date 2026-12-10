@@ -98649,9 +98649,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT29699" available="true">
+<offer id="HT29699" available="false">
 <price>12864.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="81">Кухонні плити</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000011132_7116285_5.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000011132_7116285_6%281%29.jpg</picture>
@@ -100839,9 +100839,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT31433" available="true">
+<offer id="HT31433" available="false">
 <price>750.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="107">Тостери</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_2b81d4fa-f715-11ee-8a5d-dc4a3e701323.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_2b81d4fa-f715-11ee-8a5d-dc4a3e701323.jpg</picture>
@@ -112606,9 +112606,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT35275" available="false">
+<offer id="HT35275" available="true">
 <price>3988.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="8750">Мультипечі</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171881.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171882.jpg</picture>
@@ -119029,9 +119029,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT36380" available="true">
+<offer id="HT36380" available="false">
 <price>36438.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="161">Телевізори</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185882.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185883.jpg</picture>
@@ -122849,9 +122849,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[2000000000008]]></param>
 </offer>
-<offer id="DB00010065" available="true">
+<offer id="DB00010065" available="false">
 <price>394.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7334">Шампуні для тварин</category>
 <picture>https://b2b.portal.dober-man.com.ua/gallery/product_gallery/zobrazhennya-2026-10-21-145507935-6ad8a82822e8b130819145.webp</picture>
 <name lang="ua">Шампунь для собак і котів Hydra Groomers X-Treme Ultra Deep Cleansing Shampoo 200 мл</name>
