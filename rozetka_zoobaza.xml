@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-11 18:51">
+<yml_catalog date="2026-12-11 20:05">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -78437,7 +78437,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT18486" available="true">
-<stock_quantity>21</stock_quantity>
+<stock_quantity>18</stock_quantity>
 <price>596.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81229</categoryId>
@@ -85793,7 +85793,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT31322" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>3885.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80140</categoryId>
@@ -96884,7 +96884,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT34905" available="true">
-<stock_quantity>12</stock_quantity>
+<stock_quantity>11</stock_quantity>
 <price>21313.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80141</categoryId>
@@ -102680,7 +102680,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT35591" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>7763.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80162</categoryId>
@@ -106603,7 +106603,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT36011" available="true">
-<stock_quantity>14</stock_quantity>
+<stock_quantity>9</stock_quantity>
 <price>146.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4652730</categoryId>
@@ -106620,7 +106620,7 @@
 <param name="Розмір">30x40 см</param>
 </offer>
 <offer id="HT36012" available="true">
-<stock_quantity>14</stock_quantity>
+<stock_quantity>9</stock_quantity>
 <price>179.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4652730</categoryId>
