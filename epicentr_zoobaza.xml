@@ -123010,9 +123010,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="DB00010124" available="true">
+<offer id="DB00010124" available="false">
 <price>536.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7335">Бальзами для тварин</category>
 <picture>https://b2b.portal.dober-man.com.ua/gallery/product_gallery/13-6a4fe25f336d1156197073.webp</picture>
 <name lang="ua">Розлив Hydra Collection William Galharde Conditioner - Кондиціонер для живлення та зволоження шерсті з ароматом ванілі, 200 мл</name>
