@@ -1112,6 +1112,7 @@
 <param paramcode="111" name="Ширина">23</param>
 <param paramcode="78" name="Колір виробника" valuecode="rty37clq">бірюзовий</param>
 <param paramcode="11387" name="Тип" valuecode="6afd490bd4c9b491bc398b9bb459c368">сумка переносна</param>
+<param paramcode="2481" name="Матеріал" valuecode="lbc3e3di">тканина</param>
 <param paramcode="width" name="Ширина"><![CDATA[250]]></param>
 <param paramcode="height" name="Висота"><![CDATA[360]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[420]]></param>
@@ -1137,6 +1138,7 @@
 <param paramcode="111" name="Ширина">23</param>
 <param paramcode="78" name="Колір виробника" valuecode="rty37clq">бірюзовий</param>
 <param paramcode="11387" name="Тип" valuecode="6afd490bd4c9b491bc398b9bb459c368">сумка переносна</param>
+<param paramcode="2481" name="Матеріал" valuecode="lbc3e3di">тканина</param>
 <param paramcode="width" name="Ширина"><![CDATA[250]]></param>
 <param paramcode="height" name="Висота"><![CDATA[330]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[370]]></param>
@@ -1167,6 +1169,7 @@
 <param paramcode="111" name="Ширина">23</param>
 <param paramcode="78" name="Колір виробника" valuecode="roiaf3xb">синій</param>
 <param paramcode="11387" name="Тип" valuecode="6afd490bd4c9b491bc398b9bb459c368">сумка переносна</param>
+<param paramcode="2481" name="Матеріал" valuecode="lbc3e3di">тканина</param>
 <param paramcode="width" name="Ширина"><![CDATA[250]]></param>
 <param paramcode="height" name="Висота"><![CDATA[360]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[420]]></param>
@@ -1197,6 +1200,7 @@
 <param paramcode="111" name="Ширина">23</param>
 <param paramcode="78" name="Колір виробника" valuecode="roiaf3xb">синій</param>
 <param paramcode="11387" name="Тип" valuecode="6afd490bd4c9b491bc398b9bb459c368">сумка переносна</param>
+<param paramcode="2481" name="Матеріал" valuecode="lbc3e3di">тканина</param>
 <param paramcode="width" name="Ширина"><![CDATA[250]]></param>
 <param paramcode="height" name="Висота"><![CDATA[330]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[370]]></param>
@@ -13804,6 +13808,7 @@
 <param paramcode="12479" name="Вага" valuecode="0147ec82e4875d42f6145d9dd656ce55">10 кг</param>
 <param paramcode="11357" name="Розмір" valuecode="58f875b9e149880d5fc48a426749888b">для усіх порід</param>
 <param paramcode="11323" name="Тип" valuecode="fa1442ff48f1626772e88ab8d5affb92">сухий корм</param>
+<param paramcode="11361" name="Призначення корму" valuecode="64616fdf65ff179097333a21e6bf66bd">основне годування</param>
 <param paramcode="2305" name="Вид упаковки" valuecode="57e249844e0d08ecf2d0406737c57775">мішок</param>
 <param paramcode="width" name="Ширина"><![CDATA[600]]></param>
 <param paramcode="height" name="Висота"><![CDATA[285]]></param>
@@ -13857,6 +13862,7 @@
 <param paramcode="11357" name="Розмір" valuecode="58f875b9e149880d5fc48a426749888b">для усіх порід</param>
 <param paramcode="11361" name="Призначення корму" valuecode="40719a49155e28022a1ab5c715b99e02">для виставкових і вибагливих кішок</param>
 <param paramcode="11322" name="Клас" valuecode="72657116936fe6b1920d6d7623f6d896">холістік</param>
+<param paramcode="11324" name="Вік" valuecode="002e4c36a8cffc6a8a3e2f35173d8a74">дорослі</param>
 <param paramcode="2305" name="Вид упаковки" valuecode="57e249844e0d08ecf2d0406737c57775">мішок</param>
 <param paramcode="width" name="Ширина"><![CDATA[600]]></param>
 <param paramcode="height" name="Висота"><![CDATA[285]]></param>
@@ -14333,6 +14339,7 @@
 <param paramcode="11357" name="Розмір" valuecode="58f875b9e149880d5fc48a426749888b">для усіх порід</param>
 <param paramcode="11322" name="Клас" valuecode="ea046dbc8d58499c0124e91a598d7b82">преміум</param>
 <param paramcode="11323" name="Тип" valuecode="fa1442ff48f1626772e88ab8d5affb92">сухий корм</param>
+<param paramcode="11361" name="Призначення корму" valuecode="64616fdf65ff179097333a21e6bf66bd">основне годування</param>
 <param paramcode="2305" name="Вид упаковки" valuecode="57e249844e0d08ecf2d0406737c57775">мішок</param>
 <param paramcode="width" name="Ширина"><![CDATA[400]]></param>
 <param paramcode="height" name="Висота"><![CDATA[285]]></param>
@@ -14362,6 +14369,7 @@
 <param paramcode="11323" name="Тип" valuecode="fa1442ff48f1626772e88ab8d5affb92">сухий корм</param>
 <param paramcode="12479" name="Вага" valuecode="56a581a260b66571c3926a0507eeac88">1,8 кг</param>
 <param paramcode="11357" name="Розмір" valuecode="58f875b9e149880d5fc48a426749888b">для усіх порід</param>
+<param paramcode="11361" name="Призначення корму" valuecode="64616fdf65ff179097333a21e6bf66bd">основне годування</param>
 <param paramcode="2305" name="Вид упаковки" valuecode="f0727564a8d022455c2e47fc3bb3f118">пачка</param>
 <param paramcode="width" name="Ширина"><![CDATA[340]]></param>
 <param paramcode="height" name="Висота"><![CDATA[98]]></param>
@@ -14390,6 +14398,7 @@
 <param paramcode="11323" name="Тип" valuecode="fa1442ff48f1626772e88ab8d5affb92">сухий корм</param>
 <param paramcode="12479" name="Вага" valuecode="0fc8d13a81563ad159dc8a457da40883">8 кг</param>
 <param paramcode="11357" name="Розмір" valuecode="58f875b9e149880d5fc48a426749888b">для усіх порід</param>
+<param paramcode="11361" name="Призначення корму" valuecode="64616fdf65ff179097333a21e6bf66bd">основне годування</param>
 <param paramcode="2305" name="Вид упаковки" valuecode="57e249844e0d08ecf2d0406737c57775">мішок</param>
 <param paramcode="width" name="Ширина"><![CDATA[400]]></param>
 <param paramcode="height" name="Висота"><![CDATA[285]]></param>
@@ -14419,6 +14428,7 @@
 <param paramcode="11361" name="Призначення корму" valuecode="64616fdf65ff179097333a21e6bf66bd">основне годування</param>
 <param paramcode="11322" name="Клас" valuecode="ea046dbc8d58499c0124e91a598d7b82">преміум</param>
 <param paramcode="11323" name="Тип" valuecode="fa1442ff48f1626772e88ab8d5affb92">сухий корм</param>
+<param paramcode="11324" name="Вік" valuecode="002e4c36a8cffc6a8a3e2f35173d8a74">дорослі</param>
 <param paramcode="2305" name="Вид упаковки" valuecode="f0727564a8d022455c2e47fc3bb3f118">пачка</param>
 <param paramcode="width" name="Ширина"><![CDATA[340]]></param>
 <param paramcode="height" name="Висота"><![CDATA[98]]></param>
@@ -14447,6 +14457,7 @@
 <param paramcode="11323" name="Тип" valuecode="fa1442ff48f1626772e88ab8d5affb92">сухий корм</param>
 <param paramcode="12479" name="Вага" valuecode="56a581a260b66571c3926a0507eeac88">1,8 кг</param>
 <param paramcode="11357" name="Розмір" valuecode="58f875b9e149880d5fc48a426749888b">для усіх порід</param>
+<param paramcode="11361" name="Призначення корму" valuecode="64616fdf65ff179097333a21e6bf66bd">основне годування</param>
 <param paramcode="2305" name="Вид упаковки" valuecode="f0727564a8d022455c2e47fc3bb3f118">пачка</param>
 <param paramcode="width" name="Ширина"><![CDATA[340]]></param>
 <param paramcode="height" name="Висота"><![CDATA[98]]></param>
@@ -14474,6 +14485,7 @@
 <param paramcode="12479" name="Вага" valuecode="0fc8d13a81563ad159dc8a457da40883">8 кг</param>
 <param paramcode="11357" name="Розмір" valuecode="58f875b9e149880d5fc48a426749888b">для усіх порід</param>
 <param paramcode="11322" name="Клас" valuecode="ea046dbc8d58499c0124e91a598d7b82">преміум</param>
+<param paramcode="11361" name="Призначення корму" valuecode="64616fdf65ff179097333a21e6bf66bd">основне годування</param>
 <param paramcode="2305" name="Вид упаковки" valuecode="57e249844e0d08ecf2d0406737c57775">мішок</param>
 <param paramcode="width" name="Ширина"><![CDATA[400]]></param>
 <param paramcode="height" name="Висота"><![CDATA[285]]></param>
@@ -14680,6 +14692,7 @@
 <param paramcode="12479" name="Вага" valuecode="1cf53a022441718bbd5be2c1f97e234e">400 г</param>
 <param paramcode="11357" name="Розмір" valuecode="58f875b9e149880d5fc48a426749888b">для усіх порід</param>
 <param paramcode="11322" name="Клас" valuecode="ea046dbc8d58499c0124e91a598d7b82">преміум</param>
+<param paramcode="11361" name="Призначення корму" valuecode="64616fdf65ff179097333a21e6bf66bd,c93104440b38f3646136518eea9bbcd7">основне годування,додаткове годування</param>
 <param paramcode="2305" name="Вид упаковки" valuecode="c8dde5ebc4c33250198aae8f5ff25aed">металева банка</param>
 <param paramcode="width" name="Ширина"><![CDATA[170]]></param>
 <param paramcode="height" name="Висота"><![CDATA[98]]></param>
@@ -14758,6 +14771,8 @@
 <param paramcode="11322" name="Клас" valuecode="7e660bbb7cfc61c1cbf5691e7632f19e">суперпреміум</param>
 <param paramcode="11357" name="Розмір" valuecode="e3d045c40679e25ef2e96d724eca500b,e713ead23059b45633de9f045beb5ca7">для середніх порід,для крупних порід</param>
 <param paramcode="6777" name="Порода" valuecode="88c189b6b3df67524ca0209887a55656">усі породи</param>
+<param paramcode="11323" name="Тип" valuecode="fa1442ff48f1626772e88ab8d5affb92">сухий корм</param>
+<param paramcode="2305" name="Вид упаковки" valuecode="f0727564a8d022455c2e47fc3bb3f118">пачка</param>
 <param paramcode="width" name="Ширина"><![CDATA[240]]></param>
 <param paramcode="height" name="Висота"><![CDATA[208]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[240]]></param>
@@ -14948,6 +14963,7 @@
 <param paramcode="11324" name="Вік" valuecode="204c3d0f8c4803405a376fd680e64d4f">цуценята</param>
 <param paramcode="6777" name="Порода" valuecode="88c189b6b3df67524ca0209887a55656">усі породи</param>
 <param paramcode="11357" name="Розмір" valuecode="58f875b9e149880d5fc48a426749888b">для усіх порід</param>
+<param paramcode="11322" name="Клас" valuecode="72657116936fe6b1920d6d7623f6d896">холістік</param>
 <param paramcode="2305" name="Вид упаковки" valuecode="57e249844e0d08ecf2d0406737c57775">мішок</param>
 <param paramcode="width" name="Ширина"><![CDATA[600]]></param>
 <param paramcode="height" name="Висота"><![CDATA[285]]></param>
@@ -15086,6 +15102,7 @@
 <param paramcode="11324" name="Вік" valuecode="002e4c36a8cffc6a8a3e2f35173d8a74">дорослі</param>
 <param paramcode="6777" name="Порода" valuecode="88c189b6b3df67524ca0209887a55656">усі породи</param>
 <param paramcode="11357" name="Розмір" valuecode="58f875b9e149880d5fc48a426749888b">для усіх порід</param>
+<param paramcode="11322" name="Клас" valuecode="72657116936fe6b1920d6d7623f6d896">холістік</param>
 <param paramcode="11323" name="Тип" valuecode="b01f89b12617aec40154ba0d67ccbc5f">напіввологий корм</param>
 <param paramcode="width" name="Ширина"><![CDATA[400]]></param>
 <param paramcode="height" name="Висота"><![CDATA[208]]></param>
@@ -15516,6 +15533,7 @@
 <param paramcode="6777" name="Порода" valuecode="88c189b6b3df67524ca0209887a55656">усі породи</param>
 <param paramcode="11357" name="Розмір" valuecode="58f875b9e149880d5fc48a426749888b">для усіх порід</param>
 <param paramcode="11322" name="Клас" valuecode="ea046dbc8d58499c0124e91a598d7b82">преміум</param>
+<param paramcode="11324" name="Вік" valuecode="002e4c36a8cffc6a8a3e2f35173d8a74">дорослі</param>
 <param paramcode="2305" name="Вид упаковки" valuecode="57e249844e0d08ecf2d0406737c57775">мішок</param>
 <param paramcode="width" name="Ширина"><![CDATA[600]]></param>
 <param paramcode="height" name="Висота"><![CDATA[285]]></param>
@@ -15844,6 +15862,7 @@
 <param paramcode="11361" name="Призначення корму" valuecode="64616fdf65ff179097333a21e6bf66bd">основне годування</param>
 <param paramcode="11322" name="Клас" valuecode="ea046dbc8d58499c0124e91a598d7b82">преміум</param>
 <param paramcode="11323" name="Тип" valuecode="fa1442ff48f1626772e88ab8d5affb92">сухий корм</param>
+<param paramcode="11324" name="Вік" valuecode="002e4c36a8cffc6a8a3e2f35173d8a74">дорослі</param>
 <param paramcode="2305" name="Вид упаковки" valuecode="57e249844e0d08ecf2d0406737c57775">мішок</param>
 <param paramcode="width" name="Ширина"><![CDATA[400]]></param>
 <param paramcode="height" name="Висота"><![CDATA[285]]></param>
@@ -22367,6 +22386,7 @@
 <param paramcode="10792" name="Розмір">21х39х24 см</param>
 <param paramcode="11383" name="Призначення" valuecode="8e72422642cdd1a133f7b91b740a334f">для всіх</param>
 <param paramcode="11387" name="Тип" valuecode="6afd490bd4c9b491bc398b9bb459c368">сумка переносна</param>
+<param paramcode="2481" name="Матеріал" valuecode="lbc3e3di">тканина</param>
 <param paramcode="78" name="Колір виробника" valuecode="hbrprb2v">різнокольоровий</param>
 <param paramcode="width" name="Ширина"><![CDATA[230]]></param>
 <param paramcode="height" name="Висота"><![CDATA[260]]></param>
@@ -22391,6 +22411,7 @@
 <param paramcode="10792" name="Розмір">27х46х28 см</param>
 <param paramcode="11383" name="Призначення" valuecode="8e72422642cdd1a133f7b91b740a334f">для всіх</param>
 <param paramcode="11387" name="Тип" valuecode="6afd490bd4c9b491bc398b9bb459c368">сумка переносна</param>
+<param paramcode="2481" name="Матеріал" valuecode="lbc3e3di">тканина</param>
 <param paramcode="78" name="Колір виробника" valuecode="hbrprb2v">різнокольоровий</param>
 <param paramcode="width" name="Ширина"><![CDATA[290]]></param>
 <param paramcode="height" name="Висота"><![CDATA[300]]></param>
@@ -22415,6 +22436,7 @@
 <param paramcode="10792" name="Розмір">31х50х32 см</param>
 <param paramcode="11383" name="Призначення" valuecode="8e72422642cdd1a133f7b91b740a334f">для всіх</param>
 <param paramcode="11387" name="Тип" valuecode="6afd490bd4c9b491bc398b9bb459c368">сумка переносна</param>
+<param paramcode="2481" name="Матеріал" valuecode="lbc3e3di">тканина</param>
 <param paramcode="78" name="Колір виробника" valuecode="hbrprb2v">різнокольоровий</param>
 <param paramcode="width" name="Ширина"><![CDATA[330]]></param>
 <param paramcode="height" name="Висота"><![CDATA[340]]></param>
@@ -22439,6 +22461,7 @@
 <param paramcode="10792" name="Розмір">36х55х35 см</param>
 <param paramcode="11383" name="Призначення" valuecode="8e72422642cdd1a133f7b91b740a334f">для всіх</param>
 <param paramcode="11387" name="Тип" valuecode="6afd490bd4c9b491bc398b9bb459c368">сумка переносна</param>
+<param paramcode="2481" name="Матеріал" valuecode="lbc3e3di">тканина</param>
 <param paramcode="78" name="Колір виробника" valuecode="hbrprb2v">різнокольоровий</param>
 <param paramcode="width" name="Ширина"><![CDATA[380]]></param>
 <param paramcode="height" name="Висота"><![CDATA[370]]></param>
@@ -22465,6 +22488,7 @@
 <param paramcode="111" name="Ширина">23</param>
 <param paramcode="78" name="Колір виробника" valuecode="hbrprb2v">різнокольоровий</param>
 <param paramcode="11387" name="Тип" valuecode="6afd490bd4c9b491bc398b9bb459c368">сумка переносна</param>
+<param paramcode="2481" name="Матеріал" valuecode="lbc3e3di">тканина</param>
 <param paramcode="width" name="Ширина"><![CDATA[250]]></param>
 <param paramcode="height" name="Висота"><![CDATA[330]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[370]]></param>
@@ -22490,6 +22514,7 @@
 <param paramcode="111" name="Ширина">23</param>
 <param paramcode="78" name="Колір виробника" valuecode="hbrprb2v">різнокольоровий</param>
 <param paramcode="11387" name="Тип" valuecode="6afd490bd4c9b491bc398b9bb459c368">сумка переносна</param>
+<param paramcode="2481" name="Матеріал" valuecode="lbc3e3di">тканина</param>
 <param paramcode="width" name="Ширина"><![CDATA[250]]></param>
 <param paramcode="height" name="Висота"><![CDATA[360]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[420]]></param>
@@ -22515,6 +22540,7 @@
 <param paramcode="111" name="Ширина">23</param>
 <param paramcode="78" name="Колір виробника" valuecode="hbrprb2v">різнокольоровий</param>
 <param paramcode="11387" name="Тип" valuecode="6afd490bd4c9b491bc398b9bb459c368">сумка переносна</param>
+<param paramcode="2481" name="Матеріал" valuecode="lbc3e3di">тканина</param>
 <param paramcode="width" name="Ширина"><![CDATA[250]]></param>
 <param paramcode="height" name="Висота"><![CDATA[330]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[370]]></param>
@@ -22540,6 +22566,7 @@
 <param paramcode="111" name="Ширина">23</param>
 <param paramcode="78" name="Колір виробника" valuecode="hbrprb2v">різнокольоровий</param>
 <param paramcode="11387" name="Тип" valuecode="6afd490bd4c9b491bc398b9bb459c368">сумка переносна</param>
+<param paramcode="2481" name="Матеріал" valuecode="lbc3e3di">тканина</param>
 <param paramcode="width" name="Ширина"><![CDATA[250]]></param>
 <param paramcode="height" name="Висота"><![CDATA[360]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[420]]></param>
@@ -22564,6 +22591,7 @@
 <param paramcode="78" name="Колір виробника" valuecode="5uooq3p5">червоний</param>
 <param paramcode="11383" name="Призначення" valuecode="8e72422642cdd1a133f7b91b740a334f">для всіх</param>
 <param paramcode="11387" name="Тип" valuecode="6afd490bd4c9b491bc398b9bb459c368">сумка переносна</param>
+<param paramcode="2481" name="Матеріал" valuecode="lbc3e3di">тканина</param>
 <param paramcode="width" name="Ширина"><![CDATA[240]]></param>
 <param paramcode="height" name="Висота"><![CDATA[290]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[360]]></param>
@@ -22588,6 +22616,7 @@
 <param paramcode="78" name="Колір виробника" valuecode="5uooq3p5">червоний</param>
 <param paramcode="11383" name="Призначення" valuecode="8e72422642cdd1a133f7b91b740a334f">для всіх</param>
 <param paramcode="11387" name="Тип" valuecode="6afd490bd4c9b491bc398b9bb459c368">сумка переносна</param>
+<param paramcode="2481" name="Матеріал" valuecode="lbc3e3di">тканина</param>
 <param paramcode="width" name="Ширина"><![CDATA[250]]></param>
 <param paramcode="height" name="Висота"><![CDATA[330]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[420]]></param>
@@ -22612,6 +22641,7 @@
 <param paramcode="78" name="Колір виробника" valuecode="zbjmtjbl">коричневий</param>
 <param paramcode="11383" name="Призначення" valuecode="8e72422642cdd1a133f7b91b740a334f">для всіх</param>
 <param paramcode="11387" name="Тип" valuecode="6afd490bd4c9b491bc398b9bb459c368">сумка переносна</param>
+<param paramcode="2481" name="Матеріал" valuecode="lbc3e3di">тканина</param>
 <param paramcode="width" name="Ширина"><![CDATA[240]]></param>
 <param paramcode="height" name="Висота"><![CDATA[290]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[360]]></param>
@@ -22636,6 +22666,7 @@
 <param paramcode="78" name="Колір виробника" valuecode="zbjmtjbl">коричневий</param>
 <param paramcode="11383" name="Призначення" valuecode="8e72422642cdd1a133f7b91b740a334f">для всіх</param>
 <param paramcode="11387" name="Тип" valuecode="6afd490bd4c9b491bc398b9bb459c368">сумка переносна</param>
+<param paramcode="2481" name="Матеріал" valuecode="lbc3e3di">тканина</param>
 <param paramcode="width" name="Ширина"><![CDATA[250]]></param>
 <param paramcode="height" name="Висота"><![CDATA[330]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[420]]></param>
@@ -22948,6 +22979,7 @@
 <param paramcode="10792" name="Розмір">16х26х30 см</param>
 <param paramcode="11383" name="Призначення" valuecode="8e72422642cdd1a133f7b91b740a334f">для всіх</param>
 <param paramcode="11387" name="Тип" valuecode="910033799bcf5a0ba4c00eaff3fab263">рюкзак</param>
+<param paramcode="2481" name="Матеріал" valuecode="lbc3e3di">тканина</param>
 <param paramcode="78" name="Колір виробника" valuecode="roiaf3xb">синій</param>
 <param paramcode="width" name="Ширина"><![CDATA[180]]></param>
 <param paramcode="height" name="Висота"><![CDATA[320]]></param>
@@ -22971,6 +23003,7 @@
 <param paramcode="10792" name="Розмір">20х30х33 см</param>
 <param paramcode="11383" name="Призначення" valuecode="8e72422642cdd1a133f7b91b740a334f">для всіх</param>
 <param paramcode="11387" name="Тип" valuecode="910033799bcf5a0ba4c00eaff3fab263">рюкзак</param>
+<param paramcode="2481" name="Матеріал" valuecode="lbc3e3di">тканина</param>
 <param paramcode="78" name="Колір виробника" valuecode="roiaf3xb">синій</param>
 <param paramcode="width" name="Ширина"><![CDATA[220]]></param>
 <param paramcode="height" name="Висота"><![CDATA[350]]></param>
@@ -22994,6 +23027,7 @@
 <param paramcode="10792" name="Розмір">25х35х40 см</param>
 <param paramcode="11383" name="Призначення" valuecode="8e72422642cdd1a133f7b91b740a334f">для всіх</param>
 <param paramcode="11387" name="Тип" valuecode="910033799bcf5a0ba4c00eaff3fab263">рюкзак</param>
+<param paramcode="2481" name="Матеріал" valuecode="lbc3e3di">тканина</param>
 <param paramcode="78" name="Колір виробника" valuecode="roiaf3xb">синій</param>
 <param paramcode="width" name="Ширина"><![CDATA[270]]></param>
 <param paramcode="height" name="Висота"><![CDATA[420]]></param>
@@ -25711,6 +25745,7 @@
 <param paramcode="11394" name="Тип" valuecode="a0770b24a1a7d5409b3b475af7c14936">лежак</param>
 <param paramcode="78" name="Колір виробника" valuecode="zbjmtjbl">коричневий</param>
 <param paramcode="11383" name="Призначення" valuecode="3c3a9247c867d2f7cfcc582bb0b7868f,e5c731a39b5b9cea0e5b85adab8d3a0d">для котів,для собак</param>
+<param paramcode="2481" name="Матеріал" valuecode="lbc3e3di">тканина</param>
 <param paramcode="width" name="Ширина"><![CDATA[450]]></param>
 <param paramcode="height" name="Висота"><![CDATA[150]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[450]]></param>
@@ -25736,6 +25771,7 @@
 <param paramcode="11394" name="Тип" valuecode="a0770b24a1a7d5409b3b475af7c14936">лежак</param>
 <param paramcode="78" name="Колір виробника" valuecode="zbjmtjbl">коричневий</param>
 <param paramcode="11383" name="Призначення" valuecode="3c3a9247c867d2f7cfcc582bb0b7868f,e5c731a39b5b9cea0e5b85adab8d3a0d">для котів,для собак</param>
+<param paramcode="2481" name="Матеріал" valuecode="lbc3e3di">тканина</param>
 <param paramcode="width" name="Ширина"><![CDATA[560]]></param>
 <param paramcode="height" name="Висота"><![CDATA[160]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[560]]></param>
@@ -25761,6 +25797,7 @@
 <param paramcode="11394" name="Тип" valuecode="a0770b24a1a7d5409b3b475af7c14936">лежак</param>
 <param paramcode="78" name="Колір виробника" valuecode="zbjmtjbl">коричневий</param>
 <param paramcode="11383" name="Призначення" valuecode="3c3a9247c867d2f7cfcc582bb0b7868f,e5c731a39b5b9cea0e5b85adab8d3a0d">для котів,для собак</param>
+<param paramcode="2481" name="Матеріал" valuecode="lbc3e3di">тканина</param>
 <param paramcode="width" name="Ширина"><![CDATA[620]]></param>
 <param paramcode="height" name="Висота"><![CDATA[170]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[620]]></param>
@@ -25786,6 +25823,7 @@
 <param paramcode="11394" name="Тип" valuecode="a0770b24a1a7d5409b3b475af7c14936">лежак</param>
 <param paramcode="78" name="Колір виробника" valuecode="gsyiryzw">сірий</param>
 <param paramcode="11383" name="Призначення" valuecode="3c3a9247c867d2f7cfcc582bb0b7868f,e5c731a39b5b9cea0e5b85adab8d3a0d">для котів,для собак</param>
+<param paramcode="2481" name="Матеріал" valuecode="lbc3e3di">тканина</param>
 <param paramcode="width" name="Ширина"><![CDATA[450]]></param>
 <param paramcode="height" name="Висота"><![CDATA[150]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[450]]></param>
@@ -25811,6 +25849,7 @@
 <param paramcode="11394" name="Тип" valuecode="a0770b24a1a7d5409b3b475af7c14936">лежак</param>
 <param paramcode="78" name="Колір виробника" valuecode="gsyiryzw">сірий</param>
 <param paramcode="11383" name="Призначення" valuecode="3c3a9247c867d2f7cfcc582bb0b7868f,e5c731a39b5b9cea0e5b85adab8d3a0d">для котів,для собак</param>
+<param paramcode="2481" name="Матеріал" valuecode="lbc3e3di">тканина</param>
 <param paramcode="width" name="Ширина"><![CDATA[560]]></param>
 <param paramcode="height" name="Висота"><![CDATA[160]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[560]]></param>
@@ -25836,6 +25875,7 @@
 <param paramcode="11394" name="Тип" valuecode="a0770b24a1a7d5409b3b475af7c14936">лежак</param>
 <param paramcode="78" name="Колір виробника" valuecode="gsyiryzw">сірий</param>
 <param paramcode="11383" name="Призначення" valuecode="3c3a9247c867d2f7cfcc582bb0b7868f,e5c731a39b5b9cea0e5b85adab8d3a0d">для котів,для собак</param>
+<param paramcode="2481" name="Матеріал" valuecode="lbc3e3di">тканина</param>
 <param paramcode="width" name="Ширина"><![CDATA[620]]></param>
 <param paramcode="height" name="Висота"><![CDATA[170]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[620]]></param>
@@ -25861,6 +25901,7 @@
 <param paramcode="11394" name="Тип" valuecode="a0770b24a1a7d5409b3b475af7c14936">лежак</param>
 <param paramcode="78" name="Колір виробника" valuecode="ct2lhsxt">фіолетовий</param>
 <param paramcode="11383" name="Призначення" valuecode="3c3a9247c867d2f7cfcc582bb0b7868f,e5c731a39b5b9cea0e5b85adab8d3a0d">для котів,для собак</param>
+<param paramcode="2481" name="Матеріал" valuecode="lbc3e3di">тканина</param>
 <param paramcode="width" name="Ширина"><![CDATA[450]]></param>
 <param paramcode="height" name="Висота"><![CDATA[150]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[450]]></param>
@@ -25886,6 +25927,7 @@
 <param paramcode="11394" name="Тип" valuecode="a0770b24a1a7d5409b3b475af7c14936">лежак</param>
 <param paramcode="78" name="Колір виробника" valuecode="ct2lhsxt">фіолетовий</param>
 <param paramcode="11383" name="Призначення" valuecode="3c3a9247c867d2f7cfcc582bb0b7868f,e5c731a39b5b9cea0e5b85adab8d3a0d">для котів,для собак</param>
+<param paramcode="2481" name="Матеріал" valuecode="lbc3e3di">тканина</param>
 <param paramcode="width" name="Ширина"><![CDATA[560]]></param>
 <param paramcode="height" name="Висота"><![CDATA[160]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[560]]></param>
@@ -25911,6 +25953,7 @@
 <param paramcode="11394" name="Тип" valuecode="a0770b24a1a7d5409b3b475af7c14936">лежак</param>
 <param paramcode="78" name="Колір виробника" valuecode="ct2lhsxt">фіолетовий</param>
 <param paramcode="11383" name="Призначення" valuecode="3c3a9247c867d2f7cfcc582bb0b7868f,e5c731a39b5b9cea0e5b85adab8d3a0d">для котів,для собак</param>
+<param paramcode="2481" name="Матеріал" valuecode="lbc3e3di">тканина</param>
 <param paramcode="width" name="Ширина"><![CDATA[620]]></param>
 <param paramcode="height" name="Висота"><![CDATA[170]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[620]]></param>
@@ -27381,6 +27424,7 @@
 <param paramcode="17268" name="Довжина" valuecode="6d8de75353e1913acadb98e66bc40fb7">61 - 70 см</param>
 <param paramcode="11394" name="Тип" valuecode="a0770b24a1a7d5409b3b475af7c14936">лежак</param>
 <param paramcode="11383" name="Призначення" valuecode="e5c731a39b5b9cea0e5b85adab8d3a0d,3c3a9247c867d2f7cfcc582bb0b7868f">для собак,для котів</param>
+<param paramcode="2481" name="Матеріал" valuecode="lbc3e3di">тканина</param>
 <param paramcode="78" name="Колір виробника" valuecode="685">темно-сірий</param>
 <param paramcode="width" name="Ширина"><![CDATA[520]]></param>
 <param paramcode="height" name="Висота"><![CDATA[140]]></param>
@@ -27406,6 +27450,7 @@
 <param paramcode="17268" name="Довжина" valuecode="01ad203634bf255b1ca7c34c8e89f191">71 - 80 см</param>
 <param paramcode="11394" name="Тип" valuecode="a0770b24a1a7d5409b3b475af7c14936">лежак</param>
 <param paramcode="11383" name="Призначення" valuecode="e5c731a39b5b9cea0e5b85adab8d3a0d,3c3a9247c867d2f7cfcc582bb0b7868f">для собак,для котів</param>
+<param paramcode="2481" name="Матеріал" valuecode="lbc3e3di">тканина</param>
 <param paramcode="78" name="Колір виробника" valuecode="685">темно-сірий</param>
 <param paramcode="width" name="Ширина"><![CDATA[620]]></param>
 <param paramcode="height" name="Висота"><![CDATA[140]]></param>
@@ -27431,6 +27476,7 @@
 <param paramcode="17268" name="Довжина" valuecode="c4cc7115cf04abe81cd2fca189390900">81 - 100 см</param>
 <param paramcode="11394" name="Тип" valuecode="a0770b24a1a7d5409b3b475af7c14936">лежак</param>
 <param paramcode="11383" name="Призначення" valuecode="e5c731a39b5b9cea0e5b85adab8d3a0d,3c3a9247c867d2f7cfcc582bb0b7868f">для собак,для котів</param>
+<param paramcode="2481" name="Матеріал" valuecode="lbc3e3di">тканина</param>
 <param paramcode="78" name="Колір виробника" valuecode="685">темно-сірий</param>
 <param paramcode="width" name="Ширина"><![CDATA[720]]></param>
 <param paramcode="height" name="Висота"><![CDATA[140]]></param>
@@ -27456,6 +27502,7 @@
 <param paramcode="17268" name="Довжина" valuecode="3d2db21fbc2f4135d372335e98061c2f">40 - 50 см</param>
 <param paramcode="11394" name="Тип" valuecode="a0770b24a1a7d5409b3b475af7c14936">лежак</param>
 <param paramcode="11383" name="Призначення" valuecode="e5c731a39b5b9cea0e5b85adab8d3a0d,3c3a9247c867d2f7cfcc582bb0b7868f">для собак,для котів</param>
+<param paramcode="2481" name="Матеріал" valuecode="lbc3e3di">тканина</param>
 <param paramcode="78" name="Колір виробника" valuecode="685">темно-сірий</param>
 <param paramcode="width" name="Ширина"><![CDATA[400]]></param>
 <param paramcode="height" name="Висота"><![CDATA[285]]></param>
@@ -27481,6 +27528,7 @@
 <param paramcode="17268" name="Довжина" valuecode="18a266b13f27c1a3c9bfbe1055ff2bd1">51 - 60 см</param>
 <param paramcode="11394" name="Тип" valuecode="a0770b24a1a7d5409b3b475af7c14936">лежак</param>
 <param paramcode="11383" name="Призначення" valuecode="e5c731a39b5b9cea0e5b85adab8d3a0d,3c3a9247c867d2f7cfcc582bb0b7868f">для собак,для котів</param>
+<param paramcode="2481" name="Матеріал" valuecode="lbc3e3di">тканина</param>
 <param paramcode="78" name="Колір виробника" valuecode="685">темно-сірий</param>
 <param paramcode="width" name="Ширина"><![CDATA[400]]></param>
 <param paramcode="height" name="Висота"><![CDATA[285]]></param>
@@ -27664,6 +27712,7 @@
 <param paramcode="11394" name="Тип" valuecode="a0770b24a1a7d5409b3b475af7c14936">лежак</param>
 <param paramcode="78" name="Колір виробника" valuecode="gsyiryzw">сірий</param>
 <param paramcode="11383" name="Призначення" valuecode="e5c731a39b5b9cea0e5b85adab8d3a0d,3c3a9247c867d2f7cfcc582bb0b7868f">для собак,для котів</param>
+<param paramcode="2481" name="Матеріал" valuecode="lbc3e3di">тканина</param>
 <param paramcode="width" name="Ширина"><![CDATA[420]]></param>
 <param paramcode="height" name="Висота"><![CDATA[70]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[520]]></param>
@@ -27690,6 +27739,7 @@
 <param paramcode="11394" name="Тип" valuecode="a0770b24a1a7d5409b3b475af7c14936">лежак</param>
 <param paramcode="78" name="Колір виробника" valuecode="gsyiryzw">сірий</param>
 <param paramcode="11383" name="Призначення" valuecode="e5c731a39b5b9cea0e5b85adab8d3a0d,3c3a9247c867d2f7cfcc582bb0b7868f">для собак,для котів</param>
+<param paramcode="2481" name="Матеріал" valuecode="lbc3e3di">тканина</param>
 <param paramcode="width" name="Ширина"><![CDATA[470]]></param>
 <param paramcode="height" name="Висота"><![CDATA[70]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[620]]></param>
@@ -54028,6 +54078,7 @@
 <param paramcode="11383" name="Призначення" valuecode="e5c731a39b5b9cea0e5b85adab8d3a0d">для собак</param>
 <param paramcode="78" name="Колір виробника" valuecode="u2rqrf0q">блакитний</param>
 <param paramcode="1120" name="Призначення" valuecode="32800b8b14187e11bd4fd5d4151c7140">для собак</param>
+<param paramcode="1098" name="Об&apos;єм">860</param>
 <param paramcode="11350" name="Вид посуду" valuecode="980d9a6fe93277c689fd04edf48dc4a9">миска</param>
 <param paramcode="2481" name="Матеріал" valuecode="0vwwxqee">силікон</param>
 <param paramcode="width" name="Ширина"><![CDATA[240]]></param>
@@ -73299,6 +73350,7 @@
 <param paramcode="12479" name="Вага" valuecode="998ade36b326ff42a4448be73c770a7c">85 г</param>
 <param paramcode="11357" name="Розмір" valuecode="58f875b9e149880d5fc48a426749888b">для усіх порід</param>
 <param paramcode="11361" name="Призначення корму" valuecode="64616fdf65ff179097333a21e6bf66bd">основне годування</param>
+<param paramcode="11324" name="Вік" valuecode="a8de94c00bfed5f6cad310daced5abed">для всіх</param>
 <param paramcode="2305" name="Вид упаковки" valuecode="c8dde5ebc4c33250198aae8f5ff25aed">металева банка</param>
 <param paramcode="width" name="Ширина"><![CDATA[170]]></param>
 <param paramcode="height" name="Висота"><![CDATA[98]]></param>
@@ -73780,6 +73832,7 @@
 <param paramcode="1120" name="Призначення" valuecode="32800b8b14187e11bd4fd5d4151c7140">для собак</param>
 <param paramcode="11350" name="Вид посуду" valuecode="7cee14a2285a253796a8b41ff8bb7de9">дорожня поїлка</param>
 <param paramcode="2481" name="Матеріал" valuecode="gqzbujpk,0vwwxqee">поліпропілен,силікон</param>
+<param paramcode="78" name="Колір виробника" valuecode="roiaf3xb">синій</param>
 <param paramcode="width" name="Ширина"><![CDATA[240]]></param>
 <param paramcode="height" name="Висота"><![CDATA[98]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[170]]></param>
@@ -92600,6 +92653,7 @@
 <param paramcode="11357" name="Розмір" valuecode="58f875b9e149880d5fc48a426749888b">для усіх порід</param>
 <param paramcode="11361" name="Призначення корму" valuecode="04cb6bdd2670323f1a400525f8028e8f">для кішок із дерматологічними захворюваннями</param>
 <param paramcode="11324" name="Вік" valuecode="002e4c36a8cffc6a8a3e2f35173d8a74">дорослі</param>
+<param paramcode="2305" name="Вид упаковки" valuecode="069372634d6bfc9211bca259e3daf01b">пауч</param>
 <param paramcode="width" name="Ширина"><![CDATA[20]]></param>
 <param paramcode="height" name="Висота"><![CDATA[140]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[90]]></param>
@@ -92839,6 +92893,7 @@
 <param paramcode="11357" name="Розмір" valuecode="58f875b9e149880d5fc48a426749888b">для усіх порід</param>
 <param paramcode="11361" name="Призначення корму" valuecode="64616fdf65ff179097333a21e6bf66bd">основне годування</param>
 <param paramcode="11324" name="Вік" valuecode="002e4c36a8cffc6a8a3e2f35173d8a74">дорослі</param>
+<param paramcode="2305" name="Вид упаковки" valuecode="069372634d6bfc9211bca259e3daf01b">пауч</param>
 <param paramcode="width" name="Ширина"><![CDATA[20]]></param>
 <param paramcode="height" name="Висота"><![CDATA[140]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[90]]></param>
@@ -93017,6 +93072,7 @@
 <param paramcode="12479" name="Вага" valuecode="998ade36b326ff42a4448be73c770a7c">85 г</param>
 <param paramcode="11357" name="Розмір" valuecode="58f875b9e149880d5fc48a426749888b">для усіх порід</param>
 <param paramcode="11361" name="Призначення корму" valuecode="64616fdf65ff179097333a21e6bf66bd">основне годування</param>
+<param paramcode="2305" name="Вид упаковки" valuecode="069372634d6bfc9211bca259e3daf01b">пауч</param>
 <param paramcode="width" name="Ширина"><![CDATA[20]]></param>
 <param paramcode="height" name="Висота"><![CDATA[140]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[90]]></param>
@@ -93163,6 +93219,7 @@
 <param paramcode="12479" name="Вага" valuecode="998ade36b326ff42a4448be73c770a7c">85 г</param>
 <param paramcode="11357" name="Розмір" valuecode="58f875b9e149880d5fc48a426749888b">для усіх порід</param>
 <param paramcode="11361" name="Призначення корму" valuecode="64616fdf65ff179097333a21e6bf66bd">основне годування</param>
+<param paramcode="11324" name="Вік" valuecode="002e4c36a8cffc6a8a3e2f35173d8a74">дорослі</param>
 <param paramcode="2305" name="Вид упаковки" valuecode="069372634d6bfc9211bca259e3daf01b">пауч</param>
 <param paramcode="width" name="Ширина"><![CDATA[70]]></param>
 <param paramcode="height" name="Висота"><![CDATA[20]]></param>
@@ -96439,6 +96496,7 @@
 <param paramcode="762" name="Вага">1.7</param>
 <param paramcode="103" name="Потужність">1000</param>
 <param paramcode="106" name="Матеріал корпусу" valuecode="51de0b7a01b4f53bcd0800f03b950061,cae20eb7b306775054bdd4ac9a507644">нержавіюча сталь,пластик</param>
+<param paramcode="11134" name="Потужність" valuecode="69619ee4e7ba3f10ffd98267e92e3605">751–1000 Вт</param>
 <param paramcode="12097" name="Базовий колір" valuecode="3ec160321d45b95cf3a540ad3a2bf896,cda97fb08eda186db32c35530a77c169">чорний,срібло</param>
 <param paramcode="163" name="Кількість форм для вафель">2</param>
 <param paramcode="9848" name="Особливості" valuecode="cb9c755d0e000a2f802f0c7b46e1f4fe,7df673454a1a0370d989b5f7d5f77f6b">ручка, шо не нагрівається,антипригарне покриття</param>
@@ -97498,6 +97556,7 @@
 <param paramcode="113" name="Гарантія">12</param>
 <param paramcode="6064" name="Матеріал корпусу" valuecode="faf3c4d6bc9c1b1b2b02e33ee50ec92b">пластик</param>
 <param paramcode="13154" name="Призначення" valuecode="e2b83c9f166444988e4aa78068912e49">кемпінгові</param>
+<param paramcode="9926" name="Тип" valuecode="ba1af6c4a413dac6c6a423cb271670df">ручні</param>
 <param paramcode="width" name="Ширина"><![CDATA[112]]></param>
 <param paramcode="height" name="Висота"><![CDATA[105]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[122]]></param>
@@ -97570,6 +97629,7 @@
 <param paramcode="113" name="Гарантія">12</param>
 <param paramcode="6064" name="Матеріал корпусу" valuecode="faf3c4d6bc9c1b1b2b02e33ee50ec92b">пластик</param>
 <param paramcode="13154" name="Призначення" valuecode="800453fcace4d34806dc3dc83279c0db">пошукові</param>
+<param paramcode="9926" name="Тип" valuecode="ba1af6c4a413dac6c6a423cb271670df">ручні</param>
 <param paramcode="width" name="Ширина"><![CDATA[195]]></param>
 <param paramcode="height" name="Висота"><![CDATA[141]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[125]]></param>
@@ -98186,6 +98246,7 @@
 <param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
 <param paramcode="9993" name="Колір" valuecode="kih3zi26">білий</param>
 <param paramcode="12097" name="Базовий колір" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
+<param paramcode="4881" name="Кількість персон">6</param>
 <param paramcode="4883" name="Кількість предметів">19</param>
 <param paramcode="4905" name="Матеріал" valuecode="dqz73p0d">склокераміка</param>
 <param paramcode="5272" name="Тип" valuecode="d4c5b86c2edf38c1ad9aaf3f2880e394">столовий сервіз</param>
@@ -102730,6 +102791,7 @@
 <param paramcode="9993" name="Колір" valuecode="bciyymzdchgtwleq">нержавіюча сталь</param>
 <param paramcode="78" name="Колір виробника" valuecode="660">нержавіюча сталь</param>
 <param paramcode="113" name="Гарантія">12</param>
+<param paramcode="104" name="Об&apos;єм">2.5</param>
 <param paramcode="3975" name="Наявність свистка" valuecode="a82b033203e9253517ce0a432042db95">є</param>
 <param paramcode="4905" name="Матеріал" valuecode="vvnasook">нержавіюча сталь</param>
 <param paramcode="4989" name="Сфера застосування" valuecode="1ef398fc6a853e75c86ecf83694fa502">для всіх різновидів плит</param>
@@ -102757,6 +102819,7 @@
 <param paramcode="9993" name="Колір" valuecode="bciyymzdchgtwleq">нержавіюча сталь</param>
 <param paramcode="78" name="Колір виробника" valuecode="660">нержавіюча сталь</param>
 <param paramcode="113" name="Гарантія">12</param>
+<param paramcode="104" name="Об&apos;єм">2.1</param>
 <param paramcode="3975" name="Наявність свистка" valuecode="a82b033203e9253517ce0a432042db95">є</param>
 <param paramcode="4905" name="Матеріал" valuecode="vvnasook">нержавіюча сталь</param>
 <param paramcode="4989" name="Сфера застосування" valuecode="1ef398fc6a853e75c86ecf83694fa502">для всіх різновидів плит</param>
@@ -103078,6 +103141,7 @@
 <param paramcode="104" name="Об&apos;єм">1.7</param>
 <param paramcode="762" name="Вага">1.28</param>
 <param paramcode="11199" name="Безпека" valuecode="35d93acca1e1325f5fb39a77a025b1ce,9612847b5180557ee147d915f9d5e82a">захист від перегріву,відключення без води</param>
+<param paramcode="12097" name="Базовий колір" valuecode="b633f5f7a9520a741a27545590361885,3ec160321d45b95cf3a540ad3a2bf896,183abcd6937b3097a445a0826dcf8fe9">прозорий,чорний,нержавіюча сталь</param>
 <param paramcode="78" name="Колір виробника" valuecode="d4a1e2a6ebc6e094c4dccb596c9d3024">золотистий</param>
 <param paramcode="9635" name="Тип" valuecode="5499c75698008be2368c9da5626ebc56">звичайний</param>
 <param paramcode="9639" name="Оснащення" valuecode="0702030f10acd7596e00fc4037a56534,0b3e9c6f6c62d11a114bda37d71571ed,6f5e85938de62dbd4179d689b73c6d7b">індикатор рівня води,фільтр для води,відсік для зберігання шнура</param>
@@ -103446,6 +103510,7 @@
 <param paramcode="78" name="Колір виробника" valuecode="xmgt4tzd2homkorg">сріблястий</param>
 <param paramcode="762" name="Вага">1.8</param>
 <param paramcode="103" name="Потужність">1100</param>
+<param paramcode="11134" name="Потужність" valuecode="21b943f8525d3eebde67460a23205b8d">1001–1500 Вт</param>
 <param paramcode="12097" name="Базовий колір" valuecode="3ec160321d45b95cf3a540ad3a2bf896,cda97fb08eda186db32c35530a77c169">чорний,срібло</param>
 <param paramcode="163" name="Кількість форм для вафель">4</param>
 <param paramcode="9848" name="Особливості" valuecode="097ac563b2614e3a969aabdb5bdd36bd,7df673454a1a0370d989b5f7d5f77f6b,50bf73a4b523fcd639df0e19d4093a91,02b4cce5cbd30b87d25b952afb2e8d76,cb9c755d0e000a2f802f0c7b46e1f4fe">зберігання у вертикальному положенні,антипригарне покриття,терморегулятор,індикатор готовності,ручка, шо не нагрівається</param>
@@ -120356,6 +120421,7 @@
 <param paramcode="1098" name="Об&apos;єм">200</param>
 <param paramcode="11416" name="Тип тварини" valuecode="698c6f19632b1577a1a0d8c4efe49bbd,94dc51e9793472b8d4e58c01de983aa9">для котів,для собак</param>
 <param paramcode="11417" name="Тип" valuecode="c343ecada69d812117cb48e51df97147">шампунь</param>
+<param paramcode="11418" name="Призначення" valuecode="d8ffbf4f8e5ab7b4d5b4992706a5bda9">зволожувальний</param>
 <param paramcode="2305" name="Вид упаковки" valuecode="170da9d6eb4ff8adf68beae23cd53672">флакон із дозатором</param>
 <param paramcode="width" name="Ширина"><![CDATA[50]]></param>
 <param paramcode="height" name="Висота"><![CDATA[190]]></param>
@@ -120541,6 +120607,7 @@
 <param paramcode="12479" name="Вага" valuecode="1cf53a022441718bbd5be2c1f97e234e">400 г</param>
 <param paramcode="11361" name="Призначення корму" valuecode="3320885db62c73e42164a85eb865d233">для кішок, які живуть у приміщенні</param>
 <param paramcode="11357" name="Розмір" valuecode="58f875b9e149880d5fc48a426749888b">для усіх порід</param>
+<param paramcode="11324" name="Вік" valuecode="002e4c36a8cffc6a8a3e2f35173d8a74">дорослі</param>
 <param paramcode="2305" name="Вид упаковки" valuecode="0ea66c0e6eb6a8574fa0236f55dfedcb">упаковка з zip-lock</param>
 <param paramcode="width" name="Ширина"><![CDATA[170]]></param>
 <param paramcode="height" name="Висота"><![CDATA[98]]></param>
@@ -120567,6 +120634,7 @@
 <param paramcode="12479" name="Вага" valuecode="31dc4e4c4f49bfdeb9cf2fe5102bb7db">2 кг</param>
 <param paramcode="11361" name="Призначення корму" valuecode="3320885db62c73e42164a85eb865d233">для кішок, які живуть у приміщенні</param>
 <param paramcode="11357" name="Розмір" valuecode="58f875b9e149880d5fc48a426749888b">для усіх порід</param>
+<param paramcode="11324" name="Вік" valuecode="002e4c36a8cffc6a8a3e2f35173d8a74">дорослі</param>
 <param paramcode="2305" name="Вид упаковки" valuecode="0ea66c0e6eb6a8574fa0236f55dfedcb">упаковка з zip-lock</param>
 <param paramcode="width" name="Ширина"><![CDATA[240]]></param>
 <param paramcode="height" name="Висота"><![CDATA[208]]></param>
@@ -120645,6 +120713,7 @@
 <param paramcode="12479" name="Вага" valuecode="1cf53a022441718bbd5be2c1f97e234e">400 г</param>
 <param paramcode="11357" name="Розмір" valuecode="58f875b9e149880d5fc48a426749888b">для усіх порід</param>
 <param paramcode="11324" name="Вік" valuecode="002e4c36a8cffc6a8a3e2f35173d8a74">дорослі</param>
+<param paramcode="11361" name="Призначення корму" valuecode="c7ed018e3f9edc72f12445900ad4d301">для турботи про травлення</param>
 <param paramcode="2305" name="Вид упаковки" valuecode="0ea66c0e6eb6a8574fa0236f55dfedcb">упаковка з zip-lock</param>
 <param paramcode="width" name="Ширина"><![CDATA[170]]></param>
 <param paramcode="height" name="Висота"><![CDATA[98]]></param>
@@ -120671,6 +120740,7 @@
 <param paramcode="12479" name="Вага" valuecode="31dc4e4c4f49bfdeb9cf2fe5102bb7db">2 кг</param>
 <param paramcode="11357" name="Розмір" valuecode="58f875b9e149880d5fc48a426749888b">для усіх порід</param>
 <param paramcode="11324" name="Вік" valuecode="002e4c36a8cffc6a8a3e2f35173d8a74">дорослі</param>
+<param paramcode="11361" name="Призначення корму" valuecode="c7ed018e3f9edc72f12445900ad4d301">для турботи про травлення</param>
 <param paramcode="2305" name="Вид упаковки" valuecode="0ea66c0e6eb6a8574fa0236f55dfedcb">упаковка з zip-lock</param>
 <param paramcode="width" name="Ширина"><![CDATA[240]]></param>
 <param paramcode="height" name="Висота"><![CDATA[208]]></param>
@@ -120697,6 +120767,7 @@
 <param paramcode="12479" name="Вага" valuecode="0fc8d13a81563ad159dc8a457da40883">8 кг</param>
 <param paramcode="11357" name="Розмір" valuecode="58f875b9e149880d5fc48a426749888b">для усіх порід</param>
 <param paramcode="11324" name="Вік" valuecode="002e4c36a8cffc6a8a3e2f35173d8a74">дорослі</param>
+<param paramcode="11361" name="Призначення корму" valuecode="c7ed018e3f9edc72f12445900ad4d301">для турботи про травлення</param>
 <param paramcode="2305" name="Вид упаковки" valuecode="0ea66c0e6eb6a8574fa0236f55dfedcb">упаковка з zip-lock</param>
 <param paramcode="width" name="Ширина"><![CDATA[400]]></param>
 <param paramcode="height" name="Висота"><![CDATA[285]]></param>
@@ -120801,6 +120872,7 @@
 <param paramcode="11357" name="Розмір" valuecode="58f875b9e149880d5fc48a426749888b">для усіх порід</param>
 <param paramcode="11322" name="Клас" valuecode="72657116936fe6b1920d6d7623f6d896">холістік</param>
 <param paramcode="11324" name="Вік" valuecode="002e4c36a8cffc6a8a3e2f35173d8a74">дорослі</param>
+<param paramcode="11361" name="Призначення корму" valuecode="c7ed018e3f9edc72f12445900ad4d301">для турботи про травлення</param>
 <param paramcode="2305" name="Вид упаковки" valuecode="0ea66c0e6eb6a8574fa0236f55dfedcb">упаковка з zip-lock</param>
 <param paramcode="width" name="Ширина"><![CDATA[170]]></param>
 <param paramcode="height" name="Висота"><![CDATA[98]]></param>
@@ -120827,6 +120899,7 @@
 <param paramcode="11357" name="Розмір" valuecode="58f875b9e149880d5fc48a426749888b">для усіх порід</param>
 <param paramcode="11322" name="Клас" valuecode="72657116936fe6b1920d6d7623f6d896">холістік</param>
 <param paramcode="11324" name="Вік" valuecode="002e4c36a8cffc6a8a3e2f35173d8a74">дорослі</param>
+<param paramcode="11361" name="Призначення корму" valuecode="c7ed018e3f9edc72f12445900ad4d301">для турботи про травлення</param>
 <param paramcode="2305" name="Вид упаковки" valuecode="0ea66c0e6eb6a8574fa0236f55dfedcb">упаковка з zip-lock</param>
 <param paramcode="width" name="Ширина"><![CDATA[240]]></param>
 <param paramcode="height" name="Висота"><![CDATA[208]]></param>
@@ -122917,6 +122990,7 @@
 <param paramcode="1098" name="Об&apos;єм">300</param>
 <param paramcode="11416" name="Тип тварини" valuecode="698c6f19632b1577a1a0d8c4efe49bbd,94dc51e9793472b8d4e58c01de983aa9">для котів,для собак</param>
 <param paramcode="11417" name="Тип" valuecode="c343ecada69d812117cb48e51df97147">шампунь</param>
+<param paramcode="11418" name="Призначення" valuecode="2a025d5c63eb23e05858b8f749bcc04a">заспокійливий</param>
 <param paramcode="2305" name="Вид упаковки" valuecode="6b4e21f65717ead1d368f85322c15aea">флакон</param>
 <param paramcode="width" name="Ширина"><![CDATA[50]]></param>
 <param paramcode="height" name="Висота"><![CDATA[190]]></param>
@@ -123064,6 +123138,7 @@
 <param paramcode="1098" name="Об&apos;єм">200</param>
 <param paramcode="11416" name="Тип тварини" valuecode="698c6f19632b1577a1a0d8c4efe49bbd,94dc51e9793472b8d4e58c01de983aa9">для котів,для собак</param>
 <param paramcode="11417" name="Тип" valuecode="c343ecada69d812117cb48e51df97147">шампунь</param>
+<param paramcode="11418" name="Призначення" valuecode="d8ffbf4f8e5ab7b4d5b4992706a5bda9">зволожувальний</param>
 <param paramcode="2305" name="Вид упаковки" valuecode="170da9d6eb4ff8adf68beae23cd53672">флакон із дозатором</param>
 <param paramcode="width" name="Ширина"><![CDATA[50]]></param>
 <param paramcode="height" name="Висота"><![CDATA[190]]></param>
@@ -123088,6 +123163,7 @@
 <param paramcode="1098" name="Об&apos;єм">200</param>
 <param paramcode="11416" name="Тип тварини" valuecode="698c6f19632b1577a1a0d8c4efe49bbd,94dc51e9793472b8d4e58c01de983aa9">для котів,для собак</param>
 <param paramcode="11417" name="Тип" valuecode="c343ecada69d812117cb48e51df97147">шампунь</param>
+<param paramcode="11418" name="Призначення" valuecode="c2b4ad91e83d67eeb17d3d8d42c32d79">дезодоруючий</param>
 <param paramcode="2305" name="Вид упаковки" valuecode="170da9d6eb4ff8adf68beae23cd53672">флакон із дозатором</param>
 <param paramcode="width" name="Ширина"><![CDATA[50]]></param>
 <param paramcode="height" name="Висота"><![CDATA[190]]></param>
