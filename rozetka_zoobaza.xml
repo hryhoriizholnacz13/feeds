@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-12 06:50">
+<yml_catalog date="2026-12-12 08:05">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -1572,9 +1572,9 @@
 <categoryId>4675999</categoryId>
 <picture>https://www.zoobaza.com.ua/content/images/28/1208x800l80mc0/24092260066154.jpeg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/28/1208x800l80mc0/84811874526746.jpeg</picture>
-<picture>https://www.zoobaza.com.ua/content/images/28/1208x800l80mc0/58051131381500.jpeg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/28/1208x800l80mc0/54837872642311.jpeg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/28/1208x800l80mc0/25156766522435.jpeg</picture>
+<picture>https://www.zoobaza.com.ua/content/images/28/1208x800l80mc0/58051131381500.jpeg</picture>
 <vendor>ЗооБаза</vendor>
 <article>303732</article>
 <name>Лежак ЗооБаза прямоугольный Магнус 53х70х33 см салатовый и серый (303732)</name>
@@ -1847,10 +1847,10 @@
 <currencyId>UAH</currencyId>
 <categoryId>4675999</categoryId>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3540-1.jpg</picture>
-<picture>https://www.zoobaza.com.ua/content/images/41/1208x800l80mc0/34293354842316.jpeg</picture>
-<picture>https://www.zoobaza.com.ua/content/images/41/1208x800l80mc0/23639172474011.jpeg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/41/1208x800l80mc0/57638403790459.jpeg</picture>
+<picture>https://www.zoobaza.com.ua/content/images/41/1208x800l80mc0/34293354842316.jpeg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/41/1208x800l80mc0/67043078631725.jpeg</picture>
+<picture>https://www.zoobaza.com.ua/content/images/41/1208x800l80mc0/23639172474011.jpeg</picture>
 <vendor>ЗооБаза</vendor>
 <article>303742</article>
 <name>Лежак-матрас ЗооБаза Магнус d90 коричневый и бежевый (303742)</name>
@@ -2169,8 +2169,8 @@
 <price>855.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675999</categoryId>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3554-1.jpg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/5/1208x800l80mc0/88433720030357.jpeg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3554-1.jpg</picture>
 <vendor>ЗооБаза</vendor>
 <article>303752</article>
 <name>Матрас ЗооБаза Магнус 55х70 см салатовый и серый (303752)</name>
@@ -3275,9 +3275,9 @@
 <categoryId>4675999</categoryId>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3630-1.jpg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/31/1208x800l80mc0/13690169430141.jpeg</picture>
-<picture>https://www.zoobaza.com.ua/content/images/31/1208x800l80mc0/42235294167406.jpeg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/31/1208x800l80mc0/29056808191262.jpeg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/31/1208x800l80mc0/83039358517092.jpeg</picture>
+<picture>https://www.zoobaza.com.ua/content/images/31/1208x800l80mc0/42235294167406.jpeg</picture>
 <vendor>ЗооБаза</vendor>
 <article>303761</article>
 <name>Лежак ЗооБаза шестиугольный Тедди 43х13 см серый (303761)</name>
@@ -24164,7 +24164,10 @@
 <price>43680.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675999</categoryId>
+<picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/82.png?v=1769118368</picture>
+<picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/85.png?v=1769118368</picture>
 <picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/81.png?v=1769118368</picture>
+<picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/83.png?v=1769118368</picture>
 <picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/84.png?v=1769118368</picture>
 <vendor>PAWEAREA</vendor>
 <name>Лежак-диван PAWEAREA Heritage Leather Bed L 76х106х20 черный</name>
@@ -24183,7 +24186,10 @@
 <currencyId>UAH</currencyId>
 <categoryId>4675999</categoryId>
 <picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/1.png?v=1769083836</picture>
+<picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/4_dd31b649-a2df-44fb-b645-5fc94cc12ed3.png?v=1769034324</picture>
 <picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/5_f9c482ca-b293-4a99-87bb-f932757ec262.png?v=1769034324</picture>
+<picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/6.png?v=1769034327</picture>
+<picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/2_7d9e5f9a-d903-4eaa-a0a7-31f0bb9f7262.png?v=1769083836</picture>
 <vendor>PAWEAREA</vendor>
 <name>Лежак-диван PAWEAREA Heritage Leather Bed L 76х106х20 коричневый</name>
 <name_ua>Лежак-диван PAWEAREA Heritage Leather Bed L 76х106х20 коричневий</name_ua>
@@ -24219,7 +24225,8 @@
 <categoryId>4675999</categoryId>
 <picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/9.png?v=1769118368</picture>
 <picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/8_728c1c45-7372-4573-a9ae-ab8eb16e84bc.png?v=1769118368</picture>
-<picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/10_817193ba-82bc-4d1f-aac6-aa580a5426fe.png?v=1769118368</picture>
+<picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/11_ac3eca4f-89ca-4265-8715-b2ec32f8f22d.png?v=1769118368</picture>
+<picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/12_cceaa383-c57b-45d4-b832-20e9f8fde4b8.png?v=1769118368</picture>
 <vendor>PAWEAREA</vendor>
 <name>Лежак-диван PAWEAREA Heritage Leather Bed L 76х106х20 зеленый</name>
 <name_ua>Лежак-диван PAWEAREA Heritage Leather Bed L 76х106х20 зелений</name_ua>
@@ -24259,7 +24266,10 @@
 <price>24440.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675999</categoryId>
+<picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/82.png?v=1769118368</picture>
+<picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/85.png?v=1769118368</picture>
 <picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/81.png?v=1769118368</picture>
+<picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/83.png?v=1769118368</picture>
 <picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/84.png?v=1769118368</picture>
 <vendor>PAWEAREA</vendor>
 <name>Лежак-диван PAWEAREA Heritage Leather Bed M 56х66х18 черный</name>
@@ -24278,7 +24288,10 @@
 <currencyId>UAH</currencyId>
 <categoryId>4675999</categoryId>
 <picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/1.png?v=1769083836</picture>
+<picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/4_dd31b649-a2df-44fb-b645-5fc94cc12ed3.png?v=1769034324</picture>
 <picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/5_f9c482ca-b293-4a99-87bb-f932757ec262.png?v=1769034324</picture>
+<picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/6.png?v=1769034327</picture>
+<picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/2_7d9e5f9a-d903-4eaa-a0a7-31f0bb9f7262.png?v=1769083836</picture>
 <vendor>PAWEAREA</vendor>
 <name>Лежак-диван PAWEAREA Heritage Leather Bed M 56х66х18 коричневый</name>
 <name_ua>Лежак-диван PAWEAREA Heritage Leather Bed M 56х66х18 коричневий</name_ua>
@@ -24314,7 +24327,8 @@
 <categoryId>4675999</categoryId>
 <picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/9.png?v=1769118368</picture>
 <picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/8_728c1c45-7372-4573-a9ae-ab8eb16e84bc.png?v=1769118368</picture>
-<picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/10_817193ba-82bc-4d1f-aac6-aa580a5426fe.png?v=1769118368</picture>
+<picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/11_ac3eca4f-89ca-4265-8715-b2ec32f8f22d.png?v=1769118368</picture>
+<picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/12_cceaa383-c57b-45d4-b832-20e9f8fde4b8.png?v=1769118368</picture>
 <vendor>PAWEAREA</vendor>
 <name>Лежак-диван PAWEAREA Heritage Leather Bed M 56х66х18 зеленый</name>
 <name_ua>Лежак-диван PAWEAREA Heritage Leather Bed M 56х66х18 зелений</name_ua>
@@ -96732,7 +96746,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT34857" available="true">
-<stock_quantity>9</stock_quantity>
+<stock_quantity>8</stock_quantity>
 <price>2297.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81667</categoryId>
@@ -113073,41 +113087,6 @@
 <param name="Тип міксера">Стаціонарний</param>
 <param name="Вага">2,13 кг</param>
 <param name="Гарантія">12 місяців</param>
-</offer>
-<offer id="HT6889" available="true">
-<stock_quantity>1</stock_quantity>
-<price>2548.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>112986</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_7bcfe28b-f49c-11e9-b867-8c89a59571bd.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_7bcfe28b-f49c-11e9-b867-8c89a59571bd.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_7bcfe28b-f49c-11e9-b867-8c89a59571bd.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_7bcfe28b-f49c-11e9-b867-8c89a59571bd.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_7bcfe28b-f49c-11e9-b867-8c89a59571bd.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/6_7bcfe28b-f49c-11e9-b867-8c89a59571bd.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/7_7bcfe28b-f49c-11e9-b867-8c89a59571bd.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/8_000002347_RMC505-W-Excellence-1.jpg</picture>
-<vendor>Rotex</vendor>
-<article>RMC505-W Excellence</article>
-<name>Мультиварка Rotex RMC505-W Excellence (RMC505-W Excellence)</name>
-<name_ua>Мультиварка Rotex RMC505-W Excellence (RMC505-W Excellence)</name_ua>
-<description><![CDATA[<p>Мультиварка Rotex RMC505-W Excellence выполнена в современном дизайне в корпусе из нержавеющей стали. Модель мощностью 900 Вт управляется электронными кнопками и оснащена двумя цифровыми LED дисплеями. В ней расположена чаша объемом 5 литров с мраморно-керамическим покрытием и толщиной стенок 1,7 мм. Прибор оснащен 30 встроенными автоматическими программами приготовления, включая варку на пару в контейнере-пароварке и приготовление продуктов в вакууме (sous-vide). Функция Smart Cooking позволяет корректировать параметры готовки во время выполнения программы. Пользователь может создать свой рецепт и записать в память устройства порядок его приготовления с температурными и временными параметрами, а с помощью таймера отложенного старта до 24 часов можно готовить блюда к определенному времени. Мультиварка Rotex RMC505-W Excellence может не только поддерживать температуру готовой еды, но и просто разогревать ее.</p>]]></description>
-<description_ua><![CDATA[<p>Мультиварка Rotex RMC505-W Excellence виготовлена в сучасному дизайні в корпусі з нержавіючої сталі. Модель потужністю 900 Вт управляється електронними кнопками і оснащена двома цифровими LED дисплеями. У ній розташована чаша об'ємом 5 літрів з мармурово-керамічним покриттям і товщиною стінок 1,7 мм. Прилад оснащений 30 вбудованими автоматичними програмами приготування, включаючи варіння на пару в контейнері-пароварці і готування продуктів у вакуумі (sous-vide). Функція Smart Cooking дозволяє коригувати параметри готування під час виконання програми. Користувач може створити свій рецепт і записати в пам'ять пристрою порядок його приготування з температурними та часовими параметрами, а за допомогою таймеру відкладеного старту до 24 годин можна готувати страви до певного часу. Мультиварка Rotex RMC505-W Excellence може не тільки підтримувати температуру готової їжі, але і просто розігрівати її.</p>]]></description_ua>
-<param name="Тип">Мультиварка</param>
-<param name="Колір">Білий із сріблястим</param>
-<param name="Призначення">Побутове</param>
-<param name="Споживана потужність">900 Вт</param>
-<param name="Тип управління">Електронне</param>
-<param name="Покриття чаші">Антипригарне</param>
-<param name="Номінальна напруга">220-240 В</param>
-<param name="Матеріал корпусу">Нержавіюча сталь + пластик</param>
-<param name="Кількість програм приготування">30</param>
-<param name="Відстрочка старту">До 24 годин</param>
-<param name="Об&apos;єм чаші">5 л</param>
-<param name="Не використовувати">Rotex</param>
-<param name="Вага">3,3 кг</param>
-<param name="Розмір">29 х 26.5 х 26.5 см</param>
-<param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT6930" available="true">
 <stock_quantity>4</stock_quantity>
