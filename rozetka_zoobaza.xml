@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-12 10:31">
+<yml_catalog date="2026-12-12 12:06">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -106746,7 +106746,7 @@
 <param name="Об`єм">200 г</param>
 </offer>
 <offer id="HT36020" available="true">
-<stock_quantity>31</stock_quantity>
+<stock_quantity>30</stock_quantity>
 <price>11738.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80125</categoryId>
@@ -108193,7 +108193,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT36128" available="true">
-<stock_quantity>8</stock_quantity>
+<stock_quantity>7</stock_quantity>
 <price>17275.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -115515,7 +115515,7 @@
 <param name="EAN">100000160381</param>
 </offer>
 <offer id="DB00005460" available="true">
-<stock_quantity>25</stock_quantity>
+<stock_quantity>24</stock_quantity>
 <price>375.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -116074,7 +116074,7 @@
 <param name="EAN">690100044402</param>
 </offer>
 <offer id="DB00006436" available="true">
-<stock_quantity>52</stock_quantity>
+<stock_quantity>51</stock_quantity>
 <price>1672.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -116106,7 +116106,7 @@
 <param name="EAN">690100041203</param>
 </offer>
 <offer id="DB00006438" available="true">
-<stock_quantity>26</stock_quantity>
+<stock_quantity>25</stock_quantity>
 <price>968.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -116203,7 +116203,7 @@
 <param name="EAN">690100044808</param>
 </offer>
 <offer id="DB00006444" available="true">
-<stock_quantity>96</stock_quantity>
+<stock_quantity>94</stock_quantity>
 <price>1320.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -116269,7 +116269,7 @@
 <param name="EAN">7898928491689</param>
 </offer>
 <offer id="DB00006583" available="true">
-<stock_quantity>31</stock_quantity>
+<stock_quantity>30</stock_quantity>
 <price>635.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -116493,7 +116493,7 @@
 <param name="EAN">4894512022935</param>
 </offer>
 <offer id="DB00007135" available="true">
-<stock_quantity>53</stock_quantity>
+<stock_quantity>52</stock_quantity>
 <price>1025.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -116774,7 +116774,7 @@
 <param name="EAN">7898574026983</param>
 </offer>
 <offer id="DB00007156" available="true">
-<stock_quantity>91</stock_quantity>
+<stock_quantity>88</stock_quantity>
 <price>855.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -117090,7 +117090,7 @@
 <param name="EAN">7898574024378</param>
 </offer>
 <offer id="DB00007180" available="true">
-<stock_quantity>63</stock_quantity>
+<stock_quantity>62</stock_quantity>
 <price>5040.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -117603,7 +117603,7 @@
 <param name="EAN">7898574029243</param>
 </offer>
 <offer id="DB00007218" available="true">
-<stock_quantity>54</stock_quantity>
+<stock_quantity>53</stock_quantity>
 <price>766.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -117974,7 +117974,7 @@
 <param name="EAN">8031398253305</param>
 </offer>
 <offer id="DB00007268" available="true">
-<stock_quantity>59</stock_quantity>
+<stock_quantity>58</stock_quantity>
 <price>2443.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -118106,7 +118106,7 @@
 <param name="EAN">8031398128078</param>
 </offer>
 <offer id="DB00007282" available="true">
-<stock_quantity>38</stock_quantity>
+<stock_quantity>36</stock_quantity>
 <price>617.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -118561,7 +118561,7 @@
 <param name="EAN">8031398252117</param>
 </offer>
 <offer id="DB00007324" available="true">
-<stock_quantity>16</stock_quantity>
+<stock_quantity>15</stock_quantity>
 <price>573.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4632096</categoryId>
@@ -118577,7 +118577,7 @@
 <param name="EAN">8031398252124</param>
 </offer>
 <offer id="DB00007326" available="true">
-<stock_quantity>85</stock_quantity>
+<stock_quantity>84</stock_quantity>
 <price>554.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -118611,7 +118611,7 @@
 <param name="EAN">8031398253756</param>
 </offer>
 <offer id="DB00007331" available="true">
-<stock_quantity>10</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>630.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -118675,7 +118675,7 @@
 <param name="EAN">8031398252728</param>
 </offer>
 <offer id="DB00007340" available="true">
-<stock_quantity>50</stock_quantity>
+<stock_quantity>45</stock_quantity>
 <price>512.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -118835,7 +118835,7 @@
 <param name="EAN">8031398123455</param>
 </offer>
 <offer id="DB00007362" available="true">
-<stock_quantity>58</stock_quantity>
+<stock_quantity>57</stock_quantity>
 <price>549.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>196466</categoryId>
@@ -118983,7 +118983,7 @@
 <param name="Фасовка">60*60</param>
 <param name="EAN">8031398129341</param>
 </offer>
-<offer id="DB00007377" available="true">
+<offer id="DB00007377" available="false">
 <stock_quantity>4</stock_quantity>
 <price>1848.00</price>
 <currencyId>UAH</currencyId>
@@ -119713,7 +119713,7 @@
 <param name="EAN">4820266800239</param>
 </offer>
 <offer id="DB00007669" available="true">
-<stock_quantity>28</stock_quantity>
+<stock_quantity>25</stock_quantity>
 <price>146.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675022</categoryId>
@@ -119758,7 +119758,7 @@
 <param name="EAN">4820266800246</param>
 </offer>
 <offer id="DB00007674" available="true">
-<stock_quantity>8</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>146.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675022</categoryId>
@@ -122686,7 +122686,7 @@
 <param name="EAN">8031398253794</param>
 </offer>
 <offer id="DB00010337" available="true">
-<stock_quantity>18</stock_quantity>
+<stock_quantity>17</stock_quantity>
 <price>816.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
