@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-13 12:50">
+<yml_catalog date="2026-12-13 16:05">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -79527,7 +79527,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT22569" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>1589.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80180</categoryId>
@@ -101498,27 +101498,6 @@
 <param name="Глибина">57,4 см</param>
 <param name="Гарантія">36 місяців</param>
 </offer>
-<offer id="HT35437" available="true">
-<stock_quantity>1</stock_quantity>
-<price>1734.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80160</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000174271.jpg</picture>
-<vendor>KUMTEL</vendor>
-<article>HMK-08 Bronze</article>
-<name>Чайник KUMTEL HMK-08 Bronze (HMK-08 Bronze)</name>
-<name_ua>Чайник KUMTEL HMK-08 Bronze (HMK-08 Bronze)</name_ua>
-<description><![CDATA[<p>Электрочайник Kumtel HMK-08 BRONZE — стильная модель из нержавеющей стали, которая сочетает высокое качество материалов и удобство в использовании.</p><ul><li>Его бронзовый цвет придает кухне особый шарм.</li><li>Мощность 1800 Вт обеспечивает быстрое закипание, а объем 1,7 л позволяет приготовить достаточное количество воды для нескольких чашек.</li></ul><p>Скрытый нагревательный элемент (Hidden heating element) защищает внутреннюю поверхность от накипи, а двойные стенки дольше сохраняют температуру воды. Безопасность эксплуатации повышает автоматическое выключение при снятии с базы. Отсек для кабеля помогает поддерживать порядок, а прочный корпус из нержавеющей стали гарантирует длительный срок службы.</p>]]></description>
-<description_ua><![CDATA[<p>Електрочайник Kumtel HMK-08 BRONZE — стильна модель із нержавіючої сталі, що поєднує високу якість матеріалів та зручність у використанні.</p><ul><li>Його бронзовий колір надає кухні особливого шарму.</li><li>Потужність 1800 Вт забезпечує швидке закипання, а об’єм 1,7 л дозволяє приготувати достатню кількість води для кількох чашок.</li></ul><p>Схований нагрівальний елемент (Hidden heating element) захищає внутрішню поверхню від накипу, а подвійні стінки довше зберігають температуру води. Безпеку експлуатації підвищує автоматичне вимкнення при знятті з бази. Відсік для кабелю допомагає підтримувати порядок, а міцний корпус із нержавіючої сталі гарантує тривалий термін служби.</p>]]></description_ua>
-<param name="Тип">Чайник</param>
-<param name="Колір">Золотистий</param>
-<param name="Керування">Механічне</param>
-<param name="Матеріал корпусу">Метал</param>
-<param name="Нагрівальний елемент">Закритий</param>
-<param name="Об&apos;єм чайника">1,7 л</param>
-<param name="Потужність">2100 Вт</param>
-<param name="Гарантія">24 місяці</param>
-</offer>
 <offer id="HT35438" available="true">
 <stock_quantity>4</stock_quantity>
 <price>649.00</price>
@@ -103110,7 +103089,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35651" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>662.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80143</categoryId>
@@ -103246,7 +103225,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35663" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>34875.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80203</categoryId>
@@ -106354,7 +106333,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35976" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>7794.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80156</categoryId>
@@ -106376,33 +106355,6 @@
 <param name="Кількість насадок">3</param>
 <param name="Тип міксера">Планетарний</param>
 <param name="Потужність">2700 Вт</param>
-<param name="Гарантія">12 місяців</param>
-</offer>
-<offer id="HT35977" available="true">
-<stock_quantity>1</stock_quantity>
-<price>722.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80156</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000179601.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000179602.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000179603.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000179604.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000179605.jpg</picture>
-<vendor>Rotex</vendor>
-<article>RHM256-S</article>
-<name>Миксер Rotex RHM256-S (RHM256-S)</name>
-<name_ua>Міксер Rotex RHM256-S (RHM256-S)</name_ua>
-<description><![CDATA[<p>Миксер Rotex RHM256-S — это практичная модель мощностью 250 Вт с пятью скоростями работы, которая отлично подходит для взбивания яиц, сливок, кремов и замешивания легкого теста.</p><ul><li>В комплекте предусмотрены два хромированных венчика для взбивания и насадки-крюки для теста.</li><li>Для удобства пользования миксер оснащен кнопкой быстрого извлечения насадок.</li></ul><p>Корпус выполнен в цвете нержавеющей стали, что придает устройству стильный вид. На модель предоставляется гарантия сроком 1 год.</p>]]></description>
-<description_ua><![CDATA[<p>Міксер Rotex RHM256-S — це практична модель потужністю 250 Вт із п’ятьма швидкостями роботи, яка чудово підходить для збивання яєць, вершків, кремів та замішування легкого тіста.</p><ul><li>У комплекті передбачені два хромовані вінчики для збивання та насадки-гаки для тіста.</li><li>Для зручності користування міксер оснащений кнопкою швидкого виймання насадок.</li></ul><p>Корпус виконаний у кольорі нержавіючої сталі, що надає пристрою стильного вигляду. На модель надається гарантія терміном 1 рік.</p>]]></description_ua>
-<param name="Тип">Міксер</param>
-<param name="Колір">Чорний</param>
-<param name="Кількість швидкостей">5</param>
-<param name="Насадка вінчик">Так</param>
-<param name="Насадка для тіста">Так</param>
-<param name="Керування">Механічне</param>
-<param name="Матеріал корпусу">Пластик</param>
-<param name="Тип міксера">Ручний</param>
-<param name="Потужність">250 Вт</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35991" available="true">
