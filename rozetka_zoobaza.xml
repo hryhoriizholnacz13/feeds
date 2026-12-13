@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-13 08:05">
+<yml_catalog date="2026-12-13 12:05">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -77498,7 +77498,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT10002" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>623.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -77522,7 +77522,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT10007" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>1079.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -79575,7 +79575,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT22608" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>576.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80148</categoryId>
@@ -80271,40 +80271,6 @@
 <param name="Вага">22 кг</param>
 <param name="Розмір">84 х 45 х 47 см</param>
 <param name="Гарантія">36 місяців</param>
-</offer>
-<offer id="HT23690" available="true">
-<stock_quantity>1</stock_quantity>
-<price>4500.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80131</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_dbb1028f-286a-11e9-b847-8c89a59571bd.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000001755_Standar.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000001755_Standar.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000001755_411663510.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000001755_411663512.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000001755_411663514.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/7_000001755_411663518.jpg</picture>
-<vendor>Novatec</vendor>
-<article>NT-S 50</article>
-<name>Водонагреватель Novatec Standart NT-S 50 (NT-S 50)</name>
-<name_ua>Водонагрівач Novatec Standart NT-S 50 (NT-S 50)</name_ua>
-<description><![CDATA[<p>Компактные размеры STANDARD 50 подходят для кухни, душа, гостиничного номера с душевой кабиной, дачного домика или небольшой торговой точки. STANDARD 50 просто незаменим, если горячая вода подается с незначительными перерывами. Бойлер NOVA TEC Standard 50 используется, когда нужны сравнительно небольшие объемы горячей воды (до 150 литров единоразово). 50-литрового водонагревателя NOVA TEC хватит для того, чтобы принять душ семье из двух-трех человек, искупать ребенка. Основные характеристики:- Регулируемый термостат выполняет сразу 3 функции: управление температурой, обеспечение работы в автоматическом режиме и безопасность. Регулировка позволяет контролировать расход электроэнергии, а следовательно, и финансовые затраты. Автоматика обеспечивает работу водонагревателя NOVA TEC по принципу «включил и забыл» (полный автомат).- Классический медный ТЭН оптимальной мощности не склонен к коррозии. Он обеспечивает быстрый нагрев, бережно расходует электроэнергию и прекрасно работает даже при пониженном напряжении в сети. ТЭН адаптирован для работы в наших условиях и устойчив к перепадам напряжения.- Для дополнительной защиты от коррозии в водонагревателях NOVA TEC используется магниевый протектор. Это проверенный и надежный способ защиты от воздействия агрессивных веществ, содержащихся в водопроводной воде.- Весь электрический блок, включая ТЭН, термостат и магниевый анод, собран на массивном стальном фланце, который крепится к баку с помощью пяти мощных болтов.</p>]]></description>
-<description_ua><![CDATA[<p>Компактні розміри STANDARD 50 підходять для кухні, душа, готельного номера з душовою кабіною, дачного будиночка або невеликої торгової точки. STANDARD 50 просто незамінний, якщо гаряча вода подається з незначними перервами. Бойлер NOVA TEC Standard 50 використовується, коли потрібні порівняно невеликі обсяги гарячої води (до 150 літрів одноразово). 50-літрового водонагрівача NOVA TEC вистачить для того, щоб прийняти душ сім'ї з двох-трьох чоловік, викупати дитину. Основні характеристики:- Регульований термостат виконує відразу 3 функції: управління температурою, забезпечення роботи в автоматичному режимі і безпека. Регулювання дозволяє контролювати витрату електроенергії, а, отже, і фінансові витрати. Автоматика забезпечує роботу водонагрівача NOVA TEC за принципом «включив і забув» (повний автомат).- Класичний мідний ТЕН оптимальної потужності не схильний до корозії. Він забезпечує швидкий нагрів, дбайливо витрачає електроенергію і прекрасно працює навіть при зниженій напрузі в мережі. ТЕН адаптований для роботи в наших умовах і стійкий до перепадів напруги.- Для додаткового захисту від корозії в водонагрівачах NOVA TEC використовується магнієвий протектор. Це перевірений і надійний спосіб захисту від впливу агресивних речовин, що містяться у водопровідній воді.- Весь електричний блок, включаючи ТЕН, термостат і магнієвий анод, зібраний на масивному сталевому фланці, який кріпиться до бака за допомогою п'яти потужних болтів.</p>]]></description_ua>
-<param name="Тип">Водонагрівач</param>
-<param name="Колір">Білий</param>
-<param name="Призначення">Побутове</param>
-<param name="Споживана потужність">1200 Вт</param>
-<param name="Тип управління">Механічне</param>
-<param name="Максимальна температура нагріву">до 77°C</param>
-<param name="Встановлення">Вертикальне</param>
-<param name="Час нагріву">2.40 г</param>
-<param name="Кількість ТЕНів">1</param>
-<param name="Нагрівальний елемент">Відкритий</param>
-<param name="Об&apos;єм баку">50 л</param>
-<param name="Тип нагрівального елемента">Мокрий ТЕН</param>
-<param name="Вага">17 кг</param>
-<param name="Розмір">55.3 х 46 х 46 см</param>
-<param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT23779" available="true">
 <stock_quantity>3</stock_quantity>
@@ -83985,7 +83951,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT30424" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>788.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -84011,7 +83977,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT30426" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>973.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -86107,7 +86073,7 @@
 <param name="Гарантія">3 місяці</param>
 </offer>
 <offer id="HT31364" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>2839.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81229</categoryId>
@@ -86693,7 +86659,7 @@
 <param name="Вага">4,675 кг</param>
 </offer>
 <offer id="HT31915" available="true">
-<stock_quantity>7</stock_quantity>
+<stock_quantity>6</stock_quantity>
 <price>1117.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4632103</categoryId>
@@ -88055,7 +88021,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT32140" available="true">
-<stock_quantity>9</stock_quantity>
+<stock_quantity>8</stock_quantity>
 <price>828.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -88109,7 +88075,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT32144" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>761.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -88509,7 +88475,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT32253" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>1721.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80156</categoryId>
@@ -88726,7 +88692,7 @@
 <param name="Підтримка відеовикликів">Так</param>
 </offer>
 <offer id="HT32385" available="true">
-<stock_quantity>19</stock_quantity>
+<stock_quantity>18</stock_quantity>
 <price>857.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80071</categoryId>
@@ -89137,7 +89103,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT32510" available="true">
-<stock_quantity>7</stock_quantity>
+<stock_quantity>6</stock_quantity>
 <price>828.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -89165,7 +89131,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT32511" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>1006.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -90165,7 +90131,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT32803" available="true">
-<stock_quantity>8</stock_quantity>
+<stock_quantity>7</stock_quantity>
 <price>761.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -91237,7 +91203,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT33253" available="true">
-<stock_quantity>12</stock_quantity>
+<stock_quantity>11</stock_quantity>
 <price>2449.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81667</categoryId>
@@ -92378,7 +92344,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT33621" available="true">
-<stock_quantity>7</stock_quantity>
+<stock_quantity>6</stock_quantity>
 <price>2846.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81667</categoryId>
@@ -92700,7 +92666,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT33735" available="true">
-<stock_quantity>8</stock_quantity>
+<stock_quantity>7</stock_quantity>
 <price>723.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80071</categoryId>
@@ -94651,7 +94617,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT34239" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>3481.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81089</categoryId>
@@ -95109,7 +95075,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT34337" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>841.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80148</categoryId>
@@ -102846,7 +102812,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35605" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>1668.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80155</categoryId>
@@ -103090,7 +103056,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35647" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>31688.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80125</categoryId>
@@ -103312,7 +103278,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35666" available="true">
-<stock_quantity>13</stock_quantity>
+<stock_quantity>12</stock_quantity>
 <price>28925.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80125</categoryId>
@@ -104237,7 +104203,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35754" available="true">
-<stock_quantity>8</stock_quantity>
+<stock_quantity>7</stock_quantity>
 <price>695.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675058</categoryId>
@@ -107552,7 +107518,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT36065" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>3236.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81235</categoryId>
@@ -108766,7 +108732,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT36195" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>4950.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80131</categoryId>
@@ -110773,7 +110739,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT36340" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>1489.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81226</categoryId>
@@ -112065,7 +112031,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT36407" available="true">
-<stock_quantity>27</stock_quantity>
+<stock_quantity>26</stock_quantity>
 <price>570.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -112089,7 +112055,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT36408" available="true">
-<stock_quantity>36</stock_quantity>
+<stock_quantity>35</stock_quantity>
 <price>570.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -117519,7 +117485,7 @@
 <param name="EAN">7898574027010</param>
 </offer>
 <offer id="DB00007214" available="true">
-<stock_quantity>13</stock_quantity>
+<stock_quantity>12</stock_quantity>
 <price>617.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -117535,7 +117501,7 @@
 <param name="EAN">7898574026488</param>
 </offer>
 <offer id="DB00007215" available="true">
-<stock_quantity>37</stock_quantity>
+<stock_quantity>36</stock_quantity>
 <price>1179.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -118541,7 +118507,7 @@
 <param name="EAN">8031398252117</param>
 </offer>
 <offer id="DB00007324" available="true">
-<stock_quantity>15</stock_quantity>
+<stock_quantity>14</stock_quantity>
 <price>573.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4632096</categoryId>
@@ -118655,7 +118621,7 @@
 <param name="EAN">8031398252728</param>
 </offer>
 <offer id="DB00007340" available="true">
-<stock_quantity>45</stock_quantity>
+<stock_quantity>44</stock_quantity>
 <price>512.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -122454,7 +122420,7 @@
 <param name="Фасовка">200 мл</param>
 </offer>
 <offer id="DB00010121" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>430.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -122666,7 +122632,7 @@
 <param name="EAN">8031398253794</param>
 </offer>
 <offer id="DB00010337" available="true">
-<stock_quantity>17</stock_quantity>
+<stock_quantity>16</stock_quantity>
 <price>816.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -122775,7 +122741,7 @@
 <param name="Вид тварин">Собаки/Коти</param>
 </offer>
 <offer id="DB00010503" available="true">
-<stock_quantity>16</stock_quantity>
+<stock_quantity>15</stock_quantity>
 <price>591.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
