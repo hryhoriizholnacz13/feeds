@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-13 16:05">
+<yml_catalog date="2026-12-13 18:49">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -78589,7 +78589,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT18486" available="true">
-<stock_quantity>18</stock_quantity>
+<stock_quantity>17</stock_quantity>
 <price>596.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81229</categoryId>
@@ -80929,7 +80929,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT25213" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>6097.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>112986</categoryId>
@@ -90873,7 +90873,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT33205" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>2045.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81089</categoryId>
@@ -95855,6 +95855,9 @@
 <price>11950.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80131</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000160721.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000160722.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000160723.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000160724.jpg</picture>
 <vendor>TERMAXIT</vendor>
 <article>AquaSlim 80V</article>
@@ -97550,6 +97553,7 @@
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000167171.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000167172.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000167173.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000167174.jpg</picture>
 <vendor>TERMAXIT</vendor>
 <article>AquaSlim 100V</article>
 <name>Водонагреватель TERMAXIT AquaSlim 100V (AquaSlim 100V)</name>
@@ -104030,7 +104034,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35745" available="true">
-<stock_quantity>9</stock_quantity>
+<stock_quantity>8</stock_quantity>
 <price>8150.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4631242</categoryId>
@@ -104567,7 +104571,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35780" available="true">
-<stock_quantity>16</stock_quantity>
+<stock_quantity>15</stock_quantity>
 <price>457.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -107419,7 +107423,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT36060" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>6293.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80140</categoryId>
