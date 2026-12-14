@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-14 18:50">
+<yml_catalog date="2026-12-14 19:09">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -11581,8 +11581,8 @@
 <param name="Вага 1 шт">100 г</param>
 <param name="Тип упаковки">Паучі</param>
 </offer>
-<offer id="ZB4248" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="ZB4248" available="true">
+<stock_quantity>2</stock_quantity>
 <price>1018.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -11826,8 +11826,8 @@
 <param name="Вік кота">Кошенята</param>
 <param name="Призначення">Для вагітних кішок, Для кішок-годувальниць</param>
 </offer>
-<offer id="ZB4259" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="ZB4259" available="true">
+<stock_quantity>2</stock_quantity>
 <price>66.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -11869,8 +11869,8 @@
 <param name="Тип упаковки">Паучі</param>
 <param name="Основні інгредієнти">Курка</param>
 </offer>
-<offer id="ZB4261" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="ZB4261" available="true">
+<stock_quantity>2</stock_quantity>
 <price>66.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -11890,8 +11890,8 @@
 <param name="Тип упаковки">Паучі</param>
 <param name="Основні інгредієнти">Качка</param>
 </offer>
-<offer id="ZB4262" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="ZB4262" available="true">
+<stock_quantity>2</stock_quantity>
 <price>66.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -11931,8 +11931,8 @@
 <param name="Призначення">Для стерилізованих кішок</param>
 <param name="Основні інгредієнти">Лосось</param>
 </offer>
-<offer id="ZB4264" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="ZB4264" available="true">
+<stock_quantity>2</stock_quantity>
 <price>105.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -11948,8 +11948,8 @@
 <param name="Вага 1 шт">100 г</param>
 <param name="Тип упаковки">Паучі</param>
 </offer>
-<offer id="ZB4265" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="ZB4265" available="true">
+<stock_quantity>2</stock_quantity>
 <price>105.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -12053,8 +12053,8 @@
 <param name="Призначення">Основне годування</param>
 <param name="Основні інгредієнти">Яловичина</param>
 </offer>
-<offer id="ZB4270" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="ZB4270" available="true">
+<stock_quantity>2</stock_quantity>
 <price>5612.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -12076,8 +12076,8 @@
 <param name="Клас корму">Суперпреміум</param>
 <param name="Основні інгредієнти">Яловичина</param>
 </offer>
-<offer id="ZB4271" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="ZB4271" available="true">
+<stock_quantity>2</stock_quantity>
 <price>1296.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -12098,8 +12098,8 @@
 <param name="Призначення">Основне годування</param>
 <param name="Основні інгредієнти">Риба</param>
 </offer>
-<offer id="ZB4272" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="ZB4272" available="true">
+<stock_quantity>2</stock_quantity>
 <price>6182.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -12121,8 +12121,8 @@
 <param name="Призначення">Основне годування</param>
 <param name="Основні інгредієнти">Риба</param>
 </offer>
-<offer id="ZB4273" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="ZB4273" available="true">
+<stock_quantity>2</stock_quantity>
 <price>2242.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -12218,8 +12218,8 @@
 <param name="Призначення">Основне годування, Для вагітних собак, Для собак-годувальниць</param>
 <param name="Основні інгредієнти">Риба</param>
 </offer>
-<offer id="ZB4277" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="ZB4277" available="false">
+<stock_quantity>0</stock_quantity>
 <price>1346.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -12264,8 +12264,8 @@
 <param name="Призначення">Основне годування, Проти ожиріння</param>
 <param name="Основні інгредієнти">Ягня</param>
 </offer>
-<offer id="ZB4279" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="ZB4279" available="true">
+<stock_quantity>2</stock_quantity>
 <price>1346.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -12336,8 +12336,8 @@
 <param name="Призначення">Основне годування</param>
 <param name="Основні інгредієнти">Рис, Кролик, Ягня</param>
 </offer>
-<offer id="ZB4282" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="ZB4282" available="true">
+<stock_quantity>2</stock_quantity>
 <price>5752.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -12530,8 +12530,8 @@
 <param name="Клас корму">Преміум</param>
 <param name="Призначення">Основне годування</param>
 </offer>
-<offer id="ZB4295" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="ZB4295" available="true">
+<stock_quantity>2</stock_quantity>
 <price>3215.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -12729,8 +12729,8 @@
 <param name="Призначення">Гіпоалергенний</param>
 <param name="Основні інгредієнти">Ягня, Рис</param>
 </offer>
-<offer id="ZB4304" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="ZB4304" available="true">
+<stock_quantity>2</stock_quantity>
 <price>3786.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -12932,8 +12932,8 @@
 <param name="Призначення">Для стерилізованих кішок, Основне годування</param>
 <param name="Основні інгредієнти">Курка</param>
 </offer>
-<offer id="ZB4313" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="ZB4313" available="true">
+<stock_quantity>2</stock_quantity>
 <price>6045.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -23407,8 +23407,8 @@
 <param name="Тип">Лежак</param>
 <param name="Призначення">Для котів, Для собак</param>
 </offer>
-<offer id="ZB5081" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="ZB5081" available="true">
+<stock_quantity>2</stock_quantity>
 <price>105.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -23446,8 +23446,8 @@
 <param name="Призначення">Основне годування</param>
 <param name="Основні інгредієнти">Індичка</param>
 </offer>
-<offer id="ZB5083" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="ZB5083" available="true">
+<stock_quantity>2</stock_quantity>
 <price>202.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -69852,8 +69852,8 @@
 <param name="Тип упаковки">Мішок</param>
 <param name="EAN">3182550793612</param>
 </offer>
-<offer id="RC10020301" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="RC10020301" available="false">
+<stock_quantity>0</stock_quantity>
 <price>1345.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -70122,8 +70122,8 @@
 <param name="Призначення">Ветеринарна дієта</param>
 <param name="EAN">3182550906241</param>
 </offer>
-<offer id="RC12290020" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC12290020" available="true">
+<stock_quantity>2</stock_quantity>
 <price>160.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -70170,8 +70170,8 @@
 <param name="Призначення">Ветеринарна дієта</param>
 <param name="EAN">3182550914628</param>
 </offer>
-<offer id="RC12430010" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="RC12430010" available="false">
+<stock_quantity>0</stock_quantity>
 <price>69.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -70735,8 +70735,8 @@
 <param name="Тип упаковки">Паучі</param>
 <param name="EAN">9003579001516</param>
 </offer>
-<offer id="RC21000159" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="RC21000159" available="false">
+<stock_quantity>0</stock_quantity>
 <price>770.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -70951,8 +70951,8 @@
 <param name="Тип упаковки">Мішок</param>
 <param name="EAN">3182550722537</param>
 </offer>
-<offer id="RC24380151" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="RC24380151" available="false">
+<stock_quantity>0</stock_quantity>
 <price>820.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -71023,8 +71023,8 @@
 <param name="Тип упаковки">Мішок</param>
 <param name="EAN">3182550725507</param>
 </offer>
-<offer id="RC249112019" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="RC249112019" available="false">
+<stock_quantity>0</stock_quantity>
 <price>4485.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -71095,8 +71095,8 @@
 <param name="Тип упаковки">Мішок</param>
 <param name="EAN">3182550724142</param>
 </offer>
-<offer id="RC25191201" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="RC25191201" available="false">
+<stock_quantity>0</stock_quantity>
 <price>4485.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -71965,8 +71965,8 @@
 <param name="Клас корму">Суперпреміум</param>
 <param name="EAN">3182559300774</param>
 </offer>
-<offer id="RC2550100" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="RC2550100" available="false">
+<stock_quantity>0</stock_quantity>
 <price>5875.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -72262,8 +72262,8 @@
 <param name="Клас корму">Суперпреміум</param>
 <param name="EAN">3182550805629</param>
 </offer>
-<offer id="RC2562004" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="RC2562004" available="false">
+<stock_quantity>0</stock_quantity>
 <price>255.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -72353,8 +72353,8 @@
 <param name="Клас корму">Суперпреміум</param>
 <param name="EAN">3182550816526</param>
 </offer>
-<offer id="RC2566020" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="RC2566020" available="false">
+<stock_quantity>0</stock_quantity>
 <price>1280.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -72956,8 +72956,8 @@
 <param name="Тип упаковки">Мішок</param>
 <param name="EAN">3182550708180</param>
 </offer>
-<offer id="RC30031501" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="RC30031501" available="false">
+<stock_quantity>0</stock_quantity>
 <price>4490.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -73180,8 +73180,8 @@
 <param name="Тип упаковки">Мішок</param>
 <param name="EAN">3182550401937</param>
 </offer>
-<offer id="RC30081500" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC30081500" available="true">
+<stock_quantity>2</stock_quantity>
 <price>4725.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -73920,8 +73920,8 @@
 <param name="Призначення">Ветеринарна дієта</param>
 <param name="EAN">3182550771269</param>
 </offer>
-<offer id="RC39060041" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="RC39060041" available="false">
+<stock_quantity>0</stock_quantity>
 <price>400.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -73964,8 +73964,8 @@
 <param name="Призначення">Ветеринарна дієта</param>
 <param name="EAN">3182550711166</param>
 </offer>
-<offer id="RC39090041" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="RC39090041" available="false">
+<stock_quantity>0</stock_quantity>
 <price>365.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -74007,8 +74007,8 @@
 <param name="Призначення">Ветеринарна дієта</param>
 <param name="EAN">3182550939638</param>
 </offer>
-<offer id="RC39100201" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="RC39100201" available="false">
+<stock_quantity>0</stock_quantity>
 <price>1125.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -74482,8 +74482,8 @@
 <param name="Призначення">Ветеринарна дієта</param>
 <param name="EAN">3182550731355</param>
 </offer>
-<offer id="RC3949004" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="RC3949004" available="false">
+<stock_quantity>0</stock_quantity>
 <price>340.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -75353,8 +75353,8 @@
 <param name="Призначення">Ветеринарна дієта</param>
 <param name="EAN">9003579027721</param>
 </offer>
-<offer id="RC40350011" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="RC40350011" available="false">
+<stock_quantity>0</stock_quantity>
 <price>69.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -75375,8 +75375,8 @@
 <param name="Призначення">Ветеринарна дієта</param>
 <param name="EAN">9003579025420</param>
 </offer>
-<offer id="RC40380041" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="RC40380041" available="false">
+<stock_quantity>0</stock_quantity>
 <price>190.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -75486,8 +75486,8 @@
 <param name="Клас корму">Суперпреміум</param>
 <param name="EAN">9003579308936</param>
 </offer>
-<offer id="RC40670019" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="RC40670019" available="false">
+<stock_quantity>0</stock_quantity>
 <price>69.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -75597,8 +75597,8 @@
 <param name="Тип упаковки">Консерви</param>
 <param name="EAN">9003579311462</param>
 </offer>
-<offer id="RC40800010" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="RC40800010" available="false">
+<stock_quantity>0</stock_quantity>
 <price>69.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -75618,8 +75618,8 @@
 <param name="Призначення">Ветеринарна дієта</param>
 <param name="EAN">9003579027738</param>
 </offer>
-<offer id="RC40830010" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="RC40830010" available="false">
+<stock_quantity>0</stock_quantity>
 <price>66.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -75641,8 +75641,8 @@
 <param name="Клас корму">Суперпреміум</param>
 <param name="EAN">9003579310168</param>
 </offer>
-<offer id="RC40840040" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="RC40840040" available="false">
+<stock_quantity>0</stock_quantity>
 <price>200.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -75711,8 +75711,8 @@
 <param name="Призначення">Ветеринарна дієта</param>
 <param name="EAN">9003579027608</param>
 </offer>
-<offer id="RC40890019" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="RC40890019" available="false">
+<stock_quantity>0</stock_quantity>
 <price>67.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -75870,8 +75870,8 @@
 <param name="Клас корму">Суперпреміум</param>
 <param name="EAN">9003579003848</param>
 </offer>
-<offer id="RC41460010" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="RC41460010" available="false">
+<stock_quantity>0</stock_quantity>
 <price>66.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -75912,8 +75912,8 @@
 <param name="Клас корму">Суперпреміум</param>
 <param name="EAN">9003579003923</param>
 </offer>
-<offer id="RC4150001" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="RC4150001" available="false">
+<stock_quantity>0</stock_quantity>
 <price>66.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -76254,8 +76254,8 @@
 <param name="Тип упаковки">Паучі</param>
 <param name="EAN">9003579001653</param>
 </offer>
-<offer id="RCR355476" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="RCR355476" available="false">
+<stock_quantity>0</stock_quantity>
 <price>4485.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -76349,8 +76349,8 @@
 <param name="Призначення">Ветеринарна дієта</param>
 <param name="EAN">9003579027820</param>
 </offer>
-<offer id="RCR373385" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RCR373385" available="true">
+<stock_quantity>2</stock_quantity>
 <price>3847.50</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -76534,8 +76534,8 @@
 <param name="Призначення">Ветеринарна дієта</param>
 <param name="EAN">3182550771160</param>
 </offer>
-<offer id="RCR447741" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="RCR447741" available="false">
+<stock_quantity>0</stock_quantity>
 <price>2435.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -76807,8 +76807,8 @@
 <param name="Вік собаки">Цуценята</param>
 <param name="EAN">3182550768641</param>
 </offer>
-<offer id="RCR448048" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="RCR448048" available="false">
+<stock_quantity>0</stock_quantity>
 <price>3735.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -77009,8 +77009,8 @@
 <param name="Призначення">Ветеринарна дієта</param>
 <param name="EAN">3182550780896</param>
 </offer>
-<offer id="RCR448445" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RCR448445" available="true">
+<stock_quantity>2</stock_quantity>
 <price>295.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -81702,7 +81702,7 @@
 <param name="Гарантія">14 днів</param>
 </offer>
 <offer id="HT27292" available="true">
-<stock_quantity>1</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>3858.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80176</categoryId>
@@ -82653,6 +82653,100 @@
 <param name="Стандарт VESA">200x200 мм, 300x300 мм, 400x200 мм,  400x400 мм, 600x400 мм</param>
 <param name="Гарантія">36 місяців</param>
 </offer>
+<offer id="HT29535" available="true">
+<stock_quantity>4</stock_quantity>
+<price>12594.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>80122</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000010969_326246249.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000010969_P258735_0001-700x700.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000010969_7251265_3.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000010969_P258735_0002-700x700.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000010969_P258735_0003-700x700.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000010969_P258735_0004-700x700.jpg</picture>
+<vendor>CASTLE</vendor>
+<article>CPEG-50W</article>
+<name>Плита комбинированная CASTLE CPEG-50W (CPEG-50W)</name>
+<name_ua>Плита комбінована CASTLE CPEG-50W (CPEG-50W)</name_ua>
+<description><![CDATA[<p>Castle CPEG-50W - это стильная комбинированная плита, изготовленная под брендом Castle и разработанная в Турции. Благодаря своим особенностям и функциям она станет незаменимым помощником на вашей кухне. Эта модель плиты предлагает комбинацию электрической духовки и поверхности с газовыми и электрическими зонами нагрева. Такой разнообразный подход к приготовлению позволяет вам выбирать наиболее удобный способ готовки для каждого конкретного случая. Общий объем электрической духовки составляет 58 литров, что позволит вам готовить больше блюд одновременно или выпекать более объемные блюда. Что касается дополнительных характеристик, плита имеет электроподжиг для упрощения процесса зажигания, а также газ-контроль, который обеспечивает высокий уровень безопасности во время использования. Смешанная поверхность содержит 3 газовые конфорки и 1 электрическую, предоставляя вам разнообразные опции приготовления.</p><ul><li>Четыре поворотных переключателя расположены на поверхности и позволяют удобно регулировать уровень нагрева.</li><li>Дверца имеет двойное стекло, а духовка оснащена подсветкой, которые позволяют следить за процессом готовки без необходимости открывать дверцу и терять тепло.</li></ul><p>Гарантийный срок на данную модель составляет 24 месяца, что свидетельствует о высоком качестве и надежности плиты. Все эти функции и характеристики дополняются стильным белым цветом, что делает эту плиту не только практичным, но и эстетически привлекательным элементом вашей кухни.</p>]]></description>
+<description_ua><![CDATA[<p>Castle CPEG-50W - це стильна комбінована плита, виготовлена під брендом Castle і розроблена в Туреччині. Завдяки своїм особливостям і функціям, вона стане незамінним помічником у вашій кухні. Ця модель плити пропонує комбінацію електричної духовки і поверхні з газовими та електричними зонами нагріву. Такий різноманітний підхід до приготування дозволяє вам обирати найбільш зручний спосіб готування для кожного конкретного випадку. Загальний об'єм електричної духовки становить 58 літрів, що дозволить вам готувати більше страв одночасно або випікати більш об'ємні страви. Що стосується додаткових характеристик, плита має електропідпал для спрощення процесу запалювання, а також газ-контроль, що забезпечує високий рівень безпеки під час використання. Змішана поверхня містить 3 газові конфорки і 1 електричну, надаючи вам різноманітні опції приготування.</p><ul><li>Чотири поворотних перемикачі розташовані на поверхні і дозволяють зручно регулювати рівень нагріву.</li><li>Дверцята мають подвійне скло, а духовка оснащена підсвічуванням, що дозволяють стежити за процесом готування без необхідності відчиняти дверцята і втрачати тепло.</li></ul><p>Гарантійний термін на дану модель становить 24 місяці, що свідчить про високу якість та надійність плити. Усі ці функції та характеристики доповнюються стильним білим кольором, що робить цю плиту не лише практичним, але і естетично привабливим елементом вашої кухні.</p>]]></description_ua>
+<param name="Тип">Плита комбінована</param>
+<param name="Колір">Білий</param>
+<param name="Об`єм">58 л</param>
+<param name="Споживана потужність">2850 Вт</param>
+<param name="Тип управління">Механічне</param>
+<param name="Ширина">50 см</param>
+<param name="Тип духової шафи">Електрична</param>
+<param name="Тип варильної панелі">Комбiнована</param>
+<param name="Газ-контроль конфорок">Так</param>
+<param name="Електропідпал">В ручці</param>
+<param name="Кількість конфорок">3+1</param>
+<param name="Матеріал решіток">Емальована сталь</param>
+<param name="Технологія чищення">Традиційна</param>
+<param name="Вага">30,9 кг</param>
+<param name="Висота">86.5 см</param>
+<param name="Глибина">60 см</param>
+<param name="Гарантія">24 місяці</param>
+</offer>
+<offer id="HT29536" available="true">
+<stock_quantity>7</stock_quantity>
+<price>12238.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>80122</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000010970_plita-castle-cpg-50b-3-768x768.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000010970_plita-castle-cpg-50b-4-768x768.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000010970_plita-castle-cpg-50b-5-768x768.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_00010970_7251267_5.jpeg</picture>
+<vendor>CASTLE</vendor>
+<article>CPG-50B</article>
+<name>Плита комбинированная CASTLE CPG-50B (CPG-50B)</name>
+<name_ua>Плита комбінована CASTLE CPG-50B (CPG-50B)</name_ua>
+<description><![CDATA[<p>Плита комбинированная Castle CPG-50B - это многофункциональная плита с поворотными переключателями, которая предлагает удобство и эффективность при готовке. Она имеет 4 газовые конфорки с автоподжигом, что позволяет легко и быстро разжечь огонь.</p><ul><li>В комплект к плите входит металлическая эмалированная решетка, которая обеспечивает надежную поддержку посуды во время готовки.</li><li>Эта плита оснащена электрической духовкой с двойным стеклом, которое обеспечивает лучшую изоляцию и сохранение тепла.</li></ul><ul><li>Дополнительным преимуществом является конвекционная функция, которая распределяет тепло равномерно внутри духовки, обеспечивая равномерное приготовление пищи.</li><li>Плита также имеет подсветку, которая позволяет удобно наблюдать за процессом готовки.</li></ul><ul><li>Два ТЭНа позволяют контролировать и настраивать температуру в духовке в зависимости от ваших потребностей.</li><li>Металлическая крышка плиты служит защитным элементом, добавляя стиль и функциональность.</li></ul><ul><li>Размеры плиты составляют 50x60x86.5 см, что делает ее удобной и компактной для установки на кухне.</li><li>Castle CPG-50B - это надежная и функциональная плита, которая поможет вам наслаждаться приготовлением пищи с комфортом и удовольствием.</li></ul>]]></description>
+<description_ua><![CDATA[<p>Плита комбінована Castle CPG-50B - це багатофункціональна плита з поворотними перемикачами, яка пропонує зручність та ефективність при готуванні. Вона має 4 газові конфорки з автопідпалом, що дозволяє легко і швидко розпалити вогонь.</p><ul><li>У комплекті до плити входить металева емальована решітка, яка забезпечує надійну підтримку посуду під час готування.</li><li>Ця плита оснащена електричною духовкою з подвійним склом, що забезпечує кращу ізоляцію і збереження тепла.</li></ul><ul><li>Додатковою перевагою є конвекційна функція, яка розподіляє тепло рівномірно всередині духовки, забезпечуючи рівномірне приготування їжі.</li><li>Плита також має підсвітку, що дозволяє зручно спостерігати за процесом готування.</li></ul><ul><li>Два тени дозволяють контролювати і налаштовувати температуру в духовці залежно від ваших потреб.</li><li>Металева кришка плити служить як захисний елемент, додаючи стиль і функціональність.</li></ul><ul><li>Розміри плити становлять 50x60x86.5 см, що робить її зручною і компактною для встановлення в кухні.</li><li>Castle CPG-50B - це надійна та функціональна плита, яка допоможе вам насолодитися приготуванням їжі з комфортом та задоволенням.</li></ul>]]></description_ua>
+<param name="Тип">Плита комбінована</param>
+<param name="Колір">Сірий</param>
+<param name="Об`єм">58 л</param>
+<param name="Тип управління">Механічне</param>
+<param name="Ширина">50 см</param>
+<param name="Тип духової шафи">Електрична</param>
+<param name="Тип варильної панелі">Газова</param>
+<param name="Газ-контроль конфорок">Так</param>
+<param name="Електропідпал">В ручці</param>
+<param name="Гриль">Ні</param>
+<param name="Кількість конфорок">4</param>
+<param name="Матеріал решіток">Емальована сталь</param>
+<param name="Вага">30,9 кг</param>
+<param name="Висота">86.5 см</param>
+<param name="Глибина">60 см</param>
+<param name="Гарантія">24 місяці</param>
+</offer>
+<offer id="HT29542" available="true">
+<stock_quantity>6</stock_quantity>
+<price>1728.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>80160</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000010974_mcz-91m-01_4b7zmywp.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000010974_179665923.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000010974_179665922.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000010974_179665918.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000010974_179665917.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/7_000010974_179665919.jpg</picture>
+<vendor>MPM</vendor>
+<article>MCZ-91M</article>
+<name>Чайник MPM MCZ-91M (MCZ-91M)</name>
+<name_ua>Чайник MPM MCZ-91M (MCZ-91M)</name_ua>
+<description><![CDATA[<p>Чайник MCZ-91M – это оригинальное, стильное устройство. Изготовленный из высококачественной нержавеющей стали, он прослужит долго, сохраняя элегантный внешний вид. Электрический чайник MCZ-91M имеет элегантный, изысканный вид. Поворотное основание 360º - отличное решение для левшей. Большая емкость - 1,7 литра - позволяет легко приготовить горячий напиток для всей семьи. Чайник MCZ-91M имеет прочную конструкцию. Двустенный кувшин поддерживает температуру намного дольше. Внешняя оболочка не проводит тепло, тем самым исключая возможность ожогов.</p>]]></description>
+<description_ua><![CDATA[<p>Чайник MCZ-91M це оригінальний, стильний пристрій. Виготовлений з високоякісної нержавіючої сталі, він прослужить довго, зберігаючи елегантний зовнішній вигляд. Електричний чайник MCZ-91M має елегантний, витончений вигляд. Поворотна основа 360º - чудове рішення для лівшів. Велика ємність - 1,7 літра - дозволяє легко приготувати гарячий напій для всієї родини. Чайник MCZ-91M має міцну конструкцію. Двостінний глечик підтримує температуру набагато довше. Зовнішня оболонка не проводить тепло, тим самим виключаючи можливість опіків.</p>]]></description_ua>
+<param name="Тип">Чайник</param>
+<param name="Колір">Бронзовий</param>
+<param name="Призначення">Побутове</param>
+<param name="Споживана потужність">2000 Вт</param>
+<param name="Матеріал корпусу">Нержавіюча сталь</param>
+<param name="Нагрівальний елемент">Закритий</param>
+<param name="Об&apos;єм чайника">1,7 л</param>
+<param name="Вага">1 кг</param>
+<param name="Гарантія">12 місяців</param>
+</offer>
 <offer id="HT29545" available="true">
 <stock_quantity>2</stock_quantity>
 <price>2138.00</price>
@@ -82721,6 +82815,36 @@
 <param name="Діаметр">28 см</param>
 <param name="Вага">1,37 кг</param>
 </offer>
+<offer id="HT29555" available="true">
+<stock_quantity>5</stock_quantity>
+<price>5413.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>80142</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000010989_296764998.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000010989_6a1821ef-24d2-4f87-9467-7e96d74c0562.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000010989_df72bde0-700a-4ea3-a592-65adf37e6a19.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000010989_09a0419f-219e-41ff-b466-714e921e51f2.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000010989_6a1821ef-24d2-4f87-9467-7e96d74c0562.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000010989_456dafd7-017c-4d4a-96a1-b736dde6e6e8.jpg</picture>
+<vendor>CASTLE</vendor>
+<article>CPE-40H</article>
+<name>Духовка CASTLE CPE-40H (CPE-40H)</name>
+<name_ua>Духовка CASTLE CPE-40H (CPE-40H)</name_ua>
+<description><![CDATA[<p>Стильный дизайн электродуховки Castle CPE-40H невероятно универсальный, и привлекательный внешний вид очаровывает с первого взгляда. Лаконичность и отсутствие лишнего делают ее действительно элегантной. Темный дизайн практичный и отличается стильностью. Вы избавите себя от лишних хлопот с очисткой, которые присущи моделям в светлой цветовой гамме. Средний объем Castle CPE-40H отличается средним объемом - 40 литров. Этого пространства достаточно для создания больших кулинарных шедевров. Внутренняя поверхность духовки сделана из нержавеющей стали. Эргономика во всем. Удобство эксплуатации - главный приоритет этой модели. Поэтому она имеет простую и понятную систему управления на поворотных рычагах. Внутреннее пространство отлично освещается подсветкой. Звуковой сигнал информирует об окончании заданного времени, которое определяется режимами работы или таймером. Функция автоотключения способствует меньшей трате времени на контроль и отсутствию переживаний о том, что не выключил прибор. Режимы работы. В этой технике их 3. С их помощью вы можете приготовить рыбу, мясо, выпечку, пиццу и многие другие блюда. Дополнительная комплектация. Покупая эту электрическую печь, вместе с ней вы получаете удобную решетку для гриля, противень круглый и противень квадратный. Все эти приспособления легко хранятся внутри, когда техника находится в неактивном состоянии.</p>]]></description>
+<description_ua><![CDATA[<p>Стильний дизайн електродуховки Castle CPE-40H неймовірно універсальний і привабливий зовнішній вигляд зачаровує з першого погляду. Лаконічність і відсутність зайвого роблять її дійсно елегантною. Темний дизайн практичний і відрізняється стильністю. Ви позбавите себе від зайвого клопоту з очищення, які притаманні моделям у світлій колірній гамі. Середній обсяг Castle CPE-40H відрізняється середнім об'ємом - 40 літрів. Цього простору досить для створення великих кулінарних шедеврів. Внутрішня поверхня духовки зроблена з нержавіючої сталі. Ергономіка в усьому. Зручність експлуатації - головний пріоритет цієї моделі. Тому вона має просту і зрозумілу систему управління на поворотних важелях. Внутрішній простір відмінно висвітлюється підсвічуванням. Звуковий сигнал інформує про закінчення заданого часу, що визначається режимами роботи або таймером. Функція автовідключення сприяє меншій витраті часу на контроль і відсутності переживань про те, що не вимкнув прилад. Режими роботи. В цій техніці їх 3. З їх допомогою ви можете приготувати рибу, м'ясо, випічку, піцу і багато інших страв. Додаткова комплектація. Купуючи цю електричну піч, разом з нею ви отримуєте зручну решітку для гриля, деко кругле та деко квадратне. Всі ці пристосування легко зберігаються всередині, коли техніка знаходиться в неактивному стані.</p>]]></description_ua>
+<param name="Тип">Духовка</param>
+<param name="Колір">Темно-сірий</param>
+<param name="Споживана потужність">1300 Вт</param>
+<param name="Тип управління">Механічне</param>
+<param name="Об&apos;єм духовки">40 л</param>
+<param name="Тип духової шафи">Електрична</param>
+<param name="Максимальна температура нагріву">до 300 °C</param>
+<param name="Матеріал корпусу">Метал</param>
+<param name="Конвекція">Так</param>
+<param name="Вага">14 кг</param>
+<param name="Розмір">51.5 х 49 х 31 см</param>
+<param name="Гарантія">12 місяців</param>
+</offer>
 <offer id="HT29595" available="true">
 <stock_quantity>3</stock_quantity>
 <price>4416.00</price>
@@ -82752,7 +82876,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT29624" available="true">
-<stock_quantity>1</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>1145.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81227</categoryId>
@@ -82805,6 +82929,37 @@
 <param name="Час роботи на одному заряді">24 дні</param>
 <param name="Вага">100 г</param>
 <param name="Розмір">15 х 3 х 3 см</param>
+<param name="Гарантія">24 місяці</param>
+</offer>
+<offer id="HT29699" available="true">
+<stock_quantity>6</stock_quantity>
+<price>11694.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>80122</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000011132_7116285_5.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000011132_7116285_6%281%29.jpg</picture>
+<vendor>CASTLE</vendor>
+<article>CG-50B</article>
+<name>Плита газовая CASTLE CG-50B (CG-50B)</name>
+<name_ua>Плита газова CASTLE CG-50B (CG-50B)</name_ua>
+<description><![CDATA[<p>Плита газовая Castle CG-50B - это компактная и эффективная кухонная плита, которая предназначена для приготовления пищи с помощью газового источника. Она производится компанией Castle, которая известна своим качеством и надежностью бытовой техники. Газовые конфорки: Плита оснащена газовыми конфорками, которые позволяют готовить на разных уровнях температуры. Конфорки имеют регуляторы мощности, которые позволяют вам точно настроить огонь под каждой конфоркой, чтобы достичь оптимальных результатов приготовления. Газовая духовка: Плита имеет встроенную газовую духовку, которая позволяет приготовить разнообразные блюда. Духовка оснащена регулятором температуры, который помогает контролировать тепловой режим приготовления. Также духовка имеет двойное стекло в дверце, которое позволяет видеть процесс готовки без необходимости открывать ее и терять тепло. Эргономичный дизайн: Плита Castle CG-50B имеет стильный и компактный дизайн, который легко впишется в любую кухню. Она изготовлена из высококачественных материалов, таких как нержавеющая сталь, что обеспечивает долговечность и устойчивость плиты, а также простоту очистки. Удобство в эксплуатации: Плита имеет простую и удобную систему зажигания, которая позволяет легко и быстро зажечь газовые конфорки. Кроме того, она имеет регуляторы для контроля нужной температуры. Безопасность: Плита Castle CG-50B оборудована системой безопасности, включая защиту от перелива и автоматическое выключение газа в случае угасания пламени. Это обеспечивает безопасность во время пользования плитой. В целом плита газовая Castle CG-50B является надежным и функциональным прибором, который обеспечивает удобство, эффективность и безопасность во время приготовления пищи на газовом источнике.</p>]]></description>
+<description_ua><![CDATA[<p>Плита газова Castle CG-50B - це компактна та ефективна кухонна плита, яка призначена для приготування їжі за допомогою газового джерела. Вона виробляється компанією Castle, яка відома своєю якістю та надійністю побутової техніки. Газові конфорки: Плита оснащена газовими конфорками, що дозволяють готувати на різних рівнях температури. Конфорки мають регулятори потужності, які дозволяють вам точно налаштувати вогонь під кожною конфоркою, щоб досягти оптимальних результатів приготування. Газова духовка: Плита має вбудовану газову духовку, яка дозволяє приготувати різноманітні страви. Духовка оснащена регулятором температури, який допомагає контролювати тепловий режим приготування. Також, духовка має подвійне скло у дверцятах, що дозволяє бачити процес готування без необхідності відчиняти їх і втрачати тепло. Ергономічний дизайн: Плита Castle CG-50B має стильний та компактний дизайн, який легко впишеться в будь-яку кухню. Вона виготовлена з високоякісних матеріалів, таких як нержавіюча сталь, що забезпечує довговічність та стійкість плити, а також простоту очищення. Зручність в експлуатації: Плита має просту і зручну систему запалювання, що дозволяє легко і швидко запалити газові конфорки. Крім того, вона має регулятори для контролю потрібної температури. Безпека: Плита Castle CG-50B обладнана системою безпеки, включаючи захист від переливання і автоматичне вимикання газу в разі згасання полум'я. Це забезпечує безпеку під час користування плитою. Загалом, плита газова Castle CG-50B є надійним і функціональним приладом, який забезпечує зручність, ефективність та безпеку під час приготування їжі на газовому джерелі.</p>]]></description_ua>
+<param name="Тип">Плита газова</param>
+<param name="Колір">Сірий</param>
+<param name="Об`єм">54 л</param>
+<param name="Тип управління">Механічне</param>
+<param name="Ширина">50 см</param>
+<param name="Тип духової шафи">Газова</param>
+<param name="Клас енергоспоживання">А</param>
+<param name="Тип варильної панелі">Газова</param>
+<param name="Газ-контроль конфорок">Так</param>
+<param name="Електропідпал">В ручці</param>
+<param name="Гриль">Ні</param>
+<param name="Кількість конфорок">4</param>
+<param name="Матеріал решіток">Емальована сталь</param>
+<param name="Вага">30,9 кг</param>
+<param name="Висота">86.5 см</param>
+<param name="Глибина">60 см</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT29706" available="true">
@@ -82876,6 +83031,68 @@
 <param name="Вага">4,2 кг</param>
 <param name="Розмір">393 x 287 x 256 мм</param>
 <param name="Гарантія">12 місяців</param>
+</offer>
+<offer id="HT29753" available="true">
+<stock_quantity>5</stock_quantity>
+<price>15444.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>80122</categoryId>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/tehnikaua/afb29fd83dbc2c05.jpg</picture>
+<vendor>CASTLE</vendor>
+<article>CPG-60H</article>
+<name>Плита комбинированная CASTLE CPG-60H (CPG-60H)</name>
+<name_ua>Плита комбінована CASTLE CPG-60H (CPG-60H)</name_ua>
+<description><![CDATA[<p>Плита комбинированная Castle CPG-60H - это функциональный и стильный кухонный прибор, который предлагает широкий спектр удобных функций для готовки. Благодаря своей компактной конструкции размером 60x60x86.5 см она идеально подходит для любой кухни. Эта плита оснащена поворотными переключателями, которые обеспечивают легкую и точную настройку параметров готовки. С помощью этих переключателей можно контролировать время и температуру приготовления разных блюд. Плита имеет четыре газовые конфорки, которые позволяют одновременно готовить на нескольких источниках. Каждая конфорка имеет интегрированный автоподжиг, который упрощает процесс зажигания. Решетка плиты изготовлена из металла, покрытого эмалью, что делает ее устойчивой к воздействию высоких температур и легкой в уходе. Эта решетка надежно удерживает посуду, предотвращая ее смещение во время готовки. Электрическая духовка с двойным стеклом является одним из ключевых элементов этой плиты. Она предлагает конвекционную выпечку, что позволяет равномерно распределить тепло внутри духовки и получить идеально приготовленные блюда. Дополнительно она имеет подсветку, которая позволяет наблюдать за процессом готовки. Плита также оснащена двумя ТЭНами, которые обеспечивают быстрый нагрев и оптимальную температуру приготовления. Это позволяет эффективно готовить разнообразные блюда с разными требованиями к температуре. Наконец, плита имеет металлическую крышку, которая может использоваться как рабочая поверхность, когда конфорки не используются. Эта крышка придает плите стильный вид и позволяет сэкономить место на кухне. В целом плита комбинированная Castle CPG-60H является надёжным и удобным кухонным прибором, который предлагает разнообразные функции для эффективной готовки. Она сочетает в себе качество, стиль и функциональность, что делает ее отличным выбором для любой современной кухни.</p>]]></description>
+<description_ua><![CDATA[<p>Плита комбінована Castle CPG-60H - це функціональний і стильний кухонний прилад, який пропонує широкий спектр зручних функцій для готування. Завдяки своїй компактній конструкції розміром 60x60x86.5 см, вона ідеально підходить для будь-якої кухні. Ця плита оснащена поворотними перемикачами, які забезпечують легку і точну настройку параметрів готування. За допомогою цих перемикачів можна контролювати час і температуру приготування різних страв. Плита має чотири газові конфорки, що дозволяють одночасно готувати на кількох джерелах. Кожна конфорка має інтегрований автопідпал, що спрощує процес запалювання. Решітка плити виготовлена з металу, покритого емаллю, що робить її стійкою до впливу високих температур і легкою у догляді. Ця решітка надійно утримує посуд, запобігаючи його зсуву під час готування. Електрична духовка з подвійним склом є одним із ключових елементів цієї плити. Вона пропонує конвекційне випікання, що дозволяє рівномірно розподілити тепло всередині духовки і отримати ідеально приготовлені страви. Додатково, вона має підсвітку, яка дозволяє спостерігати за процесом готування. Плита також оснащена двома тенами, які забезпечують швидке нагрівання і оптимальну температуру приготування. Це дозволяє ефективно готувати різноманітні страви з різними вимогами до температури. Нарешті, плита має металеву кришку, яка може використовуватись як робоча поверхня під час не використання конфорок. Ця кришка додає стильного вигляду до плити і дозволяє заощадити місце на кухні. Загалом, плита комбінована Castle CPG-60H є надійним і зручним кухонним приладом, який пропонує різноманітні функції для ефективного готування. Вона поєднує в собі якість, стиль і функціональність, що робить її відмінним вибором для будь-якої сучасної кухні.</p>]]></description_ua>
+<param name="Тип">Плита комбінована</param>
+<param name="Колір">Графіт</param>
+<param name="Об`єм">70 л</param>
+<param name="Призначення">Побутове</param>
+<param name="Тип управління">Механічне</param>
+<param name="Ширина">60 см</param>
+<param name="Тип духової шафи">Електрична</param>
+<param name="Тип варильної панелі">Газова</param>
+<param name="Газ-контроль конфорок">Так</param>
+<param name="Електропідпал">В ручці</param>
+<param name="Гриль">Ні</param>
+<param name="Кількість конфорок">4</param>
+<param name="Матеріал решіток">Емальована сталь</param>
+<param name="Вага">35,5 кг</param>
+<param name="Висота">86.5 см</param>
+<param name="Глибина">60 см</param>
+<param name="Гарантія">24 місяці</param>
+</offer>
+<offer id="HT29755" available="true">
+<stock_quantity>4</stock_quantity>
+<price>15444.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>80122</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000011188_7251269_4.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000011188_7251269_3.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000011188_7251269.jpg</picture>
+<vendor>CASTLE</vendor>
+<article>CPG-60X</article>
+<name>Плита комбинированная CASTLE CPG-60X (CPG-60X)</name>
+<name_ua>Плита комбінована CASTLE CPG-60X (CPG-60X)</name_ua>
+<description><![CDATA[<p>Плита комбинированная Castle CPG-60X - это функциональный и стильный кухонный прибор, который предлагает широкий спектр удобных функций для готовки. Благодаря своей компактной конструкции размером 60x60x86.5 см она идеально подходит для любой кухни. Эта плита оснащена поворотными переключателями, которые обеспечивают легкую и точную настройку параметров готовки. С помощью этих переключателей можно контролировать время и температуру приготовления разных блюд. Плита имеет четыре газовые конфорки, которые позволяют одновременно готовить на нескольких источниках. Каждая конфорка имеет интегрированный автоподжиг, который упрощает процесс зажигания. Решетка плиты изготовлена из металла, покрытого эмалью, что делает ее устойчивой к воздействию высоких температур и легкой в уходе. Эта решетка надежно удерживает посуду, предотвращая ее смещение во время готовки. Электрическая духовка с двойным стеклом является одним из ключевых элементов этой плиты. Она предлагает конвекционное выпекание, которое позволяет равномерно распределить тепло внутри духовки и получить идеально приготовленные блюда. Дополнительно она имеет подсветку, которая позволяет наблюдать за процессом готовки. Плита также оснащена двумя ТЭНами, которые обеспечивают быстрый нагрев и оптимальную температуру приготовления. Это позволяет эффективно готовить разнообразные блюда с разными требованиями к температуре. Наконец, плита имеет металлическую крышку, которая может использоваться как рабочая поверхность, когда конфорки не используются. Эта крышка придает плите стильный вид и позволяет сэкономить место на кухне. В целом плита комбинированная Castle CPG-60X является надежным и удобным кухонным прибором, который предлагает разнообразные функции для эффективной готовки. Она сочетает в себе качество, стиль и функциональность, что делает ее отличным выбором для любой современной кухни.</p>]]></description>
+<description_ua><![CDATA[<p>Плита комбінована Castle CPG-60X - це функціональний і стильний кухонний прилад, який пропонує широкий спектр зручних функцій для готування. Завдяки своїй компактній конструкції розміром 60x60x86.5 см, вона ідеально підходить для будь-якої кухні. Ця плита оснащена поворотними перемикачами, які забезпечують легку і точну настройку параметрів готування. За допомогою цих перемикачів можна контролювати час і температуру приготування різних страв. Плита має чотири газові конфорки, що дозволяють одночасно готувати на кількох джерелах. Кожна конфорка має інтегрований автопідпал, що спрощує процес запалювання. Решітка плити виготовлена з металу, покритого емаллю, що робить її стійкою до впливу високих температур і легкою у догляді. Ця решітка надійно утримує посуд, запобігаючи його зсуву під час готування. Електрична духовка з подвійним склом є одним із ключових елементів цієї плити. Вона пропонує конвекційне печення, що дозволяє рівномірно розподілити тепло всередині духовки і отримати ідеально приготовлені страви. Додатково, вона має підсвітку, яка дозволяє спостерігати за процесом готування. Плита також оснащена двома тенами, які забезпечують швидке нагрівання і оптимальну температуру приготування. Це дозволяє ефективно готувати різноманітні страви з різними вимогами до температури. Нарешті, плита має металеву кришку, яка може використовуватись як робоча поверхня під час не використання конфорок. Ця кришка додає стильного вигляду до плити і дозволяє заощадити місце на кухні. Загалом, плита комбінована Castle CPG-60X є надійним і зручним кухонним приладом, який пропонує різноманітні функції для ефективного готування. Вона поєднує в собі якість, стиль і функціональність, що робить її відмінним вибором для будь-якої сучасної кухні.</p>]]></description_ua>
+<param name="Тип">Плита комбінована</param>
+<param name="Колір">Нержавіюча сталь</param>
+<param name="Об`єм">70 л</param>
+<param name="Призначення">Побутове</param>
+<param name="Тип управління">Механічне</param>
+<param name="Ширина">60 см</param>
+<param name="Тип духової шафи">Електрична</param>
+<param name="Тип варильної панелі">Газова</param>
+<param name="Газ-контроль конфорок">Так</param>
+<param name="Електропідпал">В ручці</param>
+<param name="Гриль">Ні</param>
+<param name="Кількість конфорок">4</param>
+<param name="Матеріал решіток">Емальована сталь</param>
+<param name="Вага">35,5 кг</param>
+<param name="Висота">86.5 см</param>
+<param name="Глибина">60 см</param>
+<param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT29756" available="true">
 <stock_quantity>4</stock_quantity>
@@ -83005,7 +83222,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT29834" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>6182.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80142</categoryId>
@@ -83139,6 +83356,34 @@
 <param name="Матеріал корпусу">Метал</param>
 <param name="Вага">5,1 кг</param>
 <param name="Розмір">59.5 х 8 х 49.5 см</param>
+<param name="Гарантія">12 місяців</param>
+</offer>
+<offer id="HT29947" available="true">
+<stock_quantity>4</stock_quantity>
+<price>3865.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>80180</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_6a222731-35dc-11ee-8a54-dc4a3e701323.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_6a222731-35dc-11ee-8a54-dc4a3e701323.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_6a222731-35dc-11ee-8a54-dc4a3e701323.jpg</picture>
+<vendor>MPM</vendor>
+<article>MOP-33M</article>
+<name>Бутербродница MPM MOP-33M (MOP-33M)</name>
+<name_ua>Бутербродниця MPM MOP-33M (MOP-33M)</name_ua>
+<description><![CDATA[<p>Бутербродница/вафельница/гриль MOP-33M Вы любите экспериментировать на кухне? Встречайте мультимейкер MPM MOP-33M, с помощью которого вы сможете быстро приготовить вкусные вафли, питательные бутерброды и фирменные блюда на гриле. Формат 3в1 сэкономит ваше время, место на кухне и деньги на дополнительное оборудование. Высокая мощность устройства в 1200 Вт гарантирует вам всегда идеально хрустящую выпечку. Откройте для себя богатство вкусов с мультимейкером MPM MOP-33M.</p><ul><li>Три разные пластины, много удачной выпечки Мультимейкер MPM MOP-33M оснащен:- пластина для двух бутербродов, из которых будет сделано четыре треугольных сэндвича,- пластина, в которой можно готовить две пышные вафли одновременно,- пластина, где можно жарить любимые продукты.</li><li>Набор из трех разных пластин дает возможность легко приготовить разноцветную палитру блюд в одном приборе.</li></ul><p>Вкусные вафли, горячие бутерброды, овощи или рыба гриль и сочное мясо - что вы выбираете? Антипригарное покрытие Пластины в сэндвичнице/вафельнице/гриле MOP-33M покрыты специальным покрытием, которое предотвращает прилипание еды и обеспечивает легкую очистку оборудования без необходимости предварительного замачивания. Прочный корпус из нержавеющей стали обеспечит вам службу на долгие годы. Высокая мощность 1200 Вт Сэндвичница/вафельница/гриль MOP-33M благодаря высокой мощности 1200 Вт гарантирует вам всегда идеально пропеченную и хрустящую еду. Модель оснащена термостатом, благодаря которому можно регулировать температуру и адаптировать ее к данному продукту. Комфорт и безопасность использования Безопасность использования обеспечат световые индикаторы, которые сообщают о готовности к работе и подключении к сети. Сэндвичница/вафельница/гриль MOP-33M занимает мало места на кухне, хранить можно как горизонтально, так и вертикально. Кроме того, оборудование имеет специальное место в основании для сматывания шнура питания.</p>]]></description>
+<description_ua><![CDATA[<p>Бутербродниця/вафельниця/гриль MOP-33M Ви любите експериментувати на кухні? Зустрічайте мультимейкер MPM MOP-33M, за допомогою якого ви зможете швидко приготувати смачні вафлі, поживні бутерброди та фірмові страви на грилі. Формат 3в1 заощадить ваш час, місце на кухні та гроші на додаткове обладнання. Висока потужність пристрою в 1200 Вт гарантує вам завжди ідеально хрустку випічку. Відкрийте для себе багатство смаків з мультимейкером MPM MOP-33M.</p><ul><li>Три різні пластини, багато вдалої випічки Мультимейкер MPM MOP-33M оснащений:- пластина для двох бутербродів, з яких буде зроблено чотири трикутних сендвіча,- пластина, в якій можна готувати дві пухкі вафлі одночасно,- пластина, де можна смажити улюблені продукти.</li><li>Набір з трьох різних пластин дає можливість легко приготувати різнобарвну палітру страв в одному приладі.</li></ul><p>Смачні вафлі, гарячі бутерброди, овочі або риба гриль і соковите м'ясо - що ви обираєте? Антипригарне покриття Пластини в сендвічниці/вафельниці/грилі MOP-33M покриті спеціальним покриттям, яке запобігає прилипанню їжі та забезпечує легке очищення обладнання, без необхідності попереднього замочування. Міцний корпус з нержавіючої сталі забезпечить вам службу на довгі роки. Висока потужність 1200 Вт Сендвічниця/вафельниця/гриль MOP-33M завдяки високій потужності 1200 Вт гарантує вам завжди ідеально пропечену та хрустку їжу. Модель оснащена термостатом, завдяки якому можна регулювати температуру і адаптувати її до даного продукту. Комфорт і безпека використання Безпеку використання забезпечать світлові індикатори, які повідомляють про готовність до роботи та підключення до мережі. Сендвічниця/вафельниця/гриль MOP-33M займає мало місця на кухні, зберігати можна як горизонтально, так і вертикально. Крім того, обладнання має спеціальне місце в основі для змотування шнура живлення.</p>]]></description_ua>
+<param name="Тип">Бутербродниця</param>
+<param name="Колір">Білий</param>
+<param name="Споживана потужність">1200 Вт</param>
+<param name="Номінальна напруга">220-240 В</param>
+<param name="Пластини для приготування">Гриля, Вафель, Сендвічів</param>
+<param name="Покриття пластин">Антипригарне</param>
+<param name="Тип пристрою">Мультимейкер</param>
+<param name="Регулятор температури">Так</param>
+<param name="Кількість відділень">2</param>
+<param name="Матеріал корпусу">Нержавіюча сталь</param>
+<param name="Вага">3,5 кг</param>
+<param name="Розмір">13 х 32 х 28 см</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT29986" available="true">
@@ -83464,6 +83709,39 @@
 <param name="Охолодження">7000 БТО/год</param>
 <param name="Вага">8,2 кг/20.8 кг</param>
 <param name="Розмір">27 х 71.3 х 19.5 см/45 х 71 х 29.3 см</param>
+<param name="Гарантія">24 місяці</param>
+</offer>
+<offer id="HT30209" available="true">
+<stock_quantity>6</stock_quantity>
+<price>13963.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>80122</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000011644_356787107.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000011644_417852146.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000011644_9147873.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000011644_9147874.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000011644_9147875.jpg</picture>
+<vendor>CASTLE</vendor>
+<article>CG-60H</article>
+<name>Плита газовая CASTLE CG-60H (CG-60H)</name>
+<name_ua>Плита газова CASTLE CG-60H (CG-60H)</name_ua>
+<description><![CDATA[<p>CASTLE CG-60H - это газовая плита с газовой духовкой, которая сочетает в себе функциональность и надежность для приготовления еды. CASTLE CG-60H имеет современный и стильный дизайн, который дополнит любой кухонный интерьер. Она может быть установлена на небольших кухнях или в квартирах с ограниченным пространством. Плита оснащена четырьмя газовыми конфорками, которые позволяют готовить несколько блюд одновременно. Конфорки имеют регуляторы мощности, которые позволяют удобно настраивать тепловой режим для каждой конфорки отдельно. CASTLE CG-60H имеет газовую духовку, которая обеспечивает возможность приготовления разных блюд, включая жаркое, пироги, пиццы и другие. Газовая духовка предлагает эффективное и равномерное распространение тепла для оптимального приготовления. CASTLE CG-CG-60H оснащена системой защиты от утечки газа, что обеспечивает безопасность во время использования плиты. Газовая духовка CASTLE CG-60H оснащена регулятором температуры, что позволяет точно контролировать тепловой режим во время приготовления. Это позволяет достигать оптимальных результатов готовки разных блюд. Духовка имеет встроенную подсветку, которая позволяет удобно наблюдать за процессом готовки. Вы сможете четко видеть блюда внутри духовки, что поможет избежать подгорания или недоготовки еды. CASTLE известна своим качеством и надежностью изделий. Плита CG-60H изготовлена из высококачественных материалов, что обеспечивает долговечность и стойкость во время ежедневного использования.</p>]]></description>
+<description_ua><![CDATA[<p>CASTLE CG-60H - це газова плита з газовою духовкою, яка поєднує в собі функціональність та надійність для приготування їжі. CASTLE CG-60H має сучасний та стильний дизайн, що доповнить будь-який кухонний інтер'єр. Вона може бути встановлена в невеликих кухнях або квартирах з обмеженим простором. Плита оснащена чотирма газовими конфорками, що дозволяють готувати декілька страв одночасно. Конфорки мають регулятори потужності, які дозволяють зручно налаштовувати тепловий режим для кожної конфорки окремо. CASTLE CG-60H має газову духовку, яка забезпечує можливість приготування різних страв, включаючи печеню, пироги, піци та інші. Газова духовка пропонує ефективне та рівномірне поширення тепла для оптимального приготування. CASTLE CG-CG-60H оснащена системою захисту від витоку газу, що забезпечує безпеку під час використання плити. Газова духовка CASTLE CG-60H оснащена регулятором температури, що дозволяє точно контролювати тепловий режим під час приготування. Це дозволяє досягати оптимальних результатів готування різних страв. Духовка має вбудовану підсвітку, яка дозволяє зручно спостерігати за процесом готування. Ви зможете чітко бачити страви всередині духовки, що допоможе уникнути підгоряння або недоготування їжі. CASTLE відома своєю якістю та надійністю виробів. Плита CG-60H виготовлена з високоякісних матеріалів, що забезпечує довговічність та стійкість під час щоденного використання.</p>]]></description_ua>
+<param name="Тип">Плита газова</param>
+<param name="Колір">Графіт</param>
+<param name="Об`єм">70 л</param>
+<param name="Призначення">Побутове</param>
+<param name="Тип управління">Механічне</param>
+<param name="Ширина">60 см</param>
+<param name="Тип духової шафи">Газова</param>
+<param name="Клас енергоспоживання">А</param>
+<param name="Тип варильної панелі">Газова</param>
+<param name="Газ-контроль конфорок">Так</param>
+<param name="Кількість конфорок">4</param>
+<param name="Матеріал решіток">Емальована сталь</param>
+<param name="Вага">35,5 кг</param>
+<param name="Висота">86.5 см</param>
+<param name="Глибина">60 см</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT30220" available="true">
@@ -83975,7 +84253,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT30518" available="true">
-<stock_quantity>1</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>2489.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80153</categoryId>
@@ -85463,7 +85741,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT31188" available="true">
-<stock_quantity>1</stock_quantity>
+<stock_quantity>9</stock_quantity>
 <price>1357.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81227</categoryId>
@@ -85787,7 +86065,7 @@
 <param name="Гарантія">3 місяці</param>
 </offer>
 <offer id="HT31384" available="true">
-<stock_quantity>7</stock_quantity>
+<stock_quantity>15</stock_quantity>
 <price>2025.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80155</categoryId>
@@ -85811,6 +86089,30 @@
 <param name="Подрібнювач">Так</param>
 <param name="Ємність подрібнювача">500 мл</param>
 <param name="Матеріал корпусу">Пластик</param>
+<param name="Гарантія">12 місяців</param>
+</offer>
+<offer id="HT31385" available="true">
+<stock_quantity>2</stock_quantity>
+<price>1913.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>80161</categoryId>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/tehnikaua/731d1cf737fe2117.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/tehnikaua/c28040ac82e437c1.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/tehnikaua/9d8205f91410cd69.jpg</picture>
+<vendor>MPM</vendor>
+<article>MZP-01</article>
+<name>Отпариватель ручной MPM MZP-01 (MZP-01)</name>
+<name_ua>Відпарювач ручний MPM MZP-01 (MZP-01)</name_ua>
+<description><![CDATA[<p>Откройте для себя удобный и эффективный ручной отпариватель MPM MZP-01, который идеально подходит для вертикальной глажки. Это устройство эффективно разглаживает складки и освежает вашу одежду без необходимости использования гладильной доски. MPM MZP-01 подходит для всех типов тканей благодаря паровой пластине из нержавеющей стали. Автоматический непрерывный поток пара с уровнем 36 г/мин активируется простым нажатием кнопки, что обеспечивает комфорт и эффективность использования. Не ждите долго нагрева - устройство готово к работе всего за 30 секунд. С небольшим резервуаром для воды объёмом 250 мл вы сможете работать долгое время без перерыва. Дополнительные насадки включают велюровую щётку для нежного материала и щётку со щетиной для более толстых тканей. Благодаря вращающемуся шнуру питания и индикатору питания использование устройства становится ещё удобнее. В целом, с мощностью 1200 Ватт, ручной отпариватель MPM MZP-01 - это незаменимый помощник для ухода за вашей одеждой.</p>]]></description>
+<description_ua><![CDATA[<p>Відкрийте для себе зручний та ефективний відпарювач ручний MPM MZP-01, який ідеально підходить для вертикального прасування. Цей пристрій ефективно розгладжує складки і освіжає ваш одяг без необхідності використання прасувальної дошки. MPM MZP-01 підходить для всіх типів тканин, завдяки паровій пластині з нержавіючої сталі. Автоматичний безперервний потік пари з рівнем 36 г/хв активується простим натисканням кнопки, що забезпечує комфортність та ефективність використання. Не чекайте довго на нагрівання - пристрій готовий до роботи всього за 30 секунд. З незначним резервуаром для води об'ємом 250 мл ви зможете працювати довгий час без перерви. Додаткові насадки включають в себе велюрову щітку для ніжного матеріалу і щітку з щетиною для більш товстих тканин. Завдяки обертовому шнуру живлення та індикатору живлення використання пристрою стає ще зручніше. Загалом, з потужністю 1200 Ват, відпарювач ручний MPM MZP-01 - це незамінний помічник для догляду за вашим одягом.</p>]]></description_ua>
+<param name="Тип">Відпарювач ручний</param>
+<param name="Колір">Блакитний з білим</param>
+<param name="Споживана потужність">1200 Вт</param>
+<param name="Матеріал корпусу">Пластик</param>
+<param name="Об&apos;єм резервуару для води">250 мл</param>
+<param name="Покриття підошви">Нержавіюча сталь</param>
+<param name="Постійна подача пари">36 г/хв</param>
+<param name="Тип праски">Відпарювач</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT31386" available="true">
@@ -85839,6 +86141,51 @@
 <param name="Конвекція">Так</param>
 <param name="Вага">10.6 кг</param>
 <param name="Розмір">58 х 44 х 36,2 см</param>
+<param name="Гарантія">12 місяців</param>
+</offer>
+<offer id="HT31388" available="true">
+<stock_quantity>5</stock_quantity>
+<price>3375.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>4631249</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000012825_421048758.jpg</picture>
+<vendor>CASTLE</vendor>
+<article>CW-101B</article>
+<name>Пылесос CASTLE CW-101B (CW-101B)</name>
+<name_ua>Порохотяг CASTLE CW-101B (CW-101B)</name_ua>
+<description><![CDATA[<p>Пылесос CASTLE CW-101B обеспечивает возможность выполнить уборку с высокой производительностью. А все благодаря тому, что эта техника имеет мощность 2000 Вт и всасывает загрязнения с большой силой. Так вы сможете убрать любые участки, особо не утруждая себя.</p>]]></description>
+<description_ua><![CDATA[<p>Пилосос CASTLE CW-101B забезпечує можливість здійснити прибирання з високою продуктивністю. А все завдяки тому, що ця техніка має потужність 2000 Вт та всмоктує забруднення з великою силою. Так ви зможете прибрати будь-які ділянки, особливо не обтяжуючи себе.</p>]]></description_ua>
+<param name="Тип">Порохотяг</param>
+<param name="Колір">Синій</param>
+<param name="Споживана потужність">2000 Вт</param>
+<param name="Живлення">від мережі</param>
+<param name="Керування">На корпусі</param>
+<param name="Тип пилососа">Для сухого прибирання з мішком</param>
+<param name="Вид прибирання">Сухе</param>
+<param name="Об`єм пилозбірника">3 л</param>
+<param name="Гарантія">12 місяців</param>
+</offer>
+<offer id="HT31389" available="true">
+<stock_quantity>3</stock_quantity>
+<price>3375.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>4631249</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000012826_421051608.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000012826_421051613.jpg</picture>
+<vendor>CASTLE</vendor>
+<article>CW-101R</article>
+<name>Пылесос CASTLE CW-101R (CW-101R)</name>
+<name_ua>Порохотяг CASTLE CW-101R (CW-101R)</name_ua>
+<description><![CDATA[<p>Пылесос CASTLE CW-101R обеспечивает возможность провести уборку с высокой производительностью. А все благодаря тому, что эта техника имеет мощность 2000 Вт и всасывает загрязнения с большой силой. Так вы сможете убрать любые участки, особо не утруждая себя.</p>]]></description>
+<description_ua><![CDATA[<p>Пилосос CASTLE CW-101R забезпечує можливість здійснити прибирання з високою продуктивністю. А все завдяки тому, що ця техніка має потужність 2000 Вт і всмоктує забруднення з великою силою. Так ви зможете прибрати будь-які ділянки, особливо не обтяжуючи себе.</p>]]></description_ua>
+<param name="Тип">Порохотяг</param>
+<param name="Колір">Червоний</param>
+<param name="Споживана потужність">2000 Вт</param>
+<param name="Живлення">від мережі</param>
+<param name="Керування">На корпусі</param>
+<param name="Тип пилососа">Для сухого прибирання з мішком</param>
+<param name="Вид прибирання">Сухе</param>
+<param name="Об`єм пилозбірника">3 л</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT31400" available="true">
@@ -85951,6 +86298,34 @@
 <param name="Розмір">84 x 48 x 50 см</param>
 <param name="Гарантія">36 місяців</param>
 </offer>
+<offer id="HT31469" available="true">
+<stock_quantity>2</stock_quantity>
+<price>5420.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>80156</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000012906_424718872.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000012906_424718873.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000012906_424718874.jpg</picture>
+<vendor>CASTLE</vendor>
+<article>CM-02S</article>
+<name>Миксер CASTLE CM-02S тестомес планетарный (CM-02S)</name>
+<name_ua>Міксер CASTLE CM-02S тістоміс планетарний (CM-02S)</name_ua>
+<description><![CDATA[<p>Миксер-тестомес CASTLE CM-02S - многофункциональный, достаточно быстро справляется с поставленной задачей, что хорошо экономит ваше время пребывания на кухне. Его можно использовать для приготовления тортов, макарон, мороженого, яичных белков, теста для хлеба, густого теста, безе, чистых сливок. Мощный двигатель - 2000 Вт с металлическими шестернями, прочный литой алюминиевый корпус обеспечивают длительный срок службы и длительное использование. Чаша из нержавеющей стали объемом 5.5 литров для удовлетворения всех ваших кулинарных потребностей. Миксер имеет удобную функцию управления 6-ступенчатая регулировка скорости + Pulse со светодиодной подсветкой, расположенная на боковой панели. Для большего удобства есть защитная крышка от брызг, которая не только защищает поверхность от нежелательных пятен, но и дает возможность добавлять ингредиенты во время приготовления. Основание оснащено ножками с присосками, что способствует устойчивости кухонной машины на любой поверхности. Конструкция с наклонной головой позволяет легко устанавливать или снимать чашу и аксессуары, что облегчает очистку тестомеса. Все аксессуары можно мыть в посудомоечной машине, их можно быстро и легко очистить.</p>]]></description>
+<description_ua><![CDATA[<p>Міксер-тістоміс CASTLE CM-02S - багатофункціональний, досить швидко справляється з поставленим завданням, що добре заощаджує ваш час перебування на кухні. Його можна використовувати для приготування тортів, макаронів, морозива, яєчних білків, тіста для хліба, густого тіста, безе, чистих вершків. Потужний двигун - 2000 Вт з металевими шестернями, міцний литий алюмінієвий корпус забезпечують тривалий термін служби та тривале використання. Чаша з нержавіючої сталі об'ємом 5.5 літрів для задоволення всіх ваших кулінарних потреб. Міксер має зручну функцію управління 6-ступінчасте регулювання швидкості + Pulse зі світлодіодним підсвічуванням, розташоване на бічній панелі. Для більшої зручності є захисна кришка від бризок, яка не тільки захищає поверхню від небажаних плям, але й дає можливість додавати інгредієнти під час приготування. Основа оснащена ніжками із присосками, що сприяє стійкості кухонної машини на будь-якій поверхні. Конструкція з похилою головою дозволяє легко встановлювати або знімати чашу та аксесуари, що полегшує очищення тістомісу. Всі аксесуари можна мити в посудомийній машині, їх можна швидко та легко очистити.</p>]]></description_ua>
+<param name="Тип">Міксер</param>
+<param name="Колір">Металік</param>
+<param name="Призначення">Побутове</param>
+<param name="Споживана потужність">2000 Вт</param>
+<param name="Кількість швидкостей">6 + імпульсний режим</param>
+<param name="Насадка вінчик">Так</param>
+<param name="Насадка для тіста">Так</param>
+<param name="Матеріал корпусу">Пластик</param>
+<param name="Об&apos;єм чаші">5,5 л</param>
+<param name="Кількість насадок">3</param>
+<param name="Тип міксера">Стаціонарний</param>
+<param name="Вага">4,8 кг</param>
+<param name="Гарантія">12 місяців</param>
+</offer>
 <offer id="HT31487" available="true">
 <stock_quantity>2</stock_quantity>
 <price>15438.00</price>
@@ -85983,6 +86358,32 @@
 <param name="Розмір">1100 x 270 x 220 мм</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
+<offer id="HT31522" available="true">
+<stock_quantity>3</stock_quantity>
+<price>16413.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>80124</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000012959_432274844.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000012959_432274847.jpg</picture>
+<vendor>CASTLE</vendor>
+<article>CWM-03</article>
+<name>Стиральная машина CASTLE CWM-03 (CWM-03)</name>
+<name_ua>Пральна машина CASTLE CWM-03 (CWM-03)</name_ua>
+<description><![CDATA[<p>Стиральная машина CASTLE CWM-03 - это идеальное решение для эффективной и удобной стирки вашей одежды. Благодаря горизонтальному типу загрузки вы можете легко поместить до 10 кг белья за один раз, что позволяет сэкономить время и усилия. Со скоростью отжима до 1200 оборотов в минуту стиральная машина эффективно удаляет воду из вашей одежды, способствуя более быстрому времени сушки. Класс энергопотребления А+++ гарантирует экономию электроэнергии во время стирки, обеспечивая высокую производительность при минимальных затратах. Инверторный двигатель обеспечивает тихую и эффективную работу, а LED-дисплей и электронное управление делают пользование стиральной машиной простым и удобным. Благодаря белому корпусу и черной дверце и ручке стиральная машина имеет стильный и современный вид, который добавит элегантности вашему интерьеру.</p>]]></description>
+<description_ua><![CDATA[<p>Пральна машина CASTLE CWM-03 - це ідеальне рішення для ефективного та зручного прання вашого одягу. Завдяки горизонтальному типу завантаження ви можете легко вмістити до 10 кг білизни за один раз, що дозволяє зекономити час та зусилля. Зі швидкістю віджимання до 1200 обертів на хвилину, пральна машина ефективно видаляє воду з вашого одягу, сприяючи швидшому часу сушіння. Клас енергоспоживання А+++ гарантує економію електроенергії під час прання, забезпечуючи високу продуктивність при мінімальних витратах. Інверторний двигун забезпечує тиху та ефективну роботу, а LED-дисплей та електронне управління роблять користування пральною машиною простим та зручним. Завдяки білому корпусу та чорними дверима і ручкою, пральна машина має стильний та сучасний вигляд, який додасть елегантності вашому інтер'єру.</p>]]></description_ua>
+<param name="Тип">Пральна машина</param>
+<param name="Колір">Білий</param>
+<param name="Споживана потужність">237 кВт/год</param>
+<param name="Тип управління">Електронне</param>
+<param name="Ширина">60 см</param>
+<param name="Клас енергоспоживання">А+++</param>
+<param name="Макс. швидкість віджиму">1200 об/хв</param>
+<param name="Максимальне завантаження">10 кг</param>
+<param name="Тип двигуна">Інверторний</param>
+<param name="Тип пральної машини">Фронтальна</param>
+<param name="Висота">84 см</param>
+<param name="Глибина">54 см</param>
+</offer>
 <offer id="HT31523" available="true">
 <stock_quantity>1</stock_quantity>
 <price>20063.00</price>
@@ -86009,8 +86410,59 @@
 <param name="Висота">84 см</param>
 <param name="Глибина">59 см</param>
 </offer>
+<offer id="HT31546" available="true">
+<stock_quantity>4</stock_quantity>
+<price>1741.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>80161</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000012985_429298309.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000012985_429298311.jpg</picture>
+<vendor>CASTLE</vendor>
+<article>CHS-01</article>
+<name>Отпариватель ручной CASTLE CHS-01 (CHS-01)</name>
+<name_ua>Відпарювач ручний CASTLE CHS-01 (CHS-01)</name_ua>
+<description><![CDATA[<p>Отпариватель CASTLE CHS-01 создан для идеального ухода за вашей одеждой. С мощностью 1800 Вт и быстрым временем нагрева всего 30 секунд он обеспечивает эффективное вертикальное отпаривание и постоянный пар. Резервуар для воды объемом 300 мл и длина шнура 1.9 м делают его удобным в использовании как дома, так и в дороге. Дополнительные функции включают два уровня пара, автоотключение для безопасности и кнопочное управление, что делает его идеальным выбором для тех, кто ценит качество и функциональность. Стильный синий цвет и современный дизайн дополнят любой интерьер.</p>]]></description>
+<description_ua><![CDATA[<p>Відпарювач CASTLE CHS-01 створений для ідеального догляду за вашим одягом. З потужністю 1800 Вт і швидким часом нагріву всього 30 секунд, він забезпечує ефективне вертикальне відпарювання і постійний пар. Резервуар для води об'ємом 300 мл і довжина шнура 1.9 м роблять його зручним у використанні як вдома, так і в дорозі. Додаткові функції включають два рівні пари, автовідключення для безпеки і кнопкове управління, що робить його ідеальним вибором для тих, хто цінує якість і функціональність. Стильний синій колір і сучасний дизайн доповнять будь-який інтер'єр.</p>]]></description_ua>
+<param name="Тип">Відпарювач ручний</param>
+<param name="Колір">Синій</param>
+<param name="Призначення">Побутове</param>
+<param name="Споживана потужність">1800 Вт</param>
+<param name="Тип управління">Кнопкове</param>
+<param name="Матеріал корпусу">Пластик</param>
+<param name="Об&apos;єм резервуару для води">300 мл</param>
+<param name="Постійна подача пари">30 г/хв</param>
+<param name="Тип праски">Відпарювач</param>
+<param name="Вага">0,96 кг</param>
+<param name="Розмір">18.4 x 11.85 x 26.1 см</param>
+<param name="Гарантія">12 місяців</param>
+</offer>
+<offer id="HT31547" available="true">
+<stock_quantity>4</stock_quantity>
+<price>1536.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>80161</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000012986_429302413.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000012986_429302414.jpg</picture>
+<vendor>CASTLE</vendor>
+<article>CHS-03</article>
+<name>Отпариватель ручной CASTLE CHS-03 (CHS-03)</name>
+<name_ua>Відпарювач ручний CASTLE CHS-03 (CHS-03)</name_ua>
+<description><![CDATA[<p>Отпариватель CASTLE CHS-03 предназначен для идеального ухода за вашей одеждой. С мощностью 1500 Вт и быстрым временем нагрева всего 25 секунд он обеспечивает эффективное вертикальное отпаривание и постоянный пар. Резервуар для воды объемом 300 мл и длина шнура 1.8 м делают его удобным в использовании как дома, так и в дороге. Дополнительные функции включают автоотключение для безопасности и кнопочное управление, что делает его идеальным выбором для тех, кто ценит качество и функциональность. Стильный черный цвет и современный дизайн дополнят любой интерьер.</p>]]></description>
+<description_ua><![CDATA[<p>Відпарювач CASTLE CHS-03 призначений для ідеального догляду за вашим одягом. З потужністю 1500 Вт і швидким часом нагріву всього 25 секунд, він забезпечує ефективне вертикальне відпарювання та постійну пару. Резервуар для води об'ємом 300 мл та довжина шнура 1.8 м роблять його зручним у використанні як удома, так і в дорозі. Додаткові функції включають автовідключення для безпеки та кнопкове керування, що робить його ідеальним вибором для тих, хто цінує якість та функціональність. Стильний чорний колір та сучасний дизайн доповнять будь-який інтер'єр.</p>]]></description_ua>
+<param name="Тип">Відпарювач ручний</param>
+<param name="Колір">Чорний</param>
+<param name="Споживана потужність">1500 Вт</param>
+<param name="Тип управління">Кнопкове</param>
+<param name="Матеріал корпусу">Пластик + метал</param>
+<param name="Об&apos;єм резервуару для води">300 мл</param>
+<param name="Постійна подача пари">23 г/хв</param>
+<param name="Тип праски">Відпарювач</param>
+<param name="Вага">0,96 кг</param>
+<param name="Розмір">13.6 x 11.6 x 28 см</param>
+<param name="Гарантія">12 місяців</param>
+</offer>
 <offer id="HT31548" available="true">
-<stock_quantity>1</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>4328.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80156</categoryId>
@@ -86036,6 +86488,33 @@
 <param name="Кількість насадок">3</param>
 <param name="Тип міксера">Стаціонарний</param>
 <param name="Вага">3,7 кг</param>
+<param name="Гарантія">12 місяців</param>
+</offer>
+<offer id="HT31549" available="true">
+<stock_quantity>6</stock_quantity>
+<price>1496.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>80156</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000012984_426282159.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000012984_catalog-easyphoto-tmp-mikser-mpm-mmr.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000012984_catalog-easyphoto-tmp-mikser-mpm-mmr-19-4-jpeg-6-700x700.jpg</picture>
+<vendor>MPM</vendor>
+<article>MMR-19/B</article>
+<name>Миксер MPM MMR-19/B (MMR-19/B)</name>
+<name_ua>Міксер MPM MMR-19/B (MMR-19/B)</name_ua>
+<description><![CDATA[<p>Приготовьте самые вкусные десерты, коктейли, бархатистые кремы и торты всего за несколько минут! Познакомьтесь с элегантным ручным миксером белого цвета MMR-19B мощностью 500 Вт, который значительно ускоряет процесс приготовления многих блюд. Замешивайте, месите, взбивайте – благодаря сменным насадкам вы можете подобрать тип миксера к типу теста и каждый день экспериментировать с новыми рецептами. Теперь взбить легкие массы или замесить тяжелое тесто не составит труда.</p><ul><li>Ручной миксер MMR-19B высокой мощности 500 Вт позволяет равномерно смешивать и взбивать ингредиенты без особых усилий.</li><li>Ручной миксер MMR-19B оснащен 5-скоростным регулятором скорости, что позволяет работать на разных скоростях.</li><li>Вы можете удобно регулировать мощность в зависимости от ингредиентов, а правильно подобранная скорость обеспечивает наилучшие результаты: коржи становятся пышными, а соусы гладкими.</li></ul><p>Имеете дело с твердыми ингредиентами? Используйте функцию TURBO, которая мгновенно увеличивает скорость устройства и помогает эффективно их смешать. В комплект миксера ММР-19B входят два венчика для взбивания пены и легкого теста, а также два крюка для замешивания более тяжелого теста и мясных или овощных масс.</p><ul><li>Перемешивайте, месите и взбивайте без забот!</li><li>Ручной миксер ММР-19B полностью безопасен, устройство имеет защиту от случайного снятия насадок во время работы и интуитивно понятную кнопку, освобождающую их блокировку.</li></ul>]]></description>
+<description_ua><![CDATA[<p>Приготуйте найсмачніші десерти, коктейлі, оксамитові креми та торти лише за кілька хвилин! Ознайомтеся з елегантним ручним міксером білого кольору MMR-19B потужністю 500 Вт, який значно прискорює процес приготування багатьох страв. Замішуйте, місіть, збивайте – завдяки змінним насадкам ви можете підібрати тип міксера до типу тіста і щодня експериментувати з новими рецептами. Тепер збити легкі маси або замісити важке тісто не складе труднощів.</p><ul><li>Ручний міксер MMR-19B високої потужності 500 Вт дозволяє рівномірно змішувати та збивати інгредієнти без особливих зусиль.</li><li>Ручний міксер MMR-19B оснащений 5-швидкісним регулятором швидкості, що дозволяє працювати на різних швидкостях.</li><li>Ви можете зручно регулювати потужність в залежності від інгредієнтів, а правильно підібрана швидкість забезпечує найкращі результати: коржики стають пишними, а соуси гладкими.</li></ul><p>Маєте справу з твердими інгредієнтами? Використовуйте функцію TURBO, яка миттєво збільшує швидкість пристрою та допомагає ефективно їх змішати. У комплект міксера ММР-19B входять два віночки для збивання піни та легкого тіста, а також два гачкові міксери для замішування більш важкого тіста та м’ясних чи овочевих мас.</p><ul><li>Перемішуйте, місіть і збивайте без турбот!</li><li>Ручний міксер ММР-19B повністю безпечний, пристрій має захист від випадкового зняття насадок під час роботи та інтуїтивно зрозумілу кнопку, що звільняє їх блокування.</li></ul>]]></description_ua>
+<param name="Тип">Міксер</param>
+<param name="Колір">Білий</param>
+<param name="Призначення">Побутове</param>
+<param name="Споживана потужність">500 Вт</param>
+<param name="Кількість швидкостей">5 + режим Turbo</param>
+<param name="Насадка вінчик">Так</param>
+<param name="Насадка для тіста">Так</param>
+<param name="Матеріал корпусу">Пластик</param>
+<param name="Кількість насадок">4</param>
+<param name="Тип міксера">Ручний</param>
+<param name="Вага">1,1 кг</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT31659" available="true">
@@ -86362,8 +86841,30 @@
 <param name="Об&apos;єм чайника">1,7 л</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
+<offer id="HT31929" available="true">
+<stock_quantity>2</stock_quantity>
+<price>4216.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>4631249</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000013366_446292258.jpg</picture>
+<vendor>CASTLE</vendor>
+<article>CW-102Y</article>
+<name>Пылесос CASTLE CW-102Y (CW-102Y)</name>
+<name_ua>Порохотяг CASTLE CW-102Y (CW-102Y)</name_ua>
+<description><![CDATA[<p>Пылесос CASTLE CW-102 - это мощное и стильное устройство, предназначенное для сухой уборки. Его элегантный дизайн добавляет современный штрих в любой интерьер. Этот пылесос оснащен контейнерным пылесборником объемом 4 литра, что позволяет проводить уборку длительное время без необходимости частого опустошения контейнера. Контейнерный тип пылесборника исключает необходимость использования мешков, что делает уборку более экономичной и удобной. С мощностью 2000 Вт CASTLE CW-102 обеспечивает высокую эффективность уборки. Регулировка мощности, расположенная на корпусе, позволяет легко настраивать мощность всасывания в зависимости от типа убираемой поверхности и степени загрязнения. Пылесос оборудован выходным фильтром HEPA, который эффективно улавливает мелкие частицы пыли и аллергены, обеспечивая чистоту воздуха в доме. Это особенно важно для людей, страдающих аллергией и астмой. CASTLE CW-102 идеально подходит для сухой уборки разных типов поверхностей. Его высокая мощность и вместительный контейнер делают его идеальным выбором для больших помещений и для тех, кто ищет надежное и мощное решение для поддержания чистоты в доме. Этот пылесос сочетает в себе высокую производительность, удобство использования и стильный дизайн, что делает его отличным выбором для любого дома.</p>]]></description>
+<description_ua><![CDATA[<p>Пилосос CASTLE CW-102 - це потужний та стильний пристрій, призначений для сухого прибирання. Його елегантний дизайн додає сучасний штрих у будь-який інтер'єр. Цей пилосос оснащений контейнерним пилозбірником об'ємом 4 літри, що дозволяє проводити прибирання тривалий час без необхідності частого спустошення контейнера. Контейнерний тип пилозбірника виключає необхідність використання мішків, що робить прибирання більш економічним та зручним. З потужністю 2000 Вт, CASTLE CW-102 забезпечує високу ефективність прибирання. Регулювання потужності, розташована на корпусі, дозволяє легко налаштовувати потужність всмоктування в залежності від типу поверхні, що забирається, і ступеня забруднення. Пилосос обладнаний вихідним фільтром HEPA, який ефективно вловлює дрібні частинки пилу та алергени, забезпечуючи чистоту повітря в будинку. Це особливо важливо для людей, які страждають на алергію та астму. CASTLE CW-102 ідеально підходить для сухого прибирання різних типів поверхонь. Його висока потужність та місткий контейнер роблять його ідеальним вибором для великих приміщень та для тих, хто шукає надійне та потужне рішення для підтримання чистоти в будинку. Цей пилосос поєднує в собі високу продуктивність, зручність використання та стильний дизайн, що робить його чудовим вибором для будь-якого будинку.</p>]]></description_ua>
+<param name="Тип">Порохотяг</param>
+<param name="Колір">Сірий з жовтим</param>
+<param name="Споживана потужність">2000 Вт</param>
+<param name="Живлення">від мережі</param>
+<param name="Кількість насадок">2</param>
+<param name="Тип пилососа">Контейнерного типу (без мішка)</param>
+<param name="Вид прибирання">Сухе</param>
+<param name="Об`єм пилозбірника">4 л</param>
+<param name="Гарантія">12 місяців</param>
+</offer>
 <offer id="HT31944" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>31688.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80125</categoryId>
@@ -87059,7 +87560,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT32068" available="true">
-<stock_quantity>1</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>4891.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4631249</categoryId>
@@ -87082,7 +87583,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT32069" available="true">
-<stock_quantity>1</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>3832.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4631249</categoryId>
@@ -87162,6 +87663,27 @@
 <param name="Об&apos;єм ємності для соку">1,0 л</param>
 <param name="Вага">3.9 кг</param>
 <param name="Розмір">38,7 х 32,5 х 22 см</param>
+<param name="Гарантія">12 місяців</param>
+</offer>
+<offer id="HT32072" available="true">
+<stock_quantity>4</stock_quantity>
+<price>1013.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>80160</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000013508_439409213.jpg</picture>
+<vendor>CASTLE</vendor>
+<article>CK-07G</article>
+<name>Чайник CASTLE CK-07G (CK-07G)</name>
+<name_ua>Чайник CASTLE CK-07G (CK-07G)</name_ua>
+<description><![CDATA[<p>Электрочайник Castle CK-07G — это идеальное сочетание стильного дизайна и функциональности. Его объем составляет 1,7 литра, что позволяет быстро вскипятить достаточное количество воды для приготовления чая или кофе на несколько порций. Чайник оборудован мощным нагревательным элементом, который потребляет 2200 Вт, что обеспечивает быстрое закипание воды и экономию времени. Корпус электрочайника изготовлен из высококачественного стекла и пластика, что придает ему элегантный вид и надежность. Благодаря прозрачному стеклу вы всегда сможете контролировать уровень воды, а удобная шкала на корпусе позволяет быстро сориентироваться в объеме. Внутренняя подсветка не только создает приятную атмосферу, но и сигнализирует о процессе нагрева, делая использование чайника еще более комфортным. Castle CK-07G имеет несъемную крышку, которая обеспечивает герметичность и предотвращает утечку пара во время кипячения. Кроме того, он оснащен фильтром от накипи, который продлевает срок службы чайника и гарантирует чистоту вашего напитка. Защита от перегрева является важной функцией, которая автоматически выключает устройство в случае, если вода в чайнике заканчивается, обеспечивая безопасность во время использования. Основание чайника оборудовано отсеком для кабеля, который позволяет удобно хранить устройство и поддерживать порядок на кухне. Скрытый нагревательный элемент в виде диска не только способствует быстрому нагреву, но и облегчает очистку чайника после использования. С весом всего 1,28 кг этот электрочайник является легким и удобным в использовании. Castle CK-07G — это не просто электрочайник, а стильный аксессуар для вашей кухни, который сочетает в себе современные технологии и эстетику. Пусть ваше чаепитие станет еще более приятным и комфортным с этим прекрасным устройством!</p>]]></description>
+<description_ua><![CDATA[<p>Електрочайник Castle CK-07G — це ідеальне поєднання стильного дизайну та функціональності. Його об'єм становить 1,7 літра, що дозволяє швидко закип'ятити достатню кількість води для приготування чаю або кави на кілька порцій. Чайник обладнаний потужним нагрівальним елементом, який споживає 2200 Вт, що забезпечує швидке закипання води та економію часу. Корпус електрочайника виготовлений із високоякісного скла та пластику, що надає йому елегантного вигляду та надійності. Завдяки прозорому склу ви завжди зможете контролювати рівень води, а зручна шкала на корпусі дозволяє швидко зорієнтуватися в обсязі. Внутрішнє підсвічування не тільки створює приємну атмосферу, але й сигналізує про процес нагрівання, роблячи використання чайника ще більш комфортним. Castle CK-07G має незнімну кришку, що забезпечує герметичність і запобігає витоку пари під час кип'ятіння. Крім того, він оснащений фільтром від накипу, що продовжує термін служби чайника та гарантує чистоту вашого напою. Захист від перегріву є важливою функцією, що автоматично вимикає пристрій у випадку, якщо вода в чайнику закінчується, забезпечуючи безпеку під час використання. Підстава чайника обладнана відсіком для кабелю, що дозволяє зручно зберігати пристрій та підтримувати порядок на кухні. Прихований нагрівальний елемент у вигляді диска не тільки сприяє швидкому нагріванню, але й полегшує очищення чайника після використання. З вагою всього 1,28 кг, цей електрочайник є легким та зручним у використанні. Castle CK-07G — це не просто електрочайник, а стильний аксесуар для вашої кухні, який поєднує в собі сучасні технології та естетику. Нехай ваше чаювання стане ще більш приємним і комфортним з цим чудовим пристроєм!</p>]]></description_ua>
+<param name="Тип">Чайник</param>
+<param name="Призначення">Побутове</param>
+<param name="Споживана потужність">2200 Вт</param>
+<param name="Матеріал корпусу">Скло + пластик</param>
+<param name="Нагрівальний елемент">Дисковий</param>
+<param name="Об&apos;єм чайника">1,7 л</param>
+<param name="Вага">1.28 кг</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT32073" available="true">
@@ -87279,7 +87801,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT32078" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>1953.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675067</categoryId>
@@ -87309,7 +87831,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT32080" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>7</stock_quantity>
 <price>2403.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81227</categoryId>
@@ -88317,7 +88839,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT32437" available="true">
-<stock_quantity>1</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>947.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -88368,7 +88890,7 @@
 <param name="Розмір">19 х 9 см</param>
 </offer>
 <offer id="HT32469" available="true">
-<stock_quantity>1</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>2707.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80155</categoryId>
@@ -88390,6 +88912,38 @@
 <param name="Матеріал корпусу">Нержавіюча сталь + пластик</param>
 <param name="Вага">2.6 кг</param>
 <param name="Гарантія">12 місяців</param>
+</offer>
+<offer id="HT32470" available="true">
+<stock_quantity>2</stock_quantity>
+<price>1165.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>81226</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000013912_424625359.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000013912_424625362.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000013912_424625364.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000013912_424625366.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000013912_424625367.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/7_000013912_424625368.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/8_000013912_424625379.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/9_000013912_424625385.jpg</picture>
+<vendor>Adler</vendor>
+<article>AD-2945</article>
+<name>Бритва Adler AD-2945 (AD-2945)</name>
+<name_ua>Бритва Adler AD-2945 (AD-2945)</name_ua>
+<description><![CDATA[<p>Электробритва Adler AD 2945 — это удобное и современное устройство для ежедневного ухода за лицом. Бритва оснащена тремя плавающими головками, которые обеспечивают точное и комфортное бритье даже в труднодоступных местах. Высококачественные лезвия изготовлены из нержавеющей стали, что гарантирует долговечность и эффективность работы. Дизайн и эргономика: Модель Adler AD 2945 имеет стильный и компактный дизайн, ее удобно держать в руке. Прорезиненные вставки на корпусе предотвращают скольжение, а легкий вес делает процесс бритья еще более комфортным. Особенности: Эта модель поддерживает как сухое, так и влажное бритье. Благодаря водонепроницаемому корпусу электробритву можно использовать в ванной или душе. Аккумулятор обеспечивает до 60 минут непрерывной работы, что позволяет использовать бритву без подзарядки в течение нескольких дней.</p>]]></description>
+<description_ua><![CDATA[<p>Електробритва Adler AD 2945 — це зручний і сучасний пристрій для щоденного догляду за обличчям. Бритва оснащена трьома плаваючими головками, які забезпечують точне та комфортне гоління навіть у важкодоступних місцях. Високоякісні леза виготовлені з нержавіючої сталі, що гарантує довговічність і ефективність роботи. Дизайн та ергономіка: Модель Adler AD 2945 має стильний та компактний дизайн, який зручно тримати в руці. Прогумовані вставки на корпусі запобігають ковзанню, а легка вага робить процес гоління ще більш комфортним. Особливості: Ця модель підтримує як сухе, так і вологе гоління. Завдяки водонепроникному корпусу електробритву можна використовувати у ванній або душі. Акумулятор забезпечує до 60 хвилин безперервної роботи, що дозволяє використовувати бритву без підзарядки протягом кількох днів.</p>]]></description_ua>
+<param name="Тип">Бритва</param>
+<param name="Колір">Сірий</param>
+<param name="Призначення">Побутове</param>
+<param name="Живлення">Акумулятор</param>
+<param name="Кількість головок / сіток">3</param>
+<param name="Система гоління">Роторна</param>
+<param name="Тип гоління">Сухе + вологе</param>
+<param name="Тип тримера">Відкидний</param>
+<param name="Час зарядки">90 хв</param>
+<param name="Час роботи на одному заряді">60 хв</param>
+<param name="Вага">0,2 кг</param>
+<param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT32473" available="true">
 <stock_quantity>2</stock_quantity>
@@ -88420,7 +88974,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT32474" available="true">
-<stock_quantity>1</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>2416.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80153</categoryId>
@@ -88664,6 +89218,37 @@
 <param name="Матеріал корпусу">Нейлон</param>
 <param name="Розмір">40 х 60 см</param>
 </offer>
+<offer id="HT32558" available="true">
+<stock_quantity>4</stock_quantity>
+<price>3236.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>4631242</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000013995_odkurzacz-pionowy-przewodowy-mod-74.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000013995_odkurzacz-pionowy-przewodowy-mod-746.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000013995_odkurzacz-pionowy-przewodowy-mod-747.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000013995_odkurzacz-pionowy-przewodowy-mod-741.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000013995_odkurzacz-pionowy-przewodowy-mod-748.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000013995_odkurzacz-pionowy-przewodowy-mod-7411.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/7_000013995_odkurzacz-pionowy-przewodowy-mod-749.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/8_000013995_odkurzacz-pionowy-przewodowy-mod-7410.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/9_000013995_odkurzacz-pionowy-przewodowy-mod-7413.jpg</picture>
+<vendor>MPM</vendor>
+<article>MOD-74</article>
+<name>Пылесос MPM MOD-74 (MOD-74)</name>
+<name_ua>Порохотяг MPM MOD-74 (MOD-74)</name_ua>
+<description><![CDATA[<p>Пылесос 2 в 1 MOD-74 сочетает в себе функциональность ручного и напольного устройства, что делает его идеальным выбором для всех типов полов, включая твердые поверхности и ковры. Его мощность обеспечивает быструю и эффективную очистку, а удобство использования делает процесс уборки легким и приятным. Прибор оснащен 3-ступенчатой системой фильтрации, в которую входят EPA фильтр, губчатый фильтр и циклонная камера, что гарантирует высокий уровень очистки воздуха от пыли и аллергенов. Прозрачный пылесборник емкостью 0,7 л позволяет легко контролировать его заполненность, а алюминиевая телескопическая труба добавляет комфорт во время использования, поскольку ее можно настроить в соответствии с вашими потребностями. Компактный дизайн пылесоса способствует легкому маневрированию во время работы и удобному хранению, поскольку он занимает мало места. Длинный шнур питания длиной 7 м обеспечивает радиус действия до 8,4 м, что позволяет убрать большие площади без частого переключения между розетками. В комплект входят напольная, ковровая насадки, маленькая многофункциональная щетка и настенный кронштейн, что делает MOD-74 универсальным решением для всех ваших потребностей в уборке. Благодаря техническим параметрам, таким как напряжение 220-240 В при 50/60 Гц и мощность 600 Вт, этот пылесос готов стать вашим надежным помощником в борьбе за чистоту.</p>]]></description>
+<description_ua><![CDATA[<p>Пилосос 2 в 1 MOD-74 поєднує в собі функціональність ручного та підлогового пристрою, що робить його ідеальним вибором для всіх типів підлог, включаючи тверді поверхні та килими. Його потужність забезпечує швидке та ефективне очищення, а зручність використання робить процес прибирання легким та приємним. Прилад оснащений 3-ступеневою системою фільтрації, до якої входять EPA фільтр, губчастий фільтр та циклонна камера, що гарантує високий рівень очищення повітря від пилу та алергенів. Прозорий пилозбірник ємністю 0,7 л дозволяє легко контролювати його заповненість, а алюмінієва телескопічна труба додає комфорт під час використання, оскільки її можна налаштувати відповідно до ваших потреб. Компактний дизайн пилососа сприяє легкому маневруванню під час роботи та зручному зберіганню, оскільки він займає мало місця. Довгий шнур живлення довжиною 7 м забезпечує радіус дії до 8,4 м, що дозволяє прибрати великі площі без частого перемикання між розетками. До комплекту входять підлогова, килимова насадки, маленька багатофункціональна щітка та настінний кронштейн, що робить MOD-74 універсальним рішенням для всіх ваших потреб у прибиранні. Завдяки технічним параметрам, таким як напруга 220-240 В при 50/60 Гц та потужність 600 Вт, цей пилосос готовий стати вашим надійним помічником у боротьбі за чистоту.</p>]]></description_ua>
+<param name="Тип">Порохотяг</param>
+<param name="Колір">Чорний</param>
+<param name="Споживана потужність">600 Вт</param>
+<param name="Номінальна напруга">220-240 В</param>
+<param name="Живлення">від мережі</param>
+<param name="Кількість насадок">3</param>
+<param name="Тип пилососа">Вертикальний</param>
+<param name="Вид прибирання">Сухе</param>
+<param name="Об`єм пилозбірника">0,7 л</param>
+<param name="Гарантія">12 місяців</param>
+</offer>
 <offer id="HT32599" available="true">
 <stock_quantity>4</stock_quantity>
 <price>834.00</price>
@@ -88753,7 +89338,6 @@
 <currencyId>UAH</currencyId>
 <categoryId>4631249</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000014104_446306609.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000014104_446306617.jpg</picture>
 <vendor>CASTLE</vendor>
 <article>CW-102B</article>
 <name>Пылесос CASTLE CW-102B (CW-102B)</name>
@@ -89884,7 +90468,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT33027" available="true">
-<stock_quantity>1</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>1483.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -90266,6 +90850,28 @@
 <param name="Нагрівальний елемент">Дисковий</param>
 <param name="Об&apos;єм чайника">1,7 л</param>
 <param name="Вага">0.93 кг</param>
+<param name="Гарантія">12 місяців</param>
+</offer>
+<offer id="HT33199" available="true">
+<stock_quantity>4</stock_quantity>
+<price>2905.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>81667</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000014636_2712616.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000014636_hqtrscj6ge.jpg</picture>
+<vendor>MPM</vendor>
+<article>MKE-15</article>
+<name>Плитка MPM MKE-15 (MKE-15)</name>
+<name_ua>Плитка MPM MKE-15 (MKE-15)</name_ua>
+<description><![CDATA[<p>Маленькая плитка, большие возможности Ты любишь готовить и вкусно поесть, независимо от того, где ты находишься? Познакомься с индукционной плиткой с одной конфоркой мощностью 2000 Вт, которая пригодится тебе во время отпуска, в кемпере, на пикнике или в поездке за город на выходные. Она также отлично подходит для оснащения маленькой кухни или гостиничного номера. Благодаря индукционной технологии твои блюда будут готовиться равномерно и быстро, а функции регулировки мощности позволяют настроить температуру под каждый тип блюда. Удобная, практичная и энергосберегающая – идеальная для ежедневного использования! Большая мощность, молниеносный эффект Любимое блюдо на пикнике можно приготовить за несколько минут? Да, это возможно! Плитка индукционная MKE-15 оснащена впечатляющей мощностью 2000 Вт, что гарантирует быстрое приготовление и разогрев любимых блюд, одновременно минимизируя потребление энергии. Свобода в приготовлении Плита индукционная MKE-15 имеет одно нагревательное поле диаметром 190 мм, которое отлично подойдет как для малых, так и для более крупных посудин диаметром от 120 до 260 мм. Благодаря этому ты без проблем нагреешь молоко в маленькой кастрюле или приготовишь вкусный суп в большой кастрюле. Интуитивное управление Несколько кнопок и готово! Плитка индукционная MKE-15 оснащена электронной панелью управления с LED-индикаторами, которая позволяет точно настроить параметры приготовления. Легко настроишь время, температуру и мощность нагрева, чтобы каждый раз наслаждаться вкусными блюдами. Точная настройка параметров Регулировка температуры в одноконфорочной индукционной плитке MKE-15 позволяет точно настроить тепло под конкретный вид блюда или этап приготовления. Ты сможешь контролировать температуру с большой точностью в диапазоне от 60 до 240°C, что позволяет избежать перегрева или недоготовки блюд. Модель MKE-15 универсальна, ты без проблем приготовишь разные блюда: от нежного разогрева соусов до интенсивной жарки мяса или рыбы.</p>]]></description>
+<description_ua><![CDATA[<p>Мала плитка, великі можливості Ти любиш готувати і смачно поїсти, незалежно від того, де ти знаходишся? Ознайомся з індукційною плиткою з однією конфоркою потужністю 2000 Вт, яка стане тобі в пригоді під час відпустки, в кемпері, на пікніку чи на вікендовій поїздці за місто. Вона також чудово підходить для оснащення маленької кухні чи готельного номеру. Завдяки індукційній технології твої страви будуть готуватися рівномірно і швидко, а функції регулювання потужності дозволяють налаштувати температуру під кожен тип страви. Зручна, практична та енергозберігаюча – ідеальна для щоденного використання! Велика потужність, блискавичний ефект Улюблену страву на пікніку можна приготувати за кілька хвилин? Так, це можливо! Плитка індукційна MKE-15 оснащена вражаючою потужністю 2000 Вт, що гарантує швидке приготування та розігрівання улюблених страв, одночасно мінімізуючи споживання енергії. Свобода в приготуванні Плита індукційна MKE-15 має одне нагрівальне поле діаметром 190 мм, яке чудово підійде як для малих, так і для більших посудин діаметром від 120 до 260 мм. Завдяки цьому ти без проблем нагрієш молоко в маленькій каструлі або приготуєш смачний суп у великій каструлі. Інтуїтивне управління Кілька кнопок і готово! Плитка індукційна MKE-15 оснащена електронною панеллю керування з LED-індикаторами, яка дозволяє точно налаштувати параметри приготування. Легко налаштуєш час, температуру та потужність нагрівання, щоб кожного разу насолоджуватися смачними стравами. Точне налаштування параметрів Регулювання температури в одноконфорочній індукційній плитці MKE-15 дозволяє точно налаштувати тепло під конкретний вид страви або етап приготування. Ти зможеш контролювати температуру з великою точністю в діапазоні від 60 до 240°C, що дозволяє уникнути перегріву або недоготування страв. Модель MKE-15 універсальна, ти без проблем приготуєш різні страви: від ніжного розігрівання соусів до інтенсивного смаження м’яса чи риби.</p>]]></description_ua>
+<param name="Тип">Плитка</param>
+<param name="Колір">Чорний з сірим</param>
+<param name="Споживана потужність">1800 Вт</param>
+<param name="Тип управління">Сенсорне</param>
+<param name="Номінальна напруга">220-240 В</param>
+<param name="Матеріал корпусу">Склокераміка</param>
+<param name="Кількість конфорок">1</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT33200" available="true">
@@ -91023,7 +91629,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT33390" available="true">
-<stock_quantity>1</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>4341.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4631249</categoryId>
@@ -91071,8 +91677,37 @@
 <param name="Вага">4,9 кг</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
+<offer id="HT33392" available="true">
+<stock_quantity>2</stock_quantity>
+<price>1972.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>4631242</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_00014829_499196338.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000014829_499196342.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000014829_499196353.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/7_000014829_499196362.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/8_000014829_499196369.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/9_000014829_499196390.jpg</picture>
+<vendor>Mesko</vendor>
+<article>MS-7058</article>
+<name>Пылесос Mesko MS-7058 (MS-7058)</name>
+<name_ua>Порохотяг Mesko MS-7058 (MS-7058)</name_ua>
+<description><![CDATA[<p>Пылесос циклонный вертикальный Mesko MS 7058 был разработан для обеспечения эффективной и легкой уборки твердых полов и других поверхностей. Благодаря передовой циклонной технологии и гибкой конструкции этот пылесос гарантирует оптимальную производительность и одновременно легкость в маневрировании. Идеален для тех, кто ищет мощность и удобство во время уборки. Ключевые характеристики: Циклонный вертикальный пылесос: Оснащен циклонной технологией, которая обеспечивает сильное всасывание и эффективное отделение грязи. Поворотная щетка: Поворотная щетка позволяет легко маневрировать, что дает возможность убирать труднодоступные места. Четыре резиновых колеса: Пылесос оснащен четырьмя резиновыми колесами, которые обеспечивают плавное движение и уменьшают нагрузку на запястье во время длительного использования. Класс энергоэффективности A+: Высокая энергоэффективность, которая обеспечивает мощную работу при сниженном потреблении энергии. Класс фильтрации A: Отличная фильтрация, которая задерживает мелкие частицы пыли и обеспечивает более чистый воздух в доме. Класс эффективности уборки твердых полов A: Специально разработан для идеальной уборки твердых полов. Максимальная мощность всасывания: 14 000 Па, что обеспечивает сильное всасывание для эффективного удаления грязи и загрязнений. Максимальный воздушный поток: 15,6 л/с, что обеспечивает стабильное всасывание и оптимальные результаты уборки. Передовая технология фильтрации: Циклонная технология с двухступенчатой системой фильтрации: Предварительный фильтр: выполнен из прочной пластиковой сетки. Входной фильтр: фильтр F6, который задерживает 95% частиц размером более 15 микрон. Моющиеся фильтры: Оба фильтра можно мыть и использовать повторно, что упрощает обслуживание и снижает расходы на эксплуатацию. Контейнер для пыли: Выполнен из прочного пластика, объем 0,5 литра, что позволяет долго убирать без частого опорожнения. Длина шнура питания: 7 метров, что обеспечивает широкий диапазон без необходимости часто менять розетки. Радиус действия: 8,35 метра, что позволяет убирать большие площади без проблем. Аксессуары в комплекте: Щетка щелевая 2в1: для очистки узких пространств и обивки. Телескопическая алюминиевая трубка: регулируемая длина для удобного использования. Номинальная мощность двигателя: 400 Вт, что обеспечивает эффективную работу во время ежедневных уборок. Питание: 220-240 В ~50/60 Гц, совместим со стандартными домашними розетками. Уровень шума: до 80 дБ, что обеспечивает тихую работу без компромиссов в мощности.</p>]]></description>
+<description_ua><![CDATA[<p>Пилосос циклонний вертикальний Mesko MS 7058 був розроблений для забезпечення ефективного та легкого прибирання твердих підлог та інших поверхонь. Завдяки передовій циклонній технології та гнучкій конструкції, цей пилосос гарантує оптимальну продуктивність і водночас легкість у маневруванні. Ідеальний для тих, хто шукає потужність і зручність під час прибирання. Ключові характеристики: Циклонний вертикальний пилосос: Оснащений циклонною технологією, що забезпечує сильне всмоктування і ефективне відділення бруду. Крутна щітка: Крутна щітка дозволяє легко маневрувати, що дає можливість прибирати важкодоступні місця. Чотири гумові колеса: Пилосос оснащений чотирма гумовими колесами, що забезпечують плавний рух і зменшують навантаження на зап’ястя під час тривалого використання. Клас енергоефективності A+: Висока енергоефективність, що забезпечує потужну роботу при зниженому споживанні енергії. Клас фільтрації A: Відмінна фільтрація, що затримує дрібні частинки пилу та забезпечує чистіше повітря в домі. Клас ефективності прибирання твердих підлог A: Спеціально розроблений для ідеального прибирання твердих підлог. Максимальна потужність всмоктування: 14 000 Па, що забезпечує сильне всмоктування для ефективного видалення бруду та забруднень. Максимальний повітряний потік: 15,6 л/с, що забезпечує стабільне всмоктування і оптимальні результати прибирання. Передова технологія фільтрації: Циклонна технологія з двоступеневою системою фільтрації: Попередній фільтр: виконаний з міцної пластикової сітки. Вхідний фільтр: фільтр F6, який затримує 95% часток розміром більше 15 мікрон. Миючі фільтри: Обидва фільтри можна мити і використовувати повторно, що спрощує обслуговування і знижує витрати на експлуатацію. Контейнер для пилу: Виконаний з міцного пластику, об’єм 0,5 літра, що дозволяє довго прибирати без частого спорожнення. Довжина шнура живлення: 7 метрів, що забезпечує широкий діапазон без необхідності часто змінювати розетки. Радіус дії: 8,35 метра, що дозволяє прибирати великі площі без проблем. Аксесуари в комплекті: Щітка щілинна 2в1: для очищення вузьких просторів та оббивки. Телескопічна алюмінієва трубка: регульована довжина для зручного використання. Номінальна потужність двигуна: 400 Вт, що забезпечує ефективну роботу під час щоденних прибирань. Живлення: 220-240 В ~50/60 Гц, сумісний зі стандартними домашніми розетками. Рівень шуму: до 80 дБ, що забезпечує тиху роботу без компромісів у потужності.</p>]]></description_ua>
+<param name="Тип">Порохотяг</param>
+<param name="Споживана потужність">400 Вт</param>
+<param name="Номінальна напруга">220-240 В</param>
+<param name="Живлення">від мережі</param>
+<param name="Тип пилососа">Вертикальний</param>
+<param name="Вид прибирання">Сухе</param>
+<param name="Об`єм пилозбірника">0,5 л</param>
+<param name="Потужність всмоктування">14 кПа</param>
+<param name="Вага">1,65 кг</param>
+<param name="Розмір">112 x 21 x 19 см</param>
+<param name="Гарантія">12 місяців</param>
+</offer>
 <offer id="HT33398" available="true">
-<stock_quantity>1</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>1483.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4660433</categoryId>
@@ -91556,28 +92191,6 @@
 <param name="Глибина">57 см</param>
 <param name="Гарантія">36 місяців</param>
 </offer>
-<offer id="HT33599" available="true">
-<stock_quantity>3</stock_quantity>
-<price>5539.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80142</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000150372.jpg</picture>
-<vendor>CASTLE</vendor>
-<article>CPE-60X</article>
-<name>Духовка CASTLE CPE-60X (CPE-60X)</name>
-<name_ua>Духовка CASTLE CPE-60X (CPE-60X)</name_ua>
-<description><![CDATA[<p>Электродуховка Castle CPE-60X — это стильное и функциональное решение для приготовления разнообразных блюд в домашних условиях. Благодаря внутреннему объему в 60 литров она позволяет удобно готовить как небольшие блюда, так и большие порции, например запеченную курицу или несколько блюд одновременно. Модель оборудована четырьмя нагревательными элементами и поддерживает несколько режимов приготовления: верхний нагрев, нижний нагрев, совмещенный верхний и нижний нагрев, а также режим конвекции. Функция конвекции обеспечивает равномерное распределение тепла, что гарантирует идеальное пропекание и подрумянивание блюд со всех сторон. Это особенно удобно для выпекания, запекания мяса или приготовления блюд на нескольких уровнях. Встроенный термостат позволяет точно выставить температуру от 70 до 250 градусов по Цельсию, что дает полный контроль над процессом приготовления. Таймер на 60 минут автоматически выключает духовку после завершения приготовления, что обеспечивает дополнительное удобство и безопасность во время пользования. Корпус электродуховки выполнен в стильном черном цвете, а панель управления изготовлена из стекла, что придает устройству современный вид. Серебристые ручки управления придают изысканности и подчеркивают общий дизайн. Двойное термостойкое стекло дверцы сохраняет тепло внутри и предотвращает перегрев внешней поверхности, что также повышает уровень безопасности. В комплект к электродуховке входят решетка, противень для выпекания, удобная ручка для извлечения горячей посуды, а также лоток для крошек, что облегчает очистку после приготовления. Регулируемые ножки позволяют установить духовку на любой поверхности с учетом особенностей кухонного пространства. Castle CPE-60X — это надежная, удобная в пользовании и эффективная электропечь, которая идеально подойдет для ежедневного приготовления блюд на вашей кухне.</p>]]></description>
-<description_ua><![CDATA[<p>Електродуховка Castle CPE-60X — це стильне та функціональне рішення для приготування різноманітних страв у домашніх умовах. Завдяки внутрішньому об’єму в 60 літрів, вона дозволяє зручно готувати як невеликі страви, так і великі порції, наприклад, запечену курку або декілька страв одночасно. Модель обладнана чотирма нагрівальними елементами та підтримує декілька режимів приготування: верхній нагрів, нижній нагрів, поєднаний верхній і нижній нагрів, а також режим конвекції. Функція конвекції забезпечує рівномірний розподіл тепла, що гарантує ідеальне пропікання та підрум’янення страв з усіх боків. Це особливо зручно для випікання, запікання м’яса або приготування страв на кількох рівнях. Вбудований термостат дозволяє точно виставити температуру від 70 до 250 градусів за Цельсієм, що надає повний контроль над процесом приготування. Таймер на 60 хвилин автоматично вимикає духовку після завершення приготування, що забезпечує додаткову зручність та безпеку під час користування. Корпус електродуховки виконаний у стильному чорному кольорі, а панель управління виготовлена зі скла, що додає пристрою сучасного вигляду. Сріблясті ручки керування надають витонченості та підкреслюють загальний дизайн. Подвійне термостійке скло дверцят зберігає тепло всередині та запобігає перегріванню зовнішньої поверхні, що також підвищує рівень безпеки. У комплекті до електродуховки входять решітка, деко для випікання, зручна ручка для виймання гарячого посуду, а також лоток для крихт, що полегшує очищення після приготування. Регульовані ніжки дозволяють встановити духовку на будь-якій поверхні з урахуванням особливостей кухонного простору. Castle CPE-60X — це надійна, зручна в користуванні та ефективна електропіч, яка ідеально підійде для щоденного приготування страв на вашій кухні.</p>]]></description_ua>
-<param name="Тип">Духовка</param>
-<param name="Колір">Чорний</param>
-<param name="Споживана потужність">1900 Вт</param>
-<param name="Тип управління">Механічне</param>
-<param name="Об&apos;єм духовки">60 л</param>
-<param name="Тип духової шафи">Електрична</param>
-<param name="Максимальна температура нагріву">до 250 °С</param>
-<param name="Кількість програм приготування">4</param>
-<param name="Конвекція">Так</param>
-</offer>
 <offer id="HT33603" available="true">
 <stock_quantity>4</stock_quantity>
 <price>16369.00</price>
@@ -91940,7 +92553,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT33722" available="true">
-<stock_quantity>1</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>5691.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4631249</categoryId>
@@ -93494,6 +94107,32 @@
 <description_ua><![CDATA[<p>Вакуумний пакувальник Mesko MS 4492 легко захистить вашу їжу та подовже термін її зберігання. Вакуумний пакувальник Mesko MS 4492 має дві функції - забезпечує вакуумне пакування, завдяки видаленню повітря з поліетиленового пакета і дозволяє зварювати краї пакета і герметично закривати його. Ви можете використовувати обидві ці функції одну за одною або просто щільно закрити пакет. Рекомендовано використовувати пакети шириною не більше 28 см.</p>]]></description_ua>
 <param name="Тип">Вакууматор</param>
 <param name="Потужність">100 Вт</param>
+<param name="Гарантія">24 місяці</param>
+</offer>
+<offer id="HT34106" available="true">
+<stock_quantity>5</stock_quantity>
+<price>14788.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>80122</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000155591.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000155592.jpg</picture>
+<vendor>CASTLE</vendor>
+<article>CG-60X</article>
+<name>Плита газовая CASTLE CG-60X (CG-60X)</name>
+<name_ua>Плита газова CASTLE CG-60X (CG-60X)</name_ua>
+<description><![CDATA[<p>Съемное стекло Съемное стекло может быть полностью снято, что делает очистку легче щелчка пальцем.</p>]]></description>
+<description_ua><![CDATA[<p>Знімне скло Знімне скло може бути повністю знято, що робить очищення легшим клацання пальцем.</p>]]></description_ua>
+<param name="Тип">Плита газова</param>
+<param name="Колір">Сірий з чорним</param>
+<param name="Ширина">60 см</param>
+<param name="Керування">Механічне</param>
+<param name="Тип духової шафи">Газова</param>
+<param name="Тип варильної панелі">Газова</param>
+<param name="Електропідпал">Так</param>
+<param name="Кількість конфорок">4</param>
+<param name="Вага">35,5 кг</param>
+<param name="Висота">86.5 см</param>
+<param name="Глибина">60 см</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT34107" available="true">
@@ -95393,7 +96032,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT34625" available="true">
-<stock_quantity>1</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>1880.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80161</categoryId>
@@ -95419,6 +96058,29 @@
 <param name="Потужність">1800 Вт</param>
 <param name="Вага">0,92 кг</param>
 <param name="Гарантія">24 місяці</param>
+</offer>
+<offer id="HT34632" available="true">
+<stock_quantity>2</stock_quantity>
+<price>795.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>81227</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000161241.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000161242.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000161243.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000161244.jpg</picture>
+<vendor>Adler</vendor>
+<article>AD-2278</article>
+<name>Фен Adler AD-2278 (AD-2278)</name>
+<name_ua>Фен Adler AD-2278 (AD-2278)</name_ua>
+<description><![CDATA[<p>Фен Adler AD 2278 - идеальное сочетание функциональности и комфорта.</p><ul><li>Благодаря компактной конструкции и современной технологии фен обеспечивает быструю и эффективную сушку волос, заботясь об их здоровье и внешнем виде.</li><li>Основные характеристики продукта:2 уровня силы обдува: регулируйте скорость сушки в соответствии с вашими потребностями - нежный обдув или более сильный поток воздуха.2 настройки температуры: выберите оптимальную температуру для своих волос, чтобы сохранить их защищенными и здоровыми.</li><li>Функция прохладного воздуха: фиксируйте свою укладку прохладным воздухом, который закрывает кутикулы волос и добавляет блеска.</li><li>Технология ионизации: предотвращает статическое электричество в волосах, делая их гладкими и блестящими.</li><li>Концентратор воздуха: точное направление потока воздуха для лучшей укладки и сушки.</li><li>Длинный шнур питания: шнур длиной 180 см обеспечивает удобное использование где угодно.</li><li>Подвесная ручка: практичная ручка для удобного хранения.</li><li>Легкий и удобный: идеально подходит для ежедневного использования и путешествий.</li><li>Стильный дизайн: элегантная черно-золотая цветовая гамма, которая идеально впишется в любую ванную комнату.</li><li>Встроенный переключатель контроля температуры:- 2 уровня силы обдува- 2 настройки температуры Функция холодного воздуха Технология ионизации Концентратор воздуха Длина шнура питания: 180 см Подвесная ручка Легкий и удобный Номинальная мощность: 1200-1400Вт Максимальная мощность: 1400 Вт Питание: 220-240В ~50/60Гц Цвет: черный с золотым</li></ul>]]></description>
+<description_ua><![CDATA[<p>Фен Adler AD 2278 - ідеальне поєднання функціональності та комфорту.</p><ul><li>Завдяки компактній конструкції та сучасній технології фен забезпечує швидке та ефективне сушіння волосся, піклуючись про його здоров'я та зовнішній вигляд.</li><li>Основні характеристики продукту:2 рівні сили обдування: регулюйте швидкість сушіння відповідно до ваших потреб - ніжний обдування або сильніший потік повітря.2 налаштування температури: виберіть оптимальну температуру для свого волосся, щоб зберегти його захищеним і здоровим.</li><li>Функція прохолодного повітря: фіксуйте свою укладку прохолодним повітрям, яке закриває кутикули волосся та додає блиску.</li><li>Технологія іонізації: запобігає статичній електриці у волоссі, роблячи його гладким і блискучим.</li><li>Концентратор повітря: точний напрямок потоку повітря для кращого укладання та сушіння.</li><li>Довгий шнур живлення: шнур довжиною 180 см забезпечує зручне використання будь-де.</li><li>Підвісна ручка: практична ручка для зручного зберігання.</li><li>Легкий і зручний: ідеально підходить для щоденного використання та подорожей.</li><li>Стильний дизайн: елегантна чорно-золота кольорова гама, яка ідеально впишеться в будь-яку ванну кімнату.</li><li>Вбудований перемикач контролю температури:- 2 рівні сили обдування- 2 налаштування температури Функція холодного повітря Технологія іонізації Концентратор повітря Довжина шнура живлення: 180 см Підвісна ручка Легкий і зручний Номінальна потужність: 1200-1400Вт Максимальна потужність: 1400 Вт Живлення: 220-240В ~50/60Гц Колір: чорний із золотим</li></ul>]]></description_ua>
+<param name="Тип">Фен</param>
+<param name="Колір">Чорний із золотим</param>
+<param name="Кількість швидкостей">2</param>
+<param name="Керування">Механічне</param>
+<param name="Матеріал корпусу">Пластик</param>
+<param name="Вага">0,364 кг</param>
+<param name="Гарантія">3 місяці</param>
 </offer>
 <offer id="HT34634" available="true">
 <stock_quantity>2</stock_quantity>
@@ -95503,31 +96165,6 @@
 <param name="Керування">Механічне</param>
 <param name="Тип пилососа">Для сухого прибирання з мішком</param>
 <param name="Вид прибирання">Сухе</param>
-<param name="Об`єм пилозбірника">3 л</param>
-<param name="Довжина шнура">5 м</param>
-<param name="Потужність">1000 Вт</param>
-<param name="Вага">7 кг</param>
-<param name="Гарантія">12 місяців</param>
-</offer>
-<offer id="HT34648" available="true">
-<stock_quantity>3</stock_quantity>
-<price>4163.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>4631249</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000161406.jpg</picture>
-<vendor>CASTLE</vendor>
-<article>CW-113S</article>
-<name>Пылесос CASTLE CW-113S (CW-113S)</name>
-<name_ua>Порохотяг CASTLE CW-113S (CW-113S)</name_ua>
-<description><![CDATA[<p>Пылесос Castle CW-113S - это компактный и удобный прибор для сухой уборки, сочетающий практичность и эффективную работу. Модель оснащена функцией автоматического сматывания шнура, прорезиненным колесом для бережного перемещения по разным поверхностям и возможностью вертикальной и горизонтальной парковки.</p><ul><li>В корпусе пылесоса предусмотрен специальный отсек для хранения двух дополнительных насадок — щелевой и для мягкой мебели, что делает уборку более универсальной и удобной.</li><li>Пылесос работает на основе мешковой системы с мощностью 900 Вт и имеет алюминиевую телескопическую трубку.</li></ul><p>Объем пылесборника составляет 3 литра, чего вполне достаточно для полноценной уборки квартиры или дома. Регулятор воздушного потока расположен на корпусе, что позволяет легко подстроить мощность под тип покрытия. Castle CW-113S - отличный выбор для повседневной сухой уборки с продуманным функционалом и эргономичным дизайном.</p>]]></description>
-<description_ua><![CDATA[<p>Пилосос Castle CW-113S - це компактний і зручний прилад для сухого прибирання, який поєднує практичність і ефективну роботу. Модель оснащена функцією автоматичного змотування шнура, прогумованим колесом для дбайливого переміщення по різних поверхнях і можливістю вертикального та горизонтального паркування.</p><ul><li>У корпусі пилососа передбачений спеціальний відсік для зберігання двох додаткових насадок — щілинних і для м'яких меблів, що робить прибирання більш універсальним і зручним.</li><li>Пилосос працює на основі мішкової системи з потужністю 900 Вт та має алюмінієву телескопічну трубку.</li></ul><p>Об'єм пилозбірника становить 3 літри, чого цілком достатньо для повноцінного прибирання квартири чи будинку. Регулятор повітряного потоку розташований на корпусі, що дозволяє легко підлаштувати потужність під тип покриття. Castle CW-113S - відмінний вибір для повсякденного сухого прибирання з продуманим функціоналом та ергономічним дизайном.</p>]]></description_ua>
-<param name="Тип">Порохотяг</param>
-<param name="Призначення">Побутове</param>
-<param name="Живлення">Дротове</param>
-<param name="Ширина">50 см</param>
-<param name="Керування">Механічне</param>
-<param name="Матеріал корпусу">Пластик</param>
-<param name="Тип пилососа">Для сухого прибирання з мішком</param>
 <param name="Об`єм пилозбірника">3 л</param>
 <param name="Довжина шнура">5 м</param>
 <param name="Потужність">1000 Вт</param>
@@ -95642,6 +96279,29 @@
 <param name="Кількість рівнів потужності">3</param>
 <param name="Вага">1,2 кг</param>
 <param name="Гарантія">24 місяці</param>
+</offer>
+<offer id="HT34694" available="true">
+<stock_quantity>2</stock_quantity>
+<price>2178.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>81667</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000161861.jpg</picture>
+<vendor>MPM</vendor>
+<article>MKE-22</article>
+<name>Плитка MPM MKE-22 (MKE-22)</name>
+<name_ua>Плитка MPM MKE-22 (MKE-22)</name_ua>
+<description><![CDATA[<p>MPM MKE-22 - это компактная и функциональная электрическая плита, которая сочетает в себе простоту использования, высокую производительность и привлекательный дизайн.</p><ul><li>Благодаря небольшому размеру и ручкам с обеих сторон устройство можно легко перемещать в любое место.</li><li>Варочная поверхность изготовлена из керамики, что обеспечивает высокую эффективность нагрева, а корпус из нержавеющей стали отличается прочностью и длительным использованием техники.</li></ul><ul><li>Световые индикаторы состояния информируют о работе устройства.</li><li>Модель оснащена автоматическим выключателем безопасности, защитой от перегрева и ножками.</li></ul><ul><li>Нагревательная пластина диаметром 16 см и высокой мощностью 2000 Вт гарантирует мгновенный нагрев ваших любимых блюд при низком энергопотреблении.</li><li>Регулируемая керамическая плита MKE-22 оснащена термостатом, который обеспечивает плавную регулировку температуры.</li><li>Характеристики: Количество зон нагрева: 1Мощность: 2000 Вт Размер конфорки: 160 мм Термостат Индикация работы Материал конфорок: стеклокерамика Материал корпуса: нержавеющая сталь Защита от перегрева Нескользящие ножки</li></ul>]]></description>
+<description_ua><![CDATA[<p>MPM MKE-22 - це компактна та функціональна електрична плита, яка поєднує в собі простоту використання, високу продуктивність та привабливий дизайн.</p><ul><li>Завдяки невеликому розміру та ручкам з обох боків пристрій можна легко переміщати в будь-яке місце.</li><li>Варильна поверхня виготовлена з кераміки, що забезпечує високу ефективність нагрівання, а корпус із нержавіючої сталі відрізняється міцністю та тривалим використанням техніки.</li></ul><ul><li>Світлові індикатори стану інформують про роботу пристрою.</li><li>Модель оснащена автоматичним вимикачем безпеки, захистом від перегріву та ніжками.</li></ul><ul><li>Нагрівальна пластина діаметром 16 см та високою потужністю 2000 Вт гарантує миттєве нагрівання ваших улюблених страв при низькому енергоспоживання.</li><li>Регульована керамічна плита MKE-22 оснащена термостатом, що забезпечує плавне регулювання температури.</li><li>Характеристики: Кількість зон нагріву: 1Потужність: 2000 Вт Розмір конфорки: 160 мм Термостат Індикація роботи Матеріал конфорок: склокераміка Матеріал корпусу: нержавіюча сталь Захист від перегріву Нековзні ніжки</li></ul>]]></description_ua>
+<param name="Тип">Плитка</param>
+<param name="Колір">Сірий</param>
+<param name="Ширина">34 см</param>
+<param name="Керування">Механічне</param>
+<param name="Тип варильної панелі">Електрична</param>
+<param name="Матеріал корпусу">Склокераміка</param>
+<param name="Кількість конфорок">1</param>
+<param name="Вага">2,3 кг</param>
+<param name="Глибина">9 мм</param>
+<param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT34703" available="true">
 <stock_quantity>1</stock_quantity>
@@ -95790,6 +96450,33 @@
 <param name="Висота">193,5 см</param>
 <param name="Глибина">54,5 см</param>
 <param name="Гарантія">36 місяців</param>
+</offer>
+<offer id="HT34744" available="true">
+<stock_quantity>2</stock_quantity>
+<price>4030.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>80156</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000162561.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000162562.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000162564.jpg</picture>
+<vendor>CASTLE</vendor>
+<article>CM-04B</article>
+<name>Миксер CASTLE CM-04B тестомес планетарный (CM-04B)</name>
+<name_ua>Міксер CASTLE CM-04B тістоміс планетарний (CM-04B)</name_ua>
+<description><![CDATA[<p>Миксер Castle CM-04B — это стационарный кухонный прибор, предназначенный для взбивания, смешивания и замешивания теста. Модель отличается мощным двигателем 2000 и большой чашей объемом 5 л, что позволяет готовить порции теста или крема для всей семьи. Устройство обычно оснащено несколькими насадками — венчиками для взбивания, крюками для теста и смесителями. Миксер имеет несколько скоростных режимов и удобную импульсную функцию для точного контроля консистенции. Благодаря стильному дизайну и прочному корпусу Castle CM-04B сочетает практичность, надежность и современный вид, становясь удобным помощником на кухне.</p>]]></description>
+<description_ua><![CDATA[<p>Міксер Castle CM-04B — це стаціонарний кухонний прилад, призначений для збивання, змішування та замішування тіста. Модель відзначається потужним двигуном 2000 і великою чашею об’ємом 5 л, що дозволяє готувати порції тіста чи крему для всієї родини. Пристрій зазвичай оснащений кількома насадками — вінчиками для збивання, гачками для тіста та змішувачами. Міксер має кілька швидкісних режимів і зручну імпульсну функцію для точного контролю консистенції. Завдяки стильному дизайну та міцному корпусу Castle CM-04B поєднує практичність, надійність і сучасний вигляд, стаючи зручним помічником на кухні.</p>]]></description_ua>
+<param name="Тип">Міксер</param>
+<param name="Колір">Чорний з сріблястим</param>
+<param name="Кількість швидкостей">10</param>
+<param name="Насадка вінчик">Так</param>
+<param name="Насадка для тіста">Так</param>
+<param name="Керування">Механічне</param>
+<param name="Матеріал корпусу">Пластик + метал</param>
+<param name="Об&apos;єм чаші">5 л</param>
+<param name="Тип міксера">Стаціонарний</param>
+<param name="Потужність">2000 Вт</param>
+<param name="Вага">3,15 кг</param>
+<param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT34745" available="true">
 <stock_quantity>1</stock_quantity>
@@ -96404,7 +97091,7 @@
 <param name="Висота">102.7 см</param>
 </offer>
 <offer id="HT34946" available="true">
-<stock_quantity>1</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>6494.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80156</categoryId>
@@ -96427,6 +97114,35 @@
 <param name="Потужність">2500 Вт</param>
 <param name="Вага">5,5 кг</param>
 <param name="Гарантія">12 місяців</param>
+</offer>
+<offer id="HT34948" available="true">
+<stock_quantity>2</stock_quantity>
+<price>25388.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>80122</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000165491.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000165492.jpg</picture>
+<vendor>CASTLE</vendor>
+<article>CPG-90X</article>
+<name>Плита комбинированная CASTLE CPG-90X (CPG-90X)</name>
+<name_ua>Плита комбінована CASTLE CPG-90X (CPG-90X)</name_ua>
+<description><![CDATA[<p>Комбинированная плита CASTLE CPG-90XCASTLE CPG-90X - это современная комбинированная плита, которая сочетает мощную газовую варочную поверхность и вместительную электрическую духовку.</p><ul><li>Такая модель отлично подойдет для большой семьи, любителей домашней кухни и тех, кто ценит удобство, функциональность и стильный дизайн из нержавеющей стали.</li><li>Плита оснащена пятью газовыми конфорками разной мощности, что позволяет готовить несколько блюд.</li></ul><ul><li>Автоподжиг, встроенный в ручки, делает использование максимально удобным, а система газ-контроля обеспечивает высокий уровень безопасности.</li><li>Электрическая духовка объемом 110 литров подойдет как для повседневного приготовления, так и для большого запекания - праздничной индейки, выпечки или нескольких блюд одновременно.</li></ul><p>Наличие гриля, верхнего и нижнего ТЭНа, а также конвекции обеспечивает равномерный прогрев и идеальные результаты.</p><ul><li>Прочное двойное стекло дверцы удерживает тепло внутри, а внутренняя подсветка упрощает контроль над процессом.</li><li>Корпус выполнен в элегантном цвете нержавеющей стали, что делает модель универсальным решением для любой кухни.</li><li>Продукт имеет следующие особенности: Комбинированная конструкция: газовая поверхность + электрическая духовка.</li><li>Пять газовых конфорок - удобство приготовления сразу нескольких блюд.</li><li>Автоподжиг в ручках - быстро и комфортно.</li><li>Газ-контроль всех конфорок – дополнительная безопасность.</li><li>Стеклянная крышка защищает варочную поверхность и служит дополнительной рабочей зоной.</li><li>Чугунные решетки - долговечные и стойкие.</li><li>Большая духовка на 110 литров – подходит для больших блюд.</li><li>Конвекция для равномерного распределения тепла.</li><li>Верхний и нижний ТЭН для разных режимов приготовления.</li><li>Встроенный таймер и термостат.</li><li>Двойное стекло дверцы удерживает тепло и снижает нагрев внешней части.</li><li>В комплекте: 1 противень и 1 решетка</li></ul>]]></description>
+<description_ua><![CDATA[<p>Комбінована плита CASTLE CPG-90XCASTLE CPG-90X - це сучасна комбінована плита, яка поєднує потужну газову варильну поверхню та містку електричну духовку.</p><ul><li>Така модель відмінно підійде для великої родини, любителів домашньої кухні та тих, хто цінує зручність, функціональність та стильний дизайн із нержавіючої сталі.</li><li>Плита оснащена п'ятьма газовими конфорками різної потужності, що дозволяє готувати кілька страв.</li></ul><ul><li>Автозапалювання, вбудоване в ручки, робить використання максимально зручним, а система газ-контролю забезпечує високий рівень безпеки.</li><li>Електрична духовка об'ємом 110 літрів підійде як для повсякденного приготування, так і для великого запікання - святкової індички, випічки або кількох страв одночасно.</li></ul><p>Наявність грилю, верхнього та нижнього ТЕНу, а також конвекції забезпечує рівномірний прогрів та ідеальні результати.</p><ul><li>Міцне подвійне скло дверцят утримує тепло всередині, а внутрішнє підсвічування спрощує контроль над процесом.</li><li>Корпус виконаний в елегантному кольорі нержавіючої сталі, що робить модель універсальним рішенням будь-якої кухні.</li><li>Продукт має такі особливості: Комбінована конструкція: газова поверхня + електрична духовка.</li><li>П'ять газових конфорок - зручність приготування одразу кількох страв.</li><li>Автозапалювання в ручках - швидко та комфортно.</li><li>Газ-контроль усіх конфорок – додаткова безпека.</li><li>Скляна кришка захищає варильну поверхню і служить додатковою робочою зоною.</li><li>Чавунні решітки - довговічні та стійкі.</li><li>Велика духовка на 110 літрів – підходить для великих страв.</li><li>Конвекція для рівномірного розподілу тепла.</li><li>Верхній та нижній ТЕН для різних режимів приготування.</li><li>Вбудований таймер та термостат.</li><li>Подвійне скло дверцят утримує тепло і знижує нагрівання зовнішньої частини.</li><li>У комплекті: 1 деко та 1 грати</li></ul>]]></description_ua>
+<param name="Тип">Плита комбінована</param>
+<param name="Колір">Нержавіюча сталь</param>
+<param name="Ширина">90 см</param>
+<param name="Керування">Механічне</param>
+<param name="Об&apos;єм духовки">80 л</param>
+<param name="Тип духової шафи">Електрична</param>
+<param name="Клас енергоспоживання">А</param>
+<param name="Тип варильної панелі">Газова</param>
+<param name="Електропідпал">Так</param>
+<param name="Гриль">Так</param>
+<param name="Конвекція">Так</param>
+<param name="Кількість конфорок">4</param>
+<param name="Вага">56 кг</param>
+<param name="Висота">88,1 см</param>
+<param name="Глибина">65,2 см</param>
 </offer>
 <offer id="HT34950" available="true">
 <stock_quantity>2</stock_quantity>
@@ -98385,6 +99101,33 @@
 <description_ua><![CDATA[<ul><li>Набір фільтрів Слон для кавоварки 80 шт.</li><li>Фільтри для кавоварок "Слон" — це зручний набір із 80 високоякісних фільтрів, що дозволяє приготувати ідеально чисту каву з насиченим смаком.</li></ul><p>Виготовлені з міцного паперу, вони чудово утримують кавовий осад, пропускаючи лише чистий аромат напою.</p><ul><li>Підходять для більшості стандартних крапельних кавоварок, забезпечуючи легкість у використанні та надійність фільтрації.</li><li>Особливості: Кількість фільтрів у наборі: 80 шт.</li><li>Матеріал: якісний фільтрувальний папір Універсальний розмір — сумісні з багатьма моделями кавоварок Зберігають чистоту смаку кави Простота у використанні та екологічність Набір фільтрів "Слон" стане чудовим доповненням для вашої кавоварки, забезпечуючи щоденну насолоду ароматною кавою без осаду.</li></ul>]]></description_ua>
 <param name="Тип">Фільтр для кавоварки</param>
 </offer>
+<offer id="HT35247" available="true">
+<stock_quantity>4</stock_quantity>
+<price>1767.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>80161</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171081.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171082.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171083.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171084.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171085.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171086.jpg</picture>
+<vendor>CASTLE</vendor>
+<article>CHS-04B</article>
+<name>Отпариватель ручной CASTLE CHS-04B (CHS-04B)</name>
+<name_ua>Відпарювач ручний CASTLE CHS-04B (CHS-04B)</name_ua>
+<description><![CDATA[<p>Утюг Castle CHS-04B — это компактный паровой прибор со складной конструкцией, предназначенный для удобного ухода за одеждой дома и в дороге. Подошва выполнена из литого алюминия с антипригарным покрытием, которое обеспечивает легкое скольжение по ткани и долговечность. Устройство имеет два уровня подачи пара: 28 г/мин и 36 г/мин, что позволяет выбирать оптимальную интенсивность в зависимости от типа материала. Температура подошвы составляет 90±10 °C, а время нагрева — всего 30 секунд, благодаря чему утюг быстро готов к работе. Модель можно использовать как в вертикальном, так и в горизонтальном положении. Для безопасности предусмотрено автовыключение через 8 минут бездействия, а также индикация нагрева и готовности к работе. Управление кнопочное, корпус изготовлен из прочного пластика ABS и PC, в комплект входит щетка для ткани.</p>]]></description>
+<description_ua><![CDATA[<p>Праска Castle CHS-04B — це компактний паровий прилад зі складаною конструкцією, призначений для зручного догляду за одягом удома та в дорозі. Підошва виконана з литого алюмінію з антипригарним покриттям, що забезпечує легке ковзання по тканині та довговічність. Пристрій має два рівні подачі пари: 28 г/хв і 36 г/хв, що дозволяє обирати оптимальну інтенсивність залежно від типу матеріалу. Температура підошви становить 90±10 °C, а час нагрівання — лише 30 секунд, завдяки чому праска швидко готова до роботи. Модель можна використовувати як у вертикальному, так і в горизонтальному положенні. Для безпеки передбачене автовимкнення через 8 хвилин бездіяльності, а також індикація нагрівання та готовності до роботи. Керування кнопкове, корпус виготовлений із міцного пластику ABS і PC, у комплект входить щітка для тканини.</p>]]></description_ua>
+<param name="Тип">Відпарювач ручний</param>
+<param name="Колір">Синій</param>
+<param name="Керування">Механічне</param>
+<param name="Матеріал корпусу">Пластик</param>
+<param name="Об&apos;єм резервуару для води">260 мл</param>
+<param name="Постійна подача пари">36 г/хв</param>
+<param name="Потужність">1800 Вт</param>
+<param name="Вага">0,95 кг</param>
+<param name="Гарантія">12 місяців</param>
+</offer>
 <offer id="HT35250" available="true">
 <stock_quantity>2</stock_quantity>
 <price>6182.00</price>
@@ -98461,6 +99204,36 @@
 <param name="Вага">2,28 кг</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
+<offer id="HT35253" available="true">
+<stock_quantity>6</stock_quantity>
+<price>12769.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>80122</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171151.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171152.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171153.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171154.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171155.jpg</picture>
+<vendor>CASTLE</vendor>
+<article>CG-50X</article>
+<name>Плита газовая CASTLE CG-50X (CG-50X)</name>
+<name_ua>Плита газова CASTLE CG-50X (CG-50X)</name_ua>
+<description><![CDATA[<p>Газовая плита Castle CG-50X — это компактная кухонная модель шириной 50 см, выполненная в корпусе из нержавеющей стали.</p><ul><li>Она сочетает классическое газовое приготовление на варочной поверхности и в духовке, что делает ее практичным выбором для небольших кухонь Основные характеристики: Варочная поверхность: Имеет 4 газовые конфорки разной мощности.</li><li>Духовой шкаф: Полностью газовый, объемом около 54–58 литров (в зависимости от модификации).</li><li>Материалы: Корпус и рабочая поверхность изготовлены из нержавеющей стали, что обеспечивает долговечность и современный вид.</li></ul><ul><li>Решетки обычно эмалированные.</li><li>Безопасность: Оснащена системой газ-контроля, которая автоматически перекрывает подачу газа, если пламя случайно погаснет.</li><li>Управление: Механические поворотные переключатели.</li></ul><ul><li>Большинство моделей этой серии имеют встроенный в ручки электроподжиг.</li><li>Габариты: Стандартные размеры для узких плит — 85-86.5 см в высоту, 50 см в ширину и 60 см в глубину.</li></ul>]]></description>
+<description_ua><![CDATA[<p>Газова плита Castle CG-50X — це компактна кухонна модель шириною 50 см, виконана в корпусі з нержавіючої сталі.</p><ul><li>Вона поєднує класичне газове приготування на варильній поверхні та в духовці, що робить її практичним вибором для невеликих кухонь Основні характеристики: Варильна поверхня: Має 4 газові конфорки різної потужності.</li><li>Духова шафа: Повністю газова, об'ємом близько 54–58 літрів (залежно від модифікації).</li><li>Матеріали: Корпус та робоча поверхня виготовлені з нержавіючої сталі, що забезпечує довговічність та сучасний вигляд.</li></ul><ul><li>Решітки зазвичай емальовані.</li><li>Безпека: Оснащена системою газ-контролю, яка автоматично перекриває подачу газу, якщо полум'я випадково згасне.</li><li>Керування: Механічні поворотні перемикачі.</li></ul><ul><li>Більшість моделей цієї серії мають вбудований у ручки електропідпал.</li><li>Габарити: Стандартні розміри для вузьких плит — 85-86.5 см у висоту, 50 см у ширину та 60 см у глибину.</li></ul>]]></description_ua>
+<param name="Тип">Плита газова</param>
+<param name="Колір">Сріблястий</param>
+<param name="Ширина">50 см</param>
+<param name="Керування">Механічне</param>
+<param name="Об&apos;єм духовки">54 л</param>
+<param name="Тип духової шафи">Газова</param>
+<param name="Тип варильної панелі">Газова</param>
+<param name="Кількість конфорок">4</param>
+<param name="Матеріал решіток">Емальована сталь</param>
+<param name="Вага">30,9 кг</param>
+<param name="Висота">86.5 см</param>
+<param name="Глибина">50 см</param>
+<param name="Гарантія">24 місяці</param>
+</offer>
 <offer id="HT35254" available="true">
 <stock_quantity>2</stock_quantity>
 <price>2310.00</price>
@@ -98487,6 +99260,33 @@
 <param name="Матеріал решіток">Емальована сталь</param>
 <param name="Вага">2,9 кг</param>
 <param name="Глибина">10 см</param>
+<param name="Гарантія">12 місяців</param>
+</offer>
+<offer id="HT35256" available="true">
+<stock_quantity>4</stock_quantity>
+<price>1999.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>4675058</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171121.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171124.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171126.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171127.jpg</picture>
+<vendor>Adler</vendor>
+<article>AD-2327P</article>
+<name>Стайлер/выпрямитель Adler AD-2327P (AD-2327P)</name>
+<name_ua>Стайлер/вирівнювач Adler AD-2327P (AD-2327P)</name_ua>
+<description><![CDATA[<p>Выпрямитель для волос ADLER AD-2327P — это удобный и функциональный прибор, созданный для комфортного стайлинга дома и в путешествиях. Оснащенный механическим терморегулятором с тремя режимами температуры: 160°C, 190°C и 220°C, он позволяет подобрать оптимальный нагрев для разных типов волос.</p><ul><li>Благодаря плавающим пластинам прибор бережно выпрямляет пряди, сохраняя их структуру, а также подходит для создания гладкой прически или естественных волн.</li><li>Устройство работает от встроенного аккумулятора и обеспечивает до 50 минут автономной работы при минимальной температуре.</li></ul><p>В комплект входят чехол и кабель. Также предусмотрены индикаторы заряда (100%, 75%, 25%) и автоматическое выключение через 20 минут, что гарантирует безопасность и энергоэффективность. Мощность устройства — 60–70 Вт, а шнур, вращающийся на 360°, делает процесс укладки еще удобнее.</p>]]></description>
+<description_ua><![CDATA[<p>Випрямляч для волосся ADLER AD-2327P — це зручний і функціональний прилад, створений для комфортного стайлінгу вдома та в подорожах. Оснащений механічним терморегулятором з трьома режимами температури: 160°C, 190°C і 220°C, він дозволяє підібрати оптимальний нагрів для різних типів волосся.</p><ul><li>Завдяки плаваючим пластинам прилад дбайливо вирівнює пасма, зберігаючи їхню структуру, а також підходить для створення гладкої зачіски або природних хвиль.</li><li>Пристрій працює від вбудованого акумулятора та забезпечує до 50 хвилин автономної роботи за мінімальної температури.</li></ul><p>У комплект входять чохол та кабель. Також передбачені індикатори заряду (100%, 75%, 25%) і автоматичне вимкнення через 20 хвилин, що гарантує безпеку та енергоефективність. Потужність пристрою — 60–70 Вт, а шнур, що обертається на 360°, робить процес укладки ще зручнішим.</p>]]></description_ua>
+<param name="Тип">Стайлер/вирівнювач</param>
+<param name="Колір">Pink</param>
+<param name="Покриття пластин">Кераміка</param>
+<param name="Керування">Механічне</param>
+<param name="Матеріал корпусу">Пластик</param>
+<param name="Кількість температурних режимів">3 шт</param>
+<param name="Матеріал покриття">Металокераміка</param>
+<param name="Температура нагріву">160 - 220 °С</param>
+<param name="Іонізація">Так</param>
+<param name="Вага">0,5 кг</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35266" available="true">
@@ -101052,7 +101852,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35449" available="true">
-<stock_quantity>1</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>4030.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80156</categoryId>
@@ -102403,6 +103203,33 @@
 <param name="Потужність">2700 Вт</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
+<offer id="HT35644" available="true">
+<stock_quantity>2</stock_quantity>
+<price>4434.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>80160</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000177691.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000177692.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000177693.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000177694.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000177695.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000177696.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000177697.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000177698.jpg</picture>
+<vendor>CAMRY</vendor>
+<article>CR-1267</article>
+<name>Термопот CAMRY CR-1267 (CR-1267)</name>
+<name_ua>Термопот CAMRY CR-1267 (CR-1267)</name_ua>
+<description><![CDATA[<p>Термопот из нержавеющей стали CR 1267 позволяет как нагревать воду, так и поддерживать ее температуру. Незаменим во время конференций для организации кофе-брейков, а также на разных видах деловых, научных и светских встреч. Благодаря своей мобильности идеально подходит как оборудование для компаний, которые готовят мероприятия.</p><ul><li>Котел Camry прост и удобен в использовании, а также дополнительно обеспечивает безопасность использования (ручки и кран, которые не нагреваются).</li><li>Характеристики: Максимальная емкость: 8,8 л Минимальная емкость: 1,0 л Функция сохранения тепла Функция контроля температуры от 30°C до 100°CСъемная крышка Встроенный сливной кран Удобные и прочные ручки для переноски Плоский нагреватель из нержавеющей стали Индикатор уровня воды со шкалой Длина шнура питания: 122 см.</li><li>Цвет шнура питания: черный Корпус из нержавеющей стали Размеры изделия: 30,0 х 31,0 х 45,0 см.</li><li>Цвет: серебристый.</li></ul><p>Тип штекера: Е/ФНоминальная мощность: 950 Вт Электропитание: 220-240В ~ 50Гц.</p>]]></description>
+<description_ua><![CDATA[<p>Термопот із нержавіючої сталі CR 1267 дає змогу як нагрівати воду, так і підтримувати її температуру. Незамінний під час конференцій для організації кава-брейків, а також на різних видах ділових, наукових і світських зустрічей. Завдяки своїй мобільності ідеально підходить як обладнання для компаній, що готують заходи.</p><ul><li>Котел Camry простий і зручний у використанні, а також додатково забезпечує безпеку використання (ручки і кран, що не нагріваються).</li><li>Характеристики: Максимальна ємність: 8,8 л Мінімальна ємність: 1,0 л Функція збереження тепла Функція контролю температури від 30°C до 100°CЗнімна кришка Вбудований зливний кран Зручні та міцні ручки для перенесення Плоский нагрівач із нержавіючої сталі Індикатор рівня води зі шкалою Довжина шнура живлення: 122 см.</li><li>Колір шнура живлення: чорний Корпус із нержавіючої сталі Розміри виробу: 30,0 х 31,0 х 45,0 см.</li><li>Колір: сріблястий.</li></ul><p>Тип штекера: Е/ФНомінальна потужність: 950 Вт Електроживлення: 220-240В ~ 50Гц.</p>]]></description_ua>
+<param name="Тип">Термопот</param>
+<param name="Колір">Сріблястий</param>
+<param name="Керування">Механічне</param>
+<param name="Матеріал корпусу">Нержавіюча сталь</param>
+<param name="Нагрівальний елемент">Дисковий</param>
+<param name="Об&apos;єм чайника">8.8 л</param>
+<param name="Гарантія">12 місяців</param>
+</offer>
 <offer id="HT35646" available="true">
 <stock_quantity>2</stock_quantity>
 <price>17300.00</price>
@@ -102578,7 +103405,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35658" available="true">
-<stock_quantity>8</stock_quantity>
+<stock_quantity>10</stock_quantity>
 <price>1099.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81227</categoryId>
@@ -105736,6 +106563,35 @@
 <param name="Потужність">2700 Вт</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
+<offer id="HT35979" available="true">
+<stock_quantity>2</stock_quantity>
+<price>2436.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>80151</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000183071.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000183072.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000183073.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000183075.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000183077.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000183078.jpg</picture>
+<vendor>Adler</vendor>
+<article>AD-7038BO</article>
+<name>Пароочиститель Adler AD-7038BO (AD-7038BO)</name>
+<name_ua>Пароочисник Adler AD-7038BO (AD-7038BO)</name_ua>
+<description><![CDATA[<p>Пароочиститель ADLER AD 7038: мощность и эффективность Пароочиститель ADLER AD 7038 является инновационным устройством, предназначенным для эффективной и безопасной уборки.</p><ul><li>С мощностью 2000 Вт этот прибор обеспечивает высокую производительность и позволяет справляться с разными загрязнениями, обеспечивая чистоту и свежесть в вашем доме.</li><li>Одной из ключевых особенностей пароочистителя ADLER AD 7038 является система безопасности.</li></ul><p>Устройство оснащено защитой от перегрева, что гарантирует безопасное использование и предотвращает возможные поломки.</p><ul><li>Индикаторы включения помогают пользователю отслеживать рабочий статус прибора, что делает его эксплуатацию удобнее и надежнее.</li><li>Комплектация и функциональные возможности Пароочиститель ADLER AD 7038 оснащен разнообразными насадками и щетками, которые позволяют справляться с разными задачами уборки.</li></ul><p>В комплект входят щетка для уборки пола, малая круглая щетка, изогнутая форсунка, гибкий шланг, салфетка и накладка для пола.</p><ul><li>Эти аксессуары обеспечивают возможность очистки любых поверхностей, включая пол, ковры, плитку и другие загрязненные участки.</li><li>Устройство имеет давление пара 3.5 бар и паропроизводительность 44 г/мин, что позволяет эффективно удалять загрязнения и дезинфицировать поверхности.</li></ul><p>Объем резервуара составляет 0.45 л, что обеспечивает длительное использование без необходимости частой дозаправки.</p><ul><li>Длина кабеля питания 2.8 м позволяет свободно перемещаться по комнате, не ограничивая движения.</li><li>Удобство использования и дополнительные преимущества Пароочиститель ADLER AD 7038 отличается простотой в использовании и высокой маневренностью.</li></ul><p>Размеры устройства составляют 415 х 285 х 185 мм, а вес – 2.43 кг, что делает его легким и компактным для хранения и транспортировки.</p><ul><li>В комплект также входят металлическая и нейлоновая щетки, гибкий удлинитель, три удлинительные трубы по 33 см, большая насадка, плоская щетка, соединитель для щетки для пола, маленькое полотенце, полотенце для щетки для пола и мерный стакан.</li><li>Гарантия на устройство составляет 12 месяцев, что подтверждает его надежность и долговечность.</li></ul><p>Пароочиститель ADLER AD 7038 - это идеальный выбор для тех, кто ценит качество и эффективность в повседневной уборке. Этот прибор станет незаменимым помощником в вашем доме, обеспечивая безупречную чистоту и комфорт.</p>]]></description>
+<description_ua><![CDATA[<p>Пароочисник ADLER AD 7038: потужність та ефективність Пароочисник ADLER AD 7038 є інноваційним пристроєм, призначеним для ефективного та безпечного прибирання.</p><ul><li>З потужністю 2000 Вт цей прилад забезпечує високу продуктивність і дозволяє справлятися з різними забрудненнями, забезпечуючи чистоту та свіжість у вашому будинку.</li><li>Однією з ключових особливостей пароочисника ADLER AD 7038 є система безпеки.</li></ul><p>Пристрій оснащений захистом від перегріву, що гарантує безпечне використання та запобігає можливим поломкам.</p><ul><li>Індикатори включення допомагають користувачеві відстежувати робочий статус приладу, що робить його експлуатацію зручнішою та надійнішою.</li><li>Комплектація та функціональні можливості Пароочисник ADLER AD 7038 оснащений різноманітними насадками та щітками, які дозволяють справлятися з різними завданнями прибирання.</li></ul><p>В комплект входять щітка для прибирання підлоги, мала кругла щітка, вигнута форсунка, гнучкий шланг, серветка і накладка для підлоги.</p><ul><li>Ці аксесуари забезпечують можливість очищення будь-яких поверхонь, включаючи підлогу, килими, плитку та інші забруднені ділянки.</li><li>Пристрій має тиск пари 3.5 бар та паропродуктивність 44 г/хв, що дозволяє ефективно видаляти забруднення та дезінфікувати поверхні.</li></ul><p>Об'єм резервуара становить 0.45 л, що забезпечує тривале використання без необхідності частої дозаправки.</p><ul><li>Довжина кабелю живлення 2.8 м дозволяє вільно переміщатися кімнатою, не обмежуючи руху.</li><li>Зручність використання та додаткові переваги Пароочисник ADLER AD 7038 відрізняється простотою у використанні та високою маневреністю.</li></ul><p>Розміри пристрою становлять 415 х 285 х 185 мм, а вага – 2.43 кг, що робить його легким та компактним для зберігання та транспортування.</p><ul><li>У комплект також входять металева та нейлонова щітки, гнучкий подовжувач, три подовжувальні труби по 33 см, велика насадка, плоска щітка, з'єднувач для щітки для підлоги, маленький рушник, рушник для щітки для підлоги та мірна склянка.</li><li>Гарантія на пристрій складає 12 місяців, що підтверджує його надійність та довговічність.</li></ul><p>Пароочисник ADLER AD 7038 - це ідеальний вибір для тих, хто цінує якість та ефективність у повсякденному прибиранні. Цей прилад стане незамінним помічником у вашому будинку, забезпечуючи бездоганну чистоту та комфорт.</p>]]></description_ua>
+<param name="Тип">Пароочисник</param>
+<param name="Колір">Білий з чорним</param>
+<param name="Живлення">від мережі</param>
+<param name="Керування">Механічне</param>
+<param name="Матеріал корпусу">Пластик</param>
+<param name="Тиск пару">3,5 бар</param>
+<param name="Паровий удар">45 г/хв</param>
+<param name="Вид прибирання">Парою</param>
+<param name="Довжина шнура">2.5 м</param>
+<param name="Потужність">1200 Вт</param>
+<param name="Гарантія">12 місяців</param>
+</offer>
 <offer id="HT35991" available="true">
 <stock_quantity>1</stock_quantity>
 <price>3762.00</price>
@@ -107227,6 +108083,33 @@
 <param name="Глибина">54 см</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
+<offer id="HT36097" available="true">
+<stock_quantity>6</stock_quantity>
+<price>1033.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>81229</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185491.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185492.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185493.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185494.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185495.jpg</picture>
+<vendor>Adler</vendor>
+<article>AD-2850</article>
+<name>Машинка для стрижки Adler AD-2850 (AD-2850)</name>
+<name_ua>Машинка для стрижки Adler AD-2850 (AD-2850)</name_ua>
+<description><![CDATA[<p>Аккумуляторная машинка для стрижки волос Adler AD 2850Adler AD 2850 — это функциональная и надежная машинка для стрижки волос и подравнивания бакенбард в домашних условиях.</p><ul><li>Лезвие из качественной нержавеющей стали 3Cr13 обеспечивает точный и плавный срез без рывков, а два режима скорости (5300 и 5900 об/мин) позволяют легко справиться с волосами любой густоты.</li><li>Точная регулировка длины и богатая комплектация Модель предлагает широкий диапазон стрижки от 0.8 до 25 мм.</li></ul><p>Рычаг точной настройки на корпусе имеет 5 положений (0.8, 1.0, 1.2, 1.4 и 1.6 мм), что позволяет делать плавные переходы и окантовку.</p><ul><li>В комплект входят 8 сменных насадок-гребней на 3, 6, 9, 12, 16, 19, 22 и 25 мм для создания разнообразных причесок.</li><li>Автономность, LED-дисплей и современная зарядка Встроенный литий-ионный аккумулятор емкостью 2000 мАч обеспечивает до 210 минут непрерывной автономной работы.</li></ul><p>Универсальный порт USB Type-C позволяет заряжать устройство от павербанка, ноутбука или сетевого адаптера, а при необходимости машинку можно использовать непосредственно во время подключения к питанию.</p><ul><li>Информативный светодиодный дисплей отображает уровень заряда аккумулятора, выбранную скорость, статус блокировки и напоминание о зарядке.</li><li>Основные технические характеристики: Производитель: Adler Модель: AD 2850Тип: машинка для стрижки волос Тип питания: аккумуляторно-сетевое Тип аккумулятора: Li-Ion 2000 мАч Время автономной работы: до 210 минут Разъем для зарядки: USB Type-CМатериал лезвия: нержавеющая сталь 3Cr13Скорости работы: 2 режима (5300 и 5900 об/мин)Регулировка рычагом: 5 положений (0.8 / 1.0 / 1.2 / 1.4 / 1.6 мм)Количество насадок: 8 шт. (3, 6, 9, 12, 16, 19, 22, 25 мм)Диапазон длины стрижки: 0.8–25 мм Дисплей: LED (индикация заряда, скорости, блокировки)Материал корпуса: ABS-пластик Цвет: серый.</li></ul><p>Комплектация: Машинка для стрижки Adler AD 2850Сменные насадки-гребни (8 шт.)Кабель для зарядки USB Type-CЩеточка для очистки Масло для смазки лезвий Заводская упаковка и инструкция Гарантия 12 месяцев.</p>]]></description>
+<description_ua><![CDATA[<p>Акумуляторна машинка для стрижки волосся Adler AD 2850Adler AD 2850 — це функціональна та надійна машинка для стрижки волосся та підрівнювання бакенбардів у домашніх умовах.</p><ul><li>Лезо з якісної нержавіючої сталі 3Cr13 забезпечує точний і плавний зріз без ривків, а два режими швидкості (5300 та 5900 об/хв) дозволяють легко впоратися з волоссям будь-якої густини.</li><li>Точне регулювання довжини та багата комплектація Модель пропонує широкий діапазон стрижки від 0.8 до 25 мм.</li></ul><p>Важіль точного налаштування на корпусі має 5 положень (0.8, 1.0, 1.2, 1.4 та 1.6 мм), що дозволяє робити плавній переходи та окантовку.</p><ul><li>У комплект входять 8 змінних насадок-гребінців на 3, 6, 9, 12, 16, 19, 22 та 25 мм для створення різноманітних зачісок.</li><li>Автономність, LED-дисплей та сучасна зарядка Вбудований літій-іонний акумулятор ємністю 2000 мАг забезпечує до 210 хвилин безперервної автономної роботи.</li></ul><p>Універсальний порт USB Type-C дозволяє заряджати пристрій від павербанка, ноутбука чи мережевого адаптера, а за потреби машинку можна використовувати безпосередньо під час підключення до живлення.</p><ul><li>Інформативний світлодіодний дисплей відображає рівень заряду акумулятора, вибрану швидкість, статус блокування та нагадування про заряджання.</li><li>Основні технічні характеристики: Виробник: Adler Модель: AD 2850Тип: машинка для стрижки волосся Тип живлення: акумуляторно-мережеве Тип акумулятора: Li-Ion 2000 мАг Час автономної роботи: до 210 хвилин Роз'єм для заряджання: USB Type-CМатеріал леза: нержавіюча сталь 3Cr13Швидкості роботи: 2 режими (5300 та 5900 об/хв)Регулювання важелем: 5 положень (0.8 / 1.0 / 1.2 / 1.4 / 1.6 мм)Кількість насадок: 8 шт. (3, 6, 9, 12, 16, 19, 22, 25 мм)Діапазон довжини стрижки: 0.8–25 мм Дисплей: LED (індикація заряду, швидкості, блокування)Матеріал корпусу: ABS-пластик Колір: сірий.</li></ul><p>Комплектація: Машинка для стриження Adler AD 2850Змінні насадки-гребінці (8 шт.)Кабель для заряджання USB Type-CЩіточка для очищення Олія для змащення лез Заводська упаковка та інструкція Гарантія 12 місяців.</p>]]></description_ua>
+<param name="Тип">Машинка для стрижки</param>
+<param name="Колір">Сірий</param>
+<param name="Тип тримера">Для голови</param>
+<param name="Час зарядки">4 год</param>
+<param name="Керування">Електронне</param>
+<param name="Джерело живлення">Мережа + акумулятор</param>
+<param name="Кількість насадок">8</param>
+<param name="Час роботи на одному заряді">210 хв</param>
+<param name="Матеріал леза">Нержавіюча сталь</param>
+<param name="Гарантія">12 місяців</param>
+</offer>
 <offer id="HT36098" available="true">
 <stock_quantity>2</stock_quantity>
 <price>1522.00</price>
@@ -107311,6 +108194,25 @@
 <param name="Висота">85 см</param>
 <param name="Глибина">59.4 см</param>
 <param name="Гарантія">24 місяці</param>
+</offer>
+<offer id="HT36104" available="true">
+<stock_quantity>6</stock_quantity>
+<price>834.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>4672888</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185522.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185521.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185523.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185524.jpg</picture>
+<vendor>CAMRY</vendor>
+<article>CR-4470.1</article>
+<name>Плёнка для вакууматора CAMRY CR-4470.1 (CR-4470.1)</name>
+<name_ua>Плівка для вакууматора CAMRY CR-4470.1 (CR-4470.1)</name_ua>
+<description><![CDATA[<p>Плёнка для вакууматора Camry CR 4470.1 предназначена для длительного и безопасного хранения сухих или свежих продуктов. Она надёжно защищает продукты от негативного воздействия воздуха.</p><ul><li>В пакете создаётся вакуум, за счёт чего вредные бактерии и микроорганизмы не могут жить и развиваться, поэтому в такой среде значительно продлевается срок хранения продуктов.</li><li>Вакуумная плёнка втрое дольше сохраняет свежесть, вкус, аромат и цвет продуктов.</li></ul><p>Они могут использоваться для хранения продуктов в холодильной и морозильной камере или при комнатной температуре.</p><ul><li>В них удобно хранить свежие фрукты и овощи, полуфабрикаты, делать заготовки, а также мариновать мясо и рыбу.</li><li>В комплектацию входят 5 рулонов разных размеров.</li><li>Характеристики: Тип: плёнка; Назначение: к вакуумному упаковщику; Цвет белый; В комплекте 5 рулонов; Размер плёнки: 20 х 300 см – 3 шт; Размер плёнки: 28 х 300 см – 2 шт; Специфика: 3D структура плёнки; Высокая прочность; Допускается кипячение и использование в СВЧ; Качественная спайка; Идеальны для приготовления по технологии су-вид.</li></ul>]]></description>
+<description_ua><![CDATA[<p>Плівка для вакууматора Camry CR 4470.1 призначена для тривалого та безпечного зберігання сухих чи свіжих продуктів. Вона надійно захищає продукти від негативної дії повітря.</p><ul><li>У пакеті створюється вакуум, за рахунок чого шкідливі бактерії та мікроорганізми не можуть жити та розвиватися, тому в такому середовищі значно продовжується термін зберігання продуктів.</li><li>Вакуумна плівка втричі довше зберігає свіжість, смак, аромат та колір продуктів.</li></ul><p>Вони можуть використовуватися для зберігання продуктів у холодильній та морозильній камері або при кімнатній температурі.</p><ul><li>У них зручно зберігати свіжі фрукти та овочі, напівфабрикати, робити заготовки, а також маринувати м'ясо та рибу.</li><li>У комплектацію входять 5 рулонів різних розмірів.</li><li>Характеристики: Тип: плівка; Призначення: до вакуумного пакувальника; Колір білий; У комплекті 5 рулонів; Розмір плівки: 20 х 300 см – 3 шт; Розмір плівки: 28 х 300 см – 2 шт; Специфіка: 3D структура плівки; Висока міцність; Допускається кип'ятіння та використання у НВЧ; Якісна спайка; Ідеальні для готування за технологією су-вид.</li></ul>]]></description_ua>
+<param name="Тип">Плівка для вакууматора</param>
+<param name="Колір">Прозорий</param>
+<param name="Розмір">2шт. 28х3 + 3шт.20х3</param>
 </offer>
 <offer id="HT36111" available="true">
 <stock_quantity>1</stock_quantity>
@@ -108694,7 +109596,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT36233" available="true">
-<stock_quantity>1</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>3918.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80143</categoryId>
@@ -109899,7 +110801,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT36336" available="true">
-<stock_quantity>1</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>1006.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -110169,7 +111071,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT36348" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>10</stock_quantity>
 <price>2422.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81229</categoryId>
