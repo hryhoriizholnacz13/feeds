@@ -14181,9 +14181,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB4248" available="false">
+<offer id="ZB4248" available="true">
 <price>1032.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="4844">Корм для котів</category>
 <picture>https://www.zoobaza.com.ua/content/images/49/1024x768l80mc0/37177776205560.jpg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/49/1024x768l80mc0/15516537144757.jpg</picture>
@@ -14501,9 +14501,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB4259" available="false">
+<offer id="ZB4259" available="true">
 <price>67.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="4844">Корм для котів</category>
 <picture>https://www.zoobaza.com.ua/content/images/10/1024x768l80mc0/21125979232071.jpg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/10/1024x768l80mc0/75114085361676.jpg</picture>
@@ -14555,9 +14555,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB4261" available="false">
+<offer id="ZB4261" available="true">
 <price>67.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="4844">Корм для котів</category>
 <picture>https://www.zoobaza.com.ua/content/images/12/1024x768l80mc0/45557860794577.jpg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/12/1024x768l80mc0/84966218930147.jpg</picture>
@@ -14581,9 +14581,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB4262" available="false">
+<offer id="ZB4262" available="true">
 <price>67.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="4844">Корм для котів</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB4262-1.jpg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/13/1024x768l80mc0/56424941975932.jpg</picture>
@@ -14634,9 +14634,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB4264" available="false">
+<offer id="ZB4264" available="true">
 <price>108.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="4844">Корм для котів</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB4264-1.jpg</picture>
 <name lang="ua">Вологий корм для котів Fitmin For Life Cream Sauce яловичина в кремовому соусі 100 г (312384020)</name>
@@ -14659,9 +14659,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB4265" available="false">
+<offer id="ZB4265" available="true">
 <price>108.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="4844">Корм для котів</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB4265-1.jpg</picture>
 <name lang="ua">Вологий корм для котів Fitmin For Life Cream Sauce качка в кремовому соусі 100 г (312384019)</name>
@@ -14791,9 +14791,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB4270" available="false">
+<offer id="ZB4270" available="true">
 <price>6489.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="4842">Корм для собак</category>
 <picture>https://www.zoobaza.com.ua/content/images/21/1024x768l80mc0/77431009113538.jpg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/21/1024x768l80mc0/23793312109596.jpg</picture>
@@ -14819,9 +14819,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB4271" available="false">
+<offer id="ZB4271" available="true">
 <price>1416.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="4842">Корм для собак</category>
 <picture>https://www.zoobaza.com.ua/content/images/22/1024x768l80mc0/66933242764070.jpg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/22/1024x768l80mc0/22519863208104.jpg</picture>
@@ -14844,9 +14844,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB4272" available="false">
+<offer id="ZB4272" available="true">
 <price>6639.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="4842">Корм для собак</category>
 <picture>https://www.zoobaza.com.ua/content/images/23/1024x768l80mc0/64232923384096.jpg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/23/1024x768l80mc0/37383308851111.jpg</picture>
@@ -14870,9 +14870,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB4273" available="false">
+<offer id="ZB4273" available="true">
 <price>2358.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="4842">Корм для собак</category>
 <picture>https://www.zoobaza.com.ua/content/images/24/1024x768l80mc0/26022272549015.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB4273-1.jpg</picture>
@@ -14983,9 +14983,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB4277" available="true">
+<offer id="ZB4277" available="false">
 <price>1415.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="4842">Корм для собак</category>
 <picture>https://www.zoobaza.com.ua/content/images/28/1024x768l80mc0/75762567085015.jpg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/28/1024x768l80mc0/86779074502024.jpg</picture>
@@ -15036,9 +15036,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB4279" available="false">
+<offer id="ZB4279" available="true">
 <price>1415.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="4842">Корм для собак</category>
 <picture>https://www.zoobaza.com.ua/content/images/30/1024x768l80mc0/21664807375279.jpg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/30/1024x768l80mc0/64482747769329.jpg</picture>
@@ -15122,9 +15122,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB4282" available="false">
+<offer id="ZB4282" available="true">
 <price>6652.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="4842">Корм для собак</category>
 <picture>https://www.zoobaza.com.ua/content/images/33/1024x768l80mc0/26333313171224.jpg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/33/1024x768l80mc0/36702087756523.jpg</picture>
@@ -15384,9 +15384,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB4295" available="false">
+<offer id="ZB4295" available="true">
 <price>3447.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="4842">Корм для собак</category>
 <picture>https://www.zoobaza.com.ua/content/images/46/1024x768l80mc0/44324605995150.jpg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/46/1024x768l80mc0/99430124718321.jpg</picture>
@@ -15637,9 +15637,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB4304" available="false">
+<offer id="ZB4304" available="true">
 <price>4065.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="4842">Корм для собак</category>
 <picture>https://www.zoobaza.com.ua/content/images/5/1024x768l80mc0/41147771111298.jpg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/5/1024x768l80mc0/62490693627835.jpg</picture>
@@ -15884,9 +15884,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB4313" available="false">
+<offer id="ZB4313" available="true">
 <price>6612.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="4842">Корм для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB4313-1.jpg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/14/1024x768l80mc0/26270980398422.jpg</picture>
@@ -31887,9 +31887,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB5081" available="false">
+<offer id="ZB5081" available="true">
 <price>108.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="4844">Корм для котів</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB5081-1.jpg</picture>
 <name lang="ua">Корм для котів Fitmin For Life Cream Sauce з куркою 100 г (312384018)</name>
@@ -31935,9 +31935,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB5083" available="false">
+<offer id="ZB5083" available="true">
 <price>218.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="4842">Корм для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB5083-1.jpg</picture>
 <name lang="ua">Корм для собак Fitmin NP з ягням 400 г (321384004)</name>
@@ -85637,9 +85637,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[3182550793612]]></param>
 </offer>
-<offer id="RC10020301" available="true">
+<offer id="RC10020301" available="false">
 <price>1480.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="4842">Корм для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC10020301-2.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC10020301-4.jpg</picture>
@@ -85978,9 +85978,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[3182550906241]]></param>
 </offer>
-<offer id="RC12290020" available="false">
+<offer id="RC12290020" available="true">
 <price>176.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="4842">Корм для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC12290020-1.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC12290020-2.jpg</picture>
@@ -86039,9 +86039,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[3182550914628]]></param>
 </offer>
-<offer id="RC12430010" available="true">
+<offer id="RC12430010" available="false">
 <price>76.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="4844">Корм для котів</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC12430010-1.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC12430010-2.jpg</picture>
@@ -86808,9 +86808,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[9003579001516]]></param>
 </offer>
-<offer id="RC21000159" available="true">
+<offer id="RC21000159" available="false">
 <price>847.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="4842">Корм для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC21000159-drive-1.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC21000159-drive-2.jpg</picture>
@@ -87086,9 +87086,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[3182550722537]]></param>
 </offer>
-<offer id="RC24380151" available="true">
+<offer id="RC24380151" available="false">
 <price>902.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="4842">Корм для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC24380151-2.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC24380151-3.jpg</picture>
@@ -87176,9 +87176,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[3182550725507]]></param>
 </offer>
-<offer id="RC249112019" available="true">
+<offer id="RC249112019" available="false">
 <price>4934.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="4842">Корм для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC249112019-2.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC249112019-3.jpg</picture>
@@ -87269,9 +87269,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[3182550724142]]></param>
 </offer>
-<offer id="RC25191201" available="true">
+<offer id="RC25191201" available="false">
 <price>4934.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="4842">Корм для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC25191201-2.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC25191201-3.jpg</picture>
@@ -88429,9 +88429,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[3182550739382]]></param>
 </offer>
-<offer id="RC2550100" available="true">
+<offer id="RC2550100" available="false">
 <price>6463.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="4844">Корм для котів</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC2550100-2.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC2550100-3.jpg</picture>
@@ -88823,9 +88823,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[3182550805629]]></param>
 </offer>
-<offer id="RC2562004" available="true">
+<offer id="RC2562004" available="false">
 <price>281.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="4844">Корм для котів</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC2562004-2.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC2562004-3.jpg</picture>
@@ -88946,9 +88946,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[3182550816526]]></param>
 </offer>
-<offer id="RC2566020" available="true">
+<offer id="RC2566020" available="false">
 <price>1408.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="4844">Корм для котів</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC2566020-2.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC2566020-3.jpg</picture>
@@ -89685,9 +89685,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[3182550708180]]></param>
 </offer>
-<offer id="RC30031501" available="true">
+<offer id="RC30031501" available="false">
 <price>4939.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="4842">Корм для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC30031501-2.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC30031501-3.jpg</picture>
@@ -89964,9 +89964,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[3182550401937]]></param>
 </offer>
-<offer id="RC30081500" available="false">
+<offer id="RC30081500" available="true">
 <price>5198.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="4842">Корм для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC30081500-drive-1.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC30081500-drive-2.jpg</picture>
@@ -90885,9 +90885,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[3182550771269]]></param>
 </offer>
-<offer id="RC39060041" available="true">
+<offer id="RC39060041" available="false">
 <price>440.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="4844">Корм для котів</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC39060041-2.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC39060041-4.jpg</picture>
@@ -90945,9 +90945,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[3182550711166]]></param>
 </offer>
-<offer id="RC39090041" available="true">
+<offer id="RC39090041" available="false">
 <price>402.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="4844">Корм для котів</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC39090041-2.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC39090041-3.jpg</picture>
@@ -91005,9 +91005,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[3182550939638]]></param>
 </offer>
-<offer id="RC39100201" available="true">
+<offer id="RC39100201" available="false">
 <price>1238.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="4842">Корм для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC39100201-3.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC39100201-4.jpg</picture>
@@ -91555,9 +91555,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[3182550731355]]></param>
 </offer>
-<offer id="RC3949004" available="true">
+<offer id="RC3949004" available="false">
 <price>374.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="4844">Корм для котів</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC3949004-1.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC3949004-3.jpg</picture>
@@ -92649,9 +92649,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[9003579027721]]></param>
 </offer>
-<offer id="RC40350011" available="true">
+<offer id="RC40350011" available="false">
 <price>76.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="4844">Корм для котів</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC40350011-3.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC40350011-1.jpg</picture>
@@ -92802,9 +92802,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[9003579308936]]></param>
 </offer>
-<offer id="RC40670019" available="true">
+<offer id="RC40670019" available="false">
 <price>76.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="4844">Корм для котів</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC40670019-4.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC40670019-1.jpg</picture>
@@ -92955,9 +92955,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[9003579311462]]></param>
 </offer>
-<offer id="RC40830010" available="true">
+<offer id="RC40830010" available="false">
 <price>73.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="4844">Корм для котів</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC40830010-2.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC40830010-3.jpg</picture>
@@ -92984,9 +92984,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[9003579310168]]></param>
 </offer>
-<offer id="RC40840040" available="true">
+<offer id="RC40840040" available="false">
 <price>220.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="4842">Корм для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC40840040-2.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC40840040-3.jpg</picture>
@@ -93074,9 +93074,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[9003579027608]]></param>
 </offer>
-<offer id="RC40890019" available="true">
+<offer id="RC40890019" available="false">
 <price>74.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="4844">Корм для котів</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC40890019-1.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC40890019-2.jpg</picture>
@@ -93283,9 +93283,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[9003579003848]]></param>
 </offer>
-<offer id="RC41460010" available="true">
+<offer id="RC41460010" available="false">
 <price>73.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="4844">Корм для котів</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC41460010-2.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC41460010-3.jpg</picture>
@@ -93340,9 +93340,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[9003579003923]]></param>
 </offer>
-<offer id="RC4150001" available="true">
+<offer id="RC4150001" available="false">
 <price>73.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="4844">Корм для котів</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC4150001-1.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC4150001-2.jpg</picture>
@@ -93794,9 +93794,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[9003579001653]]></param>
 </offer>
-<offer id="RCR355476" available="true">
+<offer id="RCR355476" available="false">
 <price>4934.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="4842">Корм для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RCR355476-2.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RCR355476-3.jpg</picture>
@@ -94066,9 +94066,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[3182550771160]]></param>
 </offer>
-<offer id="RCR447741" available="true">
+<offer id="RCR447741" available="false">
 <price>2679.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="4844">Корм для котів</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RCR447741-2.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RCR447741-3.jpg</picture>
@@ -94342,9 +94342,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[3182550710862]]></param>
 </offer>
-<offer id="RCR448048" available="true">
+<offer id="RCR448048" available="false">
 <price>4109.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="4842">Корм для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RCR448048-1.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RCR448048-2.jpg</picture>
@@ -102129,9 +102129,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT31929" available="false">
+<offer id="HT31929" available="true">
 <price>4311.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="87">Пилососи</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000013366_446292280.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000013366_446292292.jpg</picture>
@@ -103326,9 +103326,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT32072" available="false">
+<offer id="HT32072" available="true">
 <price>984.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="98">Електрочайники</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/a50d65c4bd9c0147.jpg</picture>
 <name lang="ua">Чайник CASTLE CK-07G</name>
@@ -125755,9 +125755,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT29699" available="false">
+<offer id="HT29699" available="true">
 <price>12864.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="81">Кухонні плити</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000011132_7116285_5.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000011132_7116285_6%281%29.jpg</picture>
@@ -125795,9 +125795,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT29754" available="false">
+<offer id="HT29754" available="true">
 <price>14967.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="81">Кухонні плити</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/15bcb69785a9a075.jpg</picture>
 <name lang="ua">Плита комбінована CASTLE CPG-60W</name>
@@ -125835,9 +125835,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT29755" available="false">
+<offer id="HT29755" available="true">
 <price>16989.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="81">Кухонні плити</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000011188_7251269_4.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000011188_7251269_3.jpg</picture>
@@ -125868,9 +125868,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT30209" available="false">
+<offer id="HT30209" available="true">
 <price>15359.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="81">Кухонні плити</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000011644_356787107.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000011644_417852146.jpg</picture>
@@ -126118,9 +126118,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT31388" available="false">
+<offer id="HT31388" available="true">
 <price>3438.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="87">Пилососи</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000012825_421048758.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000012825_421048760.jpg</picture>
@@ -126146,9 +126146,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT31389" available="false">
+<offer id="HT31389" available="true">
 <price>3438.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="87">Пилососи</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000012826_421051608.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000012826_421051609.jpg</picture>
@@ -126343,9 +126343,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT32470" available="false">
+<offer id="HT32470" available="true">
 <price>1142.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="126">Електробритви</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000013912_424625359.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000013912_424625362.jpg</picture>
@@ -126511,9 +126511,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT33202" available="false">
+<offer id="HT33202" available="true">
 <price>12417.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="81">Кухонні плити</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/9bc2899f66771ef8.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/998d9bf2b51c3da0.jpg</picture>
@@ -126786,9 +126786,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT34744" available="false">
+<offer id="HT34744" available="true">
 <price>4119.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="120">Міксери</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000162562.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000162564.jpg</picture>
@@ -127226,9 +127226,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT35644" available="false">
+<offer id="HT35644" available="true">
 <price>4538.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="98">Електрочайники</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000177692.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000177693.jpg</picture>
@@ -128934,9 +128934,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT29537" available="false">
+<offer id="HT29537" available="true">
 <price>14816.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="81">Кухонні плити</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000010971_7251263_3.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000010971_7251263_4.jpg</picture>
@@ -128967,9 +128967,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="9910" name="Глибина" valuecode="f30b369f2d7863eccf6cf3bc5422acd6">56-60 см</param>
 </offer>
-<offer id="HT29555" available="false">
+<offer id="HT29555" available="true">
 <price>5555.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="111">Електричні печі</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000010989_6a1821ef-24d2-4f87-9467-7e96d74c0562.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000010989_6a1821ef-24d2-4f87-9467-7e96d74c0562.jpg</picture>
@@ -129092,9 +129092,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT31469" available="false">
+<offer id="HT31469" available="true">
 <price>5562.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="120">Міксери</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000012906_424718872.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000012906_424718873.jpg</picture>
@@ -129126,9 +129126,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT31547" available="false">
+<offer id="HT31547" available="true">
 <price>1527.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="2791">Відпарювачі</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/6074e2ee37f8b7d6.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/9541c33f747e61f3.jpg</picture>
@@ -129330,9 +129330,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT35247" available="false">
+<offer id="HT35247" available="true">
 <price>1767.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="2791">Відпарювачі</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171084.jpg</picture>
 <name lang="ua">Відпарювач ручний CASTLE CHS-04B</name>
@@ -130088,9 +130088,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT33392" available="false">
+<offer id="HT33392" available="true">
 <price>1980.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="87">Пилососи</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000014829_499196342.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000014829_499196353.jpg</picture>
@@ -130123,9 +130123,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT34948" available="false">
+<offer id="HT34948" available="true">
 <price>27927.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="81">Кухонні плити</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000165491.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000165492.jpg</picture>
@@ -132456,9 +132456,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[6410329350696]]></param>
 </offer>
-<offer id="HT29752" available="false">
+<offer id="HT29752" available="true">
 <price>14679.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="81">Кухонні плити</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000011185_326470543.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000011185.jpg</picture>
@@ -132488,9 +132488,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="9910" name="Глибина" valuecode="f30b369f2d7863eccf6cf3bc5422acd6">56-60 см</param>
 </offer>
-<offer id="HT31546" available="false">
+<offer id="HT31546" available="true">
 <price>1740.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="2791">Відпарювачі</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/4297e5f5de1c7cd9.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/fd2eb06ee5b2e26a.jpg</picture>
@@ -132630,9 +132630,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT35256" available="false">
+<offer id="HT35256" available="true">
 <price>2008.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="9760">Випрямлячі для волосся</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171124.jpg</picture>
 <name lang="ua">Стайлер/вирівнювач Adler AD-2327P</name>
@@ -132847,9 +132847,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="184" name="Кількість програм">14</param>
 </offer>
-<offer id="HT29540" available="false">
+<offer id="HT29540" available="true">
 <price>14218.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="81">Кухонні плити</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000010973_P264114_0001-700x700.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000010973_P264114_0002-700x700.jpg</picture>
@@ -133783,9 +133783,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT30211" available="false">
+<offer id="HT30211" available="true">
 <price>14520.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="81">Кухонні плити</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/4d9a6b4a43020db9.jpg</picture>
 <name lang="ua">Плита газова CASTLE CG-60W</name>
@@ -133961,9 +133961,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT34106" available="false">
+<offer id="HT34106" available="true">
 <price>16267.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="81">Кухонні плити</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000155592.jpg</picture>
 <name lang="ua">Плита газова CASTLE CG-60X</name>
@@ -133997,9 +133997,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT35253" available="false">
+<offer id="HT35253" available="true">
 <price>14046.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="81">Кухонні плити</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/5b468f1bd602959a.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/66e505ed01572dc2.jpg</picture>
@@ -134265,9 +134265,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[6410329350566]]></param>
 </offer>
-<offer id="HT29535" available="false">
+<offer id="HT29535" available="true">
 <price>13854.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="81">Кухонні плити</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000010969_P258735_0001-700x700.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000010969_7251265_3.jpg</picture>
@@ -134372,9 +134372,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="2845" name="Колір" valuecode="4522f37e0cef4c399508533910e85df8">білий</param>
 </offer>
-<offer id="HT34632" available="false">
+<offer id="HT34632" available="true">
 <price>757.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="2788">Фени</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/dbb2a49b914041a3.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/2bd809db731d916f.jpg</picture>
@@ -135795,9 +135795,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[725765352415]]></param>
 </offer>
-<offer id="HT29536" available="false">
+<offer id="HT29536" available="true">
 <price>13462.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="81">Кухонні плити</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000010970_plita-castle-cpg-50b-3-768x768.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000010970_plita-castle-cpg-50b-4-768x768.jpg</picture>
@@ -136004,9 +136004,9 @@
 <param paramcode="113" name="Гарантія">24</param>
 <param paramcode="5714" name="Швидкість передачі даних" valuecode="cc86e9e9c7c082a28a53563fde264486">до 300 Мбіт/с</param>
 </offer>
-<offer id="HT29753" available="false">
+<offer id="HT29753" available="true">
 <price>16989.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="81">Кухонні плити</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/afb29fd83dbc2c05.jpg</picture>
 <name lang="ua">Плита комбінована CASTLE CPG-60H</name>
