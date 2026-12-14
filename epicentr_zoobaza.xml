@@ -78972,9 +78972,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4066239172020]]></param>
 </offer>
-<offer id="TX46364" available="true">
+<offer id="TX46364" available="false">
 <price>670.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="9410">Іграшки для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX46364-1.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX46364-2.jpg</picture>
@@ -83519,9 +83519,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[5600808381551]]></param>
 </offer>
-<offer id="TX48810" available="true">
+<offer id="TX48810" available="false">
 <price>2156.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="495">Посуд для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX48810-1.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX48810-2.jpg</picture>
@@ -96233,7 +96233,7 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
 <offer id="HT19233" available="true">
-<price>22963.00</price>
+<price>22337.00</price>
 <availability>in_stock</availability>
 <category code="77">Пральні машини</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000010011_a-3799913833_stiralnaya-mashina-midea-700x700.jpg</picture>
@@ -99522,7 +99522,7 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
 <offer id="HT29737" available="true">
-<price>3555.00</price>
+<price>3569.00</price>
 <availability>in_stock</availability>
 <category code="101">Мультиварки</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000011170_178503215.jpg</picture>
@@ -103630,7 +103630,7 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
 <offer id="HT32116" available="true">
-<price>8292.00</price>
+<price>8319.00</price>
 <availability>in_stock</availability>
 <category code="82">Духові шафи</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000013553_5828491028_5828491028.jpg</picture>
@@ -118716,7 +118716,7 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
 <offer id="HT36315" available="true">
-<price>6167.00</price>
+<price>6305.00</price>
 <availability>in_stock</availability>
 <category code="1619">Бойлери</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000190494.jpg</picture>
@@ -125222,7 +125222,7 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
 <offer id="HT23624" available="true">
-<price>6587.00</price>
+<price>7006.00</price>
 <availability>in_stock</availability>
 <category code="1619">Бойлери</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000001451_401168875.jpg</picture>
@@ -126621,7 +126621,7 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
 <offer id="HT33665" available="true">
-<price>18700.00</price>
+<price>18762.00</price>
 <availability>in_stock</availability>
 <category code="80">Посудомийні машини</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000015103_247225927.jpg</picture>
@@ -127134,7 +127134,7 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
 <offer id="HT35483" available="true">
-<price>25438.00</price>
+<price>23369.00</price>
 <availability>in_stock</availability>
 <category code="77">Пральні машини</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000175432.jpg</picture>
@@ -127435,7 +127435,7 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
 <offer id="HT35861" available="true">
-<price>8986.00</price>
+<price>9007.00</price>
 <availability>in_stock</availability>
 <category code="82">Духові шафи</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000180281.jpg</picture>
