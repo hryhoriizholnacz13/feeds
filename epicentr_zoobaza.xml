@@ -97025,9 +97025,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT23361" available="true">
+<offer id="HT23361" available="false">
 <price>4497.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="84">Витяжки</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/4_fc4e67c2-0fd5-11ec-89e4-dc4a3e701323.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/5_fc4e67c2-0fd5-11ec-89e4-dc4a3e701323.jpg</picture>
@@ -100387,9 +100387,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT30467" available="true">
+<offer id="HT30467" available="false">
 <price>255.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="93">Аксесуари до техніки для догляду за домом</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000011903_meshok-pylesbornik-dlya-pylesosa-filtr-m-r-slon-s-01-c.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000011903_meshok-pylesbornik-dlya-pylesosa-filtr-m-r-slon-s-01-c.jpg</picture>
@@ -108404,9 +108404,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT33478" available="true">
+<offer id="HT33478" available="false">
 <price>5769.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="87">Пилососи</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000014915_501982381.jpg</picture>
 <name lang="ua">Порохотяг Zelmer ZVC031P</name>
@@ -114937,9 +114937,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT35652" available="true">
+<offer id="HT35652" available="false">
 <price>1534.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="96">Кавомолки</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000177821.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000177823.jpg</picture>
@@ -125221,9 +125221,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT23624" available="false">
+<offer id="HT23624" available="true">
 <price>6587.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="1619">Бойлери</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000001451_401168875.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000001451_401168889.jpg</picture>
@@ -126620,9 +126620,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT33665" available="false">
+<offer id="HT33665" available="true">
 <price>18700.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="80">Посудомийні машини</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000015103_247225927.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000015103_247225930.jpg</picture>
@@ -127133,9 +127133,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT35483" available="false">
+<offer id="HT35483" available="true">
 <price>25438.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="77">Пральні машини</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000175432.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000175435.jpg</picture>
@@ -127434,9 +127434,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT35861" available="false">
+<offer id="HT35861" available="true">
 <price>8986.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="82">Духові шафи</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000180281.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000180282.jpg</picture>
