@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-15 16:05">
+<yml_catalog date="2026-12-15 18:50">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -50684,29 +50684,6 @@
 <param name="Серія">Halloween</param>
 <param name="EAN">9345719103460</param>
 </offer>
-<offer id="TX33560" available="true">
-<stock_quantity>1</stock_quantity>
-<price>632.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>3439219</categoryId>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX33560-1.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX33560-2.jpg</picture>
-<vendor>FuzzYard</vendor>
-<article>33560</article>
-<name>Мягкая игрушка для собак FuzzYard Рождественский ирландский крем (33560)</name>
-<name_ua>М&apos;яка іграшка для собак FuzzYard Різдвяний ірландський крем (33560)</name_ua>
-<description><![CDATA[<p>С этой мягкой игрушкой с рождественским дизайном веселье и развлечения вашего питомца полностью гарантированы! Игрушка изготовлена из высококачественных материалов для большей устойчивости к укусам, что способствует продлению срока её службы.</p><p><strong>Особенности:</strong></p><p><strong>Разработано в Австралии</strong></p><p><strong>Звук внутри</strong></p><p><strong>Гипоаллергенна</strong></p><p>Материалы: 100% полиэстер.</p><p><strong>Уход и стирка:</strong></p><p>Машинная стирка с похожими цветами. При ручной стирке стирать наизнанку. Не гладить.</p>]]></description>
-<description_ua><![CDATA[<p>Завдяки цій м'якій іграшці з різдвяним дизайном, веселощі та розваги вашого улюбленця повністю гарантовані! Іграшка виготовлена з високоякісних матеріалів для підвищеної стійкості до укусів, що сприяє подовженню терміну її служби.</p><p><strong>Особливості:</strong></p><p><strong>Розроблено в Австралії</strong></p><p><strong>Звук всередині</strong></p><p><strong>Гіпоалергенна</strong></p><p>Матеріали: 100% поліестер.</p><p><strong>Догляд та прання:</strong></p><p>Машинне прання з подібними кольорами. При ручному пранні прати навиворіт. Не прасувати.</p>]]></description_ua>
-<param name="Тип">М&apos;яка іграшка для собак</param>
-<param name="Колір">Червоний</param>
-<param name="Вік">Взрослые</param>
-<param name="Тварина">Собака</param>
-<param name="Кількість в упаковці, шт">1</param>
-<param name="Особливості">С пищалкой</param>
-<param name="Матеріал">Поліестер</param>
-<param name="Вид">М&apos;які іграшки</param>
-<param name="EAN">9345719102272</param>
-</offer>
 <offer id="TX39348" available="true">
 <stock_quantity>1</stock_quantity>
 <price>1550.00</price>
@@ -53980,31 +53957,6 @@
 <param name="Матеріал">Поліестер</param>
 <param name="EAN">7071652012348</param>
 </offer>
-<offer id="TX40310" available="true">
-<stock_quantity>1</stock_quantity>
-<price>767.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>3935762</categoryId>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX40310-1.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX40310-2.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX40310-3.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX40310-4.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX40310-5.jpg</picture>
-<vendor>Non-stop dogwear</vendor>
-<article>40310</article>
-<name>Ботинки для собак Non-stop dogwear Long distance bootie Синий размер XXS (2XS) (40310)</name>
-<name_ua>Черевики для собак Non-stop dogwear Long distance bootie Синій розмір XXS (2XS) (40310)</name_ua>
-<description><![CDATA[<p>Long Distance Booties – это удобная и надежная обувь для собак, разработанная в сотрудничестве с ведущими гонщиками на собачьих упряжках. Они обеспечивают отличное сцепление и защиту лап от снега, льда и неровных поверхностей.</p><p><strong>Основные преимущества:</strong></p><p>Легкие и гибкие – не ограничивают движение лап и позволяют когтям двигаться естественно.</p><p>Крепкий нейлон выдерживает снег, лед и может использоваться на сухих поверхностях.</p><p>Эластичная застежка на липучке – гарантирует плотную посадку для собак любого размера.</p><p>Защита от стирания – предотвращает травмирование лап во время бега или прогулок.</p><p><strong>Идеально подходят для:</strong></p><p><strong>Беговых тренировок и гонок</strong></p><p><strong>Защиты лап в холодное время года</strong></p><p><strong>Активных прогулок по пересеченной местности</strong></p><p>Long Distance Booties – это комфорт и безопасность вашей собаки даже в самых строгих условиях!</p><p><strong>Идеально подходят для:</strong></p><p><strong>Беговых тренировок и гонок</strong></p><p><strong>Защиты лап в холодное время года</strong></p><p><strong>Активных прогулок по пересеченной местности</strong></p><p>Long Distance Booties – это комфорт и безопасность вашей собаки даже в самых строгих условиях!</p><p>* Обратите внимание, что ботиночки для собак подвержены износу. Такие факторы, как тип поверхности, длина когтей вашей собаки и пройденное расстояние, влияют на срок службы ботиночек.</p><p>В комплекте - 4 ботиночка.</p>]]></description>
-<description_ua><![CDATA[<p>Long Distance Booties – це зручне і надійне взуття для собак, розроблене у співпраці з провідними гонщиками на собачих упряжках. Вони забезпечують відмінне зчеплення та захист лап від снігу, льоду та нерівних поверхонь.</p><p><strong>Основні переваги:</strong></p><ul><li>Легкі та гнучкі – не обмежують рух лап і дозволяють кігтям рухатися природно.</li><li>Міцний нейлон – витримує сніг, лід і може використовуватися на сухих поверхнях.</li><li>Еластична застібка на липучці – гарантує щільну посадку для собак будь-якого розміру.</li><li>Захист від стирання – запобігає травмуванню лап під час бігу або прогулянок.</li></ul><p><strong>Ідеально підходять для:</strong></p><p><strong>Бігових тренувань і перегонів</strong></p><p><strong>Захисту лап у холодну пору року</strong></p><p><strong>Активних прогулянок по пересіченій місцевості</strong></p><p>Long Distance Booties – це комфорт і безпека вашого собаки навіть у найсуворіших умовах!</p><p>*Зверніть увагу, що черевики для собак можуть зношуватися. Такі фактори, як тип поверхні, довжина кігтів вашої собаки та пройдена відстань впливають на термін служби черевиків.</p><p>У комплекті — 4 черевички.</p>]]></description_ua>
-<param name="Матеріал">Нейлон</param>
-<param name="Вид">Взуття</param>
-<param name="Кількість в упаковці, шт">4</param>
-<param name="Колір">Синій</param>
-<param name="Сезон">Зима, Демісезон, Літо</param>
-<param name="Тип">Взуття</param>
-<param name="Розмір">XXS</param>
-<param name="EAN">7071652013307</param>
-</offer>
 <offer id="TX40332" available="true">
 <stock_quantity>1</stock_quantity>
 <price>1495.00</price>
@@ -56201,30 +56153,6 @@
 <param name="Тип">Куртки</param>
 <param name="Розмір">70</param>
 <param name="EAN">7071652325783</param>
-</offer>
-<offer id="TX41306" available="true">
-<stock_quantity>1</stock_quantity>
-<price>5690.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>3935762</categoryId>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41306-1.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41306-2.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41306-3.jpg</picture>
-<vendor>Non-stop dogwear</vendor>
-<article>41306</article>
-<name>Теплая зимняя куртка для собак Non-stop dogwear Glacier jacket 3.0 Бирюзовый размер 33 см (41306)</name>
-<name_ua>Тепла зимова куртка для собак Non-stop dogwear Glacier jacket 3.0 Бірюзовий розмір 33 см (41306)</name_ua>
-<description><![CDATA[<p>Glacier Jacket 3.0 — тёплая зимняя куртка для собак, созданная покорять холод.</p><p>Обновлённая Glacier Jacket 3.0 обеспечивает исключительное тепло и комфорт даже в сильные морозы, не ограничивая движений. Благодаря утеплителю PrimaLoft Black Insulation Eco, куртка сочетает лёгкость, воздухопроницаемость и надёжную защиту от холода. Волокна сохраняют тепло даже во влажном состоянии, а сама куртка легко сжимается и помещается в компактный чехол — отличный вариант для походов и путешествий в холодное время года.</p><p>Прочная внешняя ткань теперь вдвое более устойчива к ветру и влаге, защищая собаку при снегопаде или дожде. Эргономичный крой и гибкие панели обеспечивают полную свободу движений даже при активном беге.</p><p>14 размеров и четыре регулируемые зоны гарантируют индивидуальную посадку, а эластичные ремешки на задних лапах удерживают куртку на месте даже при сильном ветре.</p><p>Практичные детали делают её ещё удобнее: дренажные отверстия предотвращают скопление влаги, двойные прорези для поводка обеспечивают универсальность, светоотражающие элементы повышают видимость со всех сторон, а усиленные панели защищают от контакта с ветками и камнями.</p><p>Glacier Jacket 3.0 — лёгкая, прочная и по-настоящему тёплая куртка для зимних приключений вашего питомца.</p>]]></description>
-<description_ua><![CDATA[<p>Glacier Jacket 3.0 — найтепліша куртка для собак, створена, щоб підкорювати зиму.</p><p>Оновлена Glacier Jacket 3.0 забезпечує максимальний комфорт і тепло навіть у найхолодніші дні, не обмежуючи рухів. Завдяки інноваційному утеплювачу PrimaLoft Black Insulation Eco куртка поєднує надлегку вагу з винятковими теплоізоляційними властивостями. Матеріал зберігає тепло навіть у вологому стані, а також дихає, стискається й легко пакується в зручну сумку — ідеально для подорожей, походів і зимових пригод.</p><p>Міцна вітро- та водовідштовхувальна зовнішня тканина тепер удвічі ефективніша, захищаючи від снігу й дощу. Ергономічний крій і еластичні панелі забезпечують повну свободу рухів навіть під час активного бігу.</p><p>14 розмірів і чотири регульовані зони гарантують індивідуальну посадку для більшості порід. Еластичні ремінці на задніх лапах утримують куртку на місці навіть при сильному вітрі.</p><p>Продумані деталі підсилюють функціональність: дренажні отвори запобігають накопиченню води, подвійні отвори для повідця додають універсальності, а світловідбивні елементи забезпечують помітність з усіх боків. Посилені вставки захищають від контакту з гілками чи камінням.</p><p>Glacier Jacket 3.0 — це тепло, легкість і надійний захист для кожної зимової пригоди вашого собаки.</p>]]></description_ua>
-<param name="Особливості">Со светоотражающими элементами</param>
-<param name="Матеріал">Поліестер</param>
-<param name="Вид">Куртки</param>
-<param name="Колір">Бірюзовий</param>
-<param name="Тварина">Собака</param>
-<param name="Сезон">Зима</param>
-<param name="Тип">Куртки</param>
-<param name="Розмір">33 см</param>
-<param name="EAN">7071652325844</param>
 </offer>
 <offer id="TX41310" available="true">
 <stock_quantity>1</stock_quantity>
@@ -69154,31 +69082,6 @@
 <param name="Розмір">L</param>
 <param name="EAN">6410329350726</param>
 </offer>
-<offer id="TX49182" available="true">
-<stock_quantity>1</stock_quantity>
-<price>1650.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>3935762</categoryId>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX49182-2.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX49182-1.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX49182-3.jpg</picture>
-<vendor>Hurtta</vendor>
-<article>49182</article>
-<name>Обувь для собак Hurtta Weekend Warrior Boots Фиолетовый XL (49182)</name>
-<name_ua>Взуття для собак Hurtta Weekend Warrior Boots Фіолетовий XL (49182)</name_ua>
-<description><![CDATA[<p>Обувайте — и вперёд! Ботинки Weekend Warrior обеспечивают защиту, хорошее сцепление с поверхностью и комфорт во время прогулок. Они помогают защитить лапы как от холодного асфальта зимой, так и от острых камней, веток и других неровностей на природе.</p><p><strong>Как правильно определить размер</strong></p><p>Поставьте собаку лапой на лист бумаги и обведите контур лапы.</p><p>Измерьте ширину контура в самом широком месте.</p><p>Измеряйте передние и задние лапы отдельно, поскольку их размеры могут отличаться.</p><p>Совет: измеряйте лапы, когда собака естественно стоит. Под весом тела лапа немного расширяется, поэтому так вы получите более точные измерения и сможете подобрать ботинки, которые будут комфортно сидеть и не будут слишком сильно сдавливать лапу.</p><p><strong>Проверено и одобрено для чувствительных лап</strong></p><p>Ботинки Weekend Warrior созданы для защиты лап в различных условиях. Они пригодятся во время пробежек по морозным улицам, прогулок в лесу и походов по местности с острыми камнями и ветками.</p><p>Ботинки помогают защитить лапы от битого стекла, крупного гравия и других опасных поверхностей. Их также можно использовать для защиты травмированной или чувствительной лапы. Зимой дорожная соль может раздражать подушечки лап, а ботинки помогают сделать прогулки более комфортными.</p><p><strong>Используйте ботинки:</strong></p><p><strong>Во время походов для защиты от острых камней и веток</strong></p><p><strong>В морозную погоду для защиты подушечек лап</strong></p><p><strong>Для защиты повреждённой или чувствительной лапы</strong></p><p>Гибкая и мягкая резиновая подошва практически не ощущается на лапе, поэтому собака может естественно бегать и играть. Её структура обеспечивает хорошее сцепление на скользких поверхностях. Ботинки легко надевать, а регулируемая застёжка-липучка плотно фиксирует их на лапе.</p><p>Внешний слой из влагостойкого неопрена и мягкая внутренняя поверхность из флиса обеспечивают комфорт и тепло. Светоотражающая окантовка по краю ботинка улучшает видимость собаки в условиях недостаточного освещения. Цвета ботинок гармонично сочетаются с коллекцией одежды.</p><p><strong>Созданы для приключений:</strong></p><p><strong>Резиновая подошва обеспечивает хорошее сцепление и отличается износостойкостью в разных погодных условиях</strong></p><p><strong>Легко надеваются и надёжно фиксируются с помощью застёжки-липучки</strong></p><p><strong>Гибкие, мягкие и тёплые материалы</strong></p><p><strong>Светоотражающая окантовка улучшает видимость в темноте</strong></p><p>Правильный размер определяется по ширине лапы в самом широком месте, когда собака стоит. Передние лапы часто больше задних, поэтому рекомендуется измерить все лапы отдельно. В упаковке находятся два ботинка: один для левой и один для правой лапы.</p>]]></description>
-<description_ua><![CDATA[<p>Взувайте — і вперед! Черевички Weekend Warrior забезпечують захист, хороше зчеплення з поверхнею та комфорт під час прогулянок. Вони допомагають захистити лапи як від холодного асфальту взимку, так і від гострого каміння, гілок та інших нерівностей на природі.</p><p><strong>Як правильно визначити розмір</strong></p><p>Поставте собаку лапою на аркуш паперу та обведіть контур лапи.</p><p>Виміряйте ширину контуру в його найширшому місці.</p><p>Вимірюйте передні та задні лапи окремо, адже їхній розмір може відрізнятися.</p><p>Порада: вимірюйте лапи, коли собака природно стоїть. Під вагою тіла лапа трохи розширюється, тому так ви отримаєте точніші виміри та зможете підібрати черевички, які будуть комфортно сидіти й не надто стискатимуть лапу.</p><p><strong>Перевірено та схвалено для чутливих лап</strong></p><p>Черевички Weekend Warrior створені для захисту лап у різних умовах. Вони стануть у пригоді під час пробіжок морозними вулицями, прогулянок лісом і походів місцевістю з гострим камінням та гілками.</p><p>Черевички допомагають захистити лапи від битого скла, грубого гравію та інших небезпечних поверхонь. Вони також можуть використовуватися для захисту травмованої або чутливої лапи. Узимку дорожня сіль може подразнювати подушечки лап, а черевички допомагають зробити прогулянки комфортнішими.</p><p><strong>Використовуйте черевички:</strong></p><p><strong>Під час походів для захисту від гострого каміння та гілок</strong></p><p><strong>У морозну погоду для захисту подушечок лап</strong></p><p><strong>Для захисту пошкодженої або чутливої лапи</strong></p><p>Гнучка та м'яка гумова підошва майже не відчувається на лапі, тому собака може природно бігати та гратися. Її структура забезпечує хороше зчеплення зі слизькими поверхнями. Черевички легко взувати, а регульована застібка-липучка щільно фіксує їх на лапі.</p><p>Зовнішній шар із водостійкого неопрену та м'яка внутрішня поверхня з флісу забезпечують комфорт і тепло. Світловідбивна окантовка по краю черевичка покращує видимість собаки в умовах недостатнього освітлення. Кольори черевичків гармонійно поєднуються з колекцією одягу.</p><p><strong>Створені для пригод:</strong></p><p><strong>Гумова підошва забезпечує хороше зчеплення та вирізняється зносостійкістю за різних погодних умов</strong></p><p><strong>Легко взуваються та надійно фіксуються за допомогою застібки-липучки</strong></p><p><strong>Гнучкі, м'які та теплі матеріали</strong></p><p><strong>Світловідбивна окантовка покращує видимість у темряві</strong></p><p>Правильний розмір визначають за шириною лапи в її найширшому місці, коли собака стоїть. Передні лапи часто більші за задні, тому рекомендується виміряти всі лапи окремо. В упаковці містяться два черевички: один для лівої та один для правої лапи.</p>]]></description_ua>
-<param name="Особливості">Активный образ жизни</param>
-<param name="Матеріал">Поліестер</param>
-<param name="Вид">Взуття</param>
-<param name="Кількість в упаковці, шт">2</param>
-<param name="Колір">Фіолетовий</param>
-<param name="Тварина">Собака</param>
-<param name="Сезон">Зима</param>
-<param name="Тип">Взуття</param>
-<param name="Розмір">XL</param>
-<param name="EAN">6410329350733</param>
-</offer>
 <offer id="TX49183" available="true">
 <stock_quantity>1</stock_quantity>
 <price>4135.00</price>
@@ -77085,8 +76988,8 @@
 <param name="Тип упаковки">Мішок</param>
 <param name="EAN">3182550716826</param>
 </offer>
-<offer id="RCR448557" available="true">
-<stock_quantity>1</stock_quantity>
+<offer id="RCR448557" available="false">
+<stock_quantity>0</stock_quantity>
 <price>1380.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -81529,7 +81432,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT27067" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>3111.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80161</categoryId>
@@ -84258,7 +84161,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT30585" available="true">
-<stock_quantity>7</stock_quantity>
+<stock_quantity>6</stock_quantity>
 <price>675.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80155</categoryId>
@@ -84717,7 +84620,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT30641" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>1867.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4631242</categoryId>
@@ -84903,7 +84806,7 @@
 <param name="Гарантія">6 місяців</param>
 </offer>
 <offer id="HT30728" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>28938.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80123</categoryId>
@@ -89085,7 +88988,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT32599" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>834.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -92332,7 +92235,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT33665" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>17057.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80123</categoryId>
@@ -95636,8 +95539,8 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT34606" available="true">
-<stock_quantity>8</stock_quantity>
-<price>15863.00</price>
+<stock_quantity>7</stock_quantity>
+<price>15988.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80122</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000161011.jpg</picture>
@@ -96446,7 +96349,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT34857" available="true">
-<stock_quantity>7</stock_quantity>
+<stock_quantity>6</stock_quantity>
 <price>2297.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81667</categoryId>
@@ -101296,7 +101199,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT35438" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>649.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -106545,31 +106448,6 @@
 <param name="Діагональ екрана">55&quot;</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
-<offer id="HT36031" available="true">
-<stock_quantity>1</stock_quantity>
-<price>3463.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80225</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000184681.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000184682.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000184683.jpg</picture>
-<vendor>Minola</vendor>
-<article>MHS 3074 TBL</article>
-<name>Варочная поверхность Minola MHS 3074 TBL домино стеклокерамика (MHS 3074 TBL)</name>
-<name_ua>Варильна поверхня Minola MHS 3074 TBL доміно склокераміка (MHS 3074 TBL)</name_ua>
-<description><![CDATA[<p>Варочная поверхность стеклокерамическая Domino Minola MHS 3074 TBLСтеклокерамическая варочная поверхность Domino Minola MHS 3074 TBL — это компактная электрическая модель с двумя зонами нагрева Hi-Light для ежедневного использования. Поверхность сочетает быстрый разогрев, сенсорно-слайдерное управление и лаконичный черный дизайн.</p><ul><li>Благодаря ширине 30 см она легко интегрируется даже в небольшую кухню и позволяет рационально организовать рабочее пространство.</li><li>Кому подойдет Эта модель станет практичным решением для небольших кухонь, студий и смарт-планировок, где важна компактность техники.</li></ul><p>Формат Domino позволяет совместить ее с газовой поверхностью на две конфорки и создать комбинированную зону приготовления. Она подойдет для тех, кто готовит умеренно или в небольших объемах — для одного-двух человек или компактной семьи.</p><ul><li>Также это удачный выбор для покупателей, которые ищут элегантную стеклокерамическую поверхность.</li><li>Преимущества модели Варочная поверхность Minola MHS 3074 TBL сочетает компактный формат, надежные материалы и современный функционал для ежедневного пользования.</li></ul>]]></description>
-<description_ua><![CDATA[<p>Варильна поверхня склокерамічна Domino Minola MHS 3074 TBLСклокерамічна варильна поверхня Domino Minola MHS 3074 TBL — це компактна електрична модель із двома зонами нагріву Hi-Light для щоденного використання. Поверхня поєднує швидкий розігрів, сенсорно-слайдерне керування та лаконічний чорний дизайн.</p><ul><li>Завдяки ширині 30 см вона легко інтегрується навіть у невелику кухню та дозволяє раціонально організувати робочий простір.</li><li>Кому підійде Ця модель стане практичним рішенням для невеликих кухонь, студій і смарт-планувань, де важлива компактність техніки.</li></ul><p>Формат Domino дозволяє поєднати її з газовою поверхнею на дві конфорки та створити комбіновану зону приготування. Вона підійде для тих, хто готує помірно або у невеликих об’ємах — для однієї-двох осіб чи компактної сім’ї.</p><ul><li>Також це вдалий вибір для покупців, які шукають елегантну склокерамічну поверхню.</li><li>Переваги моделі Варильна поверхня Minola MHS 3074 TBL поєднує компактний формат, надійні матеріали та сучасний функціонал для щоденного користування.</li></ul>]]></description_ua>
-<param name="Тип">Варильна поверхня</param>
-<param name="Колір">Чорний</param>
-<param name="Ширина">29 см</param>
-<param name="Керування">Сенсорне</param>
-<param name="Матеріал основи панелі">Склокераміка</param>
-<param name="Тип варильної панелі">Електрична</param>
-<param name="Вага">4,5 кг</param>
-<param name="Висота">4.5 см</param>
-<param name="Глибина">52 см</param>
-<param name="Гарантія">25 місяців</param>
-</offer>
 <offer id="HT36032" available="true">
 <stock_quantity>1</stock_quantity>
 <price>7963.00</price>
@@ -107930,7 +107808,7 @@
 <param name="Призначення">Для посудомийних машин</param>
 </offer>
 <offer id="HT36142" available="true">
-<stock_quantity>7</stock_quantity>
+<stock_quantity>6</stock_quantity>
 <price>11432.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80122</categoryId>
@@ -111542,7 +111420,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT36403" available="true">
-<stock_quantity>64</stock_quantity>
+<stock_quantity>63</stock_quantity>
 <price>411.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
