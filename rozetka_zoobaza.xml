@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-15 08:05">
+<yml_catalog date="2026-12-15 12:05">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -77716,7 +77716,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT12172" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>2919.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80155</categoryId>
@@ -78381,7 +78381,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT17115" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>431.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -81254,7 +81254,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT26369" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>19988.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80123</categoryId>
@@ -82342,7 +82342,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT28375" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>4381.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80154</categoryId>
@@ -82364,39 +82364,6 @@
 <param name="Вага">3,5 кг</param>
 <param name="Розмір">21.8 × 29.7 × 29.2 см</param>
 <param name="Гарантія">24 місяці</param>
-</offer>
-<offer id="HT28430" available="true">
-<stock_quantity>1</stock_quantity>
-<price>10125.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80125</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000020562.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000020565.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000020566.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000020567.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000020568.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000020569.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/00000205690.jpg</picture>
-<vendor>Artel</vendor>
-<article>HS 117 RN FURNITURE</article>
-<name>Холодильник Artel HS 117 RN FURNITURE (HS 117 RN FURNITURE)</name>
-<name_ua>Холодильник Artel HS 117 RN FURNITURE (HS 117 RN FURNITURE)</name_ua>
-<description><![CDATA[<p>Современный холодильник Artel HS 117 RN — благодаря своим компактным габаритам поместится даже на небольшой кухне. Общий объем его составляет 90 литров, из них 82 литра — объем холодильного отделения и 8 литров — объем морозильника. За год этот холодильник потребляет 106 кВт электроэнергии. Этот показатель соответствует классу энергоэффективности A+, вследствие чего вы сэкономите немалое количество средств во время оплаты коммунальных счетов.</p>]]></description>
-<description_ua><![CDATA[<p>Сучасний холодильник Artel HS 117 RN — завдяки своїм компактним габаритам поміститься навіть у невеликій кухні. Загальний об'єм його становить 90 літрів, з них 82 літрів — об'єм холодильного відділення і 8 літрів — об'єм морозильника. За рік цей холодильник споживає 106 кВт електроенергії. Цей показник відповідає класу енергоефективності A+, внаслідок цього ви заощадите чималу кількість коштів під час оплати комунальних рахунків.</p>]]></description_ua>
-<param name="Тип">Холодильник</param>
-<param name="Колір">Дерево</param>
-<param name="Керування">Механічне</param>
-<param name="Клас енергоспоживання">А+</param>
-<param name="Об&apos;єм морозильної камери">8 л</param>
-<param name="Система охолодження">Крапельна</param>
-<param name="Тип компресора">Звичайний</param>
-<param name="Об&apos;єм холодильної камери">82 л</param>
-<param name="Загальний об&apos;єм">90 л</param>
-<param name="Особливості">Перевішування дверей</param>
-<param name="Потужність заморожування">2 кг/24 год</param>
-<param name="Вага">21 кг</param>
-<param name="Розмір">82 х 45.5 х 47 см</param>
-<param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT28554" available="true">
 <stock_quantity>1</stock_quantity>
@@ -82689,36 +82656,6 @@
 <param name="Вага">0.93 кг</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
-<offer id="HT29415" available="true">
-<stock_quantity>1</stock_quantity>
-<price>2714.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80697</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000010846_msg-02_1.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000010846_msg-02_aranzacja.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000010846_susharka-dlya-ovochiv-ta-fruktiv-mpm-msg-02_enl.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000010846_suszarka-spozywcza-msg-022.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000010846_suszarka-spozywcza-msg-023.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/7_000010846_suszarka-spozywcza-msg-024.jpg</picture>
-<vendor>MPM</vendor>
-<article>MSG-02</article>
-<name>Сушилка для фруктов MPM MSG-02 (MSG-02)</name>
-<name_ua>Сушарка для фруктів MPM MSG-02 (MSG-02)</name_ua>
-<description><![CDATA[<p>Сушилка MPM Product MSG-02 - это отличная модель высококачественной техники для кухни, предназначенной для заготовки самых разнообразных продуктов растительного производства, а также вяления мяса методом эффективной конвективной сушки. Данное приспособление имеет пять секций с диаметром лотка 33 см и три скоростных режима. Абсолютно прозрачные секции, выполненные из высококачественного пластика, позволяют с интересом наблюдать за процессом дегидрации, а возможность регулировки высоты секций даст возможность загружать в нее продукты разной величины. Стоит отметить, что сушилка MPM Product MSG-02 имеет электронное управление с верхним нагревательным элементом, при этом максимальная мощность данного устройства составляет 400 Вт.</p>]]></description>
-<description_ua><![CDATA[<p>Сушка MPM Product MSG-02 - це відмінна модель високоякісної техніки для кухні, призначеної для заготовки найрізноманітніших продуктів рослинного виробництва, а також в'ялення м'яса методом ефективного конвективного сушіння. Дане пристосування має п'ять секцій з діаметром лотка 33 см і три швидкісних режими. Абсолютно прозорі секції, виконані з високоякісного пластику, дозволяють з інтересом спостерігати за процесом дегідрації, а можливість регулювання висоти секцій дасть можливість завантажувати у неї продукти різної величини. Варто відзначити, що сушка MPM Product MSG-02 має електронне керування з верхнім нагрівальним елементом, при цьому максимальна потужність даного пристрою становить 400 Вт.</p>]]></description_ua>
-<param name="Тип">Сушарка для фруктів</param>
-<param name="Колір">Білий</param>
-<param name="Споживана потужність">400 Вт</param>
-<param name="Тип управління">Електронне</param>
-<param name="Номінальна напруга">230 В</param>
-<param name="Матеріал корпусу">Пластик</param>
-<param name="Матеріал решіток">Пластик</param>
-<param name="Кількість секцій">5</param>
-<param name="Система сушіння">Конвективна</param>
-<param name="Вага">1.98 кг</param>
-<param name="Розмір">22 х 32 х 32 см</param>
-<param name="Гарантія">12 місяців</param>
-</offer>
 <offer id="HT29453" available="true">
 <stock_quantity>11</stock_quantity>
 <price>499.00</price>
@@ -82797,7 +82734,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT29536" available="true">
-<stock_quantity>7</stock_quantity>
+<stock_quantity>6</stock_quantity>
 <price>12432.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80122</categoryId>
@@ -83107,7 +83044,7 @@
 <param name="Гарантія">25 місяців</param>
 </offer>
 <offer id="HT29737" available="true">
-<stock_quantity>7</stock_quantity>
+<stock_quantity>6</stock_quantity>
 <price>3501.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>112986</categoryId>
@@ -83154,38 +83091,6 @@
 <description_ua><![CDATA[<p>Плита комбінована Castle CPG-60H - це функціональний і стильний кухонний прилад, який пропонує широкий спектр зручних функцій для готування. Завдяки своїй компактній конструкції розміром 60x60x86.5 см, вона ідеально підходить для будь-якої кухні. Ця плита оснащена поворотними перемикачами, які забезпечують легку і точну настройку параметрів готування. За допомогою цих перемикачів можна контролювати час і температуру приготування різних страв. Плита має чотири газові конфорки, що дозволяють одночасно готувати на кількох джерелах. Кожна конфорка має інтегрований автопідпал, що спрощує процес запалювання. Решітка плити виготовлена з металу, покритого емаллю, що робить її стійкою до впливу високих температур і легкою у догляді. Ця решітка надійно утримує посуд, запобігаючи його зсуву під час готування. Електрична духовка з подвійним склом є одним із ключових елементів цієї плити. Вона пропонує конвекційне випікання, що дозволяє рівномірно розподілити тепло всередині духовки і отримати ідеально приготовлені страви. Додатково, вона має підсвітку, яка дозволяє спостерігати за процесом готування. Плита також оснащена двома тенами, які забезпечують швидке нагрівання і оптимальну температуру приготування. Це дозволяє ефективно готувати різноманітні страви з різними вимогами до температури. Нарешті, плита має металеву кришку, яка може використовуватись як робоча поверхня під час не використання конфорок. Ця кришка додає стильного вигляду до плити і дозволяє заощадити місце на кухні. Загалом, плита комбінована Castle CPG-60H є надійним і зручним кухонним приладом, який пропонує різноманітні функції для ефективного готування. Вона поєднує в собі якість, стиль і функціональність, що робить її відмінним вибором для будь-якої сучасної кухні.</p>]]></description_ua>
 <param name="Тип">Плита комбінована</param>
 <param name="Колір">Графіт</param>
-<param name="Об`єм">70 л</param>
-<param name="Призначення">Побутове</param>
-<param name="Тип управління">Механічне</param>
-<param name="Ширина">60 см</param>
-<param name="Тип духової шафи">Електрична</param>
-<param name="Тип варильної панелі">Газова</param>
-<param name="Газ-контроль конфорок">Так</param>
-<param name="Електропідпал">В ручці</param>
-<param name="Гриль">Ні</param>
-<param name="Кількість конфорок">4</param>
-<param name="Матеріал решіток">Емальована сталь</param>
-<param name="Вага">35,5 кг</param>
-<param name="Висота">86.5 см</param>
-<param name="Глибина">60 см</param>
-<param name="Гарантія">24 місяці</param>
-</offer>
-<offer id="HT29755" available="true">
-<stock_quantity>2</stock_quantity>
-<price>15807.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80122</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000011188_7251269_4.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000011188_7251269_3.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000011188_7251269.jpg</picture>
-<vendor>CASTLE</vendor>
-<article>CPG-60X</article>
-<name>Плита комбинированная CASTLE CPG-60X (CPG-60X)</name>
-<name_ua>Плита комбінована CASTLE CPG-60X (CPG-60X)</name_ua>
-<description><![CDATA[<p>Плита комбинированная Castle CPG-60X - это функциональный и стильный кухонный прибор, который предлагает широкий спектр удобных функций для готовки. Благодаря своей компактной конструкции размером 60x60x86.5 см она идеально подходит для любой кухни. Эта плита оснащена поворотными переключателями, которые обеспечивают легкую и точную настройку параметров готовки. С помощью этих переключателей можно контролировать время и температуру приготовления разных блюд. Плита имеет четыре газовые конфорки, которые позволяют одновременно готовить на нескольких источниках. Каждая конфорка имеет интегрированный автоподжиг, который упрощает процесс зажигания. Решетка плиты изготовлена из металла, покрытого эмалью, что делает ее устойчивой к воздействию высоких температур и легкой в уходе. Эта решетка надежно удерживает посуду, предотвращая ее смещение во время готовки. Электрическая духовка с двойным стеклом является одним из ключевых элементов этой плиты. Она предлагает конвекционное выпекание, которое позволяет равномерно распределить тепло внутри духовки и получить идеально приготовленные блюда. Дополнительно она имеет подсветку, которая позволяет наблюдать за процессом готовки. Плита также оснащена двумя ТЭНами, которые обеспечивают быстрый нагрев и оптимальную температуру приготовления. Это позволяет эффективно готовить разнообразные блюда с разными требованиями к температуре. Наконец, плита имеет металлическую крышку, которая может использоваться как рабочая поверхность, когда конфорки не используются. Эта крышка придает плите стильный вид и позволяет сэкономить место на кухне. В целом плита комбинированная Castle CPG-60X является надежным и удобным кухонным прибором, который предлагает разнообразные функции для эффективной готовки. Она сочетает в себе качество, стиль и функциональность, что делает ее отличным выбором для любой современной кухни.</p>]]></description>
-<description_ua><![CDATA[<p>Плита комбінована Castle CPG-60X - це функціональний і стильний кухонний прилад, який пропонує широкий спектр зручних функцій для готування. Завдяки своїй компактній конструкції розміром 60x60x86.5 см, вона ідеально підходить для будь-якої кухні. Ця плита оснащена поворотними перемикачами, які забезпечують легку і точну настройку параметрів готування. За допомогою цих перемикачів можна контролювати час і температуру приготування різних страв. Плита має чотири газові конфорки, що дозволяють одночасно готувати на кількох джерелах. Кожна конфорка має інтегрований автопідпал, що спрощує процес запалювання. Решітка плити виготовлена з металу, покритого емаллю, що робить її стійкою до впливу високих температур і легкою у догляді. Ця решітка надійно утримує посуд, запобігаючи його зсуву під час готування. Електрична духовка з подвійним склом є одним із ключових елементів цієї плити. Вона пропонує конвекційне печення, що дозволяє рівномірно розподілити тепло всередині духовки і отримати ідеально приготовлені страви. Додатково, вона має підсвітку, яка дозволяє спостерігати за процесом готування. Плита також оснащена двома тенами, які забезпечують швидке нагрівання і оптимальну температуру приготування. Це дозволяє ефективно готувати різноманітні страви з різними вимогами до температури. Нарешті, плита має металеву кришку, яка може використовуватись як робоча поверхня під час не використання конфорок. Ця кришка додає стильного вигляду до плити і дозволяє заощадити місце на кухні. Загалом, плита комбінована Castle CPG-60X є надійним і зручним кухонним приладом, який пропонує різноманітні функції для ефективного готування. Вона поєднує в собі якість, стиль і функціональність, що робить її відмінним вибором для будь-якої сучасної кухні.</p>]]></description_ua>
-<param name="Тип">Плита комбінована</param>
-<param name="Колір">Нержавіюча сталь</param>
 <param name="Об`єм">70 л</param>
 <param name="Призначення">Побутове</param>
 <param name="Тип управління">Механічне</param>
@@ -83330,7 +83235,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT29834" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>6104.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80142</categoryId>
@@ -83820,7 +83725,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT30209" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>14182.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80122</categoryId>
@@ -86950,7 +86855,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT31929" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>4216.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4631249</categoryId>
@@ -87642,7 +87547,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT32067" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>4858.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4631249</categoryId>
@@ -88081,7 +87986,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT32132" available="true">
-<stock_quantity>14</stock_quantity>
+<stock_quantity>13</stock_quantity>
 <price>530.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81232</categoryId>
@@ -88764,7 +88669,7 @@
 <param name="Кількість циклів прання">60</param>
 </offer>
 <offer id="HT32373" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>2890.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>651392</categoryId>
@@ -89203,7 +89108,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT32508" available="true">
-<stock_quantity>12</stock_quantity>
+<stock_quantity>11</stock_quantity>
 <price>1450.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80161</categoryId>
@@ -90769,7 +90674,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT33174" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>1099.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4626760</categoryId>
@@ -93351,7 +93256,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT33854" available="true">
-<stock_quantity>8</stock_quantity>
+<stock_quantity>7</stock_quantity>
 <price>5438.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80131</categoryId>
@@ -96442,38 +96347,6 @@
 <param name="Висота">5.7 см</param>
 <param name="Гарантія">25 місяців</param>
 </offer>
-<offer id="HT34720" available="true">
-<stock_quantity>1</stock_quantity>
-<price>18250.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80124</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000162121.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000162122.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000162123.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000162124.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000162126.jpg</picture>
-<vendor>Samsung</vendor>
-<article>WW60A3120BE/LE</article>
-<name>Стиральная машина Samsung WW60A3120BE/LE (WW60A3120BE/LE)</name>
-<name_ua>Пральна машина Samsung WW60A3120BE/LE (WW60A3120BE/LE)</name_ua>
-<description><![CDATA[<p>Бытовая техника чувствительна к изменениям напряжения в сети и может выйти из строя при нестабильном электроснабжении. Volt Control – это инновационная технология от Samsung, которая защитит вашу технику от перепадов напряжения и продлит срок ее эксплуатации.</p><ul><li>Мы заботимся о вашей технике: стиральные машины, холодильники и некоторые модели духовок Samsung оснащены надежной защитой Volt Control.</li><li>Безопасность При значительных скачках напряжения, которые могут возникать сразу после отключения света, Volt Control автоматически выключает прибор, предотвращая его повреждение или замыкание.</li><li>Защита Volt Control защищает вашу технику при незначительных колебаниях напряжения +/-15% от номинального значения.</li></ul><ul><li>При критических скачках (от 380 В) оборудование автоматически выключается, пока напряжение не стабилизируется.</li><li>Стабильная работа Наслаждайтесь комфортом, который дарит вам техника Samsung, даже при неблагоприятных условиях в электроснабжении.</li></ul><ul><li>Ваша техника будет работать надежно благодаря Volt Control.</li><li>Долговечность Инвестируйте в надежную технику, которая прослужит долгие годы.</li></ul><p>Большинство случаев, вызванных перепадами напряжения, не покрываются гарантией. Технология Volt Control минимизирует риск таких ситуаций.</p>]]></description>
-<description_ua><![CDATA[<p>Побутова техніка чутлива до змін напруги у мережі та може вийти з ладу під час нестабільного електропостачання. Volt Control – це інноваційна технологія від Samsung, яка захистить вашу техніку від перепадів напруги та продовжить термін її експлуатації.</p><ul><li>Ми дбаємо про вашу техніку: пральні машини, холодильники та деякі моделі духовок Samsung оснащені надійним захистом Volt Control.</li><li>Безпека При значних стрибках напруги, що можуть виникати одразу після відключення світла, Volt Control автоматично вимикає прилад, запобігаючи його пошкодженню чи замиканню.</li><li>Захист Volt Control захищає вашу техніку при незначних коливаннях напруги +/-15% від номінального значення.</li></ul><ul><li>При критичних стрибках (від 380 В) обладнання автоматично вимикається, доки напруга не стабілізується.</li><li>Стабільна робота Насолоджуйтесь комфортом, який дарує вам техніка Samsung, навіть за несприятливих умов у електропостачанні.</li></ul><ul><li>Ваша техніка працюватиме надійно завдяки Volt Control.</li><li>Довговічність Інвестуйте в надійну техніку, яка прослужить довгі роки.</li></ul><p>Більшість випадків, спричинених перепадами напруги, не покриваються гарантією. Технологія Volt Control мінімізує ризик таких ситуацій.</p>]]></description_ua>
-<param name="Тип">Пральна машина</param>
-<param name="Колір">Білий</param>
-<param name="Ширина">60 см</param>
-<param name="Керування">Механічне</param>
-<param name="Клас енергоспоживання">А+++</param>
-<param name="Споживання води">43 л</param>
-<param name="Макс. швидкість віджиму">1200 об/хв</param>
-<param name="Тип пральної машини">Автомат</param>
-<param name="Двигун">Інверторний</param>
-<param name="Особливості">З парою</param>
-<param name="Кількість програм">14</param>
-<param name="Вага">58 кг</param>
-<param name="Висота">85 см</param>
-<param name="Глибина">40 см</param>
-<param name="Гарантія">36 місяців</param>
-</offer>
 <offer id="HT34728" available="true">
 <stock_quantity>1</stock_quantity>
 <price>27463.00</price>
@@ -97538,26 +97411,6 @@
 <param name="Вага">68 кг</param>
 <param name="Висота">173,7 см</param>
 <param name="Глибина">65,2 см</param>
-<param name="Гарантія">12 місяців</param>
-</offer>
-<offer id="HT34999" available="true">
-<stock_quantity>1</stock_quantity>
-<price>1404.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>387969</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000166411.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000166413.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000166414.jpg</picture>
-<vendor>XO</vendor>
-<article>PR264 Black</article>
-<name>Внешний аккумулятор XO PR264 10000 mAh with MagSafe PD20W Black (PR264 Black)</name>
-<name_ua>Зовнішній акумулятор XO PR264 10000 mAh with MagSafe PD20W Black (PR264 Black)</name_ua>
-<description><![CDATA[<ul><li>XO PR264 - повербанк с двусторонним USB-C портом, беспроводной зарядкой, подставкой для телефона, и все это в компактном корпусе.</li><li>Особенности: Li-Pol батарея на 10 000 mAh: Подзарядит смартфон 3 раза или планшет 2 раза. 2 через 1: Заряжай 2 устройства одновременно на суммарной мощности до 20W.</li><li>Магнитное крепление MagSafe: Обеспечивает идеально точное совпадение катушек на моделях iPhone 12 и выше, что гарантирует зарядку с максимальным комфортом и эффективностью.</li><li>Беспроводная зарядка 15W: Положи свой Qi-совместимый смартфон на повербанк и заряжай его так же быстро, как и классическим способом.</li><li>USB-C Power Delivery порт: Молниеносная скорость зарядки смартфона или планшета на мощности до 20W.</li></ul><ul><li>Работает в трех режимах - 5V/3А, 9V/2.22А, 12V/1.67А.</li><li>Безопасность: Встроенный чип Smart IC защищает повербанк и подключенные к нему устройства от перегрева, скачков напряжения, короткого замыкания и чрезмерной зарядки.</li><li>LED индикация: 4 диода покажут остаточный заряд повербанка.</li><li>Ультракомпактный: Благодаря небольшим габаритам удобно лежит в руке вместе с телефоном.</li></ul>]]></description>
-<description_ua><![CDATA[<ul><li>XO PR264 - повербанк з двостороннім USB-C портом, бездротовою зарядкою, підставкою для телефона і все це в компактному корпусі.</li><li>Особливості: Li-Pol батарея на 10 000 mAh: Підзарядить смартфон 3 рази або планшет 2 рази. 2 через 1: Заряжай 2 пристрої одночасно на сумарній потужності до 20W.</li><li>Магнітне кріплення MagSafe: Забезпечує ідеально точне співпадання котушок на моделях iPhone 12 і вище, що гарантує зарядку з максимальним комфортом та ефективністю.</li><li>Бездротова зарядка 15W: Поклади свій Qi-сумісний смартфон на повербанк і заряджай його так само швидко, як і класичним способом.</li><li>USB-C Power Delivery порт: Блискавична швидкість зарядки смартфона або планшета на потужності до 20W.</li></ul><ul><li>Працює в трьох режимах - 5V/3А, 9V/2.22А, 12V/1.67А.</li><li>Безпека: Вбудований чіп Smart IC захищає повербанк і підключені до нього пристрої від перегріву, стрибків напруги, короткого замикання та надмірної зарядки.</li><li>LED індикація: 4 діоди покажуть залишковий заряд повербанку.</li><li>Ультракомпактний: Завдяки невеликим габаритам зручно лежить в руці разом з телефоном.</li></ul>]]></description_ua>
-<param name="Тип">Зовнішній акумулятор</param>
-<param name="Батарея">Li-Pol</param>
-<param name="Ємність акумулятора">10000 мА·год</param>
-<param name="Вага">183 г</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35011" available="true">
@@ -99472,7 +99325,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35276" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>25619.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -99857,7 +99710,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35314" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>4858.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4631249</categoryId>
@@ -102287,7 +102140,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35482" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>19188.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -103046,38 +102899,6 @@
 <param name="Тип">Пральний гель</param>
 <param name="Об`єм">6 л</param>
 <param name="Гарантія">24 місяці</param>
-</offer>
-<offer id="HT35597" available="true">
-<stock_quantity>1</stock_quantity>
-<price>28175.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80124</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000176821.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000176822.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000176823.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000176824.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000176825.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000176826.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000176827.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000176828.jpg</picture>
-<vendor>Samsung</vendor>
-<article>WW90CGC0EDAELE</article>
-<name>Стиральная машина Samsung WW90CGC0EDAELE (WW90CGC0EDAELE)</name>
-<name_ua>Пральна машина Samsung WW90CGC0EDAELE (WW90CGC0EDAELE)</name_ua>
-<description><![CDATA[<p>Бытовая техника чувствительна к изменениям напряжения в сети и может выйти из строя при нестабильном электроснабжении. Volt Control – это инновационная технология от Samsung, которая защитит вашу технику от перепадов напряжения и продлит срок ее эксплуатации.</p><ul><li>Мы заботимся о вашей технике: стиральные машины, холодильники и некоторые модели духовок Samsung оснащены надежной защитой Volt Control.</li><li>Безопасность При значительных скачках напряжения, которые могут возникать сразу после отключения света, Volt Control автоматически выключает прибор, предотвращая его повреждение или замыкание.</li><li>Защита Volt Control защищает вашу технику при незначительных колебаниях напряжения +/-15% от номинального значения.</li></ul><ul><li>При критических скачках (от 380 В) оборудование автоматически выключается, пока напряжение не стабилизируется.</li><li>Стабильная работа Наслаждайтесь комфортом, который дарит вам техника Samsung, даже при неблагоприятных условиях в электроснабжении.</li></ul><ul><li>Ваша техника будет работать надежно благодаря Volt Control.</li><li>Долговечность Инвестируйте в надежную технику, которая прослужит долгие годы.</li></ul><p>Большинство случаев, вызванных перепадами напряжения, не покрываются гарантией.</p><ul><li>Технология Volt Control минимизирует риск таких ситуаций.</li><li>SmartThings – ваш умный дом в одном приложении SmartThings помогает легко управлять всеми совместимыми устройствами: от света и бытовой техники до мультимедиа.</li></ul><p>Приложение предлагает: контроль и мониторинг всех умных девайсов; удобную настройку и автоматизацию; информативную 3D-панель управления; защиту данных благодаря Samsung Knox.</p>]]></description>
-<description_ua><![CDATA[<p>Побутова техніка чутлива до змін напруги у мережі та може вийти з ладу під час нестабільного електропостачання. Volt Control – це інноваційна технологія від Samsung, яка захистить вашу техніку від перепадів напруги та продовжить термін її експлуатації.</p><ul><li>Ми дбаємо про вашу техніку: пральні машини, холодильники та деякі моделі духовок Samsung оснащені надійним захистом Volt Control.</li><li>Безпека При значних стрибках напруги, що можуть виникати одразу після відключення світла, Volt Control автоматично вимикає прилад, запобігаючи його пошкодженню чи замиканню.</li><li>Захист Volt Control захищає вашу техніку при незначних коливаннях напруги +/-15% від номінального значення.</li></ul><ul><li>При критичних стрибках (від 380 В) обладнання автоматично вимикається, доки напруга не стабілізується.</li><li>Стабільна робота Насолоджуйтесь комфортом, який дарує вам техніка Samsung, навіть за несприятливих умов у електропостачанні.</li></ul><ul><li>Ваша техніка працюватиме надійно завдяки Volt Control.</li><li>Довговічність Інвестуйте в надійну техніку, яка прослужить довгі роки.</li></ul><p>Більшість випадків, спричинених перепадами напруги, не покриваються гарантією.</p><ul><li>Технологія Volt Control мінімізує ризик таких ситуацій.</li><li>SmartThings – ваш розумний дім в одному застосунку SmartThings допомагає легко керувати усіма сумісними пристроями: від світла та побутової техніки до мультимедіа.</li></ul><p>Застосунок пропонує: контроль і моніторинг усіх розумних девайсів; зручне налаштування та автоматизацію; інформативну 3D-панель управління; захист даних завдяки Samsung Knox.</p>]]></description_ua>
-<param name="Тип">Пральна машина</param>
-<param name="Колір">Білий</param>
-<param name="Ширина">57 см</param>
-<param name="Керування">Електронне</param>
-<param name="Клас енергоспоживання">А</param>
-<param name="Споживання води">50 л</param>
-<param name="Макс. швидкість віджиму">1400 об/хв</param>
-<param name="Максимальне завантаження">9 кг</param>
-<param name="Тип двигуна">Інверторний</param>
-<param name="Висота">85 см</param>
-<param name="Глибина">57,5 см</param>
-<param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT35600" available="true">
 <stock_quantity>1</stock_quantity>
@@ -105334,7 +105155,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35824" available="true">
-<stock_quantity>32</stock_quantity>
+<stock_quantity>31</stock_quantity>
 <price>17563.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -105808,7 +105629,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35868" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>13794.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80203</categoryId>
@@ -108481,7 +108302,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT36120" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>12650.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80122</categoryId>
@@ -108508,7 +108329,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT36128" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>17275.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -108567,7 +108388,7 @@
 <param name="Призначення">Для посудомийних машин</param>
 </offer>
 <offer id="HT36142" available="true">
-<stock_quantity>9</stock_quantity>
+<stock_quantity>7</stock_quantity>
 <price>11432.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80122</categoryId>
@@ -110287,7 +110108,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT36299" available="true">
-<stock_quantity>10</stock_quantity>
+<stock_quantity>9</stock_quantity>
 <price>15619.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -110705,7 +110526,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT36326" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>5718.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>112986</categoryId>
@@ -111432,7 +111253,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT36368" available="true">
-<stock_quantity>13</stock_quantity>
+<stock_quantity>12</stock_quantity>
 <price>18000.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -113540,7 +113361,7 @@
 <param name="EAN">4894512022737</param>
 </offer>
 <offer id="DB00004875" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>375.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4627346</categoryId>
@@ -115673,7 +115494,7 @@
 <param name="EAN">4894512022836</param>
 </offer>
 <offer id="DB00005454" available="true">
-<stock_quantity>13</stock_quantity>
+<stock_quantity>12</stock_quantity>
 <price>406.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -115689,7 +115510,7 @@
 <param name="EAN">100000160381</param>
 </offer>
 <offer id="DB00005460" available="true">
-<stock_quantity>24</stock_quantity>
+<stock_quantity>22</stock_quantity>
 <price>375.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -115770,7 +115591,7 @@
 <param name="EAN">4255636823585</param>
 </offer>
 <offer id="DB00005573" available="true">
-<stock_quantity>61</stock_quantity>
+<stock_quantity>60</stock_quantity>
 <price>686.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -116264,7 +116085,7 @@
 <param name="EAN">691000512022</param>
 </offer>
 <offer id="DB00006437" available="true">
-<stock_quantity>40</stock_quantity>
+<stock_quantity>39</stock_quantity>
 <price>1672.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -116377,7 +116198,7 @@
 <param name="EAN">690100044808</param>
 </offer>
 <offer id="DB00006444" available="true">
-<stock_quantity>94</stock_quantity>
+<stock_quantity>91</stock_quantity>
 <price>1320.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -116764,7 +116585,7 @@
 <param name="EAN">7898574027430</param>
 </offer>
 <offer id="DB00007143" available="true">
-<stock_quantity>24</stock_quantity>
+<stock_quantity>23</stock_quantity>
 <price>1133.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -117148,7 +116969,7 @@
 <param name="EAN">7898574024088</param>
 </offer>
 <offer id="DB00007172" available="true">
-<stock_quantity>39</stock_quantity>
+<stock_quantity>38</stock_quantity>
 <price>1491.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -117247,7 +117068,7 @@
 <param name="EAN">7898574024118</param>
 </offer>
 <offer id="DB00007179" available="true">
-<stock_quantity>71</stock_quantity>
+<stock_quantity>70</stock_quantity>
 <price>1439.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -117366,7 +117187,7 @@
 <param name="EAN">7898574027133</param>
 </offer>
 <offer id="DB00007186" available="true">
-<stock_quantity>39</stock_quantity>
+<stock_quantity>38</stock_quantity>
 <price>1103.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -117416,7 +117237,7 @@
 <param name="EAN">7898574024019</param>
 </offer>
 <offer id="DB00007189" available="true">
-<stock_quantity>85</stock_quantity>
+<stock_quantity>84</stock_quantity>
 <price>1470.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -117433,7 +117254,7 @@
 <param name="EAN">7898574024330</param>
 </offer>
 <offer id="DB00007190" available="true">
-<stock_quantity>57</stock_quantity>
+<stock_quantity>56</stock_quantity>
 <price>5860.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -117601,7 +117422,7 @@
 <param name="Розмір">S</param>
 </offer>
 <offer id="DB00007204" available="true">
-<stock_quantity>56</stock_quantity>
+<stock_quantity>54</stock_quantity>
 <price>819.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -117664,7 +117485,7 @@
 <param name="Вид тварин">Собаки/Коти</param>
 <param name="EAN">7898574025184</param>
 </offer>
-<offer id="DB00007209" available="true">
+<offer id="DB00007209" available="false">
 <stock_quantity>2</stock_quantity>
 <price>848.00</price>
 <currencyId>UAH</currencyId>
@@ -118051,7 +117872,7 @@
 <param name="EAN">7898945056809</param>
 </offer>
 <offer id="DB00007241" available="true">
-<stock_quantity>20</stock_quantity>
+<stock_quantity>19</stock_quantity>
 <price>845.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -118463,7 +118284,7 @@
 <param name="EAN">8031398123134</param>
 </offer>
 <offer id="DB00007296" available="true">
-<stock_quantity>44</stock_quantity>
+<stock_quantity>43</stock_quantity>
 <price>311.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -118703,7 +118524,7 @@
 <param name="EAN">8031398252087</param>
 </offer>
 <offer id="DB00007321" available="true">
-<stock_quantity>53</stock_quantity>
+<stock_quantity>51</stock_quantity>
 <price>573.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4632096</categoryId>
@@ -118735,7 +118556,7 @@
 <param name="EAN">8031398252117</param>
 </offer>
 <offer id="DB00007324" available="true">
-<stock_quantity>14</stock_quantity>
+<stock_quantity>12</stock_quantity>
 <price>573.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4632096</categoryId>
@@ -118768,7 +118589,7 @@
 <param name="EAN">8031398253763</param>
 </offer>
 <offer id="DB00007327" available="true">
-<stock_quantity>14</stock_quantity>
+<stock_quantity>13</stock_quantity>
 <price>437.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -118849,7 +118670,7 @@
 <param name="EAN">8031398252728</param>
 </offer>
 <offer id="DB00007340" available="true">
-<stock_quantity>44</stock_quantity>
+<stock_quantity>43</stock_quantity>
 <price>512.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -118993,7 +118814,7 @@
 <param name="EAN">8031398128023</param>
 </offer>
 <offer id="DB00007361" available="true">
-<stock_quantity>11</stock_quantity>
+<stock_quantity>10</stock_quantity>
 <price>554.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -119271,7 +119092,7 @@
 <param name="EAN">4820266800871</param>
 </offer>
 <offer id="DB00007610" available="true">
-<stock_quantity>15</stock_quantity>
+<stock_quantity>14</stock_quantity>
 <price>400.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675022</categoryId>
@@ -119857,7 +119678,7 @@
 <param name="EAN">4820266800314</param>
 </offer>
 <offer id="DB00007664" available="true">
-<stock_quantity>56</stock_quantity>
+<stock_quantity>51</stock_quantity>
 <price>221.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675022</categoryId>
@@ -119887,7 +119708,7 @@
 <param name="EAN">4820266800239</param>
 </offer>
 <offer id="DB00007669" available="true">
-<stock_quantity>25</stock_quantity>
+<stock_quantity>19</stock_quantity>
 <price>146.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675022</categoryId>
@@ -122467,7 +122288,7 @@
 <param name="EAN">8031398125527</param>
 </offer>
 <offer id="DB00010063" available="true">
-<stock_quantity>10</stock_quantity>
+<stock_quantity>8</stock_quantity>
 <price>358.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -122499,7 +122320,7 @@
 <param name="Фасовка">200 мл</param>
 </offer>
 <offer id="DB00010066" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>384.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -122680,7 +122501,7 @@
 <param name="Фасовка">200 мл</param>
 </offer>
 <offer id="DB00010123" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>582.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -122762,7 +122583,7 @@
 <param name="EAN">7898574029762</param>
 </offer>
 <offer id="DB00010154" available="true">
-<stock_quantity>11</stock_quantity>
+<stock_quantity>10</stock_quantity>
 <price>930.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -122794,7 +122615,7 @@
 <param name="EAN">7901001902108</param>
 </offer>
 <offer id="DB00010156" available="true">
-<stock_quantity>11</stock_quantity>
+<stock_quantity>10</stock_quantity>
 <price>1550.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -122809,7 +122630,7 @@
 <param name="Вид тварин">Собаки</param>
 <param name="EAN">7901001902092</param>
 </offer>
-<offer id="DB00010157" available="true">
+<offer id="DB00010157" available="false">
 <stock_quantity>1</stock_quantity>
 <price>1100.00</price>
 <currencyId>UAH</currencyId>
@@ -122860,7 +122681,7 @@
 <param name="EAN">8031398253794</param>
 </offer>
 <offer id="DB00010337" available="true">
-<stock_quantity>16</stock_quantity>
+<stock_quantity>100</stock_quantity>
 <price>816.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -122876,7 +122697,7 @@
 <param name="EAN">5055037406542</param>
 </offer>
 <offer id="DB00010338" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>100</stock_quantity>
 <price>785.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
