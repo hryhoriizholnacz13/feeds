@@ -95517,9 +95517,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT14561" available="true">
+<offer id="HT14561" available="false">
 <price>17463.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="81">Кухонні плити</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000001603_31.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/5_00001603_366663519.jpg</picture>
@@ -96579,9 +96579,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT22569" available="true">
+<offer id="HT22569" available="false">
 <price>1582.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="2559">Бутербродниці</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000001337_RSM220-B-3.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000001337_RSM220-B-1.jpg</picture>
@@ -110135,9 +110135,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT34281" available="true">
+<offer id="HT34281" available="false">
 <price>19237.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="77">Пральні машини</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000157521.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000157522.jpg</picture>
@@ -115817,9 +115817,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT35738" available="true">
+<offer id="HT35738" available="false">
 <price>9426.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="117">Кухонні комбайни</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000178901.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000178902.jpg</picture>
@@ -117623,9 +117623,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT36036" available="true">
+<offer id="HT36036" available="false">
 <price>8381.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="84">Витяжки</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000184595.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000184593.jpg</picture>
@@ -118034,9 +118034,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT36054" available="true">
+<offer id="HT36054" available="false">
 <price>3142.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="2559">Бутербродниці</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000184263.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000184261.jpg</picture>
@@ -126146,9 +126146,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT31389" available="true">
+<offer id="HT31389" available="false">
 <price>3438.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="87">Пилососи</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000012826_421051608.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000012826_421051609.jpg</picture>
