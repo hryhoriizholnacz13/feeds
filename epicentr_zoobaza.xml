@@ -99107,9 +99107,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT28430" available="true">
+<offer id="HT28430" available="false">
 <price>11138.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="78">Холодильники</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000020562.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000020565.jpg</picture>
@@ -111599,9 +111599,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT34999" available="true">
+<offer id="HT34999" available="false">
 <price>1307.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="2540">Повербанки</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000166411.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000166413.jpg</picture>
@@ -114431,9 +114431,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT35492" available="true">
+<offer id="HT35492" available="false">
 <price>1135.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="119">Блендери</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000175141.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000175145.jpg</picture>
@@ -123010,9 +123010,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[7898574027126]]></param>
 </offer>
-<offer id="DB00007209" available="true">
+<offer id="DB00007209" available="false">
 <price>848.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7334">Шампуні для тварин</category>
 <picture>https://b2b.portal.dober-man.com.ua/gallery/product_gallery/X4tQdU2qiyBB0g.webp</picture>
 <name lang="ua">Шампунь для собак і котів Hydra Luxury Care Puppies and Sensitive Skin Shampoo 300 мл</name>
@@ -123548,9 +123548,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[7901001902108]]></param>
 </offer>
-<offer id="DB00010211" available="true">
+<offer id="DB00010211" available="false">
 <price>964.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="4842">Корм для собак</category>
 <picture>https://b2b.portal.dober-man.com.ua/gallery/product_gallery/zobrazhennya-2026-12-06-011734584-6b149b8fb8415594956518.webp</picture>
 <name lang="ua">Сухий корм для собак Grandorf Dog Lamb &amp; Turkey Junior 1 кг</name>
@@ -125835,9 +125835,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT29755" available="true">
+<offer id="HT29755" available="false">
 <price>17387.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="81">Кухонні плити</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000011188_7251269_4.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000011188_7251269_3.jpg</picture>
