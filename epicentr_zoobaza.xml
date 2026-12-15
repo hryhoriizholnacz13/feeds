@@ -46741,9 +46741,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4019008204569]]></param>
 </offer>
-<offer id="TX28325" available="true">
+<offer id="TX28325" available="false">
 <price>1050.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7372">Нашийники для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX28325-1.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX28325-2.jpg</picture>
@@ -59052,9 +59052,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[5056008811242]]></param>
 </offer>
-<offer id="TX32286" available="true">
+<offer id="TX32286" available="false">
 <price>449.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7933">Ласощі для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX32286-2.jpg</picture>
 <name lang="ua">Натуральні ласощі для собак з Fish4Dogs 100% Шкіри Білої Риби Sea Jerky Рибні косички 100 г</name>
@@ -84717,9 +84717,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[6410329350603]]></param>
 </offer>
-<offer id="TX49170" available="true">
+<offer id="TX49170" available="false">
 <price>1589.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX49170-2.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX49170-3.jpg</picture>
@@ -100636,9 +100636,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_k_t">компл.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT30569" available="true">
+<offer id="HT30569" available="false">
 <price>495.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="3099">Пральний порошок</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000012004_424614984.jpg</picture>
 <name lang="ua">Пральний гель Lavandera sensitive 2,49 л</name>
@@ -103512,7 +103512,7 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
 <offer id="HT32080" available="true">
-<price>3685.00</price>
+<price>2613.00</price>
 <availability>in_stock</availability>
 <category code="2788">Фени</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000013516_431453225.jpg</picture>
