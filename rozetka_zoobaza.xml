@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-16 12:50">
+<yml_catalog date="2026-12-16 16:07">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -77600,7 +77600,7 @@
 </offer>
 <offer id="HT10007" available="true">
 <stock_quantity>4</stock_quantity>
-<price>1079.00</price>
+<price>1139.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000004625_178271801.jpg</picture>
@@ -77693,8 +77693,8 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT12172" available="true">
-<stock_quantity>10</stock_quantity>
-<price>2919.00</price>
+<stock_quantity>9</stock_quantity>
+<price>2654.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80155</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000000767_2023-06-14_181531.png</picture>
@@ -78061,7 +78061,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT13813" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>7069.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80176</categoryId>
@@ -78093,7 +78093,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT13816" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>6875.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80176</categoryId>
@@ -78183,8 +78183,8 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT14152" available="true">
-<stock_quantity>20</stock_quantity>
-<price>1919.00</price>
+<stock_quantity>19</stock_quantity>
+<price>1972.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>112986</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_66c42803-acfb-11e8-a85c-8c89a59571bd.jpg</picture>
@@ -78215,7 +78215,7 @@
 </offer>
 <offer id="HT14185" available="true">
 <stock_quantity>12</stock_quantity>
-<price>3329.00</price>
+<price>3435.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>112986</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_bd74c146-5541-11e8-b68c-8c89a59571bd.jpg</picture>
@@ -78353,7 +78353,7 @@
 </offer>
 <offer id="HT17115" available="true">
 <stock_quantity>27</stock_quantity>
-<price>431.00</price>
+<price>444.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_f264ce6c-3ced-11ea-8085-8c89a59571bd.jpg</picture>
@@ -78378,7 +78378,7 @@
 </offer>
 <offer id="HT17125" available="true">
 <stock_quantity>6</stock_quantity>
-<price>755.00</price>
+<price>801.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_da2f9cd1-2efa-11eb-89d5-dc4a3e701323.jpg</picture>
@@ -79203,7 +79203,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT19524" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>980.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80161</categoryId>
@@ -79532,7 +79532,7 @@
 </offer>
 <offer id="HT22394" available="true">
 <stock_quantity>6</stock_quantity>
-<price>1741.00</price>
+<price>1714.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80155</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_55c35fb2-349f-11eb-89d5-dc4a3e701323.jpg</picture>
@@ -79561,8 +79561,8 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT22395" available="true">
-<stock_quantity>11</stock_quantity>
-<price>2317.00</price>
+<stock_quantity>10</stock_quantity>
+<price>2303.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80155</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_3c539be4-5478-11e8-b5a4-8c89a59571bd.jpg</picture>
@@ -79651,7 +79651,7 @@
 </offer>
 <offer id="HT22569" available="true">
 <stock_quantity>2</stock_quantity>
-<price>1589.00</price>
+<price>1496.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80180</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000001337_RSM220-B-3.jpg</picture>
@@ -79674,7 +79674,7 @@
 </offer>
 <offer id="HT22571" available="true">
 <stock_quantity>6</stock_quantity>
-<price>1642.00</price>
+<price>1701.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80180</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000007103_237232945.jpg</picture>
@@ -79811,7 +79811,7 @@
 </offer>
 <offer id="HT22729" available="true">
 <stock_quantity>8</stock_quantity>
-<price>841.00</price>
+<price>768.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80180</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000001336_50835577.jpg</picture>
@@ -80269,8 +80269,8 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT23603" available="true">
-<stock_quantity>4</stock_quantity>
-<price>1886.00</price>
+<stock_quantity>3</stock_quantity>
+<price>1946.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80161</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000004540_178247578.jpg</picture>
@@ -80471,7 +80471,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT23889" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>4712.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80142</categoryId>
@@ -80610,7 +80610,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT24149" available="true">
-<stock_quantity>29</stock_quantity>
+<stock_quantity>27</stock_quantity>
 <price>832.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4674561</categoryId>
@@ -80803,7 +80803,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT24771" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>3064.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80176</categoryId>
@@ -80811,7 +80811,9 @@
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000007399_ZMM1010B_W1.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000007399_ZMM1010B_W3.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000007399_ZMM1010B_W4.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000007399_ZMM1011_7.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/7_000007399_ZMM1011_4.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/9_000007399_ZMM1011_6.jpg</picture>
 <vendor>Zelmer</vendor>
 <article>ZMM1010B</article>
 <name>Мясорубка Zelmer ZMM1010B (ZMM1010B)</name>
@@ -81058,7 +81060,7 @@
 </offer>
 <offer id="HT25294" available="true">
 <stock_quantity>12</stock_quantity>
-<price>2317.00</price>
+<price>2409.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>112986</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_964bd7f6-5c0f-11e8-a892-8c89a59571bd.jpg</picture>
@@ -81089,7 +81091,7 @@
 </offer>
 <offer id="HT25295" available="true">
 <stock_quantity>7</stock_quantity>
-<price>3256.00</price>
+<price>3369.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>112986</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_41df0236-6375-11e8-a892-8c89a59571bd.jpg</picture>
@@ -81119,7 +81121,7 @@
 </offer>
 <offer id="HT25296" available="true">
 <stock_quantity>12</stock_quantity>
-<price>3402.00</price>
+<price>3508.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>112986</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/000001357_131.png</picture>
@@ -81261,7 +81263,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT26196" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>22838.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4631256</categoryId>
@@ -81417,7 +81419,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT26385" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>576.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4632103</categoryId>
@@ -82274,7 +82276,7 @@
 </offer>
 <offer id="HT28041" available="true">
 <stock_quantity>3</stock_quantity>
-<price>1814.00</price>
+<price>1919.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000007743_2341325.jpg</picture>
@@ -82299,7 +82301,7 @@
 </offer>
 <offer id="HT28043" available="true">
 <stock_quantity>6</stock_quantity>
-<price>1827.00</price>
+<price>1847.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000007744_256054968.jpg</picture>
@@ -82323,7 +82325,7 @@
 </offer>
 <offer id="HT28086" available="true">
 <stock_quantity>4</stock_quantity>
-<price>1026.00</price>
+<price>1072.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80145</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000006682_2203840.jpg</picture>
@@ -82641,7 +82643,7 @@
 </offer>
 <offer id="HT29075" available="true">
 <stock_quantity>4</stock_quantity>
-<price>616.00</price>
+<price>649.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000000908_11139951.jpg</picture>
@@ -82666,7 +82668,7 @@
 </offer>
 <offer id="HT29092" available="true">
 <stock_quantity>6</stock_quantity>
-<price>755.00</price>
+<price>795.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_200c9cb1-b1e6-11e9-ba49-8c89a59571bd.jpg</picture>
@@ -83714,7 +83716,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT30009" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>5486.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80153</categoryId>
@@ -84236,7 +84238,7 @@
 </offer>
 <offer id="HT30424" available="true">
 <stock_quantity>5</stock_quantity>
-<price>788.00</price>
+<price>834.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000011859_RKT%2075-S.jpg</picture>
@@ -84261,8 +84263,8 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT30426" available="true">
-<stock_quantity>3</stock_quantity>
-<price>973.00</price>
+<stock_quantity>2</stock_quantity>
+<price>1039.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000011861_5008802446_w640_h2048.jpg</picture>
@@ -84291,7 +84293,7 @@
 </offer>
 <offer id="HT30427" available="true">
 <stock_quantity>8</stock_quantity>
-<price>768.00</price>
+<price>795.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000011862_5008816995_w640_h640_5008816995.jpg</picture>
@@ -84377,7 +84379,7 @@
 <param name="Матеріал корпусу">Тканина</param>
 </offer>
 <offer id="HT30476" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>312.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4626138</categoryId>
@@ -84582,7 +84584,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT30580" available="true">
-<stock_quantity>7</stock_quantity>
+<stock_quantity>8</stock_quantity>
 <price>33313.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80123</categoryId>
@@ -84869,7 +84871,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT30623" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>1853.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81667</categoryId>
@@ -84926,7 +84928,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT30630" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>2773.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80176</categoryId>
@@ -85046,32 +85048,6 @@
 <param name="Колір">Металік</param>
 <param name="Призначення">Побутове</param>
 <param name="Матеріал корпусу">Нержавіюча сталь</param>
-<param name="Гарантія">12 місяців</param>
-</offer>
-<offer id="HT30637" available="true">
-<stock_quantity>1</stock_quantity>
-<price>4282.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>4631249</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_2d4f6056-795e-11ee-8a57-dc4a3e701323.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000012077_2172344_1.jpeg</picture>
-<vendor>ASTOR</vendor>
-<article>ZW17050BG</article>
-<name>Пылесос ASTOR ZW17050BG (ZW17050BG)</name>
-<name_ua>Порохотяг ASTOR ZW17050BG (ZW17050BG)</name_ua>
-<description><![CDATA[<p>Пылесос безмешковый Astor ZW-17050 BG - это пылесос, который предназначен для сухой уборки твердых полов, ковровых покрытий, мягкой мебели, текстиля и труднодоступных мест.</p><ul><li>Очищает ковры, пол, мебель от основных возбудителей аллергии - пыли, пыльцы и клещей.</li><li>Конструкция пылесборника предотвращает контакт с пылью при его очистке.</li><li>Разработан с технологией CycloneTurboForce, которая обеспечивает высокую мощность всасывания в течение всей уборки, независимо от количества мусора, накопившегося в пылесборнике.</li><li>Укомплектован турбощеткой, которая удаляет на 35% больше волос, шерсти и пыли.</li></ul>]]></description>
-<description_ua><![CDATA[<p>Пилосос безмішковий Astor ZW-17050 BG - це пилосос, який призначений для сухого прибирання твердих підлог, килимових покриттів, м'яких меблів, текстилю та важкодоступних місць.</p><ul><li>Очищає килими, підлогу, меблі від основних збудників алергії - пилу, пилку і кліщів.</li><li>Конструкція пилозбірника запобігає контакт з пилом при його очищенні.</li><li>Розроблений з технологією CycloneTurboForce, яка забезпечує високу потужність всмоктування протягом усього прибирання, незалежно від кількості сміття, що нагромадилося в пилозбірнику.</li><li>Укомплектований турбощіткою що видаляє на 35% більше волосся, вовни і пилу.</li></ul>]]></description_ua>
-<param name="Тип">Порохотяг</param>
-<param name="Колір">Сірий з чорним</param>
-<param name="Призначення">Побутове</param>
-<param name="Споживана потужність">2000 Вт</param>
-<param name="Живлення">від мережі</param>
-<param name="Матеріал корпусу">Пластик</param>
-<param name="Кількість насадок">3</param>
-<param name="Тип пилососа">Контейнерного типу (без мішка)</param>
-<param name="Вид прибирання">Сухе</param>
-<param name="Об`єм пилозбірника">2,5 л</param>
-<param name="Потужність всмоктування">360 Вт</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT30641" available="true">
@@ -85524,7 +85500,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT30822" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>3640.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4626766</categoryId>
@@ -85710,7 +85686,7 @@
 </offer>
 <offer id="HT30912" available="true">
 <stock_quantity>6</stock_quantity>
-<price>636.00</price>
+<price>682.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000012347_RKT90-G-1.jpg</picture>
@@ -85738,7 +85714,7 @@
 </offer>
 <offer id="HT30913" available="true">
 <stock_quantity>4</stock_quantity>
-<price>669.00</price>
+<price>781.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80145</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000012349__toster-rotex-rtm121-b.jpg</picture>
@@ -85767,7 +85743,7 @@
 </offer>
 <offer id="HT30914" available="true">
 <stock_quantity>8</stock_quantity>
-<price>656.00</price>
+<price>702.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000012348_RKT91-GS-1.jpg</picture>
@@ -85938,7 +85914,7 @@
 </offer>
 <offer id="HT31035" available="true">
 <stock_quantity>6</stock_quantity>
-<price>444.00</price>
+<price>477.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81232</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000012470_382894321.jpg</picture>
@@ -86141,7 +86117,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT31318" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>5963.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80176</categoryId>
@@ -86510,30 +86486,6 @@
 <param name="Матеріал корпусу">Нержавіюча сталь + пластик</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
-<offer id="HT31419" available="true">
-<stock_quantity>1</stock_quantity>
-<price>3276.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80176</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000012856_417264061.jpg</picture>
-<vendor>Zelmer</vendor>
-<article>ZMM3511B</article>
-<name>Мясорубка Zelmer ZMM3511B (ZMM3511B)</name>
-<name_ua>М`ясорубка Zelmer ZMM3511B (ZMM3511B)</name_ua>
-<description><![CDATA[<p>Электрическая мясорубка Zelmer ZMM 3511B - это надежный помощник на каждой кухне, который отвечает требованиям современных хозяек. Благодаря мощному двигателю мощностью 1500 Вт и производительности до 2 кг/мин эта мясорубка легко справится с переработкой любых видов мяса. Модель оснащена двусторонним ножом №5 и двумя решетками из нержавеющей стали, которые обеспечивают качественное и равномерное перемалывание продукта. Функция реверса позволяет легко удалять застрявшие кусочки мяса, обеспечивая бесперебойную работу устройства. Мясорубка от Zelmer также комплектуется дополнительными насадками: насадкой для колбасы и лотком для подачи мяса, что делает процесс приготовления колбасы или формирования фарша еще удобнее и быстрее. Толкатель, входящий в комплект, обеспечивает безопасную подачу продукта в процессе перемалывания. Муфта для предотвращения повреждения двигателя обеспечивает долговечность и надежность устройства. Электрическая мясорубка Zelmer ZMM 3511B - это оптимальный выбор для тех, кто ценит качество, функциональность и долговечность в одном устройстве.</p>]]></description>
-<description_ua><![CDATA[<p>Електрична м'ясорубка Zelmer ZMM 3511B - це надійний помічник в кожній кухні, який відповідає вимогам сучасних господинь. Завдяки потужному двигуну з потужністю 1500 Вт та продуктивності до 2 кг/хв, ця м'ясорубка легко впорається з переробкою будь-яких видів м'яса. Модель оснащена двостороннім ножем №5 та двома решітками з нержавіючої сталі, що забезпечують якісне та рівномірне перемелювання продукту. Функція реверсу дозволяє легко видаляти застряглі шматочки м'яса, забезпечуючи безперебійну роботу пристрою. М'ясорубка від Zelmer також комплектується додатковими насадками: насадкою для ковбаси та лотком для подачі м'яса, що робить процес приготування ковбаси або формування фаршу ще зручнішим та швидшим. Штовхач, входить до комплекту, забезпечує безпечну подачу продукту у процесі перемелювання. Муфта для запобігання пошкодження двигуна забезпечує довговічність та надійність пристрою. Електрична м'ясорубка Zelmer ZMM 3511B - це оптимальний вибір для тих, хто цінує якість, функціональність та довговічність в одному пристрої.</p>]]></description_ua>
-<param name="Тип">М`ясорубка</param>
-<param name="Колір">Білий</param>
-<param name="Призначення">Побутове</param>
-<param name="Споживана потужність">1500 Вт</param>
-<param name="Продуктивність">2 кг/хв</param>
-<param name="Матеріал корпусу">Пластик</param>
-<param name="Насадка для ковбас">Так</param>
-<param name="Реверс">Так</param>
-<param name="Тип ножа">Двосторонній</param>
-<param name="Вага">2.9 кг</param>
-<param name="Гарантія">24 місяці</param>
-</offer>
 <offer id="HT31420" available="true">
 <stock_quantity>1</stock_quantity>
 <price>8057.00</price>
@@ -86565,7 +86517,7 @@
 </offer>
 <offer id="HT31433" available="true">
 <stock_quantity>6</stock_quantity>
-<price>788.00</price>
+<price>702.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80145</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_2b81d4fa-f715-11ee-8a5d-dc4a3e701323.jpg</picture>
@@ -86652,7 +86604,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT31522" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>16244.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -86988,7 +86940,7 @@
 </offer>
 <offer id="HT31802" available="true">
 <stock_quantity>6</stock_quantity>
-<price>3640.00</price>
+<price>3719.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>112986</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000013239_444673144.jpg</picture>
@@ -87020,7 +86972,7 @@
 </offer>
 <offer id="HT31803" available="true">
 <stock_quantity>24</stock_quantity>
-<price>424.00</price>
+<price>437.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000013240_444187331.jpg</picture>
@@ -87133,7 +87085,7 @@
 </offer>
 <offer id="HT31897" available="true">
 <stock_quantity>2</stock_quantity>
-<price>1145.00</price>
+<price>1364.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80155</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000013334_428747722.jpg</picture>
@@ -87230,7 +87182,7 @@
 </offer>
 <offer id="HT31927" available="true">
 <stock_quantity>6</stock_quantity>
-<price>986.00</price>
+<price>1106.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000013365_RKT85-GS%20Smart.jpg</picture>
@@ -87260,7 +87212,7 @@
 </offer>
 <offer id="HT31928" available="true">
 <stock_quantity>8</stock_quantity>
-<price>1145.00</price>
+<price>1258.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000013363_RKT86-GB-Smart-2.jpg</picture>
@@ -87310,7 +87262,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT31944" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>31688.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80125</categoryId>
@@ -88278,7 +88230,7 @@
 </offer>
 <offer id="HT32092" available="true">
 <stock_quantity>8</stock_quantity>
-<price>450.00</price>
+<price>464.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81227</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000013529_auto.jpg</picture>
@@ -88927,7 +88879,7 @@
 </offer>
 <offer id="HT32253" available="true">
 <stock_quantity>3</stock_quantity>
-<price>1721.00</price>
+<price>1781.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80156</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000013690_RHM500-S-MasterCream-1.jpg</picture>
@@ -90959,7 +90911,7 @@
 </offer>
 <offer id="HT33064" available="true">
 <stock_quantity>4</stock_quantity>
-<price>722.00</price>
+<price>828.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81227</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000014501_RFF186-V-FutureCare-1.jpg</picture>
@@ -91141,6 +91093,24 @@
 <param name="Призначення">Побутове</param>
 <param name="Матеріал корпусу">Нержавіюча сталь</param>
 <param name="Діаметр">16 см, 20 см</param>
+<param name="Гарантія">12 місяців</param>
+</offer>
+<offer id="HT33177" available="true">
+<stock_quantity>1</stock_quantity>
+<price>2667.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>4626754</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000014614_490433645.jpg</picture>
+<vendor>Maxmark</vendor>
+<article>MK-BL2608Y</article>
+<name>Набор посуды Maxmark MK-BL2608Y (MK-BL2608Y)</name>
+<name_ua>Набір посуду Maxmark MK-BL2608Y (MK-BL2608Y)</name_ua>
+<description><![CDATA[<p>Набор посуды MAXMARK MK-BL2608Y — это стильный и практичный комплект, который станет отличным дополнением к вашей кухне. В наборе 8 предметов, выполненных из высококачественной нержавеющей стали, что обеспечивает долговечность и устойчивость к коррозии. Посуда предназначена для использования на разных типах плит: газовых, электрических и индукционных, что делает ее универсальной в использовании. Комплект включает кастрюли разных размеров, что позволяет готовить блюда на любое количество порций. Кастрюля объемом 3 л (диаметр 20 см) и 4 л (диаметр 22 см), а также большая кастрюля на 5 л (диаметр 24 см) — идеально подходят для приготовления супов, каш, тушеных блюд и многого другого. Кроме того, набор содержит ковш объемом 1,5 л (диаметр 16 см), который пригодится для приготовления соусов или разогрева жидкостей. В комплект также входит сковорода диаметром 24 см с антипригарным мраморным покрытием, которое обеспечивает равномерное распределение тепла и позволяет готовить блюда без лишнего использования масла. Каждый предмет комплекта оснащен удобными стальными ручками, которые добавляют элегантности и обеспечивают комфорт при использовании. Крышки в наборе изготовлены из стекла и оснащены отверстием для пара, которое позволяет сохранять оптимальную температуру и предотвращает образование пара во время приготовления. Все элементы набора можно безопасно мыть в посудомоечной машине, что делает уход за ними еще более удобным. Набор посуды MAXMARK MK-BL2608Y сочетает в себе надежность, функциональность и стильный дизайн, который идеально подходит для современной кухни.</p>]]></description>
+<description_ua><![CDATA[<p>Набір посуду MAXMARK MK-BL2608Y — це стильний і практичний комплект, який стане чудовим доповненням до вашої кухні. У наборі 8 предметів, виконаних з високоякісної нержавіючої сталі, що забезпечує довговічність і стійкість до корозії. Посуд призначений для використання на різних типах плит: газових, електричних та індукційних, що робить його універсальним у використанні. Комплект включає каструлі різних розмірів, що дозволяє готувати страви на будь-яку кількість порцій. Каструля об'ємом 3 л (діаметр 20 см) і 4 л (діаметр 22 см), а також більша каструля на 5 л (діаметр 24 см) — ідеально підходять для приготування супів, каш, тушкованих страв і багато іншого. Крім того, набір містить ківш об'ємом 1,5 л (діаметр 16 см), який стане в пригоді для приготування соусів або розігріву рідин. У комплект також входить сковорода діаметром 24 см з антипригарним мармуровим покриттям, що забезпечує рівномірний розподіл тепла і дозволяє готувати страви без зайвого використання олії. Кожен предмет комплекту оснащений зручними сталевими ручками, що додають елегантності і забезпечують комфорт при використанні. Кришки у наборі виготовлені зі скла і оснащені отвором для пари, що дозволяє зберігати оптимальну температуру та запобігає утворенню пари під час приготування. Всі елементи набору можна безпечно мити в посудомийній машині, що робить догляд за ними ще більш зручним. Набір посуду MAXMARK MK-BL2608Y поєднує у собі надійність, функціональність і стильний дизайн, що ідеально підходить для сучасної кухні.</p>]]></description_ua>
+<param name="Тип">Набір посуду</param>
+<param name="Колір">Нержавіюча сталь</param>
+<param name="Призначення">Побутове</param>
+<param name="Матеріал корпусу">Нержавіюча сталь</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT33178" available="true">
@@ -92999,7 +92969,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT33723" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>2747.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4631249</categoryId>
@@ -93150,8 +93120,8 @@
 <param name="Гарантія">5 років</param>
 </offer>
 <offer id="HT33736" available="true">
-<stock_quantity>12</stock_quantity>
-<price>450.00</price>
+<stock_quantity>10</stock_quantity>
+<price>543.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000151751.jpg</picture>
@@ -93175,7 +93145,7 @@
 </offer>
 <offer id="HT33737" available="true">
 <stock_quantity>4</stock_quantity>
-<price>940.00</price>
+<price>861.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000151742.jpg</picture>
@@ -93646,7 +93616,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT33854" available="true">
-<stock_quantity>7</stock_quantity>
+<stock_quantity>6</stock_quantity>
 <price>5438.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80131</categoryId>
@@ -93766,7 +93736,7 @@
 <param name="Розмір">41 х 7 х 6,3 см</param>
 </offer>
 <offer id="HT33903" available="true">
-<stock_quantity>10</stock_quantity>
+<stock_quantity>9</stock_quantity>
 <price>2310.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81229</categoryId>
@@ -94418,7 +94388,7 @@
 </offer>
 <offer id="HT34084" available="true">
 <stock_quantity>9</stock_quantity>
-<price>484.00</price>
+<price>457.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81232</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000155371.jpg</picture>
@@ -94441,7 +94411,7 @@
 </offer>
 <offer id="HT34086" available="true">
 <stock_quantity>6</stock_quantity>
-<price>523.00</price>
+<price>543.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81232</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000155392.jpg</picture>
@@ -94938,7 +94908,7 @@
 </offer>
 <offer id="HT34215" available="true">
 <stock_quantity>6</stock_quantity>
-<price>2634.00</price>
+<price>2786.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81089</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000156781.jpg</picture>
@@ -95059,7 +95029,7 @@
 </offer>
 <offer id="HT34239" available="true">
 <stock_quantity>7</stock_quantity>
-<price>3481.00</price>
+<price>3680.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81089</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000157040.jpg</picture>
@@ -95090,7 +95060,7 @@
 </offer>
 <offer id="HT34240" available="true">
 <stock_quantity>12</stock_quantity>
-<price>3402.00</price>
+<price>3600.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81089</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000157051.jpg</picture>
@@ -95119,7 +95089,7 @@
 </offer>
 <offer id="HT34241" available="true">
 <stock_quantity>8</stock_quantity>
-<price>4249.00</price>
+<price>4262.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81089</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000157061.jpg</picture>
@@ -95263,7 +95233,7 @@
 </offer>
 <offer id="HT34276" available="true">
 <stock_quantity>6</stock_quantity>
-<price>391.00</price>
+<price>358.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80148</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000157531.jpg</picture>
@@ -95596,7 +95566,7 @@
 </offer>
 <offer id="HT34339" available="true">
 <stock_quantity>6</stock_quantity>
-<price>550.00</price>
+<price>576.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81232</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000158142.jpg</picture>
@@ -95622,7 +95592,7 @@
 </offer>
 <offer id="HT34341" available="true">
 <stock_quantity>8</stock_quantity>
-<price>775.00</price>
+<price>728.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000158133.jpg</picture>
@@ -96142,28 +96112,6 @@
 <param name="Кількість порцій за одне завантаження">2</param>
 <param name="Кількість температурних режимів">4</param>
 <param name="Гарантія">24 місяці</param>
-</offer>
-<offer id="HT34427" available="true">
-<stock_quantity>1</stock_quantity>
-<price>814.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80145</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000159062.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000159063.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000159064.jpg</picture>
-<vendor>KUMTEL</vendor>
-<article>HTS-101 Black</article>
-<name>Тостер KUMTEL HTS-101 Black (HTS-101 Black)</name>
-<name_ua>Тостер KUMTEL HTS-101 Black (HTS-101 Black)</name_ua>
-<description><![CDATA[<p>Тостер, мощность 500 Вт, механическое управление, световой индикатор готовности к работе, автоматический выброс тоста, отсек для шнура, цвет - черный.</p>]]></description>
-<description_ua><![CDATA[<p>Тостер, потужність 500 Вт, механічне управління, світловий індикатор готовності до роботи, автоматичний викид тосту, відсік для шнура, колір - чорний.</p>]]></description_ua>
-<param name="Тип">Тостер</param>
-<param name="Колір">Чорний</param>
-<param name="Кількість порцій за одне завантаження">1</param>
-<param name="Кількість температурних режимів">5</param>
-<param name="Потужність">500 Вт</param>
-<param name="Розмір">16 х 27 х 10 см</param>
-<param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT34428" available="true">
 <stock_quantity>4</stock_quantity>
@@ -96778,7 +96726,7 @@
 </offer>
 <offer id="HT34715" available="true">
 <stock_quantity>6</stock_quantity>
-<price>1820.00</price>
+<price>1853.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000162071.jpg</picture>
@@ -97113,7 +97061,7 @@
 </offer>
 <offer id="HT34780" available="true">
 <stock_quantity>3</stock_quantity>
-<price>4824.00</price>
+<price>4977.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81089</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000162920.jpg</picture>
@@ -97198,30 +97146,6 @@
 <param name="Тип">Пральний гель</param>
 <param name="Об`єм">4.5 л</param>
 <param name="Призначення">Для пральних машин</param>
-</offer>
-<offer id="HT34839" available="true">
-<stock_quantity>4</stock_quantity>
-<price>4586.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80142</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000163623.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000163622.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000163624.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000163625.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000163627.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000163628.jpg</picture>
-<vendor>Rotex</vendor>
-<article>ROT455-B2G</article>
-<name>Духовка Rotex ROT455-B2G EUROSTANDART (ROT455-B2G)</name>
-<name_ua>Духовка Rotex ROT455-B2G EUROSTANDART (ROT455-B2G)</name_ua>
-<description><![CDATA[<p>Устройство оснащено просторной камерой, что позволяет легко готовить как повседневные, так и праздничные блюда. Множественные режимы нагрева обеспечивают равномерное пропекание, запекание и подрумянивание. Удобные поворотные переключатели, а также встроенный таймер помогают полностью контролировать процесс приготовления.45 литровая печка мощностью 2200Вт. Механическое управление с 4 режимами работы. Встроенная функция конвекции. Таймер на 120 мин. Добавлена книга с 50 рецептами. Цвет: черный.</p>]]></description>
-<description_ua><![CDATA[<p>Пристрій оснащений просторою камерою, що дозволяє легко готувати як повсякденні, так і святкові страви. Множинні режими нагріву забезпечують рівномірне пропікання, запікання та підрум’янення. Зручні поворотні перемикачі, а також вбудований таймер допомагають повністю контролювати процес приготування.45 літрова пічка потужністю 2200Вт. Механічне управління з 4 режимами роботи. Вбудована функція конвекції. Таймер на 120 хв. Додано книгу з 50 рецептами. Колір: чорний.</p>]]></description_ua>
-<param name="Тип">Духовка</param>
-<param name="Колір">Чорний</param>
-<param name="Об`єм">45 л</param>
-<param name="Керування">Механічне</param>
-<param name="Потужність">2200 Вт</param>
-<param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT34856" available="true">
 <stock_quantity>9</stock_quantity>
@@ -97360,7 +97284,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT34890" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>484.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -97761,7 +97685,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT34978" available="true">
-<stock_quantity>15</stock_quantity>
+<stock_quantity>13</stock_quantity>
 <price>20044.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -98058,7 +97982,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35020" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>13207.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80131</categoryId>
@@ -98205,7 +98129,7 @@
 </offer>
 <offer id="HT35045" available="true">
 <stock_quantity>2</stock_quantity>
-<price>1681.00</price>
+<price>1787.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80161</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000167411.jpg</picture>
@@ -98459,7 +98383,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35083" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>9</stock_quantity>
 <price>497.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81667</categoryId>
@@ -99806,8 +99730,8 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35273" available="true">
-<stock_quantity>10</stock_quantity>
-<price>3104.00</price>
+<stock_quantity>9</stock_quantity>
+<price>3223.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80155</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171891.jpg</picture>
@@ -99835,8 +99759,8 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35275" available="true">
-<stock_quantity>8</stock_quantity>
-<price>3905.00</price>
+<stock_quantity>7</stock_quantity>
+<price>4335.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81089</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171881.jpg</picture>
@@ -99950,8 +99874,8 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35284" available="true">
-<stock_quantity>12</stock_quantity>
-<price>450.00</price>
+<stock_quantity>10</stock_quantity>
+<price>543.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171912.jpg</picture>
@@ -99976,7 +99900,7 @@
 </offer>
 <offer id="HT35285" available="true">
 <stock_quantity>13</stock_quantity>
-<price>450.00</price>
+<price>543.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171922.jpg</picture>
@@ -100271,7 +100195,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35314" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>4858.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4631249</categoryId>
@@ -100443,7 +100367,7 @@
 </offer>
 <offer id="HT35334" available="true">
 <stock_quantity>8</stock_quantity>
-<price>4328.00</price>
+<price>4335.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81089</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171871.jpg</picture>
@@ -101676,7 +101600,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35406" available="true">
-<stock_quantity>18</stock_quantity>
+<stock_quantity>17</stock_quantity>
 <price>576.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80161</categoryId>
@@ -102458,7 +102382,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35453" available="true">
-<stock_quantity>92</stock_quantity>
+<stock_quantity>91</stock_quantity>
 <price>285.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4672913</categoryId>
@@ -102678,7 +102602,7 @@
 </offer>
 <offer id="HT35477" available="true">
 <stock_quantity>4</stock_quantity>
-<price>1873.00</price>
+<price>1999.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81227</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000175211.jpg</picture>
@@ -102702,7 +102626,7 @@
 </offer>
 <offer id="HT35478" available="true">
 <stock_quantity>6</stock_quantity>
-<price>1165.00</price>
+<price>1377.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81227</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000175231.jpg</picture>
@@ -102812,7 +102736,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35491" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>1159.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80155</categoryId>
@@ -102841,7 +102765,7 @@
 </offer>
 <offer id="HT35493" available="true">
 <stock_quantity>8</stock_quantity>
-<price>1476.00</price>
+<price>1536.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80155</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000175151.jpg</picture>
@@ -102897,7 +102821,7 @@
 </offer>
 <offer id="HT35496" available="true">
 <stock_quantity>6</stock_quantity>
-<price>623.00</price>
+<price>709.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81226</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000175201.jpg</picture>
@@ -103556,8 +103480,8 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35605" available="true">
-<stock_quantity>7</stock_quantity>
-<price>1668.00</price>
+<stock_quantity>6</stock_quantity>
+<price>1853.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80155</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000175161.jpg</picture>
@@ -103881,8 +103805,8 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35651" available="true">
-<stock_quantity>4</stock_quantity>
-<price>662.00</price>
+<stock_quantity>2</stock_quantity>
+<price>748.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80143</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000177811.jpg</picture>
@@ -103903,8 +103827,8 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35654" available="true">
-<stock_quantity>7</stock_quantity>
-<price>4249.00</price>
+<stock_quantity>6</stock_quantity>
+<price>4255.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81089</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000177001.jpg</picture>
@@ -104240,7 +104164,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35685" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>2885.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80140</categoryId>
@@ -104481,7 +104405,7 @@
 </offer>
 <offer id="HT35715" available="true">
 <stock_quantity>4</stock_quantity>
-<price>232.00</price>
+<price>239.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4660433</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000178621.jpg</picture>
@@ -105523,7 +105447,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35809" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>35750.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80125</categoryId>
@@ -105752,7 +105676,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35820" available="true">
-<stock_quantity>9</stock_quantity>
+<stock_quantity>8</stock_quantity>
 <price>11000.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80131</categoryId>
@@ -105785,7 +105709,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35824" available="true">
-<stock_quantity>31</stock_quantity>
+<stock_quantity>30</stock_quantity>
 <price>17563.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -106207,7 +106131,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35865" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>10200.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80225</categoryId>
@@ -106596,8 +106520,8 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT35921" available="true">
-<stock_quantity>9</stock_quantity>
-<price>3289.00</price>
+<stock_quantity>10</stock_quantity>
+<price>3408.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80155</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000181921.jpg</picture>
@@ -107071,7 +106995,7 @@
 </offer>
 <offer id="HT35977" available="true">
 <stock_quantity>4</stock_quantity>
-<price>722.00</price>
+<price>742.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80156</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000179601.jpg</picture>
@@ -107871,7 +107795,7 @@
 </offer>
 <offer id="HT36050" available="true">
 <stock_quantity>6</stock_quantity>
-<price>609.00</price>
+<price>642.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80145</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000184931.jpg</picture>
@@ -107946,7 +107870,7 @@
 </offer>
 <offer id="HT36053" available="true">
 <stock_quantity>5</stock_quantity>
-<price>2819.00</price>
+<price>2654.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80180</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000184253.jpg</picture>
@@ -107970,7 +107894,7 @@
 </offer>
 <offer id="HT36054" available="true">
 <stock_quantity>3</stock_quantity>
-<price>3091.00</price>
+<price>2886.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80180</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000184263.jpg</picture>
@@ -107994,7 +107918,7 @@
 </offer>
 <offer id="HT36055" available="true">
 <stock_quantity>4</stock_quantity>
-<price>345.00</price>
+<price>384.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80148</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000184941.jpg</picture>
@@ -108840,6 +108764,31 @@
 <param name="Глибина">60 см</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
+<offer id="HT36121" available="true">
+<stock_quantity>1</stock_quantity>
+<price>10057.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>80122</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000186892.jpg</picture>
+<vendor>MEDISON</vendor>
+<article>GG 5577 BL</article>
+<name>Плита газовая MEDISON GG 5577 BL (GG 5577 BL)</name>
+<name_ua>Плита газова MEDISON GG 5577 BL (GG 5577 BL)</name_ua>
+<description><![CDATA[<p>Газовая плита Medison GG5577BL – это надежное и функциональное решение для вашей кухни, которое обеспечивает быстрое и эффективное приготовление разнообразных блюд.</p><ul><li>Она идеально подходит для ежедневного использования, сочетая в себе современный дизайн и высокую производительность.</li><li>Ключевые преимущества: Эффективное приготовление: Быстрый нагрев и точный контроль температуры.</li><li>Современный дизайн: Элегантный вид, который гармонично впишется в любой интерьер.</li><li>Простота в уходе: Легко очищаемые поверхности.</li><li>Долговечность: Высококачественные материалы обеспечивают длительный срок службы.</li><li>Удобство: Эргономичные ручки и интуитивно понятное управление.</li><li>Технические характеристики: Тип: Газовая плита Количество конфорок: 4Тип варочной поверхности: Эмалированная сталь Тип духовки: Газовая Управление: Механическое Цвет: Черный.</li></ul><p>Размеры (Вх Шх Г): 85 x 50 x 55 см (ориентировочно)Комплектация: Газовая плита Medison GG5577BLПротивень для выпекания Решетка для духовки Инструкция по эксплуатации Состояние товара: Новый Выбирая газовую плиту Medison GG5577BL, вы получаете надежного помощника на кухне, который будет служить вам долгие годы, обеспечивая комфорт и практичность в приготовлении любимых блюд.</p>]]></description>
+<description_ua><![CDATA[<p>Газова плита Medison GG5577BL – це надійне та функціональне рішення для вашої кухні, що забезпечує швидке та ефективне приготування різноманітних страв.</p><ul><li>Вона ідеально підходить для щоденного використання, поєднуючи в собі сучасний дизайн та високу продуктивність.</li><li>Ключові переваги: Ефективне приготування: Швидкий нагрів та точний контроль температури.</li><li>Сучасний дизайн: Елегантний вигляд, що гармонійно впишеться в будь-який інтер'єр.</li><li>Простота у догляді: Легко очищувані поверхні.</li><li>Довговічність: Високоякісні матеріали забезпечують тривалий термін служби.</li><li>Зручність: Ергономічні ручки та інтуїтивно зрозуміле керування.</li><li>Технічні характеристики: Тип: Газова плита Кількість конфорок: 4Тип варильної поверхні: Емальована сталь Тип духовки: Газова Керування: Механічне Колір: Чорний.</li></ul><p>Розміри (Вх Шх Г): 85 x 50 x 55 см (орієнтовно)Комплектація: Газова плита Medison GG5577BLДеко для випікання Решітка для духовки Інструкція з експлуатації Стан товару: Новий Обираючи газову плиту Medison GG5577BL, ви отримуєте надійного помічника на кухні, який служитиме вам довгі роки, забезпечуючи комфорт та практичність у приготуванні улюблених страв.</p>]]></description_ua>
+<param name="Тип">Плита газова</param>
+<param name="Колір">Чорний</param>
+<param name="Ширина">50 см</param>
+<param name="Керування">Механічне</param>
+<param name="Об&apos;єм духовки">54 л</param>
+<param name="Тип духової шафи">Газова</param>
+<param name="Тип варильної панелі">Газова</param>
+<param name="Газ-контроль конфорок">Так</param>
+<param name="Кількість конфорок">4</param>
+<param name="Матеріал решіток">Емальована сталь</param>
+<param name="Висота">85 см</param>
+<param name="Гарантія">12 місяців</param>
+</offer>
 <offer id="HT36128" available="true">
 <stock_quantity>5</stock_quantity>
 <price>17275.00</price>
@@ -108871,7 +108820,7 @@
 </offer>
 <offer id="HT36133" available="true">
 <stock_quantity>6</stock_quantity>
-<price>609.00</price>
+<price>636.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80145</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000186791.jpg</picture>
@@ -109301,34 +109250,6 @@
 <param name="Вага">1,5 кг</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
-<offer id="HT36180" available="true">
-<stock_quantity>1</stock_quantity>
-<price>11850.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80123</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000188081.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000188082.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000188083.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000188084.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000188085.jpg</picture>
-<vendor>Candy</vendor>
-<article>CP 6E51LW</article>
-<name>Посудомоечная машина Candy CP 6E51LW (CP 6E51LW)</name>
-<name_ua>Посудомийна машина Candy CP 6E51LW (CP 6E51LW)</name_ua>
-<description><![CDATA[<p>Быстрая Небольшая настольная посудомоечная машина, которая станет идеальным решением, если вам сложно использовать большую посудомоечную машину. Ее небольшие размеры идеально впишутся в самое маленькое кухонное пространство.</p><ul><li>Она была усовершенствована, чтобы стать более эффективной и умной, и оснащена рядом быстрых циклов и функций, призванных упростить вашу повседневную жизнь.</li><li>Мытье и сушка за 35 минут Посудомойка может вымыть и высушить ежедневную загрузку посуды всего за 35 минут: самый быстрый цикл мытья и сушки на рынке.</li><li>Детальный дизайн Новый держатель Maxi-Ladle разработан для идеальной фиксации ножей для хлеба, половников и других длинных предметов.</li><li>Экспресс-режим Сделайте вашу жизнь быстрее и проще.</li></ul><ul><li>Выберите опцию Express и сократите время выбранной программы на 10%.</li><li>Сокращение потребления энергии и воды Вам больше не придется беспокоиться о том, что вы не можете полностью загрузить стиральную машину.</li></ul><ul><li>Выбрав опцию "Половинная загрузка", вы сократите потребление энергии и воды на 10% без ущерба для производительности.</li><li>Возможность переноса заданий на 24 часа Позволяет отложить время начала цикла мытья.</li></ul><ul><li>Таким образом, вы можете установить программу на запуск через 1-24 часа.</li><li>Впишется даже в самую маленькую кухню Новая посудомоечная машина Candy - идеальное решение для самых маленьких кухонных помещений: она вмещает до 30 бокалов, 28 десертных тарелок, всегда обеспечивая отличные результаты очистки.</li></ul>]]></description>
-<description_ua><![CDATA[<p>Швидка Невелика настільна посудомийна машина, яка стане ідеальним рішенням, якщо вам складно використовувати велику посудомийну машину. Її невеликі розміри ідеально впишуться в найменший кухонний простір.</p><ul><li>Вона була вдосконалена, щоб стати більш ефективною і розумною, і оснащена низкою швидких циклів і функцій, покликаних спростити ваше повсякденне життя.</li><li>Миття та сушіння за 35 хвилин Посудомийка може вимити та висушити щоденне завантаження посуду всього за 35 хвилин: найшвидший цикл миття та сушіння на ринку.</li><li>Детальний дизайн Новий тримач Maxi-Ladle розроблено для ідеальної фіксації ножів для хліба, ополоників та інших довгих предметів.</li><li>Експрес-режим Зробіть ваше життя швидшим і простішим.</li></ul><ul><li>Виберіть опцію Express і скоротіть час обраної програми на 10%.</li><li>Скорочення споживання енергії та води Вам більше не доведеться турбуватися про те, що ви не можете повністю завантажити пральну машину.</li></ul><ul><li>Вибравши опцію "Половинне завантаження", ви скоротите споживання енергії та води на 10% без шкоди для продуктивності.</li><li>Можливість перенесення завдань на 24 години Дозволяє відкласти час початку циклу миття.</li></ul><ul><li>Таким чином, ви можете встановити програму на запуск через 1-24 години.</li><li>Впишеться навіть у найменшу кухню Нова посудомийна машина Candy - ідеальне рішення для найменших кухонних приміщень: вона вміщує до 30 келихів, 28 десертних тарілок, завжди забезпечуючи чудові результати очищення.</li></ul>]]></description_ua>
-<param name="Тип">Посудомийна машина</param>
-<param name="Колір">Білий</param>
-<param name="Ширина">55 см</param>
-<param name="Керування">Сенсорне</param>
-<param name="Кількість програм мийки">5</param>
-<param name="Місткість комплектів посуду">6</param>
-<param name="Тип посудомийки">Окремостояча</param>
-<param name="Вага">24 кг</param>
-<param name="Висота">58 см</param>
-<param name="Глибина">50 см</param>
-<param name="Гарантія">12 місяців</param>
-</offer>
 <offer id="HT36187" available="true">
 <stock_quantity>2</stock_quantity>
 <price>6669.00</price>
@@ -109586,7 +109507,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT36204" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>3038.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -109613,7 +109534,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT36207" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>4625.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80225</categoryId>
@@ -110429,7 +110350,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT36263" available="true">
-<stock_quantity>10</stock_quantity>
+<stock_quantity>8</stock_quantity>
 <price>29638.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80125</categoryId>
@@ -110761,7 +110682,7 @@
 </offer>
 <offer id="HT36311" available="true">
 <stock_quantity>5</stock_quantity>
-<price>345.00</price>
+<price>358.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80148</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000190781.jpg</picture>
@@ -110785,7 +110706,7 @@
 </offer>
 <offer id="HT36312" available="true">
 <stock_quantity>6</stock_quantity>
-<price>444.00</price>
+<price>477.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81232</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000189241.jpg</picture>
@@ -112066,41 +111987,6 @@
 <param name="Розмір">430 x 734 x 70 мм</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
-<offer id="HT36384" available="true">
-<stock_quantity>1</stock_quantity>
-<price>23750.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80037</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185071.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185075.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185073.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185074.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185076.jpg</picture>
-<vendor>LG</vendor>
-<article>43QNED80A6A</article>
-<name>Телевизор LG 43QNED80A6A (43QNED80A6A)</name>
-<name_ua>Телевізор LG 43QNED80A6A (43QNED80A6A)</name_ua>
-<description><![CDATA[<ul><li>Абсолютно новый уровень цвета с Dynamic QNED Color Уникальная новейшая технология LG с широким цветовым охватом, заменяющая Quantum Dot, обеспечивает улучшенную точность воспроизведения цветов.</li><li>MiniLED с технологией точечного затемнения MiniLED на базе нового процессора alpha с технологией искусственного интеллекта обеспечивает чрезвычайно четкий контраст и реалистичную детализацию на LG QNED evo.</li><li>Более умный и быстрый новый процессор alpha с технологией искусственного интеллекта — результат десятилетия инноваций Искусственный интеллект нашего процессора распознаёт жанр контента и на основе этого автоматически подбирает оптимальные настройки изображения для лучшей глубины и детализации AI Picture Pro оживляет каждый кадр AI Super Upscaling и Dynamic Tone Mapping Pro анализируют элементы каждого кадра, чтобы повысить разрешение, яркость, глубину и чёткость.</li><li>Следующее поколение телевизоров LG с технологией искусственного интеллекта Пульт AI Magic Remote дополняет опыт использования искусственным интеллектом Легко управляйте телевизором с помощью пульта AI Magic Remote — никаких дополнительных устройств не нужно!</li></ul><ul><li>Благодаря датчику движения и колесику прокрутки вы можете наводить и кликать, как воздушной мышью, или просто использовать голосовые команды.</li><li>AI Voice IDТехнология LG Идентификации голоса ИИ распознает уникальный голос каждого пользователя и мгновенно предлагает персонализированные рекомендации.</li><li>Умный поиск с ИИСпросите свой телевизор о чем угодно.</li></ul><p>Встроенный искусственный интеллект распознает ваш голос и быстро дает персонализированные рекомендации на ваши запросы. Вы также можете получить дополнительные результаты и решения с помощью Microsoft Copilot.</p>]]></description>
-<description_ua><![CDATA[<ul><li>Абсолютно новий рівень кольору з Dynamic QNED Color Унікальна новітня технологія LG з широким колірним охопленням, що замінює Quantum Dot, забезпечує покращену точність відтворення кольорів.</li><li>MiniLED з технологією точкового затемнення MiniLED на базі нового процесора alpha з технологією штучного інтелекту забезпечує надзвичайно чіткий контраст і реалістичну деталізацію на LG QNED evo.</li><li>Розумніший і швидший новий процесор alpha з технологією штучного інтелекту — результат десятиріччя інновацій Штучний інтелект нашого процесора розпізнає жанр контенту та на основі цього автоматично підбирає оптимальні налаштування зображення для кращої глибини й деталізації AI Picture Pro оживляє кожен кадр AI Super Upscaling і Dynamic Tone Mapping Pro аналізують елементи кожного кадру, щоб підвищити роздільну здатність, яскравість, глибину й чіткість.</li><li>Наступне покоління телевізорів LG з технологією штучного інтелекту Пульт AI Magic Remote доповнює досвід користування штучним інтелектом Легко керуйте телевізором за допомогою пульта AI Magic Remote — жодних додаткових пристроїв не потрібно!</li></ul><ul><li>Завдяки датчику руху та коліщатку прокрутки ви можете наводити й клацати, як повітряною мишею, або просто використовувати голосові команди.</li><li>AI Voice IDТехнологія LG Ідентифікації голосу ШІ розпізнає унікальний голос кожного користувача та миттєво пропонує персоналізовані рекомендації.</li><li>Розумний пошук з ШІЗапитайте свого телевізора будь-що.</li></ul><p>Вбудований штучний інтелект розпізнає ваш голос і швидко надає персоналізовані рекомендації на ваші запити. Ви також можете отримати додаткові результати та рішення за допомогою Microsoft Copilot.</p>]]></description_ua>
-<param name="Тип">Телевізор</param>
-<param name="Колір">Чорний</param>
-<param name="Bluetooth">Так</param>
-<param name="Wi-Fi">Так</param>
-<param name="Операційна система">WebOS</param>
-<param name="Роздільна здатність відео">4K (3840 x 2160)</param>
-<param name="DVB-C">Так</param>
-<param name="DVB-S2">Так</param>
-<param name="DVB-T2">Так</param>
-<param name="Smart-TV">Smart tv</param>
-<param name="Потужність динаміків">20 Вт</param>
-<param name="DVB-T">Так</param>
-<param name="Аналоговий">Так</param>
-<param name="Частота розгортки екрана">60 Гц</param>
-<param name="Діагональ екрана">43&quot;</param>
-<param name="Вага">9,7 кг</param>
-<param name="Розмір">565 х 968 х 29,7 мм</param>
-<param name="Гарантія">12 місяців</param>
-</offer>
 <offer id="HT36386" available="true">
 <stock_quantity>1</stock_quantity>
 <price>5000.00</price>
@@ -112467,7 +112353,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT36402" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>32657.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80125</categoryId>
@@ -112553,7 +112439,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT36405" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>3938.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80176</categoryId>
@@ -112660,7 +112546,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT36409" available="true">
-<stock_quantity>36</stock_quantity>
+<stock_quantity>35</stock_quantity>
 <price>675.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -113249,7 +113135,7 @@
 </offer>
 <offer id="HT4832" available="true">
 <stock_quantity>4</stock_quantity>
-<price>1170.00</price>
+<price>1158.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>268764</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000002037_754830.jpg</picture>
@@ -113383,7 +113269,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT5792" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>6050.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80131</categoryId>
@@ -113411,7 +113297,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT5793" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>5313.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80131</categoryId>
@@ -113442,7 +113328,7 @@
 </offer>
 <offer id="HT5831" available="true">
 <stock_quantity>6</stock_quantity>
-<price>821.00</price>
+<price>768.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80180</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000007101_2214870.jpg</picture>
@@ -113489,7 +113375,7 @@
 </offer>
 <offer id="HT6464" available="true">
 <stock_quantity>5</stock_quantity>
-<price>2224.00</price>
+<price>2489.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80176</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_e432e777-5478-11e8-b5a4-8c89a59571bd.jpg</picture>
@@ -113519,7 +113405,7 @@
 </offer>
 <offer id="HT6465" available="true">
 <stock_quantity>4</stock_quantity>
-<price>2978.00</price>
+<price>2687.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80176</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000000771_10934341.jpg</picture>
@@ -113552,7 +113438,7 @@
 </offer>
 <offer id="HT6466" available="true">
 <stock_quantity>3</stock_quantity>
-<price>3018.00</price>
+<price>3362.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80176</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000002292_17558483.jpg</picture>
@@ -113586,7 +113472,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT6507" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>4560.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80176</categoryId>
@@ -113643,7 +113529,7 @@
 </offer>
 <offer id="HT6889" available="true">
 <stock_quantity>12</stock_quantity>
-<price>2548.00</price>
+<price>2641.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>112986</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_7bcfe28b-f49c-11e9-b867-8c89a59571bd.jpg</picture>
@@ -113676,8 +113562,8 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT6890" available="true">
-<stock_quantity>16</stock_quantity>
-<price>1886.00</price>
+<stock_quantity>15</stock_quantity>
+<price>1939.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>112986</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_e578171d-6968-11e8-a892-8c89a59571bd.jpg</picture>
@@ -113711,7 +113597,7 @@
 </offer>
 <offer id="HT6930" available="true">
 <stock_quantity>10</stock_quantity>
-<price>3296.00</price>
+<price>3408.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>112986</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_70c4a625-5c0f-11e8-a892-8c89a59571bd.jpg</picture>
@@ -113741,7 +113627,7 @@
 </offer>
 <offer id="HT6934" available="true">
 <stock_quantity>12</stock_quantity>
-<price>3627.00</price>
+<price>3733.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>112986</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000001358_4660694.jpg</picture>
@@ -113915,8 +113801,8 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT9988" available="true">
-<stock_quantity>12</stock_quantity>
-<price>450.00</price>
+<stock_quantity>11</stock_quantity>
+<price>543.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000026811.jpg</picture>
