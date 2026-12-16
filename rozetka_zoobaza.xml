@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-16 16:07">
+<yml_catalog date="2026-12-16 18:50">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -50728,34 +50728,6 @@
 <param name="Серія">Halloween</param>
 <param name="EAN">9345719103460</param>
 </offer>
-<offer id="TX39348" available="true">
-<stock_quantity>1</stock_quantity>
-<price>1550.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>3935762</categoryId>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX39348-1.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX39348-2.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX39348-3.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX39348-4.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX39348-5.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX39348-6.jpg</picture>
-<vendor>Ruffwear</vendor>
-<article>39348</article>
-<name>Обувь для собак Ruffwear Summit Trex размер 4.4 см (44 мм) (39348)</name>
-<name_ua>Взуття для собак Ruffwear Summit Trex розмір 4.4 см (44 мм) (39348)</name_ua>
-<description><![CDATA[<p>Новая версия обуви Summit Trex стала еще более прочной и гибкой, при этом сохраняя высокий уровень защиты лап. Эти ботинки прекрасно подходят для ежедневных прогулок, защищая лапы от грязи, льда, соли и истирания.</p><p>Верх ботинок выполнен из водонепроницаемого полиэстера рипстоп, который предотвращает попадание влаги и мусора, а подошва, не оставляющая следов, обеспечивает отличное сцепление и защиту. Обновленная система фиксации с манжетой помогает обуви надежно сидеть на лапе, а застежка-липучка гарантирует плотное прилегание.</p><p><strong>Основные преимущества:</strong></p><p>Устойчивость к погодным условиям: Верх из легкого и прочного полиэстера защищает лапы в любых погодных условиях.</p><p>Защита лап: Специальная резиновая подошва предотвращает скольжение и защищает лапы от внешних факторов.</p><p>Надежная фиксация: Застежка-липучка обеспечивает удобную и надежную посадку на лапе.</p><p>Дополнительные особенности: Ботинки защищают лапы от горячего асфальта, неровных поверхностей, снега, дождя и химикатов, применяемых для таяния льда. Широкое раскрытие облегчает надевание, а светоотражающие элементы повышают видимость в темное время суток.</p><p>Эти ботинки идеально подходят для ежедневного использования, предлагая комфорт и защиту в любых условиях.</p><p>В комплекте - 2 ботиночка.</p>]]></description>
-<description_ua><![CDATA[<p>Нова версія взуття Summit Trex стала ще міцнішою та гнучкішою, при цьому зберігаючи високий рівень захисту лап. Ці черевики чудово підходять для щоденних прогулянок, захищаючи лапи від бруду, льоду, солі та стирання.</p><p>Верх черевиків виконаний з водонепроникного поліестеру ріпстоп, який запобігає попаданню вологи та сміття, а підошва, що не залишає слідів, забезпечує відмінне зчеплення та захист. Оновлена система фіксації з манжетою допомагає взуттю надійно сидіти на лапі, а застібка-липучка гарантує щільне прилягання.</p><p><strong>Основні переваги:</strong></p><p>Стійкість до погодних умов: Верх з легкого та міцного поліестеру захищає лапи у будь-яких погодних умовах.</p><p>Захист лап: Спеціальна гумова підошва запобігає ковзанню та захищає лапи від зовнішніх факторів.</p><p>Надійна фіксація: Застібка-липучка забезпечує зручну та надійну посадку на лапі.</p><p>Додаткові особливості: Черевики захищають лапи від гарячого асфальту, нерівних поверхонь, снігу, дощу та хімікатів, що застосовуються для танення льоду. Широке розкриття полегшує надягання, а світловідбиваючі елементи підвищують видимість у темний час доби.</p><p>Ці черевики ідеально підходять для щоденного використання, пропонуючи комфорт та захист у будь-яких умовах.</p><p>У комплекті — 2 черевички.</p>]]></description_ua>
-<param name="Особливості">Водонепроницаемая</param>
-<param name="Матеріал">Поліестер</param>
-<param name="Вид">Взуття</param>
-<param name="Кількість в упаковці, шт">2</param>
-<param name="Колір">Чорний</param>
-<param name="Тварина">Собака</param>
-<param name="Сезон">Зима, Демісезон, Літо</param>
-<param name="Тип">Взуття</param>
-<param name="Розмір">4.4 см</param>
-<param name="EAN">748960937805</param>
-</offer>
 <offer id="TX39395" available="true">
 <stock_quantity>1</stock_quantity>
 <price>4150.00</price>
@@ -79395,7 +79367,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT19894" available="true">
-<stock_quantity>65</stock_quantity>
+<stock_quantity>64</stock_quantity>
 <price>1198.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81227</categoryId>
@@ -80687,7 +80659,7 @@
 <param name="Гарантія">60 міс</param>
 </offer>
 <offer id="HT24439" available="true">
-<stock_quantity>19</stock_quantity>
+<stock_quantity>18</stock_quantity>
 <price>716.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80071</categoryId>
@@ -80834,7 +80806,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT24842" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>1450.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81229</categoryId>
@@ -82189,7 +82161,7 @@
 <param name="Гарантія">14 днів</param>
 </offer>
 <offer id="HT27586" available="true">
-<stock_quantity>31</stock_quantity>
+<stock_quantity>29</stock_quantity>
 <price>159.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4627031</categoryId>
@@ -84584,7 +84556,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT30580" available="true">
-<stock_quantity>8</stock_quantity>
+<stock_quantity>7</stock_quantity>
 <price>33313.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80123</categoryId>
@@ -88283,7 +88255,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT32094" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>814.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81227</categoryId>
@@ -88312,7 +88284,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT32116" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>7563.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80141</categoryId>
@@ -92770,29 +92742,6 @@
 <param name="Розмір">8 х 59 х 29 см</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
-<offer id="HT33646" available="true">
-<stock_quantity>1</stock_quantity>
-<price>2429.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80156</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000015085_504558129.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000015085_504558120.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000015085_504558144.jpg</picture>
-<vendor>Zelmer</vendor>
-<article>ZHM 2460 P</article>
-<name>Миксер Zelmer ZHM 2460 P (ZHM 2460 P)</name>
-<name_ua>Міксер Zelmer ZHM 2460 P (ZHM 2460 P)</name_ua>
-<description><![CDATA[<p>Миксер Zelmer ZHM 2460P – надежный помощник на вашей кухне, который сочетает мощность, функциональность и удобство в использовании. Это стационарный миксер, созданный для тех, кто ценит качество и эффективность во время приготовления блюд. Оснащенный мощным двигателем на 500 Вт (с максимальной мощностью до 700 Вт), миксер легко справляется как с легкими, так и с более сложными задачами – от взбивания сливок до замешивания густого теста. Пять скоростных режимов позволяют точно настроить скорость смешивания в соответствии с рецептом, а функция турборежима обеспечивает дополнительный импульс мощности, когда это необходимо. В комплекте – две основные насадки: венчики для взбивания и крюки для замешивания теста. Они изготовлены из прочных материалов и предназначены для длительного использования, обеспечивая отличный результат при каждом применении. Миксер также оснащен функцией вращения чаши, которая позволяет ингредиентам равномерно перемешиваться без необходимости останавливать работу устройства. Zelmer ZHM 2460P комплектуется двумя пластиковыми чашами объемом по 3 литра. Благодаря этому можно одновременно работать с разными ингредиентами или готовить большие объемы, не тратя время на промывку между этапами приготовления. Чаши легко снимаются, просто моются и обеспечивают высокую гигиеничность. Устройство отличается стильным дизайном, который гармонично впишется в интерьер любой кухни. Корпус изготовлен из качественных материалов, которые соответствуют современным стандартам безопасности и долговечности. Zelmer ZHM 2460P – это не просто миксер, а полноценный кухонный помощник, который значительно облегчит ежедневное приготовление блюд и подарит удовольствие от кулинарного процесса.</p>]]></description>
-<description_ua><![CDATA[<p>Міксер Zelmer ZHM 2460P – надійний помічник на вашій кухні, що поєднує потужність, функціональність і зручність у використанні. Це стаціонарний міксер, створений для тих, хто цінує якість та ефективність під час приготування страв. Оснащений потужним двигуном на 500 Вт (із максимальною потужністю до 700 Вт), міксер легко справляється як із легкими, так і з більш складними завданнями – від збивання вершків до замішування густого тіста. П’ять швидкісних режимів дозволяють точно налаштувати швидкість змішування відповідно до рецепту, а функція турборежиму забезпечує додатковий імпульс потужності, коли це необхідно. У комплекті – дві основні насадки: вінчики для збивання та гаки для замішування тіста. Вони виготовлені з міцних матеріалів і призначені для тривалого використання, забезпечуючи чудовий результат при кожному застосуванні. Міксер також оснащений функцією обертання чаші, що дозволяє інгредієнтам рівномірно перемішуватись без необхідності зупиняти роботу пристрою. Zelmer ZHM 2460P комплектується двома пластиковими чашами об'ємом по 3 літри. Завдяки цьому можна одночасно працювати з різними інгредієнтами або готувати більші об’єми, не витрачаючи час на промивання між етапами приготування. Чаші легко знімаються, просто миються та забезпечують високу гігієнічність. Пристрій вирізняється стильним дизайном, який гармонійно впишеться в інтер’єр будь-якої кухні. Корпус виготовлений із якісних матеріалів, що відповідають сучасним стандартам безпеки та довговічності. Zelmer ZHM 2460P – це не просто міксер, а повноцінний кухонний помічник, який значно полегшить щоденне приготування страв і подарує задоволення від кулінарного процесу.</p>]]></description_ua>
-<param name="Тип">Міксер</param>
-<param name="Колір">Білий з фіолетовим</param>
-<param name="Споживана потужність">500 Вт</param>
-<param name="Кількість швидкостей">5 + режим Turbo</param>
-<param name="Матеріал корпусу">Пластик</param>
-<param name="Об&apos;єм чаші">3 л</param>
-<param name="Тип міксера">З чашею</param>
-<param name="Гарантія">24 місяці</param>
-</offer>
 <offer id="HT33647" available="true">
 <stock_quantity>2</stock_quantity>
 <price>10125.00</price>
@@ -96693,37 +96642,6 @@
 <param name="Глибина">9 мм</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
-<offer id="HT34703" available="true">
-<stock_quantity>1</stock_quantity>
-<price>4850.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80225</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000161961.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000161962.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000161963.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000161964.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000161965.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000161966.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000161967.jpg</picture>
-<vendor>Minola</vendor>
-<article>MHS 3072 KMR</article>
-<name>Варочная поверхность Minola MHS 3072 KMR домино стеклокерамика (MHS 3072 KMR)</name>
-<name_ua>Варильна поверхня Minola MHS 3072 KMR доміно склокераміка (MHS 3072 KMR)</name_ua>
-<description><![CDATA[<ul><li>Индукционный тип нагрева Полная безопасность с функциями защиты от детей и перелива Защита от ожогов с индикацией остаточного тепла Высокая энергоэффективность и быстрый нагрев Ультрасовременный дизайн Ширина 29 смтип нагрева HI-LIGHT2 конфорки с классическим типом нагрева Hi-Light.</li><li>Конфорки нагреваются в среднем за 10 секунд.</li><li>Сенсорное управление Touch Select.</li><li>ПОЛНАЯ БЕЗОПАСНОСТЬво время приготовления Защита от перелива: автоматика выключит устройство, если на панель управления попадет жидкость.</li><li>Защита от детей: вы можете заблокировать панель управления, чтобы ваши маленькие помощники не изменили настройки.</li><li>Защита от ожогов: индикатор остаточного тепла покажет, какие конфорки не остыли.</li></ul>]]></description>
-<description_ua><![CDATA[<ul><li>Індукційний тип нагріву Повна безпека з функціями захисту від дітей та переливу Захист від опіків з індикацією залишкового тепла Висока енергоефективність та швидке нагрівання Ультрасучаний дизайн Ширина 29 смтип нагріву HI-LIGHT2 конфорки з класичним типом нагріву Hi-Light.</li><li>Конфорки нагріваються в середньому за 10 секунд.</li><li>Сенсорне управління Touch Select.</li><li>ПОВНА БЕЗПЕКАпід час приготування Захист від переливу: автоматика вимкне пристрій, якщо на панель управління потрапить рідина.</li><li>Захист від дітей: ви можете заблокувати панель управління, щоб ваші маленькі помічники не змінили налаштування.</li><li>Захист від опіків: індикатор залишкового тепла покаже, які конфорки не охолонули.</li></ul>]]></description_ua>
-<param name="Тип">Варильна поверхня</param>
-<param name="Колір">Червоний із сірим</param>
-<param name="Ширина">27 см</param>
-<param name="Керування">Сенсорне</param>
-<param name="Кількість конфорок / зон нагріву">2</param>
-<param name="Матеріал основи панелі">Склокераміка</param>
-<param name="Тип варильної панелі">Електрична</param>
-<param name="Електропідпал">Так</param>
-<param name="Потужність">3000 Вт</param>
-<param name="Вага">4,23 кг</param>
-<param name="Висота">5.7 см</param>
-<param name="Гарантія">25 місяців</param>
-</offer>
 <offer id="HT34715" available="true">
 <stock_quantity>6</stock_quantity>
 <price>1853.00</price>
@@ -97394,34 +97312,6 @@
 <param name="Глибина">42,5 см</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
-<offer id="HT34922" available="true">
-<stock_quantity>1</stock_quantity>
-<price>1165.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80160</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000164831.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000164832.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000164833.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000164834.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000164835.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000164836.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000164837.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000164838.jpg</picture>
-<vendor>Midea</vendor>
-<article>MK-SH15colour102</article>
-<name>Чайник Midea MK-SH15colour102 (MK-SH15colour102)</name>
-<name_ua>Чайник Midea MK-SH15colour102 (MK-SH15colour102)</name_ua>
-<description><![CDATA[<p>Электрочайник Midea MK-SH15colour102 — компактный и удобный помощник для ежедневного использования на кухне. Объем 1,5 л идеально подходит для семейного чаепития или приготовления напитков для нескольких человек. Скрытый дисковый нагревательный элемент обеспечивает быстрый и равномерный нагрев воды, уменьшает образование накипи и облегчает очистку внутренней поверхности.</p><ul><li>Благодаря прозрачной шкале уровня воды вы всегда видите количество налитой жидкости, что позволяет экономно использовать электроэнергию, кипятя именно нужный объем.</li><li>Чайник выполнен в белом цвете, что придает ему опрятный и универсальный вид — он легко впишется в интерьер любой кухни.</li></ul><p>Корпус устанавливается на круглую подставку с возможностью вращения на 360 градусов, поэтому им одинаково удобно пользоваться как правшам, так и левшам.</p><ul><li>Несъемная крышка предотвращает случайное разливание воды, а встроенный отсек для кабеля позволяет аккуратно спрятать шнур и поддерживать порядок на рабочей поверхности.</li><li>Электрочайник Midea MK-SH15colour102 сочетает практичность, простоту использования и опрятный дизайн, делая процесс кипячения воды быстрым и комфортным каждый день.</li></ul>]]></description>
-<description_ua><![CDATA[<p>Електрочайник Midea MK-SH15colour102 — компактний і зручний помічник для щоденного використання на кухні. Об’єм 1,5 л ідеально підходить для сімейного чаювання або приготування напоїв для кількох людей. Прихований дисковий нагрівальний елемент забезпечує швидкий та рівномірний нагрів води, зменшує утворення накипу й полегшує очищення внутрішньої поверхні.</p><ul><li>Завдяки прозорій шкалі рівня води ви завжди бачите кількість налитої рідини, що дозволяє економно використовувати електроенергію, кип’ятячи саме потрібний об’єм.</li><li>Чайник виконано в білому кольорі, що надає йому охайного та універсального вигляду — він легко впишеться в інтер’єр будь-якої кухні.</li></ul><p>Корпус встановлюється на круглу підставку з можливістю обертання на 360 градусів, тому ним однаково зручно користуватися як правшам, так і шульгам.</p><ul><li>Незнімна кришка запобігає випадковому розливу води, а вбудований відсік для кабелю дозволяє акуратно сховати шнур і підтримувати порядок на робочій поверхні.</li><li>Електрочайник Midea MK-SH15colour102 поєднує практичність, простоту використання та охайний дизайн, роблячи процес кип’ятіння води швидким і комфортним щодня.</li></ul>]]></description_ua>
-<param name="Тип">Чайник</param>
-<param name="Колір">Білий з чорним</param>
-<param name="Керування">Механічне</param>
-<param name="Матеріал корпусу">Нержавіюча сталь + пластик</param>
-<param name="Нагрівальний елемент">Закритий</param>
-<param name="Об&apos;єм чайника">1,5 л</param>
-<param name="Вага">1.28 кг</param>
-<param name="Гарантія">12 місяців</param>
-</offer>
 <offer id="HT34934" available="true">
 <stock_quantity>3</stock_quantity>
 <price>4361.00</price>
@@ -97790,7 +97680,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT34996" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>18213.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80125</categoryId>
@@ -98725,7 +98615,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35151" available="true">
-<stock_quantity>27</stock_quantity>
+<stock_quantity>25</stock_quantity>
 <price>2072.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81227</categoryId>
@@ -100791,7 +100681,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35358" available="true">
-<stock_quantity>7</stock_quantity>
+<stock_quantity>6</stock_quantity>
 <price>993.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80180</categoryId>
@@ -101537,7 +101427,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35404" available="true">
-<stock_quantity>8</stock_quantity>
+<stock_quantity>7</stock_quantity>
 <price>596.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80161</categoryId>
@@ -102509,7 +102399,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35465" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>2297.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80155</categoryId>
@@ -103049,7 +102939,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT35546" available="true">
-<stock_quantity>15</stock_quantity>
+<stock_quantity>14</stock_quantity>
 <price>1039.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -108676,7 +108566,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT36115" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>26244.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80141</categoryId>
@@ -110350,7 +110240,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT36263" available="true">
-<stock_quantity>8</stock_quantity>
+<stock_quantity>7</stock_quantity>
 <price>29638.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80125</categoryId>
@@ -110655,7 +110545,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT36310" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>1847.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80155</categoryId>
