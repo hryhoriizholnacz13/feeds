@@ -100327,9 +100327,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT30426" available="true">
+<offer id="HT30426" available="false">
 <price>942.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="98">Електрочайники</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000011861_5008802446_w640_h2048.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000011861_RKT79-S-Smart-2.jpg</picture>
@@ -118174,9 +118174,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT36083" available="true">
+<offer id="HT36083" available="false">
 <price>3342.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="136">Постільна білизна з підігрівом</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185541.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185543.jpg</picture>
