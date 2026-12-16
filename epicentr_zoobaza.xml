@@ -62790,9 +62790,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[9345719102272]]></param>
 </offer>
-<offer id="TX39348" available="true">
+<offer id="TX39348" available="false">
 <price>1492.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX39348-1.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX39348-2.jpg</picture>
@@ -108971,9 +108971,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT33646" available="true">
+<offer id="HT33646" available="false">
 <price>2455.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="120">Міксери</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000015085_504558129.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000015085_504558144.jpg</picture>
@@ -110766,9 +110766,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT34703" available="true">
+<offer id="HT34703" available="false">
 <price>5335.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="83">Варильні поверхні</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000161963.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000161964.jpg</picture>
@@ -111444,9 +111444,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT34922" available="true">
+<offer id="HT34922" available="false">
 <price>1142.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="98">Електрочайники</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000164834.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000164835.jpg</picture>
