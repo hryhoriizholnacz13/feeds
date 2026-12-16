@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-15 20:05">
+<yml_catalog date="2026-12-16 06:50">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -11495,7 +11495,7 @@
 <param name="Вага 1 шт">1.5 кг</param>
 <param name="Призначення">Основне годування</param>
 <param name="Рецептура">Без зернових</param>
-<param name="Основні інгредієнти">Індичка</param>
+<param name="Основні інгредієнти">Курка, Індичка</param>
 </offer>
 <offer id="ZB4244" available="false">
 <stock_quantity>0</stock_quantity>
@@ -11519,7 +11519,7 @@
 <param name="Вага 1 шт">10 кг</param>
 <param name="Призначення">Основне годування</param>
 <param name="Рецептура">Без зернових</param>
-<param name="Основні інгредієнти">Індичка</param>
+<param name="Основні інгредієнти">Курка, Індичка</param>
 </offer>
 <offer id="ZB4245" available="true">
 <stock_quantity>2</stock_quantity>
@@ -44564,6 +44564,44 @@
 <param name="Розмір">40</param>
 <param name="EAN">6410329345296</param>
 </offer>
+<offer id="TX31438" available="true">
+<stock_quantity>1</stock_quantity>
+<price>5395.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX31438-1.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX31438-2.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX31438-3.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX31438-4.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX31438-5.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX31438-6.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX31438-8.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX31438-9.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX31438-10.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX31438-11.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX31438-12.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX31438-13.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX31438-14.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX31438-15.jpg</picture>
+<vendor>Hurtta</vendor>
+<article>31438</article>
+<name>Утепленная куртка для собак Hurtta Warming Midlayer 50 Горчичный (31438)</name>
+<name_ua>Утеплена куртка для собак Hurtta Warming Midlayer 50 Гірчичний (31438)</name_ua>
+<description><![CDATA[<p>Зима наступила, и ваша собака готова к новым приключениям в стильной и функциональной куртке Midlayer. Эта одежда создана, чтобы обеспечить надежную защиту от холода и влаги, позволяя любимцу наслаждаться активной жизнью без ограничений. Обновленная версия куртки Midlayer теперь еще теплее благодаря инновационной утеплительной подкладке из фольгированного джерси, отражающего тепло тела назад. Это делает ее идеальным выбором как для спортивных собак, так и для старших или чувствительных к холоду любимцев.</p><p><strong>Преимущества куртки Midlayer:</strong></p><p>Максимальная свобода движения: Специальные отверстия для передних лап предоставляют больше места для движения — идеально для активных прогулок или тренировок.</p><p>Подходит для всех: Незаменима для собак с тонкой шерстью, пожилых животных или для разминки перед физической активностью.</p><p>Мягкий, легкий материал изготовлен из переработанных тканей, а фольгированное джерси внутри эффективно сохраняет тепло, возвращая его обратно к телу.</p><p>Легкая в использовании: Без застежек, молний и пряжек – куртка быстро одевается и не создает дискомфорт собаке.</p><p>Регулируемый крой: Обеспечивает идеальную посадку для собак любого размера и породы.</p><p>Для кого эта куртка?</p><p>Для всех собак, любящих зиму, приключения и комфорт. Midlayer – это универсальный вариант для ежедневных прогулок, активных игр на снегу и тренировок в холодное время года.</p><p>Нужен комфорт, тепло и стиль? Midlayer – ваш беспроигрышный выбор для любой зимы.</p>]]></description>
+<description_ua><![CDATA[<p>Зима настала, і ваша собака готова до нових пригод у стильній та функціональній куртці Midlayer. Цей одяг створений, щоб забезпечити надійний захист від холоду та вологи, дозволяючи улюбленцю насолоджуватись активним життям без жодних обмежень. Оновлена версія куртки Midlayer тепер ще тепліша завдяки інноваційній утеплювальній підкладці з фольгованого джерсі, що відбиває тепло тіла назад. Це робить її ідеальним вибором як для спортивних собак, так і для старших або чутливих до холоду улюбленців.</p><p><strong>Переваги куртки Midlayer:</strong></p><p>Максимальна свобода руху: Спеціальні отвори для передніх лап надають більше простору для руху — ідеально для активних прогулянок чи тренувань.</p><p>Підходить для всіх: Незамінна для собак з тонкою шерстю, літніх тварин або для розминки перед фізичною активністю.</p><p>Тепло та еко-дружність: М’який, легкий матеріал виготовлений із перероблених тканин, а фольговане джерсі всередині ефективно зберігає тепло, повертаючи його назад до тіла.</p><p>Легка у використанні: Без застібок, блискавок та пряжок – куртка швидко одягається й не створює дискомфорту собаці.</p><p>Регульований крій: Забезпечує ідеальну посадку для собак будь-якого розміру та породи.</p><p>Для кого ця куртка?</p><p>Для всіх собак, що люблять зиму, пригоди й комфорт. Midlayer — це універсальний варіант для щоденних прогулянок, активних ігор на снігу та тренувань у холодну пору року.</p><p>Потрібен комфорт, тепло й стиль? Midlayer — ваш безпрограшний вибір для будь-якої зими.</p>]]></description_ua>
+<param name="Особливості">Утепленный</param>
+<param name="Матеріал">Флис</param>
+<param name="Вид">Куртки</param>
+<param name="Обхват груди">50-65 см</param>
+<param name="Обхват шиї">35-45 см</param>
+<param name="Кількість в упаковці, шт">1</param>
+<param name="Колір">Гірчичний</param>
+<param name="Тварина">Собака</param>
+<param name="Сезон">Зима</param>
+<param name="Тип">Куртки</param>
+<param name="Розмір">50</param>
+<param name="EAN">6410329345319</param>
+</offer>
 <offer id="TX31439" available="true">
 <stock_quantity>1</stock_quantity>
 <price>6235.00</price>
@@ -53957,6 +53995,31 @@
 <param name="Матеріал">Поліестер</param>
 <param name="EAN">7071652012348</param>
 </offer>
+<offer id="TX40309" available="true">
+<stock_quantity>1</stock_quantity>
+<price>767.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX40309-1.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX40309-2.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX40309-3.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX40309-4.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX40309-5.jpg</picture>
+<vendor>Non-stop dogwear</vendor>
+<article>40309</article>
+<name>Ботинки для собак Non-stop dogwear Long distance bootie Синий 3XS (40309)</name>
+<name_ua>Черевики для собак Non-stop dogwear Long distance bootie Синій 3XS (40309)</name_ua>
+<description><![CDATA[<p>Long Distance Booties – это удобная и надежная обувь для собак, разработанная в сотрудничестве с ведущими гонщиками на собачьих упряжках. Они обеспечивают отличное сцепление и защиту лап от снега, льда и неровных поверхностей.</p><p><strong>Основные преимущества:</strong></p><p>Легкие и гибкие – не ограничивают движение лап и позволяют когтям двигаться естественно.</p><p>Крепкий нейлон выдерживает снег, лед и может использоваться на сухих поверхностях.</p><p>Эластичная застежка на липучке – гарантирует плотную посадку для собак любого размера.</p><p>Защита от стирания – предотвращает травмирование лап во время бега или прогулок.</p><p><strong>Идеально подходят для:</strong></p><p><strong>Беговых тренировок и гонок</strong></p><p><strong>Защиты лап в холодное время года</strong></p><p><strong>Активных прогулок по пересеченной местности</strong></p><p>Long Distance Booties – это комфорт и безопасность вашей собаки даже в самых строгих условиях!</p><p><strong>Идеально подходят для:</strong></p><p><strong>Беговых тренировок и гонок</strong></p><p><strong>Защиты лап в холодное время года</strong></p><p><strong>Активных прогулок по пересеченной местности</strong></p><p>Long Distance Booties – это комфорт и безопасность вашей собаки даже в самых строгих условиях!</p><p>* Обратите внимание, что ботиночки для собак подвержены износу. Такие факторы, как тип поверхности, длина когтей вашей собаки и пройденное расстояние, влияют на срок службы ботиночек.</p><p>В комплекте - 4 ботиночка.</p>]]></description>
+<description_ua><![CDATA[<p>Long Distance Booties – це зручне і надійне взуття для собак, розроблене у співпраці з провідними гонщиками на собачих упряжках. Вони забезпечують відмінне зчеплення та захист лап від снігу, льоду та нерівних поверхонь.</p><p><strong>Основні переваги:</strong></p><ul><li>Легкі та гнучкі – не обмежують рух лап і дозволяють кігтям рухатися природно.</li><li>Міцний нейлон – витримує сніг, лід і може використовуватися на сухих поверхнях.</li><li>Еластична застібка на липучці – гарантує щільну посадку для собак будь-якого розміру.</li><li>Захист від стирання – запобігає травмуванню лап під час бігу або прогулянок.</li></ul><p><strong>Ідеально підходять для:</strong></p><p><strong>Бігових тренувань і перегонів</strong></p><p><strong>Захисту лап у холодну пору року</strong></p><p><strong>Активних прогулянок по пересіченій місцевості</strong></p><p>Long Distance Booties – це комфорт і безпека вашого собаки навіть у найсуворіших умовах!</p><p>*Зверніть увагу, що черевики для собак можуть зношуватися. Такі фактори, як тип поверхні, довжина кігтів вашої собаки та пройдена відстань впливають на термін служби черевиків.</p><p>У комплекті — 4 черевички.</p>]]></description_ua>
+<param name="Матеріал">Нейлон</param>
+<param name="Вид">Взуття</param>
+<param name="Кількість в упаковці, шт">4</param>
+<param name="Колір">Синій</param>
+<param name="Сезон">Зима, Демісезон, Літо</param>
+<param name="Тип">Взуття</param>
+<param name="Розмір">3XS</param>
+<param name="EAN">7071652013291</param>
+</offer>
 <offer id="TX40332" available="true">
 <stock_quantity>1</stock_quantity>
 <price>1495.00</price>
@@ -62414,6 +62477,34 @@
 <param name="Розмір">3</param>
 <param name="EAN">4250990444186</param>
 </offer>
+<offer id="TX45737" available="true">
+<stock_quantity>1</stock_quantity>
+<price>6050.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX45737-1.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX45737-2.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX45737-3.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX45737-4.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX45737-5.jpg</picture>
+<vendor>Cloud7</vendor>
+<article>45737</article>
+<name>Свитер для собак Cloud7 Gotland Темно-серый 4 (45737)</name>
+<name_ua>Светр для собак Cloud7 Gotland Темно-сірий 4 (45737)</name_ua>
+<description><![CDATA[<p>Комфортный тёплый свитер для прохладной погоды и межсезонья, выполненный из ткани букле с мягкой кудрявой текстурой. Обеспечивает уютную посадку и свободу движений благодаря продуманному крою и мягкой внутренней отделке.</p><p>Зауженная стойка-воротник, удлинённая сзади, не стесняет движения шеи и повышает комфорт. Рифлёные манжеты на передних лапах и в задней части обеспечивают хорошую посадку и предотвращают сползание. Для удобного доступа к ошейнику или шлейке по спине расположена длинная двусторонняя молния. Боковые застёжки на широкую липучку надёжно фиксируют свитер.</p><p>Чтобы подобрать оптимальную посадку для разных пород, свитер Gotland — от чихуахуа до риджбеков.</p><p><strong>Особенности</strong></p><p><strong>Тёплый свитер для прохладных дней и межсезонья</strong></p><p><strong>Ткань букле с мягкой кудрявой текстурой</strong></p><p><strong>Удлинённая двусторонняя молния — подходит для ошейника и шлейки</strong></p><p><strong>Легко надевать и снимать благодаря застёжкам на липучках</strong></p><p><strong>Подходит для собак малого и крупного размера</strong></p><p><strong>Подходит для машинной стирки</strong></p><p>МатериалыВерхняя ткань: 100% полиэстерМанжеты: 92% акрил, 7% полиэстер, 1% эластанПодкладка/отделка: 65% полиэстер, 35% хлопок.</p><p>УходДеликатная стирка при 30°C. Стирать вывернутым наизнанку в мешке для стирки, предварительно закрыв липучки. Стирка наизнанку помогает избежать скатывания ткани.</p>]]></description>
+<description_ua><![CDATA[<p>Зручний теплий светр для прохолодних днів та міжсезоння, виконаний зі стильної тканини букле з кучерявою текстурою. Завдяки м’якому внутрішньому оздобленню та продуманому крою забезпечує комфортне прилягання та свободу рухів.</p><p>Завужений комір-стійка, довший ззаду, не обмежує рухів шиї та додає комфорту. Рельєфні манжети на передніх лапах та ззаду покращують посадку та запобігають сповзанню. Для зручного доступу до нашийника або шлейки по спині розташована довга двостороння блискавка. Бічні застібки на широкі липучки забезпечують надійну фіксацію светра.</p><p>Щоб підібрати ідеальну посадку для найрізноманітніших порід, светр Gotland — від чихуахуа до риджбеків.</p><p><strong>Особливості</strong></p><p><strong>Теплий светр для прохолодної погоди та міжсезоння</strong></p><p><strong>М’яка тканина букле з кучерявою текстурою</strong></p><p><strong>Подовжена двостороння блискавка — підходить для нашийника та шлейки</strong></p><p><strong>Зручне вдягання та знімання завдяки застібкам на липучках</strong></p><p><strong>Підходить для малих та великих собак</strong></p><p><strong>Машинне прання</strong></p><p>МатеріалиЗовнішня тканина: 100% поліестерМанжети: 92% акрил, 7% поліестер, 1% еластанПідкладка/оздоблення: 65% поліестер, 35% бавовна.</p><p>ДоглядДелікатне прання при 30°C. Прати вивернутим навиворіт у пральному мішку, попередньо закривши всі липучки. Прання навиворіт допомагає запобігти скочуванню тканини.</p>]]></description_ua>
+<param name="Довжина">41-46 см</param>
+<param name="Особливості">Утепленный</param>
+<param name="Матеріал">Поліестер</param>
+<param name="Вид">Светри</param>
+<param name="Обхват груди">49-56 см</param>
+<param name="Колір">Темно-сірий</param>
+<param name="Тварина">Собака</param>
+<param name="Сезон">Демісезон</param>
+<param name="Тип">Светри</param>
+<param name="Розмір">4</param>
+<param name="EAN">4250990444193</param>
+</offer>
 <offer id="TX45743" available="true">
 <stock_quantity>1</stock_quantity>
 <price>5500.00</price>
@@ -64404,6 +64495,30 @@
 <param name="Колір">Зелений</param>
 <param name="Розмір">L</param>
 <param name="EAN">9345719115050</param>
+</offer>
+<offer id="TX46386" available="true">
+<stock_quantity>1</stock_quantity>
+<price>896.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX46386-1.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX46386-2.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX46386-3.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX46386-4.jpg</picture>
+<vendor>FuzzYard</vendor>
+<article>46386</article>
+<name>Пижама для собак FuzzYard Jolly Gingerbread &amp; Canes Зеленый 1 (46386)</name>
+<name_ua>Піжама для собак FuzzYard Jolly Gingerbread &amp; Canes Зелений 1 (46386)</name_ua>
+<description><![CDATA[<p>Пижамы FuzzYard изготовлены из супер мягкого материала с небольшим эластичным эффектом, а застежки на кнопки на животе обеспечивают удобную посадку для всех пушистиков. И большом разнообразии дизайнов, эти пижамы сочетают практичность и стиль.</p><p><strong>Особенности и преимущества</strong></p><p><strong>Отправляются из Калифорнии</strong></p><p><strong>, чтобы подходить большинству пород собак</strong></p><p>100% полиэстер.</p><p><strong>Легко надевать благодаря кнопкам-застежкам</strong></p><p><strong>Машинная стирка</strong></p><p>Размеры1: Воротник: 32,8–34 см, Подмышки: 39–39,8 см, Длина: 28–29 см, Длина низа: 19–20 см2: Воротник: 34–35 см, Подмышки: 47–48 см, Длина: 32–33 см, Длина низа: 22–23 см3: Воротник: 38–39 см, Подмышки: 51–52 см, Длина: 38–39 см, Длина низа: 23–24 см4: Воротник: 42–43 см, Подмышки: 57–58 см, Длина: 41–42 см, Длина низа: 28–29 см5: Воротник: 51–52 см, Подмышки: 67–68 см, Длина: 47–48 см, Длина низа: 33–34 см6: Воротник: 52–53 см, Подмышки: 77–78 см, Длина: 62–63 см, Длина низа: 42–43 см7: Воротник: 53–54 см, Подмышки: 87–88 см, Длина: 69–70 см, Длина низа: 46–47 см.</p>]]></description>
+<description_ua><![CDATA[<p>Піжами FuzzYard виготовлені з надзвичайно м’якого матеріалу з невеликим еластичним ефектом, а застібки на кнопки на животі забезпечують зручну та комфортну посадку для всіх пухнастиків. І великому виборі дизайнів, ці піжами поєднують практичність та стиль.</p><p><strong>Особливості та переваги</strong></p><p><strong>Відправляються з Каліфорнії</strong></p><p><strong>, щоб підходити більшості порід собак</strong></p><p>100% поліестер.</p><p><strong>Легке одягання завдяки кнопкам-застібкам</strong></p><p><strong>Машинне прання</strong></p><p>Розміри1: Комір: 32,8–34 см, Під пахвами: 39–39,8 см, Довжина: 28–29 см, Довжина низу: 19–20 см2: Комір: 34–35 см, Під пахвами: 47–48 см, Довжина: 32–33 см, Довжина низу: 22–23 см3: Комір: 38–39 см, Під пахвами: 51–52 см, Довжина: 38–39 см, Довжина низу: 23–24 см4: Комір: 42–43 см, Під пахвами: 57–58 см, Довжина: 41–42 см, Довжина низу: 28–29 см5: Комір: 51–52 см, Під пахвами: 67–68 см, Довжина: 47–48 см, Довжина низу: 33–34 см6: Комір: 52–53 см, Під пахвами: 77–78 см, Довжина: 62–63 см, Довжина низу: 42–43 см7: Комір: 53–54 см, Під пахвами: 87–88 см, Довжина: 69–70 см, Довжина низу: 46–47 см.</p>]]></description_ua>
+<param name="Матеріал">Поліестер</param>
+<param name="Вид">Пижама</param>
+<param name="Тематика">Новый год</param>
+<param name="Колір">Зелений</param>
+<param name="Тварина">Собака</param>
+<param name="Сезон">Зима</param>
+<param name="Розмір">1</param>
+<param name="EAN">9345719115777</param>
 </offer>
 <offer id="TX46393" available="true">
 <stock_quantity>1</stock_quantity>
