@@ -100351,9 +100351,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT29540" available="true">
+<offer id="HT29540" available="false">
 <price>14637.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="81">Кухонні плити</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000010973_P264114_0001-700x700.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000010973_P264114_0002-700x700.jpg</picture>
@@ -101980,7 +101980,7 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
 <offer id="HT30525" available="true">
-<price>1960.00</price>
+<price>2077.00</price>
 <availability>in_stock</availability>
 <category code="3300">Набори ножів</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000011965_7861313-1654775882.jpg</picture>
@@ -102277,7 +102277,7 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
 <offer id="HT30801" available="true">
-<price>571.00</price>
+<price>434.00</price>
 <availability>in_stock</availability>
 <category code="108">Ваги кухонні</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000012236_6526149-1579695127.jpg</picture>
@@ -130363,9 +130363,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT30821" available="false">
-<price>1705.00</price>
-<availability>out_of_stock</availability>
+<offer id="HT30821" available="true">
+<price>1754.00</price>
+<availability>in_stock</availability>
 <category code="3300">Набори ножів</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000012263_143447848.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000012263_7698479-1644575917.jpg</picture>
@@ -130446,9 +130446,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT31860" available="false">
-<price>1712.00</price>
-<availability>out_of_stock</availability>
+<offer id="HT31860" available="true">
+<price>1699.00</price>
+<availability>in_stock</availability>
 <category code="1758">Сковорідки</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000013297_img_0_236_4382_0_1_MBNGt7.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000013297_img_0_236_4382_0_1_wDydyg.jpg</picture>
@@ -130655,9 +130655,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT33169" available="false">
+<offer id="HT33169" available="true">
 <price>654.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="1715">Кришки для посуду</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000014606_228_2817_0_1_IKBQJc.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000014606_228_2817_0_1_gmPfPV.jpg</picture>
