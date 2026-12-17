@@ -98134,9 +98134,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT23889" available="true">
+<offer id="HT23889" available="false">
 <price>4827.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="111">Електричні печі</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000002294_ROT450-B-2.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000002294_ROT450-B-3.jpg</picture>
@@ -120700,9 +120700,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT36208" available="true">
+<offer id="HT36208" available="false">
 <price>7652.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="83">Варильні поверхні</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000188731.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000188732.jpg</picture>
@@ -122958,9 +122958,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT5793" available="true">
+<offer id="HT5793" available="false">
 <price>5844.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="1619">Бойлери</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000001754_221889547.jpg</picture>
 <name lang="ua">Водонагрівач Novatec Standart NT-S 80</name>
@@ -126573,9 +126573,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="DB00010499" available="true">
+<offer id="DB00010499" available="false">
 <price>520.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7335">Бальзами для тварин</category>
 <picture>https://b2b.portal.dober-man.com.ua/gallery/product_gallery/02-6aae600991837584740403.webp</picture>
 <name lang="ua">Кондиціонер для собак і котів Hydra Vegan Detox Conditioner 200 мл</name>
@@ -129890,9 +129890,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT23894" available="false">
-<price>7109.00</price>
-<availability>out_of_stock</availability>
+<offer id="HT23894" available="true">
+<price>8168.00</price>
+<availability>in_stock</availability>
 <category code="111">Електричні печі</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000005158_59993333.jpg</picture>
 <name lang="ua">Духовка Rotex ROT854-CB</name>
@@ -135263,9 +135263,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4019008530309]]></param>
 </offer>
-<offer id="HT23888" available="false">
-<price>3864.00</price>
-<availability>out_of_stock</availability>
+<offer id="HT23888" available="true">
+<price>4311.00</price>
+<availability>in_stock</availability>
 <category code="111">Електричні печі</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000002293_ROT350-B-2.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000002293_ROT350-B-3.jpg</picture>
@@ -135786,9 +135786,9 @@
 <param paramcode="17292" name="Можливість миття панелей у посудомийній машині" valuecode="no">ні</param>
 <param paramcode="17293" name="Знімні панелі" valuecode="no">ні</param>
 </offer>
-<offer id="HT23890" available="false">
+<offer id="HT23890" available="true">
 <price>5198.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="111">Електричні печі</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000004090_478312667.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/9_000004090_478312670.jpg</picture>
