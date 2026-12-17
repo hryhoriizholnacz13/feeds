@@ -95511,9 +95511,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT12249" available="true">
+<offer id="HT12249" available="false">
 <price>4290.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="119">Блендери</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000007495_141354476.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000007495_141354510.jpg</picture>
@@ -96549,9 +96549,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT18681" available="true">
+<offer id="HT18681" available="false">
 <price>2537.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="120">Міксери</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000009497_300112335.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/7_000009497_img_0_91_578_0_1_638005788484195557.jpg</picture>
@@ -99822,9 +99822,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT28108" available="true">
+<offer id="HT28108" available="false">
 <price>1059.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="107">Тостери</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000007515_28260361.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000007515_28260397.jpg</picture>
@@ -102772,9 +102772,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT31320" available="true">
+<offer id="HT31320" available="false">
 <price>2304.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="120">Міксери</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000012757_zhm2453bs-pss6-600x600-1.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000012757_zhm2459bs-pss5.jpg</picture>
@@ -106375,9 +106375,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT32455" available="true">
+<offer id="HT32455" available="false">
 <price>440.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="8809">Гейзерні кавоварки</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000013892_img_0_22395_264_0_1_sk1LyT.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_img_0_22395_264.jpg</picture>
@@ -109413,9 +109413,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT33252" available="true">
+<offer id="HT33252" available="false">
 <price>1245.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="109">Настільні плити</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000014688_52259365.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000014688_160412543.jpg</picture>
@@ -113113,9 +113113,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT34840" available="true">
+<offer id="HT34840" available="false">
 <price>6511.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="111">Електричні печі</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000163631.jpg</picture>
 <name lang="ua">Духовка Rotex ROT655-B2G EUROSTANDART</name>
@@ -120324,9 +120324,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT36052" available="true">
+<offer id="HT36052" available="false">
 <price>4517.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="119">Блендери</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185183.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185184.jpg</picture>
