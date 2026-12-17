@@ -50481,9 +50481,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4019008707251]]></param>
 </offer>
-<offer id="TX30203" available="true">
+<offer id="TX30203" available="false">
 <price>3706.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30203-1.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30203-2.jpg</picture>
@@ -51063,9 +51063,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[748960833480]]></param>
 </offer>
-<offer id="TX30583" available="true">
+<offer id="TX30583" available="false">
 <price>2455.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30583-1.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30583-2.jpg</picture>
@@ -97129,9 +97129,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT22394" available="true">
+<offer id="HT22394" available="false">
 <price>1712.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="119">Блендери</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_55c35fb2-349f-11eb-89d5-dc4a3e701323.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/7_55c35fb2-349f-11eb-89d5-dc4a3e701323.jpg</picture>
@@ -98596,9 +98596,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT24962" available="true">
+<offer id="HT24962" available="false">
 <price>1609.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="120">Міксери</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_a0104b02-6eda-11e8-83c9-8c89a59571bd.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000001051_10719128.jpg</picture>
@@ -102004,9 +102004,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_k_t">компл.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT30542" available="true">
+<offer id="HT30542" available="false">
 <price>1348.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="1764">Столові прибори</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000011978_383298640.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000011978_91701091.jpg</picture>
@@ -116682,9 +116682,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT35491" available="true">
+<offer id="HT35491" available="false">
 <price>1135.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="119">Блендери</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000175131.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000175135.jpg</picture>
@@ -120671,9 +120671,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT36207" available="true">
+<offer id="HT36207" available="false">
 <price>5088.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="83">Варильні поверхні</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/00001888612.jpg</picture>
 <name lang="ua">Варильна поверхня KUMTEL C6-40BF BLACK</name>
