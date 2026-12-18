@@ -122380,9 +122380,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT36492" available="true">
+<offer id="HT36492" available="false">
 <price>7185.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="186">Проєктори</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000192572.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000192573.jpg</picture>
@@ -127928,9 +127928,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT26926" available="false">
+<offer id="HT26926" available="true">
 <price>5494.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="77">Пральні машини</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000000037_stiralnaya-mashina-agat-sm-2-s-rvc-50-1-s-reversom-vrassheniya.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000000037_stiralnaya-mashina-agat-sm-2-s-rvc-50-1-s-reversom-vrassheniya.jpg</picture>
@@ -128035,9 +128035,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_k_t">компл.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT30467" available="false">
+<offer id="HT30467" available="true">
 <price>255.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="93">Аксесуари до техніки для догляду за домом</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000011903_meshok-pylesbornik-dlya-pylesosa-filtr-m-r-slon-s-01-c.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000011903_meshok-pylesbornik-dlya-pylesosa-filtr-m-r-slon-s-01-c.jpg</picture>
@@ -130817,9 +130817,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT30468" available="false">
+<offer id="HT30468" available="true">
 <price>255.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="93">Аксесуари до техніки для догляду за домом</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/0329cd11fc69b0f8.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/28a1ad6802be91fd.jpg</picture>
@@ -130842,9 +130842,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT30477" available="false">
+<offer id="HT30477" available="true">
 <price>255.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="93">Аксесуари до техніки для догляду за домом</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/471e211d0ca814d1.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/c7923f168dadb4fe.jpg</picture>
@@ -135741,9 +135741,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4019008530309]]></param>
 </offer>
-<offer id="HT30465" available="false">
-<price>49.00</price>
-<availability>out_of_stock</availability>
+<offer id="HT30465" available="true">
+<price>55.00</price>
+<availability>in_stock</availability>
 <category code="93">Аксесуари до техніки для догляду за домом</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000011901_img_0_1622_78_0.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000011901_img_0_1622_78_1.jpg</picture>
@@ -135764,9 +135764,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT30472" available="false">
+<offer id="HT30472" available="true">
 <price>255.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="93">Аксесуари до техніки для догляду за домом</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000011908_406050105.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000011908_406050092.jpg</picture>
@@ -135788,9 +135788,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT30473" available="false">
+<offer id="HT30473" available="true">
 <price>255.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="93">Аксесуари до техніки для догляду за домом</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000011909_img_0_1622_66_0.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000011909_img_0_1622_66_1.jpg</picture>
