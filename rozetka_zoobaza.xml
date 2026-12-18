@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-18 20:06">
+<yml_catalog date="2026-12-18 20:11">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -41,7 +41,6 @@
 <category id="4626754" rz_id="4626754">Посуд</category>
 <category id="4626760" rz_id="4626760">Посуд</category>
 <category id="4626766" rz_id="4626766">Посуд</category>
-<category id="4626772" rz_id="4626772">Посуд</category>
 <category id="4626836" rz_id="4626836">Посуд</category>
 <category id="4626898" rz_id="4626898">Посуд</category>
 <category id="4626933" rz_id="4626933">Посуд</category>
@@ -18252,8 +18251,8 @@
 <param name="Тип">Лежак</param>
 <param name="EAN">4823118707007</param>
 </offer>
-<offer id="ZB4738" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="ZB4738" available="false">
+<stock_quantity>0</stock_quantity>
 <price>1040.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675999</categoryId>
@@ -18300,8 +18299,8 @@
 <param name="Тип">Лежак</param>
 <param name="Призначення">Для собак, Для котів</param>
 </offer>
-<offer id="ZB4741" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="ZB4741" available="false">
+<stock_quantity>0</stock_quantity>
 <price>1575.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675999</categoryId>
@@ -18331,8 +18330,8 @@
 <param name="Тип">Лежак</param>
 <param name="Призначення">Для собак, Для котів</param>
 </offer>
-<offer id="ZB4743" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="ZB4743" available="false">
+<stock_quantity>0</stock_quantity>
 <price>1998.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675999</categoryId>
@@ -18381,8 +18380,8 @@
 <param name="Призначення">Для собак, Для котів</param>
 <param name="EAN">4823118711875</param>
 </offer>
-<offer id="ZB4746" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="ZB4746" available="false">
+<stock_quantity>0</stock_quantity>
 <price>765.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675999</categoryId>
@@ -18397,8 +18396,8 @@
 <param name="Тип">Лежак</param>
 <param name="Призначення">Для собак, Для котів</param>
 </offer>
-<offer id="ZB4747" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="ZB4747" available="false">
+<stock_quantity>0</stock_quantity>
 <price>900.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675999</categoryId>
@@ -19972,8 +19971,8 @@
 <param name="Матеріал">Велюр</param>
 <param name="EAN">4823118707236</param>
 </offer>
-<offer id="ZB4869" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="ZB4869" available="false">
+<stock_quantity>0</stock_quantity>
 <price>1062.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675999</categoryId>
@@ -20002,8 +20001,8 @@
 <param name="Тип">Лежак</param>
 <param name="Колір">Рожевий</param>
 </offer>
-<offer id="ZB4871" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="ZB4871" available="false">
+<stock_quantity>0</stock_quantity>
 <price>1719.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675999</categoryId>
@@ -22707,8 +22706,8 @@
 <param name="Призначення">Для собак</param>
 <param name="Матеріал">Оксфорд</param>
 </offer>
-<offer id="ZB5036" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="ZB5036" available="false">
+<stock_quantity>0</stock_quantity>
 <price>1395.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675999</categoryId>
@@ -22723,8 +22722,8 @@
 <param name="Призначення">Для собак</param>
 <param name="Матеріал">Оксфорд</param>
 </offer>
-<offer id="ZB5037" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="ZB5037" available="false">
+<stock_quantity>0</stock_quantity>
 <price>1661.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675999</categoryId>
@@ -25290,8 +25289,8 @@
 <param name="Розмір">2</param>
 <param name="EAN">4820033206240</param>
 </offer>
-<offer id="ZBxo4820033206240c2" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="ZBxo4820033206240c2" available="false">
+<stock_quantity>0</stock_quantity>
 <price>734.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
@@ -25347,8 +25346,8 @@
 <param name="Розмір">3</param>
 <param name="EAN">4820033206257</param>
 </offer>
-<offer id="ZBxo4820033206257c2" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="ZBxo4820033206257c2" available="false">
+<stock_quantity>0</stock_quantity>
 <price>806.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
@@ -25404,8 +25403,8 @@
 <param name="Розмір">4</param>
 <param name="EAN">4820033206264</param>
 </offer>
-<offer id="ZBxo4820033206264c2" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="ZBxo4820033206264c2" available="false">
+<stock_quantity>0</stock_quantity>
 <price>878.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
@@ -26067,8 +26066,8 @@
 <param name="Розмір">36 см</param>
 <param name="EAN">4820177256125</param>
 </offer>
-<offer id="ZBxo4820177256125c2" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="ZBxo4820177256125c2" available="false">
+<stock_quantity>0</stock_quantity>
 <price>729.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
@@ -26247,8 +26246,8 @@
 <param name="Розмір">XXS</param>
 <param name="EAN">4820177256156</param>
 </offer>
-<offer id="ZBxo4820177256156c2" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="ZBxo4820177256156c2" available="false">
+<stock_quantity>0</stock_quantity>
 <price>851.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
@@ -26307,8 +26306,8 @@
 <param name="Розмір">28 см</param>
 <param name="EAN">4820177256163</param>
 </offer>
-<offer id="ZBxo4820177256163c2" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="ZBxo4820177256163c2" available="false">
+<stock_quantity>0</stock_quantity>
 <price>851.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
@@ -26743,8 +26742,8 @@
 <param name="Розмір">34 см</param>
 <param name="EAN">4823094300216</param>
 </offer>
-<offer id="ZBxo4823094300216c2" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="ZBxo4823094300216c2" available="false">
+<stock_quantity>0</stock_quantity>
 <price>734.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
@@ -26967,8 +26966,8 @@
 <param name="Розмір">1.5</param>
 <param name="EAN">4823094308540</param>
 </offer>
-<offer id="ZBxo4823094308540c2" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="ZBxo4823094308540c2" available="false">
+<stock_quantity>0</stock_quantity>
 <price>720.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
@@ -27024,8 +27023,8 @@
 <param name="Розмір">2.5</param>
 <param name="EAN">4823094308557</param>
 </offer>
-<offer id="ZBxo4823094308557c2" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="ZBxo4823094308557c2" available="false">
+<stock_quantity>0</stock_quantity>
 <price>788.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
@@ -27043,8 +27042,8 @@
 <param name="Розмір">2.5</param>
 <param name="EAN">4823094308557</param>
 </offer>
-<offer id="ZBxo4823094308557c3" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="ZBxo4823094308557c3" available="false">
+<stock_quantity>0</stock_quantity>
 <price>788.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
@@ -27100,8 +27099,8 @@
 <param name="Розмір">3.5</param>
 <param name="EAN">4823094308564</param>
 </offer>
-<offer id="ZBxo4823094308564c3" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="ZBxo4823094308564c3" available="false">
+<stock_quantity>0</stock_quantity>
 <price>864.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
@@ -27195,8 +27194,8 @@
 <param name="Розмір">56 см</param>
 <param name="EAN">4823094308588</param>
 </offer>
-<offer id="ZBxo4823094308588c2" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="ZBxo4823094308588c2" available="false">
+<stock_quantity>0</stock_quantity>
 <price>1017.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
@@ -27575,8 +27574,8 @@
 <param name="Розмір">21 см</param>
 <param name="EAN">4823094310826</param>
 </offer>
-<offer id="ZBxo4823094310826c2" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="ZBxo4823094310826c2" available="false">
+<stock_quantity>0</stock_quantity>
 <price>734.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
@@ -28186,8 +28185,8 @@
 <param name="Сезон">Зима</param>
 <param name="EAN">4823118705034</param>
 </offer>
-<offer id="ZBxo4823118705041" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="ZBxo4823118705041" available="false">
+<stock_quantity>0</stock_quantity>
 <price>1323.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
@@ -29614,8 +29613,8 @@
 <param name="Матеріал">Оксфорд</param>
 <param name="EAN">4823094306522</param>
 </offer>
-<offer id="ZBxs4823094306546" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="ZBxs4823094306546" available="false">
+<stock_quantity>0</stock_quantity>
 <price>1998.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4676002</categoryId>
@@ -91596,7 +91595,7 @@
 <stock_quantity>6</stock_quantity>
 <price>695.00</price>
 <currencyId>UAH</currencyId>
-<categoryId>4626772</categoryId>
+<categoryId>4626760</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000014606_228_2817_0_1_IKBQJc.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000014606_228_2817_0_1_gmPfPV.jpg</picture>
 <vendor>Maxmark</vendor>
@@ -95508,7 +95507,7 @@
 <stock_quantity>4</stock_quantity>
 <price>874.00</price>
 <currencyId>UAH</currencyId>
-<categoryId>4626772</categoryId>
+<categoryId>4626760</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000156171.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000156172.jpg</picture>
 <vendor>Maxmark</vendor>
@@ -95527,7 +95526,7 @@
 <stock_quantity>6</stock_quantity>
 <price>788.00</price>
 <currencyId>UAH</currencyId>
-<categoryId>4626772</categoryId>
+<categoryId>4626760</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000156188.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000156189.jpg</picture>
 <vendor>Maxmark</vendor>
@@ -95548,7 +95547,7 @@
 <stock_quantity>4</stock_quantity>
 <price>881.00</price>
 <currencyId>UAH</currencyId>
-<categoryId>4626772</categoryId>
+<categoryId>4626760</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000156191.jpg</picture>
 <vendor>Maxmark</vendor>
 <article>MK-5602</article>
@@ -95568,7 +95567,7 @@
 <stock_quantity>6</stock_quantity>
 <price>973.00</price>
 <currencyId>UAH</currencyId>
-<categoryId>4626772</categoryId>
+<categoryId>4626760</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000156201.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000156202.jpg</picture>
 <vendor>Maxmark</vendor>
@@ -95588,7 +95587,7 @@
 <stock_quantity>6</stock_quantity>
 <price>1059.00</price>
 <currencyId>UAH</currencyId>
-<categoryId>4626772</categoryId>
+<categoryId>4626760</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000156211.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000156212.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000156213.jpg</picture>
@@ -95610,7 +95609,7 @@
 <stock_quantity>5</stock_quantity>
 <price>1152.00</price>
 <currencyId>UAH</currencyId>
-<categoryId>4626772</categoryId>
+<categoryId>4626760</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000156228.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000156229.jpg</picture>
 <vendor>Maxmark</vendor>
