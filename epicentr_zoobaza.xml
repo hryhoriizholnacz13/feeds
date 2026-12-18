@@ -68978,9 +68978,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[7071652016223]]></param>
 </offer>
-<offer id="TX40816" available="true">
+<offer id="TX40816" available="false">
 <price>4033.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX40816-1.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX40816-2.jpg</picture>
@@ -80505,9 +80505,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[9345719107178]]></param>
 </offer>
-<offer id="TX47155" available="true">
+<offer id="TX47155" available="false">
 <price>2878.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX47155-1.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX47155-2.jpg</picture>
@@ -98468,9 +98468,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT24771" available="true">
+<offer id="HT24771" available="false">
 <price>3115.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="116">М&apos;ясорубки</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000007399_ZMM1010B_W2.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000007399_ZMM1010B_W1.jpg</picture>
@@ -106665,9 +106665,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT32667" available="true">
+<offer id="HT32667" available="false">
 <price>4380.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="87">Пилососи</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000014104_446306617.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000014104_446306614.jpg</picture>
@@ -116098,9 +116098,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT35395" available="true">
+<offer id="HT35395" available="false">
 <price>2393.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="87">Пилососи</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000174253.jpg</picture>
 <name lang="ua">Порохотяг KUMTEL HVC-06 Black</name>
