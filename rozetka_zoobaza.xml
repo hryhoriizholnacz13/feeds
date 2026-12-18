@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-18 06:51">
+<yml_catalog date="2026-12-18 08:06">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -82070,7 +82070,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT27312" available="true">
-<stock_quantity>43</stock_quantity>
+<stock_quantity>42</stock_quantity>
 <price>1238.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4626754</categoryId>
@@ -82447,7 +82447,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT28087" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>1033.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80145</categoryId>
@@ -95133,32 +95133,6 @@
 <param name="Глибина">60 см</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
-<offer id="HT34106" available="true">
-<stock_quantity>1</stock_quantity>
-<price>15057.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80122</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000155591.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000155592.jpg</picture>
-<vendor>CASTLE</vendor>
-<article>CG-60X</article>
-<name>Плита газовая CASTLE CG-60X (CG-60X)</name>
-<name_ua>Плита газова CASTLE CG-60X (CG-60X)</name_ua>
-<description><![CDATA[<p>Съемное стекло Съемное стекло может быть полностью снято, что делает очистку легче щелчка пальцем.</p>]]></description>
-<description_ua><![CDATA[<p>Знімне скло Знімне скло може бути повністю знято, що робить очищення легшим клацання пальцем.</p>]]></description_ua>
-<param name="Тип">Плита газова</param>
-<param name="Колір">Сірий з чорним</param>
-<param name="Ширина">60 см</param>
-<param name="Керування">Механічне</param>
-<param name="Тип духової шафи">Газова</param>
-<param name="Тип варильної панелі">Газова</param>
-<param name="Електропідпал">Так</param>
-<param name="Кількість конфорок">4</param>
-<param name="Вага">35,5 кг</param>
-<param name="Висота">86.5 см</param>
-<param name="Глибина">60 см</param>
-<param name="Гарантія">24 місяці</param>
-</offer>
 <offer id="HT34107" available="true">
 <stock_quantity>45</stock_quantity>
 <price>16163.00</price>
@@ -102540,7 +102514,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35404" available="true">
-<stock_quantity>7</stock_quantity>
+<stock_quantity>6</stock_quantity>
 <price>596.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80161</categoryId>
@@ -115490,7 +115464,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT4832" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>1158.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>268764</categoryId>
@@ -115919,7 +115893,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT6890" available="true">
-<stock_quantity>15</stock_quantity>
+<stock_quantity>14</stock_quantity>
 <price>1939.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>112986</categoryId>
