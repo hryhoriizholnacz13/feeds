@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-18 16:06">
+<yml_catalog date="2026-12-18 18:51">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -65002,6 +65002,32 @@
 <param name="Вид">М&apos;які іграшки</param>
 <param name="EAN">9345719107178</param>
 </offer>
+<offer id="TX47155" available="true">
+<stock_quantity>1</stock_quantity>
+<price>2990.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX47155-1.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX47155-2.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX47155-3.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX47155-4.jpg</picture>
+<vendor>Ruffwear</vendor>
+<article>47155</article>
+<name>Ботинки для собак Ruffwear Ridgeline Shoes размер 3.8 см (38 мм) Черный (47155)</name>
+<name_ua>Черевики для собак Ruffwear Ridgeline Shoes розмір 3.8 см (38 мм) Чорний (47155)</name_ua>
+<description><![CDATA[<p>*]:pointer-events-auto scroll-mt-[calc(var(--header-height)+min(200px,max(70px,20svh)))]" dir="auto" data-turn-id="request-WEB:e639931b-9d1a-4bfd-84d1-018675d12d32-9" data-testid="conversation-turn-20" data-scroll-anchor="true" data-turn="assistant"&gt;.</p><p>Ridgeline Shoes — это высокотехнологичная обувь для собак, созданная для повседневных приключений и длительных походов. Они обеспечивают комфорт, защиту и отличную воздухопроницаемость, защищая лапы на пересечённой местности и горячих поверхностях.</p><p>Гибкая трикотажная конструкция повторяет форму лапы, позволяя собаке двигаться естественно и свободно. Благодаря продуманной эластичности и встроенным элементам фиксации обувь плотно прилегает без лишнего объёма, в отличие от традиционной обуви для собак.</p><p>Прочная резиновая подошва обеспечивает отличное сцепление с поверхностью, хорошую чувствительность к рельефу и надёжную защиту от неровностей и горячего покрытия. Застёжка на липучке позволяет быстро зафиксировать обувь и гарантирует, что она будет держаться на месте во время движения.</p><p>Обувь продаётся комплектом по две штуки, так как передние лапы у собак обычно больше задних.</p><p><strong>Особенности:</strong></p><p><strong>лёгкая и минималистичная конструкция для защиты лап без утяжеления</strong></p><p><strong>резиновая подошва для сцепления и защиты на разных типах поверхности</strong></p><p><strong>анатомический дизайн, повторяющий форму лапы для естественного движения</strong></p><p><strong>дышащий цельный трикотажный верх, защищающий от пыли и грязи</strong></p><p><strong>широкое раскрытие для удобного надевания</strong></p><p><strong>застёжка на липучке для надёжной фиксации</strong></p><p><strong>светоотражающие элементы для лучшей видимости</strong></p><p>Продаются комплектом по две штуки.</p>]]></description>
+<description_ua><![CDATA[<p>Ridgeline Shoes — це високотехнологічне взуття для собак, створене для щоденних пригод і складних багатоденних подорожей. Вони поєднують у собі комфорт, захист і дихаючі властивості, забезпечуючи надійний захист лап на пересіченій місцевості та гарячих поверхнях.</p><p>Гнучка трикотажна конструкція повторює форму лапи, дозволяючи собаці рухатися природно та без обмежень. Завдяки продуманій еластичності та інтегрованим елементам фіксації взуття щільно прилягає без зайвого об’єму, на відміну від класичних моделей.</p><p>Міцна гумова підошва забезпечує відмінне зчеплення з поверхнею, чутливість до рельєфу та надійний захист від нерівностей і гарячого покриття. Застібка на липучці дозволяє швидко зафіксувати взуття та гарантує, що воно залишатиметься на місці під час руху.</p><p>Взуття продається комплектом по дві штуки, оскільки передні лапи у собак зазвичай більші за задні.</p><p><strong>Особливості:</strong></p><p><strong>легка та мінімалістична конструкція для захисту лап без обтяження</strong></p><p><strong>гумова підошва для надійного зчеплення та захисту на різних типах поверхні</strong></p><p><strong>анатомічний дизайн, що повторює форму лапи для природного руху</strong></p><p><strong>дихаючий цільний трикотажний верх, що захищає від пилу та бруду</strong></p><p><strong>широке відкриття для зручного одягання</strong></p><p><strong>застібка на липучці для надійної фіксації</strong></p><p><strong>світловідбивні елементи для кращої видимості</strong></p><p>Продаються комплектом по дві штуки.</p>]]></description_ua>
+<param name="Особливості">Активный образ жизни</param>
+<param name="Матеріал">Поліестер</param>
+<param name="Вид">Взуття</param>
+<param name="Тематика">Повседневный</param>
+<param name="Кількість в упаковці, шт">2</param>
+<param name="Колір">Чорний</param>
+<param name="Тварина">Собака</param>
+<param name="Тип">Взуття</param>
+<param name="Розмір">3.8 см</param>
+<param name="EAN">748960276614</param>
+</offer>
 <offer id="TX47156" available="true">
 <stock_quantity>1</stock_quantity>
 <price>2990.00</price>
@@ -77944,7 +77970,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT14152" available="true">
-<stock_quantity>18</stock_quantity>
+<stock_quantity>17</stock_quantity>
 <price>1972.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>112986</categoryId>
@@ -79397,7 +79423,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT22395" available="true">
-<stock_quantity>10</stock_quantity>
+<stock_quantity>9</stock_quantity>
 <price>2303.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80155</categoryId>
@@ -80925,7 +80951,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT25251" available="true">
-<stock_quantity>13</stock_quantity>
+<stock_quantity>12</stock_quantity>
 <price>1867.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>112986</categoryId>
@@ -81425,7 +81451,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT26694" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>13532.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -85262,7 +85288,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT30629" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>2561.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80176</categoryId>
@@ -85871,7 +85897,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT30820" available="true">
-<stock_quantity>8</stock_quantity>
+<stock_quantity>7</stock_quantity>
 <price>1754.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4626676</categoryId>
@@ -88791,7 +88817,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT32132" available="true">
-<stock_quantity>11</stock_quantity>
+<stock_quantity>10</stock_quantity>
 <price>530.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81232</categoryId>
@@ -91195,7 +91221,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT32860" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>2561.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81233</categoryId>
@@ -91588,7 +91614,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT33171" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>722.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4626760</categoryId>
@@ -95908,7 +95934,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT34240" available="true">
-<stock_quantity>9</stock_quantity>
+<stock_quantity>8</stock_quantity>
 <price>3600.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81089</categoryId>
@@ -96440,7 +96466,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT34340" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>3944.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>112986</categoryId>
@@ -97988,7 +98014,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT34856" available="true">
-<stock_quantity>9</stock_quantity>
+<stock_quantity>8</stock_quantity>
 <price>3236.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81667</categoryId>
@@ -100783,7 +100809,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35275" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>4335.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81089</categoryId>
@@ -102583,38 +102609,6 @@
 <param name="Вага">0,8 кг</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
-<offer id="HT35404" available="true">
-<stock_quantity>6</stock_quantity>
-<price>596.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80161</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000173781.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000173782.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000173783.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000173784.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000173785.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000173786.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000173787.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000173788.jpg</picture>
-<vendor>Saturn</vendor>
-<article>ST-CC6125</article>
-<name>Утюг Saturn ST-CC6125 (ST-CC6125)</name>
-<name_ua>Праска Saturn ST-CC6125 (ST-CC6125)</name_ua>
-<description><![CDATA[<p>Утюг SATURN ST-CC6125 – это надежное и функциональное устройство, которое обеспечивает качественное разглаживание любых тканей. Благодаря мощности 1200 Вт и тефлоновой подошве утюг легко скользит по материалу, не повреждая его. Он поддерживает сухую и паровую глажку, имеет селектор температуры, который позволяет настроить оптимальный режим для разных типов тканей.</p><ul><li>Удобный распылитель воды и паровой удар помогут эффективно разгладить даже самые сложные складки.</li><li>Для большего удобства утюг оснащен функцией вертикального отпаривания, которая идеально подходит для разглаживания штор или одежды без использования гладильной доски.</li></ul><p>Прозрачный резервуар для воды на 170 мл позволяет контролировать уровень жидкости, а длительный пар 12 г/мин и выброс пара 0.3 г/раз делают процесс глажки еще эффективнее. Световой индикатор сигнализирует о готовности к работе, обеспечивая комфортное использование.</p>]]></description>
-<description_ua><![CDATA[<p>Праска SATURN ST-CC6125 – це надійний та функціональний пристрій, що забезпечує якісне розгладження будь-яких тканин. Завдяки потужності 1200 Вт та тефлоновій підошві праска легко ковзає по матеріалу, не пошкоджуючи його. Вона підтримує сухе та парове прасування, має селектор температури, що дозволяє налаштувати оптимальний режим для різних типів тканин.</p><ul><li>Зручний розпилювач води та паровий удар допоможуть ефективно розгладити навіть найскладніші складки.</li><li>Для більшої зручності праска оснащена функцією вертикального відпарювання, що ідеально підходить для розгладження штор або одягу без використання прасувальної дошки.</li></ul><p>Прозорий резервуар для води на 170 мл дозволяє контролювати рівень рідини, а тривала пара 12 г/хв та викид пари 0.3 г/раз роблять процес прасування ще ефективнішим. Світловий індикатор сигналізує про готовність до роботи, забезпечуючи комфортне використання.</p>]]></description_ua>
-<param name="Тип">Праска</param>
-<param name="Колір">Білий з бірюзовим</param>
-<param name="Регулятор температури">Так</param>
-<param name="Керування">Механічне</param>
-<param name="Матеріал корпусу">Пластик</param>
-<param name="Об&apos;єм резервуару для води">170 мл</param>
-<param name="Покриття підошви">Тефлон</param>
-<param name="Тип праски">Звичайна</param>
-<param name="Паровий удар">14 г/хв</param>
-<param name="Потужність">1200 Вт</param>
-<param name="Вага">0,7 кг</param>
-<param name="Гарантія">24 місяці</param>
-</offer>
 <offer id="HT35405" available="true">
 <stock_quantity>9</stock_quantity>
 <price>894.00</price>
@@ -104010,7 +104004,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35540" available="true">
-<stock_quantity>7</stock_quantity>
+<stock_quantity>6</stock_quantity>
 <price>20625.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80122</categoryId>
@@ -104101,7 +104095,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT35546" available="true">
-<stock_quantity>14</stock_quantity>
+<stock_quantity>13</stock_quantity>
 <price>1039.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -105070,7 +105064,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35654" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>4255.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81089</categoryId>
@@ -106143,7 +106137,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35755" available="true">
-<stock_quantity>9</stock_quantity>
+<stock_quantity>8</stock_quantity>
 <price>484.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675067</categoryId>
@@ -109803,40 +109797,6 @@
 <param name="Глибина">59.4 см</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
-<offer id="HT36112" available="true">
-<stock_quantity>1</stock_quantity>
-<price>1959.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80180</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185571.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185572.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185573.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185574.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185575.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185576.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185577.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185578.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185579.jpg</picture>
-<vendor>Rotex</vendor>
-<article>RSM225-B</article>
-<name>Бутербродница Rotex RSM225-B (RSM225-B)</name>
-<name_ua>Бутербродниця Rotex RSM225-B (RSM225-B)</name_ua>
-<description><![CDATA[<p>Мультимейкер Rotex RSM225-B — это универсальный прибор для быстрого и удобного приготовления разнообразных блюд дома. Благодаря мощности 800 Вт он быстро нагревается и обеспечивает равномерное пропекание продуктов. В комплект входят съемные пластины 5 в 1 для гриля, сэндвичей, вафель, орешков и пончиков, что дает возможность экспериментировать с меню и радовать семью вкусными блюдами каждый день.</p><ul><li>Антипригарное покрытие пластин гарантирует легкое извлечение готовой еды и простую очистку после использования.</li><li>Корпус прибора изготовлен из прочного пластика и имеет теплоизоляцию, благодаря чему внешние стенки остаются безопасными на ощупь даже во время работы.</li></ul><p>Для удобства предусмотрен световой индикатор работы, который показывает состояние нагрева и готовность прибора к использованию. Мультимейкер Rotex RSM225-B станет отличным выбором для тех, кто ценит многофункциональность, практичность и скорость в приготовлении пищи.</p>]]></description>
-<description_ua><![CDATA[<p>Мультимейкер Rotex RSM225-B — це універсальний прилад для швидкого та зручного приготування різноманітних страв удома. Завдяки потужності 800 Вт, він швидко нагрівається й забезпечує рівномірне пропікання продуктів. До комплекту входять знімні пластини 5 в 1 для гриля, сендвічів, вафель, горіхів і пончиків, що дає змогу експериментувати з меню та радувати сім'ю смачними стравами щодня.</p><ul><li>Антипригарне покриття пластин гарантує легке витягання готової їжі та просте очищення після використання.</li><li>Корпус приладу виготовлений із міцного пластику та має теплоізоляцію, завдяки чому зовнішні стінки залишаються безпечними на дотик навіть під час роботи.</li></ul><p>Для зручності передбачений світловий індикатор роботи, що показує стан нагрівання й готовність приладу до використання. Мультимейкер Rotex RSM225-B стане чудовим вибором для тих, хто цінує багатофункціональність, практичність і швидкість у приготуванні їжі.</p>]]></description_ua>
-<param name="Тип">Бутербродниця</param>
-<param name="Колір">Чорний</param>
-<param name="Пластини для приготування">сендвічі, вафлі, гриль, горішки, пончики</param>
-<param name="Покриття пластин">Антипригарне</param>
-<param name="Тип пристрою">Бутербродниця</param>
-<param name="Кількість відділень">2</param>
-<param name="Ширина">22,5 см</param>
-<param name="Керування">Механічне</param>
-<param name="Тип гриля">Електричний</param>
-<param name="Матеріал корпусу">Пластик</param>
-<param name="Потужність">800 Вт</param>
-<param name="Вага">2,2 кг</param>
-<param name="Гарантія">24 місяці</param>
-</offer>
 <offer id="HT36113" available="true">
 <stock_quantity>5</stock_quantity>
 <price>8000.00</price>
@@ -111118,35 +111078,6 @@
 <param name="Матеріал основи панелі">Склокераміка</param>
 <param name="Тип варильної панелі">Електрична</param>
 <param name="Потужність">2900 Вт</param>
-<param name="Глибина">52 см</param>
-<param name="Гарантія">24 місяці</param>
-</offer>
-<offer id="HT36235" available="true">
-<stock_quantity>1</stock_quantity>
-<price>14269.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80225</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000189271.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000189276.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000189273.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000189274.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000189275.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000189278.jpg</picture>
-<vendor>Gorenje</vendor>
-<article>GW642SYB</article>
-<name>Варочная поверхность Gorenje GW642SYB (GW642SYB)</name>
-<name_ua>Варильна поверхня Gorenje GW642SYB (GW642SYB)</name_ua>
-<description><![CDATA[<p>Газовая варочная поверхность gorenje GW642SYB имеет не только практичные функциональные возможности, но и прекрасный стиль, который элегантно впишется и дополнит интерьер любой современной кухни и станет любимицей владельца.</p><ul><li>Оригинальный дизайн идеально подойдет для квартир с техникой Gorenje и станет незаменимой помощницей на кухне.</li><li>Варочная поверхность Gorenje GW642SYB имеет классические формы и представлена в цвете "нержавеющая сталь".</li></ul><p>Модель GW642SYB весит 11,3 кг и имеет габаритные размеры (Шх Вх Г): 60х13х52 см.</p><ul><li>Благодаря своей компактности варочная поверхность легко без проблем разместится как в большой, так и в маленькой кухне.</li><li>Газовая варочная поверхность gorenje GW642SYB имеет чугунные решетки и управляется с помощью элегантных механических ручек.</li></ul><p>Модель имеет 4 газовые конфорки с разными размерами и мощностями: Передняя левая: Ø 12.3 см, 3.5 кВт, Передняя правая: малая Ø 5.37 см, 1.05 кВт, Задняя левая: нормальная Ø 7.35 см, 1.8 кВт, Задняя правая: нормальная Ø 7.35 см, 1.8 кВт Отличным преимуществом варочной поверхности Gorenje GW642SYB является наличие функции защитного отключения (газ-контроль). Благодаря этому ваш дом всегда будет в безопасности. Ведь если погаснет огонь, газ автоматически перестанет поступать, тем самым предотвращая неблагоприятные последствия. Также имеет функцию автоматического электроподжига. Также данная модель оснащается удобной решеткой-подставкой для турки.</p>]]></description>
-<description_ua><![CDATA[<p>Газова варильна поверхня gorenje GW642SYB має не тільки практичні функціональні можливості, але й прекрасний стиль, який елегантно впишеться і доповнить інтер'єр будь-якої сучасної кухні і стане улюбленицею власника.</p><ul><li>Оригінальний дизайн ідеально підійде для квартир з технікою Gorenje і стане невід'ємною помічницею на кухні.</li><li>Варильна поверхня Gorenje GW642SYB має класичні форми і представлена в "нержавіюча сталь" кольорі.</li></ul><p>Модель GW642SYB важить 11,3 кг і має габаритний розміри (Шх Вх Г): 60х13х52 см.</p><ul><li>Завдяки своїй компактності, варильна поверхня легко без проблем розміститься як у великій, так і маленькій кухні.</li><li>Газова варильна поверхня gorenje GW642SYB має чавунні решітки та керується за допомогою елегантних механічних ручок.</li></ul><p>Модель має 4 газові конфорки з різними розмірами та потужностями: Передня ліва: Ø 12.3 см, 3.5 кВт, Передня права: мала Ø 5.37 см, 1.05 кВт, Задня ліва: нормальна Ø 7.35 см, 1.8 кВт, Задня права: нормальна Ø 7.35 см, 1.8 кВт Відмінною перевагою варильної поверхні Gorenje GW642SYB є наявність функції захисного відключення (газ-контроль). Завдяки цьому ваш будинок завжди буде у безпеці. Адже якщо згасне вогонь, газ автоматично перестане надходити, тим самим запобігаючи несприятливим наслідкам. Також має функцію автоматичного електрозапалювання. Так само дана модель оснащується зручною решіткою-підставкою для турки.</p>]]></description_ua>
-<param name="Тип">Варильна поверхня</param>
-<param name="Колір">Чорний</param>
-<param name="Ширина">60 см</param>
-<param name="Керування">Механічне</param>
-<param name="Кількість конфорок / зон нагріву">4</param>
-<param name="Матеріал основи панелі">Емаль</param>
-<param name="Тип варильної панелі">Газова</param>
-<param name="Електропідпал">Так</param>
-<param name="Матеріал решіток">Чавун</param>
 <param name="Глибина">52 см</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
@@ -113461,7 +113392,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT36400" available="true">
-<stock_quantity>13</stock_quantity>
+<stock_quantity>12</stock_quantity>
 <price>29850.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80125</categoryId>
@@ -113904,7 +113835,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT36420" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>47125.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80125</categoryId>
@@ -115366,7 +115297,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT36493" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>6063.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80012</categoryId>
@@ -115985,7 +115916,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT6465" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>2687.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80176</categoryId>
@@ -116174,7 +116105,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT6890" available="true">
-<stock_quantity>14</stock_quantity>
+<stock_quantity>13</stock_quantity>
 <price>1939.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>112986</categoryId>
