@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-18 18:51">
+<yml_catalog date="2026-12-18 20:06">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -17177,8 +17177,8 @@
 <param name="Габарити, см">21х47х30</param>
 <param name="Тип">Сумка-переноска</param>
 </offer>
-<offer id="ZB4675" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="ZB4675" available="false">
+<stock_quantity>0</stock_quantity>
 <price>1620.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675996</categoryId>
@@ -103574,7 +103574,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35468" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>464.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80155</categoryId>
@@ -103976,7 +103976,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35537" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>26113.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80203</categoryId>
