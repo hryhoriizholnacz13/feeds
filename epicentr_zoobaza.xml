@@ -23433,9 +23433,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB4675" available="true">
+<offer id="ZB4675" available="false">
 <price>1485.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="493">Сумки, клітки та переноски для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB4675-1.jpg</picture>
 <name lang="ua">Сумка ЗооБаза Капсула 23х40х31 см</name>
@@ -127321,9 +127321,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823118705768]]></param>
 </offer>
-<offer id="ZB4660" available="true">
+<offer id="ZB4660" available="false">
 <price>1238.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="493">Сумки, клітки та переноски для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/0c4e387ae5a4f594.jpg</picture>
 <name lang="ua">Сумка-слінг ЗооБаза Гросс 16х35х21 см</name>
