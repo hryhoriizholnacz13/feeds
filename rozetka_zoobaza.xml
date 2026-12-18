@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-18 12:06">
+<yml_catalog date="2026-12-18 12:51">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -55566,36 +55566,6 @@
 <param name="Для кого">Для собак</param>
 <param name="EAN">7071652016223</param>
 </offer>
-<offer id="TX40816" available="true">
-<stock_quantity>1</stock_quantity>
-<price>4190.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>3935762</categoryId>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX40816-1.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX40816-2.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX40816-3.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX40816-4.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX40816-5.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX40816-6.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX40816-7.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX40816-8.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX40816-9.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX40816-10.jpg</picture>
-<vendor>Non-stop dogwear</vendor>
-<article>40816</article>
-<name>Флисовая куртка для собак Non-stop dogwear Trekking fleece jacket Серый/Винный/Бирюзовый размер 40 см (40816)</name>
-<name_ua>Флісова куртка для собак Non-stop dogwear Trekking fleece jacket Сірий/Винний/Бірюзовий розмір 40 см (40816)</name_ua>
-<description><![CDATA[<p>Trekking Fleece Jacket — мягкая и удобная флисовая куртка для собак, созданная для сохранения тепла и быстрого восстановления после активности. Лёгкая, уютная и функциональная, она идеально подходит для прогулок в прохладную погоду, тренировок и путешествий.</p><p>Куртка регулируется для оптимальной посадки, а эластичные задние ремешки позволяют ей надёжно держаться на месте — как во время движения, так и когда собака лежит. Анатомический крой обеспечивает хорошее покрытие основных мышечных групп, удерживая тепло там, где это особенно важно, при этом не ограничивая свободу движений.</p><p>Trekking Fleece Jacket — комфорт, тепло и естественная подвижность для собак любого уровня активности.</p>]]></description>
-<description_ua><![CDATA[<p>Trekking Fleece Jacket — це м’яка та комфортна флісова куртка для собак, створена для збереження тепла та швидкого відновлення після активностей. Легка, приємна до тіла та функціональна, вона стане незамінною під час прогулянок у прохолодну погоду, відпочинку на тренуваннях чи подорожей.</p><p>Куртка регулюється для ідеальної посадки, а еластичні задні фіксатори забезпечують стабільність — куртка не зсувається ні під час руху, ні коли собака лежить. Продуманий анатомічний крій закриває основні групи м’язів, зберігаючи тепло там, де це найбільш потрібно, водночас не обмежуючи природні рухи.</p><p>Trekking Fleece Jacket — це поєднання комфорту, тепла та свободи руху для собак будь-якої активності.</p>]]></description_ua>
-<param name="Особливості">Ветронепроницаемая</param>
-<param name="Матеріал">Флис</param>
-<param name="Вид">Куртки</param>
-<param name="Розмір">40 см</param>
-<param name="Колір">Різнобарвний</param>
-<param name="Сезон">Демісезон</param>
-<param name="Тип">Куртки</param>
-<param name="EAN">7071652033398</param>
-</offer>
 <offer id="TX41096" available="true">
 <stock_quantity>1</stock_quantity>
 <price>6590.00</price>
@@ -65031,32 +65001,6 @@
 <param name="Матеріал">Поліестер</param>
 <param name="Вид">М&apos;які іграшки</param>
 <param name="EAN">9345719107178</param>
-</offer>
-<offer id="TX47155" available="true">
-<stock_quantity>1</stock_quantity>
-<price>2990.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>3935762</categoryId>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX47155-1.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX47155-2.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX47155-3.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX47155-4.jpg</picture>
-<vendor>Ruffwear</vendor>
-<article>47155</article>
-<name>Ботинки для собак Ruffwear Ridgeline Shoes размер 3.8 см (38 мм) Черный (47155)</name>
-<name_ua>Черевики для собак Ruffwear Ridgeline Shoes розмір 3.8 см (38 мм) Чорний (47155)</name_ua>
-<description><![CDATA[<p>*]:pointer-events-auto scroll-mt-[calc(var(--header-height)+min(200px,max(70px,20svh)))]" dir="auto" data-turn-id="request-WEB:e639931b-9d1a-4bfd-84d1-018675d12d32-9" data-testid="conversation-turn-20" data-scroll-anchor="true" data-turn="assistant"&gt;.</p><p>Ridgeline Shoes — это высокотехнологичная обувь для собак, созданная для повседневных приключений и длительных походов. Они обеспечивают комфорт, защиту и отличную воздухопроницаемость, защищая лапы на пересечённой местности и горячих поверхностях.</p><p>Гибкая трикотажная конструкция повторяет форму лапы, позволяя собаке двигаться естественно и свободно. Благодаря продуманной эластичности и встроенным элементам фиксации обувь плотно прилегает без лишнего объёма, в отличие от традиционной обуви для собак.</p><p>Прочная резиновая подошва обеспечивает отличное сцепление с поверхностью, хорошую чувствительность к рельефу и надёжную защиту от неровностей и горячего покрытия. Застёжка на липучке позволяет быстро зафиксировать обувь и гарантирует, что она будет держаться на месте во время движения.</p><p>Обувь продаётся комплектом по две штуки, так как передние лапы у собак обычно больше задних.</p><p><strong>Особенности:</strong></p><p><strong>лёгкая и минималистичная конструкция для защиты лап без утяжеления</strong></p><p><strong>резиновая подошва для сцепления и защиты на разных типах поверхности</strong></p><p><strong>анатомический дизайн, повторяющий форму лапы для естественного движения</strong></p><p><strong>дышащий цельный трикотажный верх, защищающий от пыли и грязи</strong></p><p><strong>широкое раскрытие для удобного надевания</strong></p><p><strong>застёжка на липучке для надёжной фиксации</strong></p><p><strong>светоотражающие элементы для лучшей видимости</strong></p><p>Продаются комплектом по две штуки.</p>]]></description>
-<description_ua><![CDATA[<p>Ridgeline Shoes — це високотехнологічне взуття для собак, створене для щоденних пригод і складних багатоденних подорожей. Вони поєднують у собі комфорт, захист і дихаючі властивості, забезпечуючи надійний захист лап на пересіченій місцевості та гарячих поверхнях.</p><p>Гнучка трикотажна конструкція повторює форму лапи, дозволяючи собаці рухатися природно та без обмежень. Завдяки продуманій еластичності та інтегрованим елементам фіксації взуття щільно прилягає без зайвого об’єму, на відміну від класичних моделей.</p><p>Міцна гумова підошва забезпечує відмінне зчеплення з поверхнею, чутливість до рельєфу та надійний захист від нерівностей і гарячого покриття. Застібка на липучці дозволяє швидко зафіксувати взуття та гарантує, що воно залишатиметься на місці під час руху.</p><p>Взуття продається комплектом по дві штуки, оскільки передні лапи у собак зазвичай більші за задні.</p><p><strong>Особливості:</strong></p><p><strong>легка та мінімалістична конструкція для захисту лап без обтяження</strong></p><p><strong>гумова підошва для надійного зчеплення та захисту на різних типах поверхні</strong></p><p><strong>анатомічний дизайн, що повторює форму лапи для природного руху</strong></p><p><strong>дихаючий цільний трикотажний верх, що захищає від пилу та бруду</strong></p><p><strong>широке відкриття для зручного одягання</strong></p><p><strong>застібка на липучці для надійної фіксації</strong></p><p><strong>світловідбивні елементи для кращої видимості</strong></p><p>Продаються комплектом по дві штуки.</p>]]></description_ua>
-<param name="Особливості">Активный образ жизни</param>
-<param name="Матеріал">Поліестер</param>
-<param name="Вид">Взуття</param>
-<param name="Тематика">Повседневный</param>
-<param name="Кількість в упаковці, шт">2</param>
-<param name="Колір">Чорний</param>
-<param name="Тварина">Собака</param>
-<param name="Тип">Взуття</param>
-<param name="Розмір">3.8 см</param>
-<param name="EAN">748960276614</param>
 </offer>
 <offer id="TX47156" available="true">
 <stock_quantity>1</stock_quantity>
@@ -79770,7 +79714,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT23098" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>6938.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80225</categoryId>
@@ -80738,37 +80682,6 @@
 <param name="Вага">0,32 кг</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
-<offer id="HT24771" available="true">
-<stock_quantity>1</stock_quantity>
-<price>3064.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80176</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000007399_ZMM1010B_W2.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000007399_ZMM1010B_W1.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000007399_ZMM1010B_W3.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000007399_ZMM1010B_W4.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000007399_ZMM1011_7.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/7_000007399_ZMM1011_4.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/9_000007399_ZMM1011_6.jpg</picture>
-<vendor>Zelmer</vendor>
-<article>ZMM1010B</article>
-<name>Мясорубка Zelmer ZMM1010B (ZMM1010B)</name>
-<name_ua>М`ясорубка Zelmer ZMM1010B (ZMM1010B)</name_ua>
-<description><![CDATA[<p>1000 ВАТТ МОЩНОСТИ И 1,3 КГ/МИН ПРОИЗВОДИТЕЛЬНОСТИ Мясорубка Zelmer ZMM1010B имеет максимальную мощность 1000 ватт, что позволяет быстро и эффективно перерабатывать до 1,3 кг мяса в минуту. Это делает ее идеальным выбором для приготовления повседневных блюд и больших блюд для семейных праздников. МЕТАЛЛИЧЕСКАЯ КАМЕРА 5 Прочная металлическая камера № 5 обеспечивает надежность и долговечность устройства. Изготовленная из прочных материалов, она гарантирует стойкость к механическим повреждениям и легкость в обслуживании. РЕЖИМ РЕВЕРСА Функция реверса позволяет изменять направление вращения мотора, что облегчает удаление загрязнений при измельчении более твердых ингредиентов. Это решение обеспечивает плавную работу и предотвращает перегрузку устройства. БЕЗОПАСНОСТЬ И СТАБИЛЬНОСТЬ Мясорубка Zelmer ZMM1010B оснащена нескользящими резиновыми ножками, которые обеспечивают стабильность во время работы. Это практичное решение повышает безопасность использования и устраняет риск перемещения устройства по рабочей поверхности. ЗАЩИТА МОТОРА Особая муфта, которая используется в устройстве, защищает мотор от повреждений в случае перегрузки. Благодаря этому можно быть уверенным, что устройство прослужит вам в течение многих лет интенсивного использования.</p>]]></description>
-<description_ua><![CDATA[<p>1000 ВАТІВ ПОТУЖНОСТІ І 1,3 КГ/ХВ ПРОДУКТИВНОСТІ М'ясорубка Zelmer ZMM1010B має максимальну потужність 1000 ват, що дозволяє швидко та ефективно переробляти до 1,3 кг м'яса на хвилину. Це робить її ідеальним вибором для приготування повсякденних страв та великих страв для сімейних святкувань. МЕТАЛЕВА КАМЕРА 5 Міцна металева камера № 5 забезпечує надійність і довговічність пристрою. Виготовлена з міцних матеріалів, вона гарантує стійкість до механічних пошкоджень та легкість в обслуговуванні. РЕЖИМ РЕВЕРСУ Функція реверсу дозволяє змінювати напрямок обертання мотора, що полегшує видалення забруднень при подрібненні більш твердих інгредієнтів. Це рішення забезпечує плавну роботу та запобігає перевантаженню пристрою. БЕЗПЕКА І СТАБІЛЬНІСТЬ М'ясорубка Zelmer ZMM1010B оснащена нековзаючими гумовими ніжками, що забезпечують стабільність під час роботи. Це практичне рішення підвищує безпеку використання та усуває ризик переміщення пристрою по робочій поверхні. ЗАХИСТ МОТОРА Особлива муфта, що використовується в пристрої, захищає мотор від пошкоджень у разі перевантаження. Завдяки цьому можна бути впевненим, що пристрій прослужить вам протягом багатьох років інтенсивного використання.</p>]]></description_ua>
-<param name="Тип">М`ясорубка</param>
-<param name="Колір">Білий</param>
-<param name="Призначення">Побутове</param>
-<param name="Споживана потужність">1000 Вт</param>
-<param name="Продуктивність">1,3 кг/хв</param>
-<param name="Матеріал корпусу">Пластик</param>
-<param name="Насадка для ковбас">Так</param>
-<param name="Реверс">Так</param>
-<param name="Тип ножа">Односторонній</param>
-<param name="Вага">2.24 кг</param>
-<param name="Розмір">18.5 х 22 х 13 см</param>
-<param name="Гарантія">24 місяці</param>
-</offer>
 <offer id="HT24842" available="true">
 <stock_quantity>4</stock_quantity>
 <price>1450.00</price>
@@ -81493,7 +81406,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT26698" available="true">
-<stock_quantity>24</stock_quantity>
+<stock_quantity>23</stock_quantity>
 <price>15088.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -81654,7 +81567,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT26917" available="true">
-<stock_quantity>36</stock_quantity>
+<stock_quantity>35</stock_quantity>
 <price>17782.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -81741,7 +81654,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT26982" available="true">
-<stock_quantity>11</stock_quantity>
+<stock_quantity>10</stock_quantity>
 <price>920.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80161</categoryId>
@@ -82963,7 +82876,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT29536" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>12432.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80122</categoryId>
@@ -83240,7 +83153,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT29699" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>11994.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80122</categoryId>
@@ -83375,7 +83288,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT29753" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>15694.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80122</categoryId>
@@ -85443,7 +85356,7 @@
 <param name="Матеріал корпусу">Пластик</param>
 </offer>
 <offer id="HT30730" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>457.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4674088</categoryId>
@@ -86290,6 +86203,7 @@
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000012634_408832280.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000012634_408832284.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/7_000012634_408832287.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/8_000012634_408832290.jpg</picture>
 <vendor>Zelmer</vendor>
 <article>ZMM3512B</article>
 <name>Мясорубка Zelmer ZMM3512B шинковка (ZMM3512B)</name>
@@ -86657,7 +86571,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT31388" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>3375.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4631249</categoryId>
@@ -89267,7 +89181,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT32287" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>947.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80161</categoryId>
@@ -90083,27 +89997,6 @@
 <param name="Об&apos;єм чаші">5 л</param>
 <param name="Кількість насадок">4</param>
 <param name="Тип міксера">Стаціонарний</param>
-<param name="Гарантія">12 місяців</param>
-</offer>
-<offer id="HT32667" available="true">
-<stock_quantity>1</stock_quantity>
-<price>4282.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>4631249</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000014104_446306609.jpg</picture>
-<vendor>CASTLE</vendor>
-<article>CW-102B</article>
-<name>Пылесос CASTLE CW-102B (CW-102B)</name>
-<name_ua>Порохотяг CASTLE CW-102B (CW-102B)</name_ua>
-<description><![CDATA[<p>Пылесос CASTLE CW-102B - это мощное и стильное устройство, предназначенное для сухой уборки. Его элегантный дизайн в синем цвете добавляет современный штрих в любой интерьер. Этот пылесос оснащен контейнерным пылесборником объемом 4 литра, что позволяет проводить уборку длительное время без необходимости частого опустошения контейнера. Контейнерный тип пылесборника исключает необходимость использования мешков, что делает уборку более экономичной и удобной. С мощностью 2000 Вт CASTLE CW-102B обеспечивает высокую эффективность уборки. Регулировка мощности, расположенная на корпусе, позволяет легко настраивать мощность всасывания в зависимости от типа убираемой поверхности и степени загрязнения. Пылесос оборудован выходным фильтром HEPA, который эффективно улавливает мелкие частицы пыли и аллергены, обеспечивая чистоту воздуха в доме. Это особенно важно для людей, страдающих аллергией и астмой. CASTLE CW-102B идеально подходит для сухой уборки разных типов поверхностей. Его высокая мощность и вместительный контейнер делают его идеальным выбором для больших помещений и для тех, кто ищет надежное и мощное решение для поддержания чистоты в доме. Этот пылесос сочетает в себе высокую производительность, удобство использования и стильный дизайн, что делает его отличным выбором для любого дома.</p>]]></description>
-<description_ua><![CDATA[<p>Пилосос CASTLE CW-102B - це потужний та стильний пристрій, призначений для сухого прибирання. Його елегантний дизайн у синьому кольорі додає сучасний штрих у будь-який інтер'єр. Цей пилосос оснащений контейнерним пилозбірником об'ємом 4 літри, що дозволяє проводити прибирання тривалий час без необхідності частого спустошення контейнера. Контейнерний тип пилозбірника виключає необхідність використання мішків, що робить прибирання більш економічним та зручним. З потужністю 2000 Вт, CASTLE CW-102B забезпечує високу ефективність прибирання. Регулювання потужності, розташована на корпусі, дозволяє легко налаштовувати потужність всмоктування в залежності від типу поверхні, що забирається, і ступеня забруднення. Пилосос обладнаний вихідним фільтром HEPA, який ефективно вловлює дрібні частинки пилу та алергени, забезпечуючи чистоту повітря в будинку. Це особливо важливо для людей, які страждають на алергію та астму. CASTLE CW-102B ідеально підходить для сухого збирання різних типів поверхонь. Його висока потужність та місткий контейнер роблять його ідеальним вибором для великих приміщень та для тих, хто шукає надійне та потужне рішення для підтримання чистоти в будинку. Цей пилосос поєднує в собі високу продуктивність, зручність використання та стильний дизайн, що робить його чудовим вибором для будь-якого будинку.</p>]]></description_ua>
-<param name="Тип">Порохотяг</param>
-<param name="Колір">Синій</param>
-<param name="Споживана потужність">2000 Вт</param>
-<param name="Живлення">від мережі</param>
-<param name="Тип пилососа">Контейнерного типу (без мішка)</param>
-<param name="Вид прибирання">Сухе</param>
-<param name="Об`єм пилозбірника">4 л</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT32692" available="true">
@@ -96550,7 +96443,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT34406" available="true">
-<stock_quantity>29</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>1688.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80163</categoryId>
@@ -96574,7 +96467,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT34412" available="true">
-<stock_quantity>13</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>2469.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80176</categoryId>
@@ -96599,31 +96492,6 @@
 <param name="Насадка для томатів/ягід">Так</param>
 <param name="Потужність">1000 Вт</param>
 <param name="Розмір">27 х 13 х 29 см</param>
-<param name="Гарантія">24 місяці</param>
-</offer>
-<offer id="HT34413" available="true">
-<stock_quantity>3</stock_quantity>
-<price>4513.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80156</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000158920.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000158921.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000158922.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000158924.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000158925.jpg</picture>
-<vendor>KUMTEL</vendor>
-<article>HSM-01 Black</article>
-<name>Миксер KUMTEL HSM-01 Black тестомес (HSM-01 Black)</name>
-<name_ua>Міксер KUMTEL HSM-01 Black тістоміс (HSM-01 Black)</name_ua>
-<description><![CDATA[<p>Миксер планетарный KUMTEL HSM-01 Black - мощный и функциональный кухонный прибор, который станет незаменимым помощником на кухне. Тестомес при достаточно умеренных размерах имеет вместительную чашу объемом 4,3. Чаша изготовлена из прочной нержавеющей стали, материал не вступает в реакцию с продуктами и абсолютно безопасен для здоровья. Плавный старт двигателя и функция защиты от перегрева гарантируют кухонной машине большой рабочий ресурс. 8 режимов работы и сменные насадки расширяют диапазон применения прибора. Характеристики Основные насадки в комплекте - Венчик, Крюки для теста Мощность двигателя - 1000Объем основной чаши, - 4.3 Особенности Импульсный режим Можно мыть в посудомоечной машине Откидная рабочая голова Плавный пуск Турборежим Материал корпуса - Пластик Материал чаши - Нержавеющая сталь Габариты в упаковке (Вх Шх Г) - 41х43х30Вес в упаковке - 5Цвет - Черный Страна регистрации бренда - Турция Гарантия - 24 месяца Страна-производитель товара - Китай.</p>]]></description>
-<description_ua><![CDATA[<p>Міксер планетарний KUMTEL HSM-01 Black - потужний і функціональний кухонний прилад, який стане незамінним помічником на кухні. Тістоміс при досить помірних розмірах, має містку чашу об’ємом 4,3. Чаша виготовлена з міцної нержавіючої сталі, матеріал не вступає в реакцію з продуктами та абсолютно безпечний для здоров’я. Плавний старт двигуна і функція захисту від перегріву гарантують кухонній машині великий робочий ресурс. 8 режимів роботи та змінні насадки розширюють діапазон застосування приладу. Характеристики Основні насадки в комплекті - Вінчик, Гаки для тіста Потужність двигуна - 1000Об'єм основної чаші, - 4.3 Особливості Імпульсний режим Можна мити в посудомийній машині Відкидна робоча голова Плавний пуск Турборежим Матеріал корпусу - Пластик Матеріал чаші - Нержавіюча сталь Габарити в упаковці (Вх Шх Г) - 41х43х30Вага в упаковці - 5Колір - Чорний Країна реєстрації бренду - Туреччина Гарантія - 24 місяці Країна-виробник товару - Китай.</p>]]></description_ua>
-<param name="Тип">Міксер</param>
-<param name="Колір">Чорний</param>
-<param name="Кількість швидкостей">8</param>
-<param name="Об&apos;єм чаші">4,2 л</param>
-<param name="Тип міксера">Планетарний</param>
-<param name="Потужність">1000 Вт</param>
-<param name="Розмір">275 х 125 х 290 мм</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT34414" available="true">
@@ -96684,31 +96552,6 @@
 <param name="Вага">2,3 кг</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
-<offer id="HT34417" available="true">
-<stock_quantity>6</stock_quantity>
-<price>2641.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>4631249</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000158981.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000158982.jpg</picture>
-<vendor>KUMTEL</vendor>
-<article>HVC-08 Blue</article>
-<name>Пылесос KUMTEL HVC-08 Blue (HVC-08 Blue)</name>
-<name_ua>Порохотяг KUMTEL HVC-08 Blue (HVC-08 Blue)</name_ua>
-<description><![CDATA[<p>Пылесос для сухой уборки с мешком для пыли объемом 2,5 л и потребляемой мощностью 1200 Вт. Оснащен телескопической пластиковой трубкой, HEPA 10 фильтром и регулировкой мощности на корпусе. Уровень шума — 79 дБ. Длина шнура — 5 м, радиус уборки — 11 м, предусмотрена вертикальная парковка. В комплекте: насадка для пола и насадка для деликатных поверхностей. Цвет — синий с черным.</p>]]></description>
-<description_ua><![CDATA[<p>Пилосос для сухого прибирання з мішком для пилу об’ємом 2,5 л і споживаною потужністю 1200 Вт. Оснащений телескопічною пластиковою трубкою, HEPA 10 фільтром і регулюванням потужності на корпусі. Рівень шуму — 79 дБ. Довжина шнура — 5 м, радіус прибирання — 11 м, передбачене вертикальне паркування. У комплекті: насадка для підлоги та насадка для делікатних поверхонь. Колір — синій із чорним.</p>]]></description_ua>
-<param name="Тип">Порохотяг</param>
-<param name="Кількість насадок">2</param>
-<param name="Тип пилососа">Для сухого прибирання з мішком</param>
-<param name="Вид прибирання">Сухе</param>
-<param name="Об`єм пилозбірника">2,5 л</param>
-<param name="Довжина шнура">5 м</param>
-<param name="Потужність">1200 Вт</param>
-<param name="Комплектація">Насадка для делікатних поверхонь. Насадка для підлоги</param>
-<param name="Вага">4,6 кг</param>
-<param name="Розмір">39 х 27 х 20 см</param>
-<param name="Гарантія">24 місяці</param>
-</offer>
 <offer id="HT34418" available="true">
 <stock_quantity>3</stock_quantity>
 <price>3283.00</price>
@@ -96742,6 +96585,8 @@
 <categoryId>4631242</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000158962.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000158963.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000158964.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000158965.jpg</picture>
 <vendor>KUMTEL</vendor>
 <article>HVC-14 Inox&amp;Black</article>
 <name>Пылесос KUMTEL HVC-14 Inox&amp;Black (HVC-14 Inox&amp;Black)</name>
@@ -96758,35 +96603,6 @@
 <param name="Час роботи на одному заряді">45 хв</param>
 <param name="Особливості">Турбощітка</param>
 <param name="Кількість рівнів потужності">3</param>
-<param name="Розмір">1320 x 250 x 210 мм</param>
-<param name="Гарантія">24 місяці</param>
-</offer>
-<offer id="HT34420" available="true">
-<stock_quantity>3</stock_quantity>
-<price>7413.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>4631242</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000158941.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000158942.jpg</picture>
-<vendor>KUMTEL</vendor>
-<article>HVC-15 Blue&amp;Black</article>
-<name>Пылесос KUMTEL HVC-15 Blue&amp;Black (HVC-15 Blue&amp;Black)</name>
-<name_ua>Порохотяг KUMTEL HVC-15 Blue&amp;Black (HVC-15 Blue&amp;Black)</name_ua>
-<description><![CDATA[<p>Вертикальный пылесос для сухой уборки с контейнером 0,5 л и отделяемым портативным модулем. Оснащен тремя режимами работы, потребляемой мощностью 300 Вт и уровнем шума 80 дБ. Работает от Li-Ion аккумулятора 25,9 В, обеспечивает до 44 мин автономной работы и 14 мин в турборежиме. В комплекте — основная турбощетка.</p>]]></description>
-<description_ua><![CDATA[<p>Вертикальний пилосос для сухого прибирання з контейнером 0,5 л і відокремлюваним портативним модулем. Оснащений трьома режимами роботи, споживаною потужністю 300 Вт і рівнем шуму 80 дБ. Працює від Li-Ion акумулятора 25,9 В, забезпечує до 44 хв автономної роботи та 14 хв у турборежимі. У комплекті — основна турбощітка.</p>]]></description_ua>
-<param name="Тип">Порохотяг</param>
-<param name="Колір">Синій</param>
-<param name="Споживана потужність">300 Вт</param>
-<param name="Живлення">Акумулятор</param>
-<param name="Час зарядки">6 год</param>
-<param name="Тип пилососа">Вертикальний</param>
-<param name="Вид прибирання">Сухе</param>
-<param name="Об`єм пилозбірника">0,5 л</param>
-<param name="Батарея">Li-Ion</param>
-<param name="Час роботи на одному заряді">45 хв</param>
-<param name="Особливості">Турбощітка</param>
-<param name="Кількість рівнів потужності">3</param>
-<param name="Вага">2,45 кг</param>
 <param name="Розмір">1320 x 250 x 210 мм</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
@@ -96837,26 +96653,6 @@
 <param name="Потужність">1600 Вт</param>
 <param name="Вага">0,9 кг</param>
 <param name="Розмір">13 х 25 х 11 см</param>
-<param name="Гарантія">24 місяці</param>
-</offer>
-<offer id="HT34426" available="true">
-<stock_quantity>10</stock_quantity>
-<price>1079.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80145</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000159051.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000159052.jpg</picture>
-<vendor>KUMTEL</vendor>
-<article>HTS-02 Black&amp;Stainles Ste</article>
-<name>Тостер KUMTEL HTS-02 Black&amp;Stainles Steel (HTS-02 Black&amp;Stainles Ste)</name>
-<name_ua>Тостер KUMTEL HTS-02 Black&amp;Stainles Steel (HTS-02 Black&amp;Stainles Ste)</name_ua>
-<description><![CDATA[<p>Многофункциональный тостер имеет 7 уровней выпекания, функцию размораживания и подогрева. Корпус модели изготовлен из нержавеющей стали – это идеальное решение для использования на кухне, он легко моется, не боится воздействия влаги, стойкий к коррозии. KUMTEL HTS-02 BLACK &amp; STAINLES STEEL – создан дарить вкус наслаждения.</p>]]></description>
-<description_ua><![CDATA[<p>Багатофункціональний тостер має 7 рівнів випікання, функцію розморожування та підігріву. Корпус моделі виготовлений з нержавіючої сталі – це ідеальне рішення для використання на кухні, він легко миється, не боїться впливу вологи, стійкий до корозії. KUMTEL HTS-02 BLACK &amp; STAINLES STEEL – створений дарувати смак насолоди.</p>]]></description_ua>
-<param name="Тип">Тостер</param>
-<param name="Колір">Нержавіюча сталь з чорним</param>
-<param name="Матеріал корпусу">Нержавіюча сталь + пластик</param>
-<param name="Кількість порцій за одне завантаження">2</param>
-<param name="Кількість температурних режимів">4</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT34428" available="true">
@@ -97335,7 +97131,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT34659" available="true">
-<stock_quantity>7</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>5248.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81089</categoryId>
@@ -97360,7 +97156,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT34662" available="true">
-<stock_quantity>18</stock_quantity>
+<stock_quantity>10</stock_quantity>
 <price>589.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -97944,7 +97740,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT34866" available="true">
-<stock_quantity>31</stock_quantity>
+<stock_quantity>30</stock_quantity>
 <price>16163.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -102314,33 +102110,6 @@
 <param name="Потужність">1100 Вт</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
-<offer id="HT35395" available="true">
-<stock_quantity>6</stock_quantity>
-<price>2369.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>4631242</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000174251.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000174252.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000174253.jpg</picture>
-<vendor>KUMTEL</vendor>
-<article>HVC-06 Black</article>
-<name>Пылесос KUMTEL HVC-06 Black (HVC-06 Black)</name>
-<name_ua>Порохотяг KUMTEL HVC-06 Black (HVC-06 Black)</name_ua>
-<description><![CDATA[<p>Пылесос без мешка Kumtel HVC-06 Black — это компактное и удобное в использовании проводное устройство, которое идеально подходит для ежедневной уборки в доме. Благодаря подключению к электросети он обеспечивает непрерывную работу без ограничений по времени, что делает его практичным для длительного использования.</p><ul><li>Его мощность в 500 Вт оптимально подходит для эффективной очистки разных поверхностей — от ковров до ламината и паркета.</li><li>Этот пылесос идеально приспособлен для уборки мебели, лестниц и даже салона автомобиля.</li></ul><p>Благодаря малому весу и эргономичному дизайну Kumtel HVC-06 легко переносить и удобно хранить. Отсутствие мешка для пыли упрощает очистку устройства, что добавляет удобства в уходе и экономит время пользователя. Оснащен насадкой 2-в-1 для одновременной сухой и влажной уборки, благодаря чему уборка занимает меньше времени и энергии.</p>]]></description>
-<description_ua><![CDATA[<p>Пилосос без мішка Kumtel HVC-06 Black — це компактний та зручний у використанні провідний пристрій, який ідеально підходить для щоденного прибирання в домі. Завдяки підключенню до електромережі він забезпечує безперервну роботу без обмежень на час, що робить його практичним для довготривалого використання.</p><ul><li>Його потужність у 500 Вт оптимально підходить для ефективного очищення різних поверхонь — від килимів до ламінату та паркету.</li><li>Цей пилосос ідеально пристосований для прибирання меблів, сходів і навіть салону автомобіля.</li></ul><p>Завдяки малій вазі та ергономічному дизайну, Kumtel HVC-06 легко переносити і зручно зберігати. Відсутність мішка для пилу спрощує очищення пристрою, що додає зручності у догляді та економить час користувача. Оснащений насадкою 2-в-1 для одночасного сухого та вологого прибирання, завдяки чому прибирання займає манше часу та енергії.</p>]]></description_ua>
-<param name="Тип">Порохотяг</param>
-<param name="Колір">Чорний</param>
-<param name="Живлення">від мережі</param>
-<param name="Керування">Механічне</param>
-<param name="Матеріал корпусу">Пластик</param>
-<param name="Тип пилососа">Вертикальний</param>
-<param name="Вид прибирання">Сухе, вологе</param>
-<param name="Об`єм пилозбірника">0,5 л</param>
-<param name="Довжина шнура">5 м</param>
-<param name="Потужність">500 Вт</param>
-<param name="Вага">1.98 кг</param>
-<param name="Гарантія">24 місяці</param>
-</offer>
 <offer id="HT35396" available="true">
 <stock_quantity>4</stock_quantity>
 <price>3150.00</price>
@@ -103172,7 +102941,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35445" available="true">
-<stock_quantity>24</stock_quantity>
+<stock_quantity>16</stock_quantity>
 <price>636.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -104759,40 +104528,6 @@
 <param name="Нагрівальний елемент">Дисковий</param>
 <param name="Об&apos;єм чайника">8.8 л</param>
 <param name="Гарантія">12 місяців</param>
-</offer>
-<offer id="HT35646" available="true">
-<stock_quantity>1</stock_quantity>
-<price>17300.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80123</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000177801.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000177802.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000177803.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000177804.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000177805.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000177807.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000177808.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000177809.jpg</picture>
-<vendor>Gorenje</vendor>
-<article>GV 520 E11</article>
-<name>Посудомоечная машина Gorenje GV 520 E11 (GV 520 E11)</name>
-<name_ua>Посудомийна машина Gorenje GV 520 E11 (GV 520 E11)</name_ua>
-<description><![CDATA[<ul><li>Мыть посуду еще никогда не было так просто и так легко.</li><li>Программа Eco При выборе программы Eco устройство будет мыть при более низких температурах и минимизировать количество необходимой воды, одновременно эффективно удаляя загрязнения посуды.</li><li>Половинная загрузка Вы можете активировать эту функцию, когда ваша посудомоечная машина наполовину заполнена или когда у вас слегка загрязненная посуда.</li></ul><ul><li>В этом режиме посудомоечная машина будет использовать меньше энергии и воды.</li><li>Ящик для столовых приборов Регулируемая третья корзина выполняет функцию выдвижного ящика для столовых приборов.</li></ul><p>Он расположен в верхней части камеры, увеличивая полезное пространство и универсальность посудомоечной машины.</p><ul><li>Боковые панели можно регулировать в зависимости от необходимого пространства.</li><li>Забудьте о протечках воды Total AquaStop С защитной системой Total AquaStop посудомоечную машину можно смело оставлять включенной ночью или в ваше отсутствие.</li></ul><p>В случае протечки или затопления AquaStop автоматически перекрывает подачу воды, а насос откачивает остатки воды из камеры машины.</p><ul><li>Система AquaStop остается полностью функциональной в течение всего срока службы устройства.</li><li>Подключение горячей воды Посудомоечную машину GORENJE можно подключить к горячей воде (до 70 °C) вместо холодной.</li></ul><p>Выбор подключения к горячей воде сокращает продолжительность программы и уменьшает потребление энергии посудомоечной машиной.</p><ul><li>Это экологичное и экономичное решение для вашего дома.</li><li>Приспособлена к любой загрузке MultiClack Действительно простая двухуровневая система регулировки корзины позволяет разместить даже самые большие кастрюли и тарелки.</li></ul><ul><li>Благодаря ей вы сможете полностью приспособить внутреннее пространство посудомоечной машины к текущим потребностям.</li><li>Минималистичный выдвижной дозатор для моющих средств Новые посудомоечные машины Gorenje оснащены минималистичным выдвижным дозатором для моющих средств, из которого бесшумно выскакивают капсулы.</li></ul><p>Функциональный и легкий в очистке дозатор обеспечивает лучшее дозирование моющего средства и мытье всех типов посуды Самоочищающийся фильтр Система промывки с автоматическим предотвращением засорения фильтра обеспечивает его безотказную работу и значительно уменьшает необходимость чистки.</p>]]></description>
-<description_ua><![CDATA[<ul><li>Мити посуд ще ніколи не було так просто і так легко.</li><li>Програма Eco При виборі програми Eco пристрій буде мити при нижчих температурах і мінімізувати кількість необхідної води, одночасно ефективно видаляючи забруднення посуду.</li><li>Половинне завантаження Ви можете активувати цю функцію, коли ваша посудомийна машина наполовину заповнена або коли у вас злегка забруднений посуд.</li></ul><ul><li>У цьому режимі посудомийна машина використовуватиме менше енергії та води.</li><li>Шухляда для столових приборів Регульований третій кошик виконує функцію висувного ящика для столових приборів.</li></ul><p>Він розташований у верхній частині камери, збільшуючи корисний простір і універсальність посудомийної машини.</p><ul><li>Бічні панелі можна регулювати залежно від необхідного простору.</li><li>Забудьте про протікання води Total AquaStop Із захисною системою Total AquaStop посудомийну машину можна сміливо залишати увімкненою вночі або у вашу відсутність.</li></ul><p>У разі протікання або затоплення AquaStop автоматично перекриває подачу води, а насос відкачує залишки води із камери машини.</p><ul><li>Система AquaStop залишається повністю функціональною протягом усього терміну служби пристрою.</li><li>Підключення гарячої води Посудомийну машину GORENJE можна підключити до гарячої води (до 70 °C) замість холодної.</li></ul><p>Вибір підключення до гарячої води скорочує тривалість програми та зменшує споживання енергії посудомийною машиною.</p><ul><li>Це екологічне та економічне рішення для вашого дому.</li><li>Пристосований до будь-якого завантаження MultiClack Дійсно проста дворівнева система регулювання кошика дозволяє розмістити навіть найбільші каструлі та тарілки.</li></ul><ul><li>Завдяки їй ви зможете повністю пристосувати внутрішній простір посудомийної машини до поточних потреб.</li><li>Мінімалістичний висувний дозатор для миючих засобів Нові посудомийні машини Gorenje оснащені мінімалістичним висувним дозатором для миючих засобів, з якого безшумно вискакують капсули.</li></ul><p>Функціональний і легкий в очищенні дозатор забезпечує краще дозування миючого засобу і миття всіх типів посуду Самоочищувальний фільтр Система промивання з автоматичним запобіганням засміченню фільтра забезпечує його безвідмовну роботу і значно зменшує необхідність чищення.</p>]]></description_ua>
-<param name="Тип">Посудомийна машина</param>
-<param name="Тип сушіння">Конденсаційна</param>
-<param name="Колір">Сірий</param>
-<param name="Ширина">45 см</param>
-<param name="Керування">Електронне</param>
-<param name="Клас енергоспоживання">А++</param>
-<param name="Кількість програм мийки">6</param>
-<param name="Місткість комплектів посуду">11</param>
-<param name="Тип посудомийки">Вбудована</param>
-<param name="Споживання води">9 л</param>
-<param name="Тип сушіння">Тепловий насос</param>
-<param name="Висота">81,5 см</param>
-<param name="Глибина">55 см</param>
-<param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35647" available="true">
 <stock_quantity>2</stock_quantity>
@@ -106584,7 +106319,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT35812" available="true">
-<stock_quantity>21</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>1006.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4674720</categoryId>
@@ -106756,7 +106491,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35824" available="true">
-<stock_quantity>29</stock_quantity>
+<stock_quantity>28</stock_quantity>
 <price>17563.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -109164,7 +108899,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT36069" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>3468.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80176</categoryId>
@@ -109604,40 +109339,6 @@
 <param name="Глибина">59.4 см</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
-<offer id="HT36111" available="true">
-<stock_quantity>1</stock_quantity>
-<price>23519.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80124</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185771.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185772.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185774.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185775.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185776.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185777.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185778.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185779.jpg</picture>
-<vendor>Electrolux</vendor>
-<article>EW6F2281U</article>
-<name>Стиральная машина Electrolux EW6F2281U (EW6F2281U)</name>
-<name_ua>Пральна машина Electrolux EW6F2281U (EW6F2281U)</name_ua>
-<description><![CDATA[<p>Electrolux EW6F2281U: надежность и эффективность Стиральная машина ELECTROLUX EW6F2281U является автоматическим устройством, которое сочетает в себе инновационные технологии и элегантный дизайн. Это идеальное решение для современных домов, где ценят качество и функциональность.</p><ul><li>Благодаря высокому классу энергопотребления A+++ и классу стирки A эта модель обеспечивает отличные результаты при минимальных затратах ресурсов.</li><li>Максимальная загрузка барабана составляет 8 кг, что делает его подходящим как для небольших, так и для больших семей.</li></ul><p>Стиральная машина оснащена инверторным двигателем, который обеспечивает тихую и долговечную работу.</p><ul><li>Уровень шума при стирке составляет всего 51 дБ, что позволяет использовать ее даже в ночное время, не беспокоя соседей или домочадцев.</li><li>Программы и функции для каждой ткани ELECTROLUX EW6F2281U предлагает 14 различных программ стирки, включая Хлопок, Cotton Eco, Синтетика, Тонкие ткани, Шерсть, Rapid 14Min, Полоскание, Отжим/Слив, Джинсы, Спорт, Шелк, Duvet, Верхняя одежда и Hygiene.</li></ul><ul><li>Каждая из программ тщательно разработана для обеспечения бережного ухода за разными типами тканей, сохраняя их первоначальный вид и качество.</li><li>Дополнительные функции, такие как взвешивание белья, оптимизация потребления воды и электроэнергии, а также автоматическое дозирование жидких средств делают процесс стирки более экономичным и удобным.</li></ul><ul><li>Функция с паром помогает избавиться от складок и освежить одежду, что особенно полезно для деловых костюмов и одежды, требующей особого ухода.</li><li>Интеллектуальное управление и безопасность Стиральная машина ELECTROLUX EW6F2281U оснащена механическим и сенсорным управлением, что позволяет легко настраивать параметры стирки.</li></ul><ul><li>Дисплей предоставляет информацию о времени, ходе программы и возможных ошибках, а функция отложенного старта позволяет планировать стирку на удобное для вас время.</li><li>Для безопасности машина оснащена защитой от перелива и контролем пенообразования, а также функцией блокировки от детей.</li></ul><ul><li>Это делает ее безопасной в использовании в домах с маленькими детьми.</li><li>Корпус стиральной машины выполнен из прочного карборана, а ее белый цвет гармонично впишется в любой интерьер.</li></ul><ul><li>Габариты устройства составляют 84,7 см в высоту, 59,6 см в ширину и 54,7 см в глубину, что позволяет разместить ее даже в ограниченном пространстве.</li><li>Стиральная машина ELECTROLUX EW6F2281U - это сочетание надежности, эффективности и современных технологий, которые делают процесс стирки проще и комфортнее.</li></ul><p>Гарантия на двигатель составляет 10 лет, что подтверждает высокое качество и долговечность данного устройства.</p>]]></description>
-<description_ua><![CDATA[<p>Electrolux EW6F2281U: надійність та ефективність Пральна машина ELECTROLUX EW6F2281U є автоматичним пристроєм, що поєднує в собі інноваційні технології та елегантний дизайн. Це ідеальне рішення для сучасних будинків, де цінують якість та функціональність.</p><ul><li>Завдяки високому класу енергоспоживання A+++ та класу прання A, ця модель забезпечує чудові результати за мінімальних витрат ресурсів.</li><li>Максимальне завантаження барабана становить 8 кг, що робить його придатним як для невеликих, так і для великих сімей.</li></ul><p>Пральна машина оснащена інверторним двигуном, який забезпечує тиху та довговічну роботу.</p><ul><li>Рівень шуму при пранні становить лише 51 дБ, що дозволяє використовувати її навіть у нічний час, не турбуючи сусідів чи домочадців.</li><li>Програми та функції для кожної тканини ELECTROLUX EW6F2281U пропонує 14 різних програм прання, включаючи Бавовна, Cotton Eco, Синтетика, Тонкі тканини, Вовна, Rapid 14Min, Полоскання, Віджимання/Злив, Джинси, Спорт, Шовк, Duvet, Верхній одяг та Hygiene.</li></ul><ul><li>Кожна з програм ретельно розроблена для забезпечення дбайливого догляду за різними типами тканин, зберігаючи їх початковий вигляд та якість.</li><li>Додаткові функції, такі як зважування білизни, оптимізація споживання води та електроенергії, а також автоматичне дозування рідких засобів роблять процес прання більш економічним та зручним.</li></ul><ul><li>Функція з парою допомагає позбутися складок і освіжити одяг, що особливо корисно для ділових костюмів та одягу, що потребує особливого догляду.</li><li>Інтелектуальне управління та безпека Пральна машина ELECTROLUX EW6F2281U оснащена механічним та сенсорним керуванням, що дозволяє легко налаштовувати параметри прання.</li></ul><ul><li>Дисплей надає інформацію про час, хід програми та можливі помилки, а функція відкладеного старту дозволяє планувати прання на зручний для вас час.</li><li>Для безпеки машина оснащена захистом від переливу і контролю піноутворення, а також функцією блокування від дітей.</li></ul><ul><li>Це робить її безпечною у використанні у будинках з маленькими дітьми.</li><li>Корпус пральної машини виконаний із міцного карборану, а її білий колір гармонійно впишеться у будь-який інтер'єр.</li></ul><ul><li>Габарити пристрою становлять 84,7 см заввишки, 59,6 см завширшки і 54,7 см завглибшки, що дозволяє розмістити її навіть в обмеженому просторі.</li><li>Пральна машина ELECTROLUX EW6F2281U - це поєднання надійності, ефективності та сучасних технологій, які роблять процес прання простішим та комфортнішим.</li></ul><p>Гарантія на двигун становить 10 років, що підтверджує високу якість і довговічність даного пристрою.</p>]]></description_ua>
-<param name="Тип">Пральна машина</param>
-<param name="Колір">Білий</param>
-<param name="Ширина">59,5 см</param>
-<param name="Керування">Сенсорне</param>
-<param name="Клас енергоспоживання">А+++</param>
-<param name="Макс. швидкість віджиму">1200 об/хв</param>
-<param name="Максимальне завантаження">8 кг</param>
-<param name="Тип пральної машини">Автомат</param>
-<param name="Двигун">Інверторний</param>
-<param name="Кількість програм">14</param>
-<param name="Вага">68,5 кг</param>
-<param name="Висота">85 см</param>
-<param name="Глибина">54,7 см</param>
-<param name="Гарантія">12 місяців</param>
-</offer>
 <offer id="HT36112" available="true">
 <stock_quantity>1</stock_quantity>
 <price>1959.00</price>
@@ -109847,7 +109548,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT36135" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>28063.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -110505,7 +110206,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT36199" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>6000.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81089</categoryId>
@@ -112651,7 +112352,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT36367" available="true">
-<stock_quantity>11</stock_quantity>
+<stock_quantity>10</stock_quantity>
 <price>19394.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -113412,7 +113113,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT36405" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>3938.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80176</categoryId>
