@@ -12535,6 +12535,7 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="78" name="Колір виробника" valuecode="wykjh53cht6nktfa">гірчичний</param>
 <param paramcode="12097" name="Базовий колір" valuecode="bb2cdbcc657af3ddad8c2eed3c72859c">жовтий</param>
+<param paramcode="12599" name="Розмір" valuecode="17c889c2c4e582f84d84ff6c9316bd4e">3XS</param>
 <param paramcode="51" name="Вид" valuecode="59474de50d32d">толстовка</param>
 <param paramcode="width" name="Ширина"><![CDATA[240]]></param>
 <param paramcode="height" name="Висота"><![CDATA[98]]></param>
@@ -22193,6 +22194,8 @@
 <attribute_set code="7376">Шлейки для тварин</attribute_set>
 <param paramcode="brand" name="Бренд" valuecode="4d6bf879bafb46ea860438132d2abb37">Zoobaza</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
+<param paramcode="11357" name="Розмір" valuecode="cd016a229dc1ba3a2f97cc2400d00f8e">для малих порід</param>
+<param paramcode="11396" name="Тип амуніції" valuecode="24604d1743099bbffec087c64f7607b8">шлея</param>
 <param paramcode="12097" name="Базовий колір" valuecode="5e9692ab552d40c07b097adea08524ac">різнокольоровий</param>
 <param paramcode="width" name="Ширина"><![CDATA[170]]></param>
 <param paramcode="height" name="Висота"><![CDATA[98]]></param>
@@ -22235,6 +22238,7 @@
 <attribute_set code="7376">Шлейки для тварин</attribute_set>
 <param paramcode="brand" name="Бренд" valuecode="4d6bf879bafb46ea860438132d2abb37">Zoobaza</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
+<param paramcode="11357" name="Розмір" valuecode="cd016a229dc1ba3a2f97cc2400d00f8e">для малих порід</param>
 <param paramcode="11396" name="Тип амуніції" valuecode="24604d1743099bbffec087c64f7607b8">шлея</param>
 <param paramcode="12097" name="Базовий колір" valuecode="5e9692ab552d40c07b097adea08524ac">різнокольоровий</param>
 <param paramcode="width" name="Ширина"><![CDATA[170]]></param>
@@ -22299,6 +22303,7 @@
 <attribute_set code="7376">Шлейки для тварин</attribute_set>
 <param paramcode="brand" name="Бренд" valuecode="4d6bf879bafb46ea860438132d2abb37">Zoobaza</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
+<param paramcode="11398" name="Призначення" valuecode="a4d6641518402653084dd5a7fc3a3c74">для собак</param>
 <param paramcode="12097" name="Базовий колір" valuecode="59474de51f852">сірий</param>
 <param paramcode="78" name="Колір виробника" valuecode="gsyiryzw">сірий</param>
 <param paramcode="width" name="Ширина"><![CDATA[170]]></param>
@@ -23020,7 +23025,9 @@
 <attribute_set code="7366">Одяг для собак</attribute_set>
 <param paramcode="brand" name="Бренд" valuecode="4d6bf879bafb46ea860438132d2abb37">Zoobaza</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
+<param paramcode="12097" name="Базовий колір" valuecode="59474de51f852,cb8a8dc6861023bc621f964a491c94d4">сірий,білий</param>
 <param paramcode="51" name="Вид" valuecode="59474de50c415">шапка</param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8,gsyiryzw">білий,сірий</param>
 <param paramcode="width" name="Ширина"><![CDATA[340]]></param>
 <param paramcode="height" name="Висота"><![CDATA[98]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[240]]></param>
@@ -23081,7 +23088,9 @@
 <attribute_set code="7366">Одяг для собак</attribute_set>
 <param paramcode="brand" name="Бренд" valuecode="4d6bf879bafb46ea860438132d2abb37">Zoobaza</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
+<param paramcode="12097" name="Базовий колір" valuecode="59474de51f852,cb8a8dc6861023bc621f964a491c94d4">сірий,білий</param>
 <param paramcode="51" name="Вид" valuecode="59474de50c415">шапка</param>
+<param paramcode="78" name="Колір виробника" valuecode="gsyiryzw,ophru6z8">сірий,білий</param>
 <param paramcode="width" name="Ширина"><![CDATA[340]]></param>
 <param paramcode="height" name="Висота"><![CDATA[98]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[240]]></param>
@@ -36457,6 +36466,7 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="11357" name="Розмір" valuecode="cd016a229dc1ba3a2f97cc2400d00f8e">для малих порід</param>
 <param paramcode="12599" name="Розмір" valuecode="f3ae92accec7bd385193fc7756c28265">XS</param>
+<param paramcode="51" name="Вид" valuecode="59474de50e653">сукня</param>
 <param paramcode="width" name="Ширина"><![CDATA[340]]></param>
 <param paramcode="height" name="Висота"><![CDATA[98]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[240]]></param>
@@ -45703,6 +45713,8 @@
 <param paramcode="10072" name="Вікова категорія" valuecode="332a76167905e63acd1376bff246153e">для всіх</param>
 <param paramcode="10060" name="Тип іграшки" valuecode="dca6a8a7401e17d8918a6646de40245d">жувальні</param>
 <param paramcode="10067" name="Вид іграшки" valuecode="20bfb2dda869c18eb60c1d92f73c8f69">палички</param>
+<param paramcode="10068" name="Розмір собаки" valuecode="0e9c21d1e0a9b3767e61a6066a5cf189">дрібні</param>
+<param paramcode="10095" name="Чищення зубів" valuecode="210462919890037e2cde67718bd3b0a0">так</param>
 <param paramcode="10111" name="Ароматизована" valuecode="1135beafeed586e58a53215a119ef29a">ні</param>
 <param paramcode="10135" name="Світиться у темряві" valuecode="4347745784d80f8b8f0d11e05ee9d8c0">ні</param>
 <param paramcode="10137" name="Пищалка" valuecode="c9e0bce1627ad62a7bef9dfa2195426c">ні</param>
@@ -45771,6 +45783,7 @@
 <param paramcode="10072" name="Вікова категорія" valuecode="332a76167905e63acd1376bff246153e">для всіх</param>
 <param paramcode="10060" name="Тип іграшки" valuecode="dca6a8a7401e17d8918a6646de40245d">жувальні</param>
 <param paramcode="10067" name="Вид іграшки" valuecode="20bfb2dda869c18eb60c1d92f73c8f69">палички</param>
+<param paramcode="10068" name="Розмір собаки" valuecode="98b9591e9ba6ce89c0b2944bfff900ae">середні</param>
 <param paramcode="10111" name="Ароматизована" valuecode="1135beafeed586e58a53215a119ef29a">ні</param>
 <param paramcode="10135" name="Світиться у темряві" valuecode="4347745784d80f8b8f0d11e05ee9d8c0">ні</param>
 <param paramcode="10137" name="Пищалка" valuecode="c9e0bce1627ad62a7bef9dfa2195426c">ні</param>
@@ -59247,6 +59260,7 @@
 <param paramcode="12481" name="Вага" valuecode="0da29417845ba1a445658ff7fbd6db47">60 г</param>
 <param paramcode="11324" name="Вік" valuecode="a8de94c00bfed5f6cad310daced5abed">для всіх</param>
 <param paramcode="11357" name="Розмір" valuecode="58f875b9e149880d5fc48a426749888b">для усіх порід</param>
+<param paramcode="51" name="Вид" valuecode="9e3ygalbamqqqwbo">кістки</param>
 <param paramcode="width" name="Ширина"><![CDATA[170]]></param>
 <param paramcode="height" name="Висота"><![CDATA[98]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[120]]></param>
@@ -62660,7 +62674,13 @@
 <param paramcode="12926" name="Тип іграшки" valuecode="1b219f9a0e5dcd2ac56d72ec6a8be0c5">м&amp;#039;які</param>
 <param paramcode="13140" name="Вікова категорія" valuecode="fd69adc59b1bd76ce6a41a2e462bc24c">дорослі</param>
 <param paramcode="13168" name="Матеріал" valuecode="e6b6aa544d10440417535aecfe78bd4c">плюш</param>
+<param paramcode="13179" name="Живлення" valuecode="d659f2d1d11d86fd1ccbfbc2ee9e38a9">відсутнє</param>
+<param paramcode="13210" name="Ароматизована" valuecode="2ea21d69489a88496f67b834f76221f9">ні</param>
+<param paramcode="13212" name="Світиться у темряві" valuecode="4c93bb1f7bcfc6041d8252f99a8486ff">ні</param>
 <param paramcode="13213" name="Пищалка / Дзвіночок" valuecode="8977fb9da1f0f8af166ff7826b226b6b">так</param>
+<param paramcode="13238" name="Наявність кігтеточки" valuecode="67f0ff01c93d87f64c7cbe1368022c91">ні</param>
+<param paramcode="13242" name="З пір&apos;ям" valuecode="dde69e0e8211d567b6fef71a5beb4a3a">ні</param>
+<param paramcode="13254" name="Можливість використання ласощів" valuecode="6e7be158b5c39a2a88e0822dd6fae02a">ні</param>
 <param paramcode="width" name="Ширина"><![CDATA[240]]></param>
 <param paramcode="height" name="Висота"><![CDATA[98]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[170]]></param>
@@ -70187,6 +70207,7 @@
 <param paramcode="10095" name="Чищення зубів" valuecode="4410a7a44580581b3dfdc0e3c0696c43">ні</param>
 <param paramcode="10111" name="Ароматизована" valuecode="1135beafeed586e58a53215a119ef29a">ні</param>
 <param paramcode="10135" name="Світиться у темряві" valuecode="4347745784d80f8b8f0d11e05ee9d8c0">ні</param>
+<param paramcode="10148" name="З мотузкою" valuecode="69dbe2633d89e62283ff956c9e5fee78">так</param>
 <param paramcode="10152" name="З шипами" valuecode="daafbb4fad4fa9c2ba42638b662b0179">ні</param>
 <param paramcode="width" name="Ширина"><![CDATA[240]]></param>
 <param paramcode="height" name="Висота"><![CDATA[98]]></param>
@@ -72195,6 +72216,7 @@
 <param paramcode="12097" name="Базовий колір" valuecode="0820c9c4601c3f21afd927638b26c101,bb2cdbcc657af3ddad8c2eed3c72859c">помаранчевий,жовтий</param>
 <param paramcode="10072" name="Вікова категорія" valuecode="332a76167905e63acd1376bff246153e">для всіх</param>
 <param paramcode="10067" name="Вид іграшки" valuecode="070f42b0cb8686b34ed3df6abd9c0033">фризбі</param>
+<param paramcode="10068" name="Розмір собаки" valuecode="3070cca8ae9a0486f0a3037acbb1c8c6">для всіх</param>
 <param paramcode="10095" name="Чищення зубів" valuecode="4410a7a44580581b3dfdc0e3c0696c43">ні</param>
 <param paramcode="10111" name="Ароматизована" valuecode="1135beafeed586e58a53215a119ef29a">ні</param>
 <param paramcode="10135" name="Світиться у темряві" valuecode="4347745784d80f8b8f0d11e05ee9d8c0">ні</param>
@@ -72290,6 +72312,7 @@
 <param paramcode="10060" name="Тип іграшки" valuecode="98dad8b296831185febe045c60d75675">іграшки-апорт</param>
 <param paramcode="12097" name="Базовий колір" valuecode="57d9544692d9901c663d9372664e0288">фіолетовий</param>
 <param paramcode="10072" name="Вікова категорія" valuecode="332a76167905e63acd1376bff246153e">для всіх</param>
+<param paramcode="10068" name="Розмір собаки" valuecode="3070cca8ae9a0486f0a3037acbb1c8c6">для всіх</param>
 <param paramcode="10095" name="Чищення зубів" valuecode="4410a7a44580581b3dfdc0e3c0696c43">ні</param>
 <param paramcode="10111" name="Ароматизована" valuecode="1135beafeed586e58a53215a119ef29a">ні</param>
 <param paramcode="10135" name="Світиться у темряві" valuecode="4347745784d80f8b8f0d11e05ee9d8c0">ні</param>
@@ -76324,10 +76347,14 @@
 <param paramcode="78" name="Колір виробника" valuecode="kd4hovsb">зелений</param>
 <param paramcode="10060" name="Тип іграшки" valuecode="0fe8f0dc10bc13c969a4e13ac31160b7">перетяжки</param>
 <param paramcode="12097" name="Базовий колір" valuecode="4f06e3a687481542b424687ecf8d0e8e">зелений</param>
+<param paramcode="10068" name="Розмір собаки" valuecode="0e9c21d1e0a9b3767e61a6066a5cf189">дрібні</param>
+<param paramcode="10072" name="Вікова категорія" valuecode="332a76167905e63acd1376bff246153e">для всіх</param>
+<param paramcode="10077" name="Матеріал" valuecode="94579aa4c093482f7caa80a98d0235f9">фліс</param>
 <param paramcode="10095" name="Чищення зубів" valuecode="4410a7a44580581b3dfdc0e3c0696c43">ні</param>
 <param paramcode="10111" name="Ароматизована" valuecode="1135beafeed586e58a53215a119ef29a">ні</param>
 <param paramcode="10135" name="Світиться у темряві" valuecode="4347745784d80f8b8f0d11e05ee9d8c0">ні</param>
 <param paramcode="10137" name="Пищалка" valuecode="c9e0bce1627ad62a7bef9dfa2195426c">ні</param>
+<param paramcode="10148" name="З мотузкою" valuecode="69dbe2633d89e62283ff956c9e5fee78">так</param>
 <param paramcode="10152" name="З шипами" valuecode="daafbb4fad4fa9c2ba42638b662b0179">ні</param>
 <param paramcode="width" name="Ширина"><![CDATA[240]]></param>
 <param paramcode="height" name="Висота"><![CDATA[98]]></param>
@@ -80722,6 +80749,7 @@
 <param paramcode="78" name="Колір виробника" valuecode="ff8cwdpi">чорний</param>
 <param paramcode="4905" name="Матеріал" valuecode="ypkjca4o">поліестер</param>
 <param paramcode="51" name="Вид" valuecode="595bb1adaad02">черевики</param>
+<param paramcode="12599" name="Розмір" valuecode="98161f74b9bbde8af4d60229d76c8654">S</param>
 <param paramcode="width" name="Ширина"><![CDATA[340]]></param>
 <param paramcode="height" name="Висота"><![CDATA[98]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[240]]></param>
@@ -82382,6 +82410,7 @@
 <attribute_set code="8751">Підгузки для собак</attribute_set>
 <param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="deu">Німеччина</param>
+<param paramcode="78" name="Колір виробника" valuecode="kxchv8dutzpwpiu8">персиковий</param>
 <param paramcode="width" name="Ширина"><![CDATA[240]]></param>
 <param paramcode="height" name="Висота"><![CDATA[98]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[170]]></param>
@@ -95696,6 +95725,8 @@
 <param paramcode="113" name="Гарантія">24</param>
 <param paramcode="762" name="Вага">2.31</param>
 <param paramcode="78" name="Колір виробника" valuecode="693">білий із сірим</param>
+<param paramcode="3169" name="Призначення" valuecode="j58hhmsbl5elwuoi,57a8728a411302e3e5c42598b12bdb32">для смузі,для коління льоду</param>
+<param paramcode="4987" name="Сфера застосування" valuecode="8f2ccdec6cd2a1eaa88ff048af5ad730">для дому</param>
 <param paramcode="9477" name="Тип" valuecode="a7eebedd04f94e6edcfb5baec5585505">стаціонарний</param>
 <param paramcode="9478" name="Потужність" valuecode="evgmfpmo">500-699 Вт</param>
 <param paramcode="width" name="Ширина"><![CDATA[332]]></param>
@@ -96942,8 +96973,10 @@
 <param paramcode="110" name="Висота">85</param>
 <param paramcode="10877" name="Завантаження білизни (max)" valuecode="ec4080a2eadf62becec96a9a7c6cd6b4">7-8,5 кг</param>
 <param paramcode="10879" name="Швидкість віджимання (max)" valuecode="abb6534425c490f9a2d1b997883344e1">1300-1400 об./хв</param>
+<param paramcode="13486" name="Тип розміщення" valuecode="98b369fcfe13af601a10e6f0ad7103ef">окремо стоячий</param>
 <param paramcode="649" name="Тип машини" valuecode="a304130792bfee62a8cb89b64e334c5d">пральна</param>
 <param paramcode="657" name="Завантаження білизни (max)">8</param>
+<param paramcode="662" name="Матеріал барабана" valuecode="8ea4ff04c0e18e698b0d3e3f5cf4b408">нержавіюча сталь</param>
 <param paramcode="width" name="Ширина"><![CDATA[620]]></param>
 <param paramcode="height" name="Висота"><![CDATA[870]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[495]]></param>
@@ -97071,6 +97104,7 @@
 <param paramcode="762" name="Вага">0.616</param>
 <param paramcode="103" name="Потужність">35</param>
 <param paramcode="10159" name="Гарантія" valuecode="b951209fe78c039dfc728f4d1a2c4dd7">24 місяці</param>
+<param paramcode="14358" name="Тип живлення" valuecode="74761a570613e0d6456d295b0aea20ec">мережевий</param>
 <param paramcode="15974" name="Чохол" valuecode="no">ні</param>
 <param paramcode="15975" name="Кейс/футляр" valuecode="no">ні</param>
 <param paramcode="16763" name="Тип" valuecode="0db56f6f4d046176c520c7439aa0571f">класичний</param>
@@ -97104,6 +97138,8 @@
 <param paramcode="762" name="Вага">0.4</param>
 <param paramcode="103" name="Потужність">60</param>
 <param paramcode="10159" name="Гарантія" valuecode="b951209fe78c039dfc728f4d1a2c4dd7">24 місяці</param>
+<param paramcode="14358" name="Тип живлення" valuecode="74761a570613e0d6456d295b0aea20ec">мережевий</param>
+<param paramcode="15941" name="Тип керування" valuecode="658879faa48f2f8cd4c7db4bbec13cca">кнопки та регулятори</param>
 <param paramcode="15974" name="Чохол" valuecode="no">ні</param>
 <param paramcode="15975" name="Кейс/футляр" valuecode="no">ні</param>
 <param paramcode="16763" name="Тип" valuecode="0db56f6f4d046176c520c7439aa0571f">класичний</param>
@@ -97293,11 +97329,13 @@
 <param paramcode="17280" name="Матеріал корпусу" valuecode="6c2f24df8af4857cd9824aaff546e08c">пластик</param>
 <param paramcode="10518" name="Довжина кабелю живлення">0.88</param>
 <param paramcode="11134" name="Потужність" valuecode="69619ee4e7ba3f10ffd98267e92e3605">751–1000 Вт</param>
+<param paramcode="17275" name="Форма бутербродів" valuecode="5be0800509a91ffc7ffca28bbafa55b5">трикутна</param>
 <param paramcode="17276" name="Кількість відділень" valuecode="4aaf6748664584d7d49c44723e29ecef">4</param>
 <param paramcode="17278" name="Матеріал робочих панелей" valuecode="1a15a6bb2d04fb848269130d6205d1b0">алюміній</param>
 <param paramcode="17282" name="Тип замка" valuecode="6223892e956d4b8b471362df77a9fe22">механічний фіксатор</param>
 <param paramcode="17284" name="Індикатор увімкнення" valuecode="yes">так</param>
 <param paramcode="17285" name="Індикатор готовності до роботи" valuecode="yes">так</param>
+<param paramcode="17290" name="Захист від перегрівання" valuecode="yes">так</param>
 <param paramcode="17291" name="Термоізольовані ручки" valuecode="yes">так</param>
 <param paramcode="17293" name="Знімні панелі" valuecode="yes">так</param>
 <param paramcode="17294" name="Нековзні ніжки" valuecode="yes">так</param>
@@ -98128,6 +98166,7 @@
 <param paramcode="762" name="Вага">14</param>
 <param paramcode="111" name="Ширина">54.5</param>
 <param paramcode="168" name="Керування" valuecode="26278d2d5b19fa4382210af095be4768">механічне</param>
+<param paramcode="9763" name="Функції" valuecode="ca010d9327ca07d29a031165b88c8d44,9e0736c48f8f43bdddabd44a1f489625">конвекція,гриль</param>
 <param paramcode="width" name="Ширина"><![CDATA[565]]></param>
 <param paramcode="height" name="Висота"><![CDATA[366]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[400]]></param>
@@ -101012,6 +101051,13 @@
 <param paramcode="762" name="Вага">47</param>
 <param paramcode="9908" name="Кількість конфорок" valuecode="5f5e1557520e2a40553934d885de297a">4</param>
 <param paramcode="9909" name="Ширина" valuecode="62aaeebd3b3576ff13878b252c1fd609">56-65 см</param>
+<param paramcode="12686" name="Розмір" valuecode="c4f4267c1ce675cbd73e24bb69f4d434">60 x 60 см</param>
+<param paramcode="13290" name="Тип плити" valuecode="b4a95e5c9f20df71a207bae16ab9afa2">комбінована</param>
+<param paramcode="2129" name="Особливості" valuecode="38816f841afd83392ad7bbf011e788a7">з газ-контролем</param>
+<param paramcode="335" name="Гриль" valuecode="a388521d99c533835210a0cc7d376a44">електричний</param>
+<param paramcode="595" name="Об&apos;єм духовки">65</param>
+<param paramcode="9904" name="Зони нагріву" valuecode="a82006c509fc61b9f629529ded5707da">газові</param>
+<param paramcode="9906" name="Решітки кухонної плити" valuecode="8feac8bba600e596c056b7226a70da66">чавунні</param>
 <param paramcode="width" name="Ширина"><![CDATA[620]]></param>
 <param paramcode="height" name="Висота"><![CDATA[870]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[620]]></param>
@@ -101331,15 +101377,19 @@
 <param paramcode="11136" name="Потужність" valuecode="a4eb347ad6de51e2e01181cae3e20a8e">1500-1700 Вт</param>
 <param paramcode="14267" name="Можна мити в посудомийній машині" valuecode="no">ні</param>
 <param paramcode="14403" name="Керування зі смартфона" valuecode="no">ні</param>
+<param paramcode="15129" name="Дисплей" valuecode="49665ccb5f56434d940c5d36577a8559">LED</param>
 <param paramcode="15160" name="Автовимкнення" valuecode="no">ні</param>
 <param paramcode="16076" name="Нековзкі ніжки" valuecode="no">ні</param>
 <param paramcode="16406" name="Пульт ДК" valuecode="no">ні</param>
 <param paramcode="168" name="Керування" valuecode="14bd7223eafbeea7eafef3a7be3266f7">сенсорне/електронне</param>
+<param paramcode="17136" name="Звуковий сигнал" valuecode="yes">так</param>
 <param paramcode="17151" name="Розморожування" valuecode="yes">так</param>
 <param paramcode="17200" name="Захист від перегріву" valuecode="no">ні</param>
+<param paramcode="17406" name="Сенсорна панель" valuecode="yes">так</param>
 <param paramcode="17408" name="Голосове керування" valuecode="no">ні</param>
 <param paramcode="17413" name="Запікання" valuecode="yes">так</param>
 <param paramcode="17415" name="Гриль" valuecode="no">ні</param>
+<param paramcode="17416" name="Випікання" valuecode="yes">так</param>
 <param paramcode="17417" name="Підігрівання" valuecode="yes">так</param>
 <param paramcode="17418" name="Приготування на пару" valuecode="no">ні</param>
 <param paramcode="17419" name="Сушіння" valuecode="yes">так</param>
@@ -101349,6 +101399,7 @@
 <param paramcode="17426" name="З розділювачем чаші" valuecode="no">ні</param>
 <param paramcode="17427" name="З вертикальними чашами" valuecode="no">ні</param>
 <param paramcode="17428" name="З прозорим вікном" valuecode="no">ні</param>
+<param paramcode="17429" name="Технологія циркуляції гарячого повітря" valuecode="yes">так</param>
 <param paramcode="184" name="Кількість програм">10</param>
 <param paramcode="345" name="Функції приготування" valuecode="bglvpcxjybyzqdhn,wfuozhgn,5hlcopqhrjvnxczf,ibecdx6c,ebnz9w9v">запікання овочів та м&amp;#039;яса,обсмажування,сушарка,підігрівання,розморожування</param>
 <param paramcode="643" name="Кількість програм">10</param>
@@ -101558,8 +101609,13 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="chn">Китай</param>
 <param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
 <param paramcode="113" name="Гарантія">24</param>
+<param paramcode="3988" name="Установка" valuecode="adb8a196354da0fa6c66c30260c87fab">на підставці</param>
 <param paramcode="4553" name="Тип живлення" valuecode="1d161564d8089695ad564a8a5fad2e6b,b05558f1ef2dd4306e91b3160fa59b16">мережа,акумулятор</param>
+<param paramcode="586" name="Кількість ламп освітлення">1</param>
 <param paramcode="587" name="Потужність лампи освітлення">10</param>
+<param paramcode="5891" name="Вид" valuecode="4e7f7cf41b1d5620e8ff817d76df64ba">офісна</param>
+<param paramcode="6044" name="Матеріал виробу" valuecode="5a4a95eff6706e7ca8c07da62d76793e">пластик</param>
+<param paramcode="6246" name="Стиль" valuecode="mbsifhw4jmtncul0">сучасний</param>
 <param paramcode="6286" name="Тип лампи" valuecode="1260ed3bd592fb21cd291477b510f705">вбудований світлодіод (LED)</param>
 <param paramcode="width" name="Ширина"><![CDATA[179]]></param>
 <param paramcode="height" name="Висота"><![CDATA[255]]></param>
@@ -102541,6 +102597,11 @@
 <param paramcode="762" name="Вага">1.3</param>
 <param paramcode="113" name="Гарантія">12</param>
 <param paramcode="483" name="Тип ваг" valuecode="bdf276c5d3c5cd2a8ebe5e4e4cb530da">електронні</param>
+<param paramcode="11187" name="Максимальна вимірювана вага">180</param>
+<param paramcode="11192" name="Крок ділення">100</param>
+<param paramcode="11193" name="Особливості" valuecode="2d710198ecac1db49cba3d1b0097e6f0,06d48116e3935cc8026a1a538007eb50,56ec642999c1093dd7a5cb6d1a51b86c,89e0969a86bfa4c96a01c3d11f622672">автоматичне ввімкнення,автоматичне відключення,дисплей,індикатор рівня перевантаженості</param>
+<param paramcode="327" name="Елементи живлення" valuecode="7f89208891960880ec96b0a743eddb21">AАА</param>
+<param paramcode="488" name="Матеріал платформи" valuecode="12f74edb2a91e94ec81f647b8601775a">дерево</param>
 <param paramcode="width" name="Ширина"><![CDATA[340]]></param>
 <param paramcode="height" name="Висота"><![CDATA[52]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[330]]></param>
@@ -102681,12 +102742,15 @@
 <param paramcode="11136" name="Потужність" valuecode="a24b45ec389296a190e891aa54e1416b">більше 1700 Вт</param>
 <param paramcode="14267" name="Можна мити в посудомийній машині" valuecode="no">ні</param>
 <param paramcode="14403" name="Керування зі смартфона" valuecode="no">ні</param>
+<param paramcode="15129" name="Дисплей" valuecode="49665ccb5f56434d940c5d36577a8559">LED</param>
 <param paramcode="15160" name="Автовимкнення" valuecode="no">ні</param>
 <param paramcode="16076" name="Нековзкі ніжки" valuecode="no">ні</param>
 <param paramcode="16406" name="Пульт ДК" valuecode="no">ні</param>
 <param paramcode="168" name="Керування" valuecode="14bd7223eafbeea7eafef3a7be3266f7">сенсорне/електронне</param>
+<param paramcode="17136" name="Звуковий сигнал" valuecode="yes">так</param>
 <param paramcode="17151" name="Розморожування" valuecode="no">ні</param>
 <param paramcode="17200" name="Захист від перегріву" valuecode="no">ні</param>
+<param paramcode="17406" name="Сенсорна панель" valuecode="yes">так</param>
 <param paramcode="17408" name="Голосове керування" valuecode="no">ні</param>
 <param paramcode="17409" name="Тип робочої ємності" valuecode="06626170606c2b37c102f931e6b951e0">чаша</param>
 <param paramcode="17415" name="Гриль" valuecode="no">ні</param>
@@ -102695,10 +102759,14 @@
 <param paramcode="17418" name="Приготування на пару" valuecode="no">ні</param>
 <param paramcode="17419" name="Сушіння" valuecode="no">ні</param>
 <param paramcode="17421" name="Автоматичне перемішування" valuecode="no">ні</param>
+<param paramcode="17425" name="Знімна чаша" valuecode="yes">так</param>
+<param paramcode="17427" name="З вертикальними чашами" valuecode="no">ні</param>
 <param paramcode="184" name="Кількість програм">8</param>
 <param paramcode="345" name="Функції приготування" valuecode="jxos6ncq">випікання</param>
 <param paramcode="643" name="Кількість програм">8</param>
 <param paramcode="8863" name="Максимальна температура">200</param>
+<param paramcode="9562" name="Об&apos;єм чаші" valuecode="0484c7a3dca18e0e176157884f75ef17,b5fb73b0f0754f764f7d8e95f8d4fedb">5,5 л,3,5 л</param>
+<param paramcode="9563" name="Особливості" valuecode="6b26217667596fc431bdad98a40a26a4">приготування кількох страв одночасно</param>
 <param paramcode="width" name="Ширина"><![CDATA[395]]></param>
 <param paramcode="height" name="Висота"><![CDATA[375]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[405]]></param>
@@ -103116,6 +103184,7 @@
 <param paramcode="6443" name="Колір" valuecode="94ec5adc4ef802e42249154106189a0c">нержавіюча сталь</param>
 <param paramcode="580" name="Тип витяжки" valuecode="d83b9df9bc11eba195ba814604b8a784">повновбудовувана</param>
 <param paramcode="581" name="Тип монтажу" valuecode="8ef35124e8ad8e01ff1a982ef24e6d8a">вбудовуваний</param>
+<param paramcode="584" name="Освітлення" valuecode="2f819405c7000967aa15bf4e1cb681ea">1 x 2 Вт LED Strip</param>
 <param paramcode="591" name="Діаметр патрубка повітропроводу" valuecode="e406afdb0fb7947baf9adaac59620957">150</param>
 <param paramcode="774" name="Продуктивність">1000</param>
 <param paramcode="9751" name="Продуктивність" valuecode="0bfbc3d2afa86605a3e7f591b8ed726a">751-1000</param>
@@ -103299,6 +103368,9 @@
 <param paramcode="78" name="Колір виробника" valuecode="roiaf3xb">синій</param>
 <param paramcode="12097" name="Базовий колір" valuecode="7474159555fd1f85a1773df29241afbb">синій</param>
 <param paramcode="244" name="Споживана потужність">2000</param>
+<param paramcode="10974" name="Тип пилососа" valuecode="31d3f15940c399d3803d292808094f63">класичний</param>
+<param paramcode="10975" name="Регулювання потужності" valuecode="9fe7a1e5610e9119c915867471951578">на корпусі</param>
+<param paramcode="353" name="Насадки" valuecode="z08z0uzw">підлога-килим</param>
 <param paramcode="width" name="Ширина"><![CDATA[330]]></param>
 <param paramcode="height" name="Висота"><![CDATA[360]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[376]]></param>
@@ -103496,6 +103568,7 @@
 <param paramcode="3993" name="Живлення" valuecode="3831f14dd7fcdc13612c8380def1627f">акумулятор</param>
 <param paramcode="4684" name="Вага" valuecode="ac52b052037b652828ab8bfb952338c9">2,1 - 4 кг</param>
 <param paramcode="10974" name="Тип пилососа" valuecode="ad07c40c783e957e8b9782ed5493329e">ручний</param>
+<param paramcode="10975" name="Регулювання потужності" valuecode="9fe7a1e5610e9119c915867471951578,2ed3f57de3a9e0c214b7fe9a9569aa5f">на корпусі,на ручці</param>
 <param paramcode="234" name="Тип прибирання" valuecode="481af18005da68f285737bdfa9b021c6,f1339c64b728904ef1b0486074c4b2be,e45a071c8ed118d8b4e75058c2992c17">вологе (миючий),сухе,збирання води</param>
 <param paramcode="width" name="Ширина"><![CDATA[1120]]></param>
 <param paramcode="height" name="Висота"><![CDATA[240]]></param>
@@ -104042,6 +104115,7 @@
 <param paramcode="110" name="Висота">5.5</param>
 <param paramcode="4905" name="Матеріал" valuecode="vvnasook">нержавіюча сталь</param>
 <param paramcode="10952" name="Гарантія" valuecode="5754dacb5f374098bd115eafa36c9dd4">12 місяців</param>
+<param paramcode="12097" name="Базовий колір" valuecode="cda97fb08eda186db32c35530a77c169">срібло</param>
 <param paramcode="12891" name="Форма" valuecode="2816c2b03afbb8fefe6319cf395b719f">кругла</param>
 <param paramcode="12905" name="Антипригарне покриття" valuecode="3d0d2568fa85f9d761db67084172b33c">так</param>
 <param paramcode="12993" name="Наявність кришки" valuecode="d35b044ee92185e1416c246062b0174b">ні</param>
@@ -104049,6 +104123,7 @@
 <param paramcode="13053" name="Підходить для електричної плити" valuecode="0a6562d078979bf2ea43f6ac8afb4856">так</param>
 <param paramcode="13054" name="Підходить для склокерамічної плити" valuecode="1af4747bf346664451ab3ba5a08b2e02">так</param>
 <param paramcode="13055" name="Підходить для індукційної плити" valuecode="10628bc0a0a062742500b0fac65d3e14">так</param>
+<param paramcode="8549" name="Діаметр" valuecode="55c09c66f6363fcd28944f069aadb511">28</param>
 <param paramcode="width" name="Ширина"><![CDATA[48]]></param>
 <param paramcode="height" name="Висота"><![CDATA[75]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[48]]></param>
@@ -104335,6 +104410,7 @@
 <param paramcode="78" name="Колір виробника" valuecode="zbjmtjbl">коричневий</param>
 <param paramcode="12097" name="Базовий колір" valuecode="2e96b43de658554c4bcc7b6edae777c2">коричневий</param>
 <param paramcode="4905" name="Матеріал" valuecode="avqcyvbd">бамбук</param>
+<param paramcode="5248" name="Тип" valuecode="0d1aba0b4c0fe3ec340025c023dd2c75">таця класична</param>
 <param paramcode="5358" name="Форма" valuecode="834f8a1e909000e3521f91b1ca84b3e6">прямокутна</param>
 <param paramcode="width" name="Ширина"><![CDATA[450]]></param>
 <param paramcode="height" name="Висота"><![CDATA[70]]></param>
@@ -104366,6 +104442,7 @@
 <param paramcode="12891" name="Форма" valuecode="2816c2b03afbb8fefe6319cf395b719f">кругла</param>
 <param paramcode="12905" name="Антипригарне покриття" valuecode="3d0d2568fa85f9d761db67084172b33c">так</param>
 <param paramcode="12993" name="Наявність кришки" valuecode="d35b044ee92185e1416c246062b0174b">ні</param>
+<param paramcode="13053" name="Підходить для електричної плити" valuecode="0a6562d078979bf2ea43f6ac8afb4856">так</param>
 <param paramcode="13055" name="Підходить для індукційної плити" valuecode="10628bc0a0a062742500b0fac65d3e14">так</param>
 <param paramcode="14225" name="Розмір" valuecode="4c9b0df6773e56275ce90a24cdc4ac5a">Ø 20</param>
 <param paramcode="5259" name="Тип" valuecode="47e1185e8a1d49246c47af8415e06132">класична</param>
@@ -105552,6 +105629,7 @@
 <param paramcode="14244" name="Захист від перегріву" valuecode="yes">так</param>
 <param paramcode="16750" name="Покриття робочої поверхні" valuecode="6a62a2334b5b80fd993cada5ec3a5a0d">керамічне</param>
 <param paramcode="4932" name="Матеріал робочої поверхні" valuecode="a96f662fa3441c7e3499f0183ead03ab">кераміка</param>
+<param paramcode="5401" name="Тип керування" valuecode="0270377d984b07d2df88df88d0a0aafd">кнопки / регулятори</param>
 <param paramcode="width" name="Ширина"><![CDATA[90]]></param>
 <param paramcode="height" name="Висота"><![CDATA[295]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[380]]></param>
@@ -106316,6 +106394,7 @@
 <param paramcode="12097" name="Базовий колір" valuecode="3ec160321d45b95cf3a540ad3a2bf896">чорний</param>
 <param paramcode="113" name="Гарантія">12</param>
 <param paramcode="11756" name="Керування" valuecode="31ee9a18631c39d1327d0e18db92025e">електронне</param>
+<param paramcode="3169" name="Призначення" valuecode="3e597307b8a8bb4b9cc5d2259d065644,xfgy2ktj2zux1xfv,91r5osjz9gqlme4p">для овочів та фруктів,для сушіння зелені та лікарських трав,для в’ялення риби та м’яса</param>
 <param paramcode="394" name="Кількість секцій">6</param>
 <param paramcode="width" name="Ширина"><![CDATA[295]]></param>
 <param paramcode="height" name="Висота"><![CDATA[430]]></param>
@@ -106544,6 +106623,10 @@
 <param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
 <param paramcode="11263" name="Бездротові технології" valuecode="aa4cebda1eede9c3c1da569d448e0fca,24a7fbd807c8ae71bd5fe1b8a4029069,f130dbae69b07b84d9567297bc3fdc5a">Bluetooth,Wi-Fi,GPS</param>
 <param paramcode="5470" name="Діагональ дисплея">1.85</param>
+<param paramcode="5933" name="Ремінець" valuecode="a1e351f7bbd98a1dff80c70af0a52b58">з нейлоновим ремінцем</param>
+<param paramcode="6442" name="Колір корпусу" valuecode="e2e3672e1d468cab60d90521646ed2db">рожевий</param>
+<param paramcode="7048" name="Колір ремінця" valuecode="9f816537a059fe860c38b081b6596b5f,bed9dd04fd499e027e7453bc86d42977,1f1fca473d817be172a8b34c20070e84">рожевий,зелений,фіолетовий</param>
+<param paramcode="9992" name="Форма" valuecode="3dae6697fbf377cb5b63976c63f0b42f">квадратні</param>
 <param paramcode="width" name="Ширина"><![CDATA[75]]></param>
 <param paramcode="height" name="Висота"><![CDATA[82]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[92]]></param>
@@ -106916,6 +106999,8 @@
 <param paramcode="12097" name="Базовий колір" valuecode="59474de51f852">сірий</param>
 <param paramcode="113" name="Гарантія">12</param>
 <param paramcode="11756" name="Керування" valuecode="31ee9a18631c39d1327d0e18db92025e">електронне</param>
+<param paramcode="3169" name="Призначення" valuecode="3e597307b8a8bb4b9cc5d2259d065644,xfgy2ktj2zux1xfv">для овочів та фруктів,для сушіння зелені та лікарських трав</param>
+<param paramcode="3264" name="Матеріал піддону" valuecode="09b81e5744a180239f0a6002da196a76">пластик</param>
 <param paramcode="394" name="Кількість секцій">5</param>
 <param paramcode="422" name="Матеріал корпусу сушки" valuecode="30acb8d3630d6c6672fd3dd2b8ca62db,531a8029256a59a3cc7d01d7c7c19450">пластик,метал</param>
 <param paramcode="429" name="Оснащення" valuecode="732c75c249c2f4458b7b523b241c3105,4a518a46e2a3752c188d31dbd21581cb,7c0021c2c49816e60ec18050329fe65a,93c146eb586a6ef167dd1e76e540d681">дисплей,регулювання температури,таймер,регулювання висоти секцій</param>
@@ -107843,7 +107928,10 @@
 <param paramcode="227" name="Особливості" valuecode="rdhusbz6">індикатор зарядки</param>
 <param paramcode="4772" name="Додаткові насадки" valuecode="b589a892243dfbf2adb0409a6740e83b">з насадками</param>
 <param paramcode="9918" name="Тип" valuecode="250c89baab931c138958fb0ad92350e7">машинка для стрижки</param>
+<param paramcode="9920" name="Тип керування" valuecode="1f6db959bdb57585ebb750af1058f3bc">регулювальне коліщатко</param>
+<param paramcode="9921" name="Матеріал лез" valuecode="89fbb887b392738fe77d3fff46a47f28">нержавіюча сталь</param>
 <param paramcode="9922" name="Максимальна довжина стрижки (мм)" valuecode="a5d052dc51c93779a0bccd2b0f92f54d">1-10</param>
+<param paramcode="9923" name="Тип установки довжини" valuecode="16e04efa4cc87571f7bc404b03152130">регулятор/зміна насадок</param>
 <param paramcode="9924" name="Живлення" valuecode="42e7c4d61b1d36e509791eda65e439b3">від акумулятора</param>
 <param paramcode="9964" name="Оснащення" valuecode="801ce35b33b91dfb836ceb355481fa78">індикатор зарядки</param>
 <param paramcode="width" name="Ширина"><![CDATA[190]]></param>
@@ -107877,6 +107965,7 @@
 <param paramcode="227" name="Особливості" valuecode="rdhusbz6">індикатор зарядки</param>
 <param paramcode="4772" name="Додаткові насадки" valuecode="b589a892243dfbf2adb0409a6740e83b">з насадками</param>
 <param paramcode="9918" name="Тип" valuecode="250c89baab931c138958fb0ad92350e7">машинка для стрижки</param>
+<param paramcode="9919" name="Призначення" valuecode="538d503540216fb512f24dfec829c204">для голови</param>
 <param paramcode="9921" name="Матеріал лез" valuecode="89fbb887b392738fe77d3fff46a47f28">нержавіюча сталь</param>
 <param paramcode="9922" name="Максимальна довжина стрижки (мм)" valuecode="d57a0c5e466f6a76b0d09815a0fb917e">11-20</param>
 <param paramcode="9923" name="Тип установки довжини" valuecode="63edbbc723e36f43641fa4d26cc33cf5">знімні насадки</param>
@@ -107982,6 +108071,7 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="chn">Китай</param>
 <param paramcode="10952" name="Гарантія" valuecode="5754dacb5f374098bd115eafa36c9dd4">12 місяців</param>
 <param paramcode="15172" name="Колір корпусу" valuecode="a8083a75efa81a4b8e75368ff67dda24">чорний</param>
+<param paramcode="15420" name="LiDAR" valuecode="yes">так</param>
 <param paramcode="15429" name="Датчик падіння/перепадів поверхні" valuecode="yes">так</param>
 <param paramcode="15432" name="Об&apos;єм пилозбірника">600</param>
 <param paramcode="15464" name="Автоматичне продовження прибирання після зарядки" valuecode="no">ні</param>
@@ -108089,8 +108179,10 @@
 <param paramcode="15955" name="Кількість насадок" valuecode="7558a9e600da02e2e47408c58a12d37b">2</param>
 <param paramcode="12097" name="Базовий колір" valuecode="3ec160321d45b95cf3a540ad3a2bf896">чорний</param>
 <param paramcode="15936" name="Призначення" valuecode="0d244b9eaaba527b3d6c9f8e52cc7599">для дому</param>
+<param paramcode="15940" name="Покриття нагрівального елементу" valuecode="e6557bef3afd4d5736110727efbe8218">керамічно-турмалінове</param>
 <param paramcode="15947" name="Режим холодного повітря" valuecode="no">ні</param>
 <param paramcode="15949" name="Захист від перегрівання" valuecode="no">ні</param>
+<param paramcode="15956" name="Фіксація насадок" valuecode="e04a434415a153e970d4f42346c2453c">магнітна</param>
 <param paramcode="15957" name="Концентратор" valuecode="no">ні</param>
 <param paramcode="15958" name="Дифузор" valuecode="no">ні</param>
 <param paramcode="15959" name="Гребінець" valuecode="no">ні</param>
@@ -108276,10 +108368,13 @@
 <param paramcode="78" name="Колір виробника" valuecode="ff8cwdpi">чорний</param>
 <param paramcode="595" name="Об&apos;єм духовки">78</param>
 <param paramcode="10968" name="Керування" valuecode="21444d2f572b8f8f1186242e9c346cfb">електронне</param>
+<param paramcode="11004" name="Система очищення" valuecode="9d620fef4ee2a64ebd9c70d7aff51bfb">піролітична</param>
 <param paramcode="11007" name="Тип напрямних" valuecode="007cc23365b53be5060b20c580bf9497">телескопічні</param>
 <param paramcode="11011" name="Об&apos;єм" valuecode="ad5bab2cc097c8e0d381e778e4b4d58f">більш ніж 61</param>
 <param paramcode="11028" name="Додаткові функції духової шафи" valuecode="e0e7f9cb03ae1924acc5c86f9154741f,db06a0744e579bfd7aa64f69ff0059f3">конвекція,дисплей</param>
 <param paramcode="335" name="Гриль" valuecode="a388521d99c533835210a0cc7d376a44">електричний</param>
+<param paramcode="51" name="Вид" valuecode="zjfibuglels1ufml">повнорозмірна</param>
+<param paramcode="5134" name="Стиль" valuecode="f338f268110fc41c6e91f858e91c21c1">модерн</param>
 <param paramcode="602" name="Кількість програм">20</param>
 <param paramcode="9638" name="Особливості" valuecode="dacd3ac6ea7656d4c7fbbd44c3f141d6">керування зі смартфона</param>
 <param paramcode="width" name="Ширина"><![CDATA[615]]></param>
@@ -108733,9 +108828,14 @@
 <param paramcode="78" name="Колір виробника" valuecode="660">нержавіюча сталь</param>
 <param paramcode="113" name="Гарантія">12</param>
 <param paramcode="104" name="Об&apos;єм">5</param>
+<param paramcode="13477" name="Декор" valuecode="8b9b6acd21f5d7d5fca4c8b13ff754b4">без малюнка</param>
 <param paramcode="13718" name="Об&apos;єм каструль" valuecode="16d16188089690321b6d47ca71a81687">3,1-5</param>
+<param paramcode="187" name="Покриття" valuecode="be6ba56e6689696f6a630fcf1ba53f1f">без покриття</param>
 <param paramcode="4905" name="Матеріал" valuecode="vvnasook">нержавіюча сталь</param>
+<param paramcode="4915" name="Матеріал кришки" valuecode="60dc399bdeb9243586b2a05fa653b8e4">скло</param>
+<param paramcode="4936" name="Матеріал ручки" valuecode="18555731b1a01279aab1e3bd26cce087">нержавіюча сталь</param>
 <param paramcode="5195" name="Тип" valuecode="301d1808d43171a8f075081e613030fa">каструля</param>
+<param paramcode="5299" name="Тип покриття" valuecode="67f033e917e289af05d98793dc001f48">без покриття</param>
 <param paramcode="6089" name="Наявність кришки" valuecode="7ba8280ad412d47d11f97d13053ebf66">з кришкою</param>
 <param paramcode="width" name="Ширина"><![CDATA[260]]></param>
 <param paramcode="height" name="Висота"><![CDATA[165]]></param>
@@ -109478,6 +109578,7 @@
 <param paramcode="11136" name="Потужність" valuecode="b7e34912cd388b4aaa59f7e40270e6c7">1200-1500 Вт</param>
 <param paramcode="14267" name="Можна мити в посудомийній машині" valuecode="yes">так</param>
 <param paramcode="14403" name="Керування зі смартфона" valuecode="no">ні</param>
+<param paramcode="15129" name="Дисплей" valuecode="74ef4291fa4da4e8c657b7564896dc4d">без дисплея</param>
 <param paramcode="15160" name="Автовимкнення" valuecode="yes">так</param>
 <param paramcode="15232" name="Таймер" valuecode="yes">так</param>
 <param paramcode="16076" name="Нековзкі ніжки" valuecode="no">ні</param>
@@ -109496,6 +109597,7 @@
 <param paramcode="17419" name="Сушіння" valuecode="no">ні</param>
 <param paramcode="17423" name="Синхронізація завершення приготування (Sync Finish)" valuecode="no">ні</param>
 <param paramcode="17424" name="Копіювання налаштувань між чашами (Match Cook)" valuecode="no">ні</param>
+<param paramcode="17425" name="Знімна чаша" valuecode="yes">так</param>
 <param paramcode="17426" name="З розділювачем чаші" valuecode="no">ні</param>
 <param paramcode="17427" name="З вертикальними чашами" valuecode="no">ні</param>
 <param paramcode="17428" name="З прозорим вікном" valuecode="no">ні</param>
@@ -109813,6 +109915,7 @@
 <param paramcode="16406" name="Пульт ДК" valuecode="no">ні</param>
 <param paramcode="16743" name="Кількість нагрівальних елементів" valuecode="fd346241ca965176de6a4ef3afd53478">2</param>
 <param paramcode="168" name="Керування" valuecode="14bd7223eafbeea7eafef3a7be3266f7">сенсорне/електронне</param>
+<param paramcode="17136" name="Звуковий сигнал" valuecode="yes">так</param>
 <param paramcode="17151" name="Розморожування" valuecode="no">ні</param>
 <param paramcode="17200" name="Захист від перегріву" valuecode="yes">так</param>
 <param paramcode="17406" name="Сенсорна панель" valuecode="yes">так</param>
@@ -109822,6 +109925,7 @@
 <param paramcode="17417" name="Підігрівання" valuecode="no">ні</param>
 <param paramcode="17418" name="Приготування на пару" valuecode="no">ні</param>
 <param paramcode="17419" name="Сушіння" valuecode="no">ні</param>
+<param paramcode="17420" name="Підтримка рецептів" valuecode="yes">так</param>
 <param paramcode="17423" name="Синхронізація завершення приготування (Sync Finish)" valuecode="no">ні</param>
 <param paramcode="17424" name="Копіювання налаштувань між чашами (Match Cook)" valuecode="no">ні</param>
 <param paramcode="17425" name="Знімна чаша" valuecode="yes">так</param>
@@ -110071,6 +110175,7 @@
 <param paramcode="14358" name="Тип живлення" valuecode="74761a570613e0d6456d295b0aea20ec">мережевий</param>
 <param paramcode="15936" name="Призначення" valuecode="f18e75f5fa21d2c45df774b2ad8a5881">для HoReCa</param>
 <param paramcode="15947" name="Режим холодного повітря" valuecode="yes">так</param>
+<param paramcode="15949" name="Захист від перегрівання" valuecode="yes">так</param>
 <param paramcode="7317" name="Потужність (Вт)" valuecode="3ba9d61075cdc84cf6f45477e1e9a802">1500 Вт і менше</param>
 <param paramcode="width" name="Ширина"><![CDATA[180]]></param>
 <param paramcode="height" name="Висота"><![CDATA[210]]></param>
@@ -110098,6 +110203,7 @@
 <param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
 <param paramcode="15955" name="Кількість насадок" valuecode="aa86500a5caad29d8ab3c929dec959d9">1</param>
 <param paramcode="12097" name="Базовий колір" valuecode="cb8a8dc6861023bc621f964a491c94d4,3ec160321d45b95cf3a540ad3a2bf896">білий,чорний</param>
+<param paramcode="14358" name="Тип живлення" valuecode="74761a570613e0d6456d295b0aea20ec">мережевий</param>
 <param paramcode="15936" name="Призначення" valuecode="f18e75f5fa21d2c45df774b2ad8a5881">для HoReCa</param>
 <param paramcode="15947" name="Режим холодного повітря" valuecode="yes">так</param>
 <param paramcode="15949" name="Захист від перегрівання" valuecode="no">ні</param>
@@ -110436,8 +110542,10 @@
 <param paramcode="227" name="Особливості" valuecode="p5kjyldfxd3pkoii">вакуумна система</param>
 <param paramcode="4772" name="Додаткові насадки" valuecode="b589a892243dfbf2adb0409a6740e83b">з насадками</param>
 <param paramcode="9918" name="Тип" valuecode="250c89baab931c138958fb0ad92350e7">машинка для стрижки</param>
+<param paramcode="9919" name="Призначення" valuecode="538d503540216fb512f24dfec829c204">для голови</param>
 <param paramcode="9920" name="Тип керування" valuecode="f910686e0316aeae990bcab415ba9cb0">кнопкове</param>
 <param paramcode="9922" name="Максимальна довжина стрижки (мм)" valuecode="d57a0c5e466f6a76b0d09815a0fb917e">11-20</param>
+<param paramcode="9923" name="Тип установки довжини" valuecode="63edbbc723e36f43641fa4d26cc33cf5">знімні насадки</param>
 <param paramcode="9924" name="Живлення" valuecode="42e7c4d61b1d36e509791eda65e439b3">від акумулятора</param>
 <param paramcode="width" name="Ширина"><![CDATA[180]]></param>
 <param paramcode="height" name="Висота"><![CDATA[220]]></param>
@@ -110570,6 +110678,7 @@
 <param paramcode="10952" name="Гарантія" valuecode="5754dacb5f374098bd115eafa36c9dd4">12 місяців</param>
 <param paramcode="12891" name="Форма" valuecode="2816c2b03afbb8fefe6319cf395b719f">кругла</param>
 <param paramcode="12905" name="Антипригарне покриття" valuecode="3d0d2568fa85f9d761db67084172b33c">так</param>
+<param paramcode="12993" name="Наявність кришки" valuecode="d35b044ee92185e1416c246062b0174b">ні</param>
 <param paramcode="13055" name="Підходить для індукційної плити" valuecode="10628bc0a0a062742500b0fac65d3e14">так</param>
 <param paramcode="14225" name="Розмір" valuecode="cfac13273e5db8bd7bd66d140b46f669">Ø 28</param>
 <param paramcode="8549" name="Діаметр" valuecode="55c09c66f6363fcd28944f069aadb511">28</param>
@@ -110706,14 +110815,18 @@
 <param paramcode="9562" name="Об&apos;єм чаші" valuecode="0a31ede77e8154f5d818477cc982eefb">3,2 л</param>
 <param paramcode="11136" name="Потужність" valuecode="dd8cf1263328e344dba882ff49e8b5d1">менш ніж 1200 Вт</param>
 <param paramcode="14267" name="Можна мити в посудомийній машині" valuecode="yes">так</param>
+<param paramcode="15129" name="Дисплей" valuecode="74ef4291fa4da4e8c657b7564896dc4d">без дисплея</param>
 <param paramcode="15160" name="Автовимкнення" valuecode="yes">так</param>
 <param paramcode="15232" name="Таймер" valuecode="yes">так</param>
 <param paramcode="168" name="Керування" valuecode="26278d2d5b19fa4382210af095be4768">механічне</param>
 <param paramcode="17407" name="Кнопки та/або регулятори" valuecode="yes">так</param>
 <param paramcode="17409" name="Тип робочої ємності" valuecode="06626170606c2b37c102f931e6b951e0">чаша</param>
 <param paramcode="17414" name="Смаження без олії" valuecode="yes">так</param>
+<param paramcode="17425" name="Знімна чаша" valuecode="yes">так</param>
+<param paramcode="17429" name="Технологія циркуляції гарячого повітря" valuecode="yes">так</param>
 <param paramcode="8863" name="Максимальна температура">200</param>
 <param paramcode="8960" name="Мінімальна температура">80</param>
+<param paramcode="9563" name="Особливості" valuecode="4317778199a2d8d205ef7762a66814c2">автоматичне вимкнення</param>
 <param paramcode="9700" name="Об&apos;єм чаші (л)" valuecode="173a2096e16bc958a568f47036b4b913">менш ніж 4,9</param>
 <param paramcode="width" name="Ширина"><![CDATA[330]]></param>
 <param paramcode="height" name="Висота"><![CDATA[320]]></param>
@@ -110814,6 +110927,7 @@
 <param paramcode="4684" name="Вага" valuecode="bd6de36cfec70428b778171c15270e3c">4,1 - 7 кг</param>
 <param paramcode="10973" name="Призначення пилососа" valuecode="10447e3b2f5001ff1b33e0cd8ad0bd20">для дому</param>
 <param paramcode="10974" name="Тип пилососа" valuecode="31d3f15940c399d3803d292808094f63">класичний</param>
+<param paramcode="78" name="Колір виробника" valuecode="gsyiryzw,nlmlmqnr">сірий,рожевий</param>
 <param paramcode="width" name="Ширина"><![CDATA[330]]></param>
 <param paramcode="height" name="Висота"><![CDATA[360]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[270]]></param>
@@ -111029,6 +111143,7 @@
 <param paramcode="17407" name="Кнопки та/або регулятори" valuecode="yes">так</param>
 <param paramcode="17408" name="Голосове керування" valuecode="no">ні</param>
 <param paramcode="17409" name="Тип робочої ємності" valuecode="06626170606c2b37c102f931e6b951e0">чаша</param>
+<param paramcode="17414" name="Смаження без олії" valuecode="yes">так</param>
 <param paramcode="17415" name="Гриль" valuecode="no">ні</param>
 <param paramcode="17416" name="Випікання" valuecode="yes">так</param>
 <param paramcode="17417" name="Підігрівання" valuecode="no">ні</param>
@@ -111042,6 +111157,7 @@
 <param paramcode="17426" name="З розділювачем чаші" valuecode="no">ні</param>
 <param paramcode="17427" name="З вертикальними чашами" valuecode="no">ні</param>
 <param paramcode="17428" name="З прозорим вікном" valuecode="no">ні</param>
+<param paramcode="17429" name="Технологія циркуляції гарячого повітря" valuecode="yes">так</param>
 <param paramcode="345" name="Функції приготування" valuecode="jxos6ncq">випікання</param>
 <param paramcode="78" name="Колір виробника" valuecode="659">нержавіюча сталь із чорним</param>
 <param paramcode="8863" name="Максимальна температура">200</param>
@@ -111148,6 +111264,7 @@
 <param paramcode="17151" name="Розморожування" valuecode="no">ні</param>
 <param paramcode="17200" name="Захист від перегріву" valuecode="no">ні</param>
 <param paramcode="17406" name="Сенсорна панель" valuecode="yes">так</param>
+<param paramcode="17407" name="Кнопки та/або регулятори" valuecode="yes">так</param>
 <param paramcode="17408" name="Голосове керування" valuecode="no">ні</param>
 <param paramcode="17409" name="Тип робочої ємності" valuecode="06626170606c2b37c102f931e6b951e0">чаша</param>
 <param paramcode="17413" name="Запікання" valuecode="yes">так</param>
@@ -111163,6 +111280,7 @@
 <param paramcode="17426" name="З розділювачем чаші" valuecode="no">ні</param>
 <param paramcode="17427" name="З вертикальними чашами" valuecode="no">ні</param>
 <param paramcode="17428" name="З прозорим вікном" valuecode="yes">так</param>
+<param paramcode="17429" name="Технологія циркуляції гарячого повітря" valuecode="yes">так</param>
 <param paramcode="184" name="Кількість програм">7</param>
 <param paramcode="309" name="Кришка" valuecode="091481c1383465c025e52430354aa9b1">знімна</param>
 <param paramcode="345" name="Функції приготування" valuecode="jxos6ncq,bglvpcxjybyzqdhn,wfuozhgn">випікання,запікання овочів та м&amp;#039;яса,обсмажування</param>
@@ -111232,6 +111350,7 @@
 <param paramcode="17426" name="З розділювачем чаші" valuecode="no">ні</param>
 <param paramcode="17427" name="З вертикальними чашами" valuecode="no">ні</param>
 <param paramcode="17428" name="З прозорим вікном" valuecode="yes">так</param>
+<param paramcode="17429" name="Технологія циркуляції гарячого повітря" valuecode="yes">так</param>
 <param paramcode="184" name="Кількість програм">7</param>
 <param paramcode="345" name="Функції приготування" valuecode="jxos6ncq">випікання</param>
 <param paramcode="643" name="Кількість програм">7</param>
@@ -111330,6 +111449,7 @@
 <param paramcode="11566" name="Тип монтажу" valuecode="1175d5be1f255f890bafa2adb0d3f060">настінний</param>
 <param paramcode="11721" name="Показник потужності" valuecode="59ab895ceeae4bba96501e0df97fe3b7">14000 BTU</param>
 <param paramcode="14383" name="Площа приміщення" valuecode="b812c589fdc25e968fc587e372763dcd">35 м²</param>
+<param paramcode="14388" name="Клас енергоефективності (охолодження)" valuecode="5d223b1e28ee86b7660e8402c7f0c605">A</param>
 <param paramcode="14390" name="Охолодження" valuecode="yes">так</param>
 <param paramcode="14391" name="Обігрів" valuecode="yes">так</param>
 <param paramcode="14393" name="Вентиляція" valuecode="yes">так</param>
@@ -111925,8 +112045,11 @@
 <param paramcode="762" name="Вага">5.5</param>
 <param paramcode="10877" name="Завантаження білизни (max)" valuecode="598840db89dc3a760edf67fbfcde8085">1,5-3,5 кг</param>
 <param paramcode="10879" name="Швидкість віджимання (max)" valuecode="a6390f13032485bb061a8e4aebf2d0a4">до 800 об./хв</param>
+<param paramcode="13486" name="Тип розміщення" valuecode="98b369fcfe13af601a10e6f0ad7103ef">окремо стоячий</param>
+<param paramcode="2845" name="Колір" valuecode="4522f37e0cef4c399508533910e85df8">білий</param>
 <param paramcode="649" name="Тип машини" valuecode="a304130792bfee62a8cb89b64e334c5d">пральна</param>
 <param paramcode="657" name="Завантаження білизни (max)">3</param>
+<param paramcode="78" name="Колір виробника" valuecode="676">білий із синім</param>
 <param paramcode="width" name="Ширина"><![CDATA[390]]></param>
 <param paramcode="height" name="Висота"><![CDATA[470]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[390]]></param>
@@ -111957,6 +112080,7 @@
 <param paramcode="10877" name="Завантаження білизни (max)" valuecode="598840db89dc3a760edf67fbfcde8085">1,5-3,5 кг</param>
 <param paramcode="10879" name="Швидкість віджимання (max)" valuecode="a6390f13032485bb061a8e4aebf2d0a4">до 800 об./хв</param>
 <param paramcode="13486" name="Тип розміщення" valuecode="98b369fcfe13af601a10e6f0ad7103ef">окремо стоячий</param>
+<param paramcode="2845" name="Колір" valuecode="4522f37e0cef4c399508533910e85df8">білий</param>
 <param paramcode="649" name="Тип машини" valuecode="a304130792bfee62a8cb89b64e334c5d">пральна</param>
 <param paramcode="657" name="Завантаження білизни (max)">2.5</param>
 <param paramcode="78" name="Колір виробника" valuecode="693">білий із сірим</param>
@@ -111983,6 +112107,7 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="chn">Китай</param>
 <param paramcode="113" name="Гарантія">12</param>
 <param paramcode="168" name="Керування" valuecode="26278d2d5b19fa4382210af095be4768">механічне</param>
+<param paramcode="10877" name="Завантаження білизни (max)" valuecode="598840db89dc3a760edf67fbfcde8085">1,5-3,5 кг</param>
 <param paramcode="10879" name="Швидкість віджимання (max)" valuecode="a6390f13032485bb061a8e4aebf2d0a4">до 800 об./хв</param>
 <param paramcode="2845" name="Колір" valuecode="4522f37e0cef4c399508533910e85df8">білий</param>
 <param paramcode="649" name="Тип машини" valuecode="a304130792bfee62a8cb89b64e334c5d">пральна</param>
@@ -112088,6 +112213,15 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="chn">Китай</param>
 <param paramcode="2195" name="Діаметр">18</param>
 <param paramcode="113" name="Гарантія">12</param>
+<param paramcode="104" name="Об&apos;єм">2</param>
+<param paramcode="12097" name="Базовий колір" valuecode="183abcd6937b3097a445a0826dcf8fe9">нержавіюча сталь</param>
+<param paramcode="13718" name="Об&apos;єм каструль" valuecode="77eac8ed2c430973e5894f85b978ba8b">1,1-2</param>
+<param paramcode="4905" name="Матеріал" valuecode="vvnasook">нержавіюча сталь</param>
+<param paramcode="4915" name="Матеріал кришки" valuecode="60dc399bdeb9243586b2a05fa653b8e4">скло</param>
+<param paramcode="4989" name="Сфера застосування" valuecode="1ef398fc6a853e75c86ecf83694fa502">для всіх різновидів плит</param>
+<param paramcode="5195" name="Тип" valuecode="301d1808d43171a8f075081e613030fa">каструля</param>
+<param paramcode="6089" name="Наявність кришки" valuecode="7ba8280ad412d47d11f97d13053ebf66">з кришкою</param>
+<param paramcode="78" name="Колір виробника" valuecode="660">нержавіюча сталь</param>
 <param paramcode="width" name="Ширина"><![CDATA[200]]></param>
 <param paramcode="height" name="Висота"><![CDATA[150]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[200]]></param>
@@ -112110,6 +112244,16 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="chn">Китай</param>
 <param paramcode="2195" name="Діаметр">20</param>
 <param paramcode="113" name="Гарантія">12</param>
+<param paramcode="104" name="Об&apos;єм">3</param>
+<param paramcode="12097" name="Базовий колір" valuecode="183abcd6937b3097a445a0826dcf8fe9">нержавіюча сталь</param>
+<param paramcode="187" name="Покриття" valuecode="be6ba56e6689696f6a630fcf1ba53f1f">без покриття</param>
+<param paramcode="4905" name="Матеріал" valuecode="vvnasook">нержавіюча сталь</param>
+<param paramcode="4915" name="Матеріал кришки" valuecode="60dc399bdeb9243586b2a05fa653b8e4">скло</param>
+<param paramcode="4989" name="Сфера застосування" valuecode="1ef398fc6a853e75c86ecf83694fa502">для всіх різновидів плит</param>
+<param paramcode="5195" name="Тип" valuecode="301d1808d43171a8f075081e613030fa">каструля</param>
+<param paramcode="5299" name="Тип покриття" valuecode="67f033e917e289af05d98793dc001f48">без покриття</param>
+<param paramcode="6089" name="Наявність кришки" valuecode="7ba8280ad412d47d11f97d13053ebf66">з кришкою</param>
+<param paramcode="78" name="Колір виробника" valuecode="660">нержавіюча сталь</param>
 <param paramcode="width" name="Ширина"><![CDATA[220]]></param>
 <param paramcode="height" name="Висота"><![CDATA[150]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[220]]></param>
@@ -112133,6 +112277,15 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="chn">Китай</param>
 <param paramcode="2195" name="Діаметр">22</param>
 <param paramcode="113" name="Гарантія">12</param>
+<param paramcode="104" name="Об&apos;єм">4</param>
+<param paramcode="12097" name="Базовий колір" valuecode="183abcd6937b3097a445a0826dcf8fe9">нержавіюча сталь</param>
+<param paramcode="13718" name="Об&apos;єм каструль" valuecode="16d16188089690321b6d47ca71a81687">3,1-5</param>
+<param paramcode="4905" name="Матеріал" valuecode="vvnasook">нержавіюча сталь</param>
+<param paramcode="4915" name="Матеріал кришки" valuecode="60dc399bdeb9243586b2a05fa653b8e4">скло</param>
+<param paramcode="4989" name="Сфера застосування" valuecode="1ef398fc6a853e75c86ecf83694fa502">для всіх різновидів плит</param>
+<param paramcode="5195" name="Тип" valuecode="301d1808d43171a8f075081e613030fa">каструля</param>
+<param paramcode="6089" name="Наявність кришки" valuecode="7ba8280ad412d47d11f97d13053ebf66">з кришкою</param>
+<param paramcode="78" name="Колір виробника" valuecode="660">нержавіюча сталь</param>
 <param paramcode="width" name="Ширина"><![CDATA[240]]></param>
 <param paramcode="height" name="Висота"><![CDATA[150]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[240]]></param>
@@ -112662,7 +112815,11 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="chn">Китай</param>
 <param paramcode="395" name="Загальний об&apos;єм">40</param>
 <param paramcode="10952" name="Гарантія" valuecode="5754dacb5f374098bd115eafa36c9dd4">12 місяців</param>
+<param paramcode="13470" name="Матеріал полиць" valuecode="007ed4e9d716293e01d4c68166fd3569">металеві решітки</param>
 <param paramcode="14851" name="Загальний об&apos;єм" valuecode="0d67d7cb0cb3cd709fc35db7c7125f4f">до 100 л</param>
+<param paramcode="16500" name="Ширина" valuecode="0df18d7e7abb7737bceedd5171907e19">55–60 см</param>
+<param paramcode="2845" name="Колір" valuecode="e8cb20b018dbeb82208aa2b8b95b80a3">чорний</param>
+<param paramcode="5401" name="Тип керування" valuecode="0270377d984b07d2df88df88d0a0aafd">кнопки / регулятори</param>
 <param paramcode="width" name="Ширина"><![CDATA[640]]></param>
 <param paramcode="height" name="Висота"><![CDATA[1850]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[682]]></param>
@@ -112789,7 +112946,9 @@
 <param paramcode="244" name="Споживана потужність">1000</param>
 <param paramcode="4684" name="Вага" valuecode="bd6de36cfec70428b778171c15270e3c">4,1 - 7 кг</param>
 <param paramcode="10973" name="Призначення пилососа" valuecode="10447e3b2f5001ff1b33e0cd8ad0bd20">для дому</param>
+<param paramcode="10974" name="Тип пилососа" valuecode="31d3f15940c399d3803d292808094f63">класичний</param>
 <param paramcode="10975" name="Регулювання потужності" valuecode="9fe7a1e5610e9119c915867471951578">на корпусі</param>
+<param paramcode="12097" name="Базовий колір" valuecode="59474de51f852">сірий</param>
 <param paramcode="353" name="Насадки" valuecode="ltrstfyg,qsauncoxmqers2hk">для м&amp;#039;яких меблів,щілинна</param>
 <param paramcode="width" name="Ширина"><![CDATA[515]]></param>
 <param paramcode="height" name="Висота"><![CDATA[360]]></param>
@@ -113086,7 +113245,9 @@
 <param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
 <param paramcode="12097" name="Базовий колір" valuecode="3ec160321d45b95cf3a540ad3a2bf896">чорний</param>
 <param paramcode="9562" name="Об&apos;єм чаші" valuecode="cd060d57b22c03b6318f2abfd982a4d0">12 л</param>
+<param paramcode="103" name="Потужність">2460</param>
 <param paramcode="10694" name="Тип завантаження" valuecode="f47f6353c060015bf842fe6cf3c8e4bf">знімна ємність</param>
+<param paramcode="11136" name="Потужність" valuecode="a24b45ec389296a190e891aa54e1416b">більше 1700 Вт</param>
 <param paramcode="14267" name="Можна мити в посудомийній машині" valuecode="yes">так</param>
 <param paramcode="14403" name="Керування зі смартфона" valuecode="no">ні</param>
 <param paramcode="15160" name="Автовимкнення" valuecode="no">ні</param>
@@ -113099,17 +113260,27 @@
 <param paramcode="17151" name="Розморожування" valuecode="no">ні</param>
 <param paramcode="17200" name="Захист від перегріву" valuecode="yes">так</param>
 <param paramcode="17406" name="Сенсорна панель" valuecode="yes">так</param>
+<param paramcode="17407" name="Кнопки та/або регулятори" valuecode="yes">так</param>
 <param paramcode="17408" name="Голосове керування" valuecode="no">ні</param>
 <param paramcode="17409" name="Тип робочої ємності" valuecode="06626170606c2b37c102f931e6b951e0">чаша</param>
 <param paramcode="17413" name="Запікання" valuecode="yes">так</param>
+<param paramcode="17414" name="Смаження без олії" valuecode="yes">так</param>
 <param paramcode="17415" name="Гриль" valuecode="no">ні</param>
+<param paramcode="17416" name="Випікання" valuecode="yes">так</param>
 <param paramcode="17417" name="Підігрівання" valuecode="yes">так</param>
 <param paramcode="17418" name="Приготування на пару" valuecode="no">ні</param>
 <param paramcode="17419" name="Сушіння" valuecode="no">ні</param>
 <param paramcode="17420" name="Підтримка рецептів" valuecode="no">ні</param>
 <param paramcode="17421" name="Автоматичне перемішування" valuecode="no">ні</param>
+<param paramcode="17423" name="Синхронізація завершення приготування (Sync Finish)" valuecode="yes">так</param>
+<param paramcode="17424" name="Копіювання налаштувань між чашами (Match Cook)" valuecode="yes">так</param>
+<param paramcode="17425" name="Знімна чаша" valuecode="yes">так</param>
+<param paramcode="17427" name="З вертикальними чашами" valuecode="yes">так</param>
 <param paramcode="17428" name="З прозорим вікном" valuecode="yes">так</param>
+<param paramcode="17429" name="Технологія циркуляції гарячого повітря" valuecode="yes">так</param>
+<param paramcode="184" name="Кількість програм">9</param>
 <param paramcode="345" name="Функції приготування" valuecode="wfuozhgn,bglvpcxjybyzqdhn,ibecdx6c">обсмажування,запікання овочів та м&amp;#039;яса,підігрівання</param>
+<param paramcode="643" name="Кількість програм">9</param>
 <param paramcode="8863" name="Максимальна температура">230</param>
 <param paramcode="9563" name="Особливості" valuecode="6b26217667596fc431bdad98a40a26a4,9be3149a0e0f0045ba7a3c927f4a98fe">приготування кількох страв одночасно,можна мити в посудомийній машинці</param>
 <param paramcode="9700" name="Об&apos;єм чаші (л)" valuecode="04b4a1ab7f80d9e05d4ba4938baf3f9a">більш ніж 10</param>
@@ -113141,6 +113312,9 @@
 <param paramcode="111" name="Ширина">23</param>
 <param paramcode="1120" name="Призначення" valuecode="290b2d42162b4c877e4da3f5faa08513,ae2a1be0e1f34dae5bff50763184c02e,310d1a009bc4cf70700b3de3a944e916">для овочів,для курки,для сендвічів</param>
 <param paramcode="9838" name="Тип" valuecode="fb3e4e7ff292447e307537c528d9b167">притискний (контактний)</param>
+<param paramcode="9839" name="Поверхня" valuecode="4d47dc09fb50b72d1ad7e5b0e12095a0">ребриста</param>
+<param paramcode="9840" name="Розміщення" valuecode="2eca846b75e32ea16c2e8bd002b5550e">настільний</param>
+<param paramcode="9843" name="Оснащення" valuecode="a67eb86e0f4aca076688c5ee84764bb5,a8aa476780746563f4a8dc176cb2e027">ручки, що не нагріваються,термостат</param>
 <param paramcode="width" name="Ширина"><![CDATA[250]]></param>
 <param paramcode="height" name="Висота"><![CDATA[340]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[358]]></param>
@@ -113200,7 +113374,10 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="chn">Китай</param>
 <param paramcode="78" name="Колір виробника" valuecode="ff8cwdpi">чорний</param>
 <param paramcode="113" name="Гарантія">24</param>
+<param paramcode="3988" name="Установка" valuecode="adb8a196354da0fa6c66c30260c87fab">на підставці</param>
+<param paramcode="586" name="Кількість ламп освітлення">1</param>
 <param paramcode="587" name="Потужність лампи освітлення">10</param>
+<param paramcode="5891" name="Вид" valuecode="4e7f7cf41b1d5620e8ff817d76df64ba">офісна</param>
 <param paramcode="6286" name="Тип лампи" valuecode="1260ed3bd592fb21cd291477b510f705">вбудований світлодіод (LED)</param>
 <param paramcode="width" name="Ширина"><![CDATA[179]]></param>
 <param paramcode="height" name="Висота"><![CDATA[255]]></param>
@@ -113517,8 +113694,11 @@
 <param paramcode="78" name="Колір виробника" valuecode="gsyiryzw">сірий</param>
 <param paramcode="113" name="Гарантія">12</param>
 <param paramcode="11162" name="Матеріал корпусу" valuecode="fa062a4ec48e76d6887bf680dc76cc7e">метал</param>
+<param paramcode="12855" name="Призначення" valuecode="fc29f7f211f2ac359227c1dc0b6ea3ab">для дому</param>
 <param paramcode="169" name="Матеріал чаші" valuecode="53cbac54403806ebd8e9733c63e91d26">нержавіюча сталь</param>
 <param paramcode="173" name="Об&apos;єм чаші">3</param>
+<param paramcode="9699" name="Основні насадки" valuecode="a79026b165d679ea28b6bc1f1105ce9d">подрібнювач</param>
+<param paramcode="9700" name="Об&apos;єм чаші (л)" valuecode="4f75b17e9fecd279e9b02c2f5ef0f81a">3-4</param>
 <param paramcode="width" name="Ширина"><![CDATA[230]]></param>
 <param paramcode="height" name="Висота"><![CDATA[248]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[272]]></param>
@@ -113848,6 +114028,7 @@
 <param paramcode="12097" name="Базовий колір" valuecode="3ec160321d45b95cf3a540ad3a2bf896,af5820f4d82201e791b5ec6b99869faf">чорний,рожевий</param>
 <param paramcode="14358" name="Тип живлення" valuecode="74761a570613e0d6456d295b0aea20ec">мережевий</param>
 <param paramcode="15941" name="Тип керування" valuecode="658879faa48f2f8cd4c7db4bbec13cca">кнопки та регулятори</param>
+<param paramcode="15955" name="Кількість насадок" valuecode="aa86500a5caad29d8ab3c929dec959d9">1</param>
 <param paramcode="7316" name="Тип фена" valuecode="a9a500fc2b3bf21287b961aa78a65fef">фен-щітка</param>
 <param paramcode="78" name="Колір виробника" valuecode="ff8cwdpi">чорний</param>
 <param paramcode="width" name="Ширина"><![CDATA[380]]></param>
@@ -114959,7 +115140,9 @@
 <param paramcode="2845" name="Колір" valuecode="e8cb20b018dbeb82208aa2b8b95b80a3">чорний</param>
 <param paramcode="15955" name="Кількість насадок" valuecode="8adc2220275405134d96f2206f6bbcc7">3</param>
 <param paramcode="16855" name="Іонізація" valuecode="yes">так</param>
+<param paramcode="14358" name="Тип живлення" valuecode="74761a570613e0d6456d295b0aea20ec">мережевий</param>
 <param paramcode="15160" name="Автовимкнення" valuecode="no">ні</param>
+<param paramcode="16765" name="Регулювання температури" valuecode="9bd3821b5fcc787f78ed53f5ac279997">ступінчасте</param>
 <param paramcode="16776" name="Захист від перегрівання" valuecode="no">ні</param>
 <param paramcode="16836" name="Тип" valuecode="f761093ea32b812eb568f5a12489367f">Мультистайлер</param>
 <param paramcode="16838" name="Випрямлення" valuecode="yes">так</param>
@@ -115107,6 +115290,8 @@
 <param paramcode="10159" name="Гарантія" valuecode="b951209fe78c039dfc728f4d1a2c4dd7">24 місяці</param>
 <param paramcode="16097" name="Матеріал корпусу" valuecode="b1bdf645408eb178add8f68512a0b98d">пластик</param>
 <param paramcode="12097" name="Базовий колір" valuecode="3ec160321d45b95cf3a540ad3a2bf896">чорний</param>
+<param paramcode="14358" name="Тип живлення" valuecode="74761a570613e0d6456d295b0aea20ec">мережевий</param>
+<param paramcode="15947" name="Режим холодного повітря" valuecode="yes">так</param>
 <param paramcode="15960" name="Щітка" valuecode="yes">так</param>
 <param paramcode="7317" name="Потужність (Вт)" valuecode="3ba9d61075cdc84cf6f45477e1e9a802">1500 Вт і менше</param>
 <param paramcode="width" name="Ширина"><![CDATA[250]]></param>
@@ -116321,6 +116506,7 @@
 <attribute_set code="91">Машинки для видалення катишків</attribute_set>
 <param paramcode="brand" name="Бренд" valuecode="ee7241d5435840b9b8629aaf9e0a6b35">First</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="aut">Австрія</param>
+<param paramcode="12097" name="Базовий колір" valuecode="af5820f4d82201e791b5ec6b99869faf">рожевий</param>
 <param paramcode="2291" name="Живлення" valuecode="8d6acb7a84f2df4410d3d8a242029026">акумулятор</param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
@@ -116348,6 +116534,7 @@
 <param paramcode="10694" name="Тип завантаження" valuecode="f47f6353c060015bf842fe6cf3c8e4bf">знімна ємність</param>
 <param paramcode="12097" name="Базовий колір" valuecode="cda97fb08eda186db32c35530a77c169,3ec160321d45b95cf3a540ad3a2bf896">срібло,чорний</param>
 <param paramcode="14267" name="Можна мити в посудомийній машині" valuecode="no">ні</param>
+<param paramcode="14402" name="Підтримка температури" valuecode="yes">так</param>
 <param paramcode="14403" name="Керування зі смартфона" valuecode="no">ні</param>
 <param paramcode="15129" name="Дисплей" valuecode="49665ccb5f56434d940c5d36577a8559">LED</param>
 <param paramcode="15160" name="Автовимкнення" valuecode="no">ні</param>
@@ -116362,6 +116549,7 @@
 <param paramcode="17406" name="Сенсорна панель" valuecode="yes">так</param>
 <param paramcode="17408" name="Голосове керування" valuecode="no">ні</param>
 <param paramcode="17409" name="Тип робочої ємності" valuecode="06626170606c2b37c102f931e6b951e0">чаша</param>
+<param paramcode="17414" name="Смаження без олії" valuecode="yes">так</param>
 <param paramcode="17415" name="Гриль" valuecode="no">ні</param>
 <param paramcode="17417" name="Підігрівання" valuecode="no">ні</param>
 <param paramcode="17418" name="Приготування на пару" valuecode="no">ні</param>
@@ -116463,6 +116651,7 @@
 <param paramcode="762" name="Вага">0.67</param>
 <param paramcode="113" name="Гарантія">3</param>
 <param paramcode="11162" name="Матеріал корпусу" valuecode="93b313f2a7bb782c064c909e4681cb22">пластик</param>
+<param paramcode="169" name="Матеріал чаші" valuecode="53cbac54403806ebd8e9733c63e91d26">нержавіюча сталь</param>
 <param paramcode="173" name="Об&apos;єм чаші">0.3</param>
 <param paramcode="78" name="Колір виробника" valuecode="667">чорний із нержавіючою сталлю</param>
 <param paramcode="9700" name="Об&apos;єм чаші (л)" valuecode="d746a8077adb79fac1746f75f95c759f">менш ніж 1</param>
@@ -117023,6 +117212,7 @@
 <param paramcode="10886" name="Кількість головок для гоління/сіток" valuecode="7bbc6d9e94f65aba5a2d640c3bca1a10">3</param>
 <param paramcode="275" name="Особливості" valuecode="4j75xdqx,c8mm6ypi,n43ufg982ngrhfew,spwyiwoz,dieuc8it">дисплей,плаваючі головки,водонепроникний корпус,щіточка для чищення,захисна кришка</param>
 <param paramcode="535" name="Система для гоління" valuecode="2509f66948e9e77b73944377f0bd3230">роторна (обертальна)</param>
+<param paramcode="536" name="Спосіб гоління" valuecode="98d28005b045d5b8c52040b64ae026ed">сухий/вологий</param>
 <param paramcode="9924" name="Живлення" valuecode="42e7c4d61b1d36e509791eda65e439b3">від акумулятора</param>
 <param paramcode="width" name="Ширина"><![CDATA[107]]></param>
 <param paramcode="height" name="Висота"><![CDATA[182]]></param>
@@ -117242,6 +117432,7 @@
 <param paramcode="104" name="Об&apos;єм">0.75</param>
 <param paramcode="1551" name="Тип пляшки" valuecode="cea059bfaccd5f5e8f51399e91649ff5">спортивна пляшка</param>
 <param paramcode="3049" name="Матеріал" valuecode="6a573f839f20cebfc929cc3136773c94">пластик</param>
+<param paramcode="4825" name="Дизайн" valuecode="7d66f35849fc26ba7b496b6d45390a17">з малюнком</param>
 <param paramcode="width" name="Ширина"><![CDATA[75]]></param>
 <param paramcode="height" name="Висота"><![CDATA[239]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[80]]></param>
@@ -117266,6 +117457,7 @@
 <param paramcode="104" name="Об&apos;єм">0.75</param>
 <param paramcode="1551" name="Тип пляшки" valuecode="cea059bfaccd5f5e8f51399e91649ff5">спортивна пляшка</param>
 <param paramcode="3049" name="Матеріал" valuecode="6a573f839f20cebfc929cc3136773c94">пластик</param>
+<param paramcode="4825" name="Дизайн" valuecode="7d66f35849fc26ba7b496b6d45390a17">з малюнком</param>
 <param paramcode="width" name="Ширина"><![CDATA[75]]></param>
 <param paramcode="height" name="Висота"><![CDATA[239]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[80]]></param>
@@ -117342,6 +117534,7 @@
 <param paramcode="113" name="Гарантія">12</param>
 <param paramcode="104" name="Об&apos;єм">0.75</param>
 <param paramcode="3049" name="Матеріал" valuecode="6a573f839f20cebfc929cc3136773c94">пластик</param>
+<param paramcode="4825" name="Дизайн" valuecode="7d66f35849fc26ba7b496b6d45390a17">з малюнком</param>
 <param paramcode="width" name="Ширина"><![CDATA[75]]></param>
 <param paramcode="height" name="Висота"><![CDATA[239]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[80]]></param>
@@ -118357,12 +118550,14 @@
 <param paramcode="113" name="Гарантія">12</param>
 <param paramcode="227" name="Особливості" valuecode="4v7190lgnoe1ygmr">стрижка густого/жорсткого волосся</param>
 <param paramcode="4772" name="Додаткові насадки" valuecode="b589a892243dfbf2adb0409a6740e83b">з насадками</param>
+<param paramcode="6183" name="Тип мотора" valuecode="170818950b8e9b1e3cf5827a516f7a18">вібраційний</param>
 <param paramcode="78" name="Колір виробника" valuecode="671">чорний із синім</param>
 <param paramcode="9918" name="Тип" valuecode="250c89baab931c138958fb0ad92350e7">машинка для стрижки</param>
 <param paramcode="9919" name="Призначення" valuecode="42994b25f3f84ca7bb4336e1ba97ae99,538d503540216fb512f24dfec829c204">для вусів і бороди,для голови</param>
 <param paramcode="9920" name="Тип керування" valuecode="afff50bb2aa432b09a08563e360257d7">повзункове</param>
 <param paramcode="9921" name="Матеріал лез" valuecode="f2e216b0f03967fe2746bccd98ccd499">кераміка</param>
 <param paramcode="9924" name="Живлення" valuecode="5c9ed0b170ec405243a247c067a70628">від мережі</param>
+<param paramcode="9964" name="Оснащення" valuecode="056a8b27d3eef6806d771238cc2a8689">ножиці в комплекті</param>
 <param paramcode="width" name="Ширина"><![CDATA[180]]></param>
 <param paramcode="height" name="Висота"><![CDATA[220]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[155]]></param>
@@ -118395,6 +118590,7 @@
 <param paramcode="9919" name="Призначення" valuecode="42994b25f3f84ca7bb4336e1ba97ae99,538d503540216fb512f24dfec829c204">для вусів і бороди,для голови</param>
 <param paramcode="9921" name="Матеріал лез" valuecode="89fbb887b392738fe77d3fff46a47f28">нержавіюча сталь</param>
 <param paramcode="9922" name="Максимальна довжина стрижки (мм)" valuecode="d57a0c5e466f6a76b0d09815a0fb917e">11-20</param>
+<param paramcode="9923" name="Тип установки довжини" valuecode="16e04efa4cc87571f7bc404b03152130">регулятор/зміна насадок</param>
 <param paramcode="9924" name="Живлення" valuecode="42e7c4d61b1d36e509791eda65e439b3">від акумулятора</param>
 <param paramcode="9964" name="Оснащення" valuecode="f123d7b7ad27096eec0663ce139b444b">підставка для зарядки</param>
 <param paramcode="width" name="Ширина"><![CDATA[180]]></param>
@@ -118624,11 +118820,14 @@
 <param paramcode="12097" name="Базовий колір" valuecode="09a334800e7d6ccc7d54827f16cf4df2">бежевий</param>
 <param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
 <param paramcode="108" name="Кількість температурних режимів">5</param>
+<param paramcode="14505" name="Кількість режимів роботи">5</param>
 <param paramcode="16083" name="Тип живлення" valuecode="4d002264f57674b6832236335adea29a">від мережі</param>
 <param paramcode="16741" name="Тип" valuecode="e905736a3452dea1f933647fce8ec666">класична плойка</param>
 <param paramcode="16745" name="Тип конструкції" valuecode="f5174afa564c2240b7de77759922f3ff">з затискачем</param>
 <param paramcode="16750" name="Покриття робочої поверхні" valuecode="683419829a672e6095541bf848e8564c">турмалінове</param>
+<param paramcode="16751" name="Технологія іонізації" valuecode="ac3f721d8e14071053965e269801b555">немає</param>
 <param paramcode="5401" name="Тип керування" valuecode="0270377d984b07d2df88df88d0a0aafd">кнопки / регулятори</param>
+<param paramcode="5740" name="Тип дисплея" valuecode="6e631110e5620429bc0275dbe5d2a180">немає</param>
 <param paramcode="width" name="Ширина"><![CDATA[85]]></param>
 <param paramcode="height" name="Висота"><![CDATA[60]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[380]]></param>
@@ -118726,6 +118925,7 @@
 <param paramcode="16766" name="Покриття пластин" valuecode="da70623bc66adb26c1d213134e745cf0">керамічне</param>
 <param paramcode="103" name="Потужність">30</param>
 <param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="14358" name="Тип живлення" valuecode="74761a570613e0d6456d295b0aea20ec">мережевий</param>
 <param paramcode="15941" name="Тип керування" valuecode="658879faa48f2f8cd4c7db4bbec13cca">кнопки та регулятори</param>
 <param paramcode="16763" name="Тип" valuecode="0db56f6f4d046176c520c7439aa0571f">класичний</param>
 <param paramcode="width" name="Ширина"><![CDATA[240]]></param>
@@ -119081,6 +119281,7 @@
 <param paramcode="17151" name="Розморожування" valuecode="no">ні</param>
 <param paramcode="17200" name="Захист від перегріву" valuecode="no">ні</param>
 <param paramcode="17406" name="Сенсорна панель" valuecode="yes">так</param>
+<param paramcode="17407" name="Кнопки та/або регулятори" valuecode="yes">так</param>
 <param paramcode="17408" name="Голосове керування" valuecode="no">ні</param>
 <param paramcode="17409" name="Тип робочої ємності" valuecode="06626170606c2b37c102f931e6b951e0">чаша</param>
 <param paramcode="17413" name="Запікання" valuecode="yes">так</param>
@@ -119103,6 +119304,7 @@
 <param paramcode="345" name="Функції приготування" valuecode="ibecdx6c,wfuozhgn,jxos6ncq,bglvpcxjybyzqdhn">підігрівання,обсмажування,випікання,запікання овочів та м&amp;#039;яса</param>
 <param paramcode="643" name="Кількість програм">12</param>
 <param paramcode="8863" name="Максимальна температура">200</param>
+<param paramcode="8960" name="Мінімальна температура">40</param>
 <param paramcode="9563" name="Особливості" valuecode="dc32571eded80f6409794e91d8459ec1,4317778199a2d8d205ef7762a66814c2">швидке приготування,автоматичне вимкнення</param>
 <param paramcode="9700" name="Об&apos;єм чаші (л)" valuecode="3a19df876a3f4d4dda0f8b84aa09a73e">5-7</param>
 <param paramcode="width" name="Ширина"><![CDATA[465]]></param>
@@ -119745,6 +119947,7 @@
 <param paramcode="15083" name="DVB-C" valuecode="yes">так</param>
 <param paramcode="15084" name="DVB-S" valuecode="yes">так</param>
 <param paramcode="15085" name="DVB-S2" valuecode="yes">так</param>
+<param paramcode="1208" name="Операційна система" valuecode="2b90c061cc7ed65dd7cf1e6b7224cd1c">Android TV</param>
 <param paramcode="12645" name="Тип підсвічування" valuecode="50e858d6132a570aec241332352456ce">Direct LED</param>
 <param paramcode="15045" name="Клас енергоефективності" valuecode="1926230ad03cc744191893cd2ca2aa8d">A</param>
 <param paramcode="15074" name="RCA" valuecode="no">ні</param>
@@ -120430,6 +120633,7 @@
 <param paramcode="11162" name="Матеріал корпусу" valuecode="fa062a4ec48e76d6887bf680dc76cc7e">метал</param>
 <param paramcode="9838" name="Тип" valuecode="fb3e4e7ff292447e307537c528d9b167">притискний (контактний)</param>
 <param paramcode="9839" name="Поверхня" valuecode="4d47dc09fb50b72d1ad7e5b0e12095a0">ребриста</param>
+<param paramcode="9840" name="Розміщення" valuecode="2eca846b75e32ea16c2e8bd002b5550e">настільний</param>
 <param paramcode="9843" name="Оснащення" valuecode="c244fbafe31b3c84346570e62b740584,c26f8b9ff1eec07c7c61994634e37348,214f2d2ce99128f59023cebc7a24b67b,a67eb86e0f4aca076688c5ee84764bb5,4ea2cc4dda2855d5c926189e3ee41dbe">індикатор роботи,індикатор нагріву,автоматичне відключення,ручки, що не нагріваються,нековзаючі ніжки</param>
 <param paramcode="width" name="Ширина"><![CDATA[340]]></param>
 <param paramcode="height" name="Висота"><![CDATA[340]]></param>
@@ -120618,6 +120822,7 @@
 <param paramcode="11134" name="Потужність" valuecode="21b943f8525d3eebde67460a23205b8d">1001–1500 Вт</param>
 <param paramcode="17283" name="Регулювання температури" valuecode="yes">так</param>
 <param paramcode="17284" name="Індикатор увімкнення" valuecode="yes">так</param>
+<param paramcode="17285" name="Індикатор готовності до роботи" valuecode="yes">так</param>
 <param paramcode="17287" name="Автоматичне вимкнення" valuecode="no">ні</param>
 <param paramcode="17288" name="Таймер" valuecode="no">ні</param>
 <param paramcode="17289" name="Звуковий сигнал готовності" valuecode="no">ні</param>
@@ -120866,6 +121071,7 @@
 <param paramcode="2508" name="Тип нагрівального елемента" valuecode="4605c7cb6d4bda0857e179eee585b2be">відкритий (мокрий)</param>
 <param paramcode="2514" name="Матеріал бака і покриття" valuecode="a4b607882c9dcbc9dc1ebd998756e867">склокераміка (сталь з емальованим покриттям)</param>
 <param paramcode="2515" name="Тип водонагрівача" valuecode="d92335df517669f4024842c1bfbbe149">електричний</param>
+<param paramcode="2554" name="Підводка труб" valuecode="dba61661f7af9fb7e2107711a20d2452">верхня</param>
 <param paramcode="2562" name="Тип керування" valuecode="edab354b2e4a0106da6395378c0bf58f">механічний</param>
 <param paramcode="2563" name="Тип установки" valuecode="e297d88ff1fb00050ed765ebfe3c52a1">вертикальний</param>
 <param paramcode="2565" name="Форма" valuecode="eee8a39d94cfb36c0c1e4a5f47bfb622">циліндрична (кругла)</param>
@@ -120947,6 +121153,7 @@
 <param paramcode="581" name="Тип монтажу" valuecode="8ef35124e8ad8e01ff1a982ef24e6d8a">вбудовуваний</param>
 <param paramcode="591" name="Діаметр патрубка повітропроводу" valuecode="e406afdb0fb7947baf9adaac59620957">150</param>
 <param paramcode="774" name="Продуктивність">1200</param>
+<param paramcode="9751" name="Продуктивність" valuecode="8484a205dec089097097be004d26606b">більш ніж 1000</param>
 <param paramcode="9755" name="Режим роботи" valuecode="43456ba5a029e643927df82e1cbcffd7">відведення/рециркуляція</param>
 <param paramcode="width" name="Ширина"><![CDATA[540]]></param>
 <param paramcode="height" name="Висота"><![CDATA[590]]></param>
@@ -121297,6 +121504,7 @@
 <param paramcode="106" name="Матеріал корпусу" valuecode="cae20eb7b306775054bdd4ac9a507644">пластик</param>
 <param paramcode="1120" name="Призначення" valuecode="1f4d7e207bcc34e34286332c4632c922,5b2eb554471cec1550de2712b68b879b">для дому,для офісу</param>
 <param paramcode="11558" name="Максимальна потужність">2000</param>
+<param paramcode="11674" name="Термостат" valuecode="875c4efde220eeec4492731645f9a8a8">механічний</param>
 <param paramcode="11676" name="Тип встановлення" valuecode="fb9d6b7950caa8620193540a2d713fd0">підлоговий</param>
 <param paramcode="11683" name="Максимальна потужність" valuecode="1ec48567c88238311b5ea28974c66176">1501-2000 Вт</param>
 <param paramcode="11684" name="Додаткові функції" valuecode="2e9713a1e4f78436a766514a6d1785f9,a636ca4e18f8cacbacd40764430f125f,84db7b5a91f2103ecfee686a2ecb0fff">термостат,захист від перегріву,режим холодного обдування</param>
@@ -121333,6 +121541,7 @@
 <param paramcode="16097" name="Матеріал корпусу" valuecode="b1bdf645408eb178add8f68512a0b98d">пластик</param>
 <param paramcode="12097" name="Базовий колір" valuecode="7474159555fd1f85a1773df29241afbb">синій</param>
 <param paramcode="14358" name="Тип живлення" valuecode="74761a570613e0d6456d295b0aea20ec">мережевий</param>
+<param paramcode="15941" name="Тип керування" valuecode="658879faa48f2f8cd4c7db4bbec13cca">кнопки та регулятори</param>
 <param paramcode="15947" name="Режим холодного повітря" valuecode="yes">так</param>
 <param paramcode="15949" name="Захист від перегрівання" valuecode="no">ні</param>
 <param paramcode="15957" name="Концентратор" valuecode="yes">так</param>
@@ -121402,6 +121611,8 @@
 <param paramcode="762" name="Вага">3.48</param>
 <param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
 <param paramcode="2845" name="Колір" valuecode="4522f37e0cef4c399508533910e85df8">білий</param>
+<param paramcode="16576" name="Тип живлення" valuecode="64fb3a448022b3889e9d16af257c4d71">від мережі</param>
+<param paramcode="9484" name="Насадки" valuecode="b89565106df747e4fc8842c83bfacc17,75be1b2ffc7fd3a444820d16fabbda00,88935ccee7149d617ff07bdf59369d45,76138ce572013b42b338028556e40a75,d83ac3ee1f80a208794ea1bd9c5cdcf0,8d41f0e9a8521ecd1d21aa2cf0243da5,6d74d2de8d550072cf06ed14c339132e">для пюре,вінчик,подрібнювач,для шаткування,для нарізання кубиками,тертка,фуд-процесор</param>
 <param paramcode="width" name="Ширина"><![CDATA[228]]></param>
 <param paramcode="height" name="Висота"><![CDATA[305]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[228]]></param>
@@ -121683,6 +121894,7 @@
 <param paramcode="15084" name="DVB-S" valuecode="yes">так</param>
 <param paramcode="15085" name="DVB-S2" valuecode="yes">так</param>
 <param paramcode="12645" name="Тип підсвічування" valuecode="c1dc962ef446ccd782cc24aa924cbc9e">Mini LED</param>
+<param paramcode="15020" name="Призначення" valuecode="19070dd748411e754b0d527f07598482">для геймінгу</param>
 <param paramcode="15076" name="Ethernet (LAN)" valuecode="yes">так</param>
 <param paramcode="1541" name="Наявність Wi-Fi" valuecode="6b0988047f5b334967c0e3c94ac31011">Wi-Fi 5 (802.11ac)</param>
 <param paramcode="7254" name="Стандарт VESA" valuecode="0c666597c665048df0746d51fc0d36ae">400x300</param>
@@ -121825,6 +122037,7 @@
 <param paramcode="15081" name="DVB-T" valuecode="yes">так</param>
 <param paramcode="15082" name="DVB-T2" valuecode="yes">так</param>
 <param paramcode="15083" name="DVB-C" valuecode="yes">так</param>
+<param paramcode="1208" name="Операційна система" valuecode="2b90c061cc7ed65dd7cf1e6b7224cd1c">Android TV</param>
 <param paramcode="12645" name="Тип підсвічування" valuecode="50e858d6132a570aec241332352456ce">Direct LED</param>
 <param paramcode="15020" name="Призначення" valuecode="cc8c1192503b9e1a4a352ce4b9efb465">для дитячої кімнати</param>
 <param paramcode="width" name="Ширина"><![CDATA[450]]></param>
@@ -122051,8 +122264,10 @@
 <param paramcode="595" name="Об&apos;єм духовки">73</param>
 <param paramcode="11004" name="Система очищення" valuecode="6d6961258fbd46c2bc16a185c88e4414">каталітична</param>
 <param paramcode="11011" name="Об&apos;єм" valuecode="ad5bab2cc097c8e0d381e778e4b4d58f">більш ніж 61</param>
+<param paramcode="11028" name="Додаткові функції духової шафи" valuecode="e0e7f9cb03ae1924acc5c86f9154741f,27ef62e3d1bf6304c9dcbb8ad7cca7d8,db06a0744e579bfd7aa64f69ff0059f3">конвекція,гриль,дисплей</param>
 <param paramcode="335" name="Гриль" valuecode="a388521d99c533835210a0cc7d376a44">електричний</param>
 <param paramcode="602" name="Кількість програм">8</param>
+<param paramcode="9638" name="Особливості" valuecode="e369787ee14030f828cf012680a19677">дисплей</param>
 <param paramcode="width" name="Ширина"><![CDATA[615]]></param>
 <param paramcode="height" name="Висота"><![CDATA[615]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[585]]></param>
@@ -122111,6 +122326,7 @@
 <param paramcode="113" name="Гарантія">12</param>
 <param paramcode="103" name="Потужність">150</param>
 <param paramcode="5551" name="Максимальна потужність">150</param>
+<param paramcode="7327" name="Максимальна потужність (Вт)" valuecode="25ec45cdb7dfedad188ac2d9ecd9c7b5">менш ніж 1200</param>
 <param paramcode="width" name="Ширина"><![CDATA[255]]></param>
 <param paramcode="height" name="Висота"><![CDATA[300]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[250]]></param>
@@ -122229,6 +122445,11 @@
 <param paramcode="12097" name="Базовий колір" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
 <param paramcode="11673" name="Керування" valuecode="a802b0ccb737ba891b69d179189e77a0">механічне</param>
 <param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
+<param paramcode="11558" name="Максимальна потужність">2000</param>
+<param paramcode="11671" name="Максимальна потужність" valuecode="1c6eed78cc0d58e6667e11186a254a69">1501-2000</param>
+<param paramcode="11676" name="Тип встановлення" valuecode="fb9d6b7950caa8620193540a2d713fd0">підлоговий</param>
+<param paramcode="11677" name="Додаткові функції" valuecode="1045ff8a5c5a22a8acefabe997e85a9a,b2c7818f1e24d88abce4a64fc66c9825,0d55033ae5209064a7c87de01a8abd07">захист від перегріву,з терморегулятором,опори в комплекті</param>
+<param paramcode="4728" name="Площа основного обігріву, до" valuecode="60ddec0baaf65fbdbae4709ce833f112">20 кв.м</param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
@@ -122336,6 +122557,7 @@
 <param paramcode="11684" name="Додаткові функції" valuecode="2e9713a1e4f78436a766514a6d1785f9,a636ca4e18f8cacbacd40764430f125f,934c1103ebab6d0479a4bb5b575524f1">термостат,захист від перегріву,режим вентиляції</param>
 <param paramcode="11686" name="Кількість режимів роботи">3</param>
 <param paramcode="3101" name="Вид" valuecode="fe5042ee799cb3e23d97e202c1bdbe2f">електричний</param>
+<param paramcode="4901" name="Площа основного обігріву, до">20</param>
 <param paramcode="width" name="Ширина"><![CDATA[178]]></param>
 <param paramcode="height" name="Висота"><![CDATA[232]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[220]]></param>
@@ -122459,8 +122681,14 @@
 <param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
 <param paramcode="108" name="Кількість температурних режимів">3</param>
 <param paramcode="14244" name="Захист від перегріву" valuecode="yes">так</param>
+<param paramcode="14505" name="Кількість режимів роботи">3</param>
+<param paramcode="16083" name="Тип живлення" valuecode="90dc31926f3bb24a95edb45f99c7cd61">акумулятор</param>
+<param paramcode="16741" name="Тип" valuecode="e905736a3452dea1f933647fce8ec666">класична плойка</param>
+<param paramcode="16744" name="Призначення" valuecode="d445a8048286e4aa81c0efc998889b42">для локонів</param>
 <param paramcode="16745" name="Тип конструкції" valuecode="f5174afa564c2240b7de77759922f3ff">з затискачем</param>
 <param paramcode="16750" name="Покриття робочої поверхні" valuecode="3f9f530f5c882abe255dacb00a31c8df">кераміко-турмалінове</param>
+<param paramcode="4932" name="Матеріал робочої поверхні" valuecode="a96f662fa3441c7e3499f0183ead03ab">кераміка</param>
+<param paramcode="5401" name="Тип керування" valuecode="0270377d984b07d2df88df88d0a0aafd">кнопки / регулятори</param>
 <param paramcode="5740" name="Тип дисплея" valuecode="1f41a87fc30ef8ccc8839019ab8ced2e">LED</param>
 <param paramcode="width" name="Ширина"><![CDATA[177]]></param>
 <param paramcode="height" name="Висота"><![CDATA[123]]></param>
@@ -122695,6 +122923,14 @@
 <param paramcode="106" name="Матеріал корпусу" valuecode="d5070090a514bebd06f6b6f7e0e4853c">метал</param>
 <param paramcode="113" name="Гарантія">36</param>
 <param paramcode="6443" name="Колір" valuecode="bd9ddd038edfce01229f39f2c4123791">сірий</param>
+<param paramcode="580" name="Тип витяжки" valuecode="d83b9df9bc11eba195ba814604b8a784">повновбудовувана</param>
+<param paramcode="581" name="Тип монтажу" valuecode="8ef35124e8ad8e01ff1a982ef24e6d8a">вбудовуваний</param>
+<param paramcode="584" name="Освітлення" valuecode="c6a9c599f6c4d4e35c2e558155024b3d">2 LED-лампи по 2 Вт</param>
+<param paramcode="591" name="Діаметр патрубка повітропроводу" valuecode="21a104b041c2bd7c621062faf825cc10">120</param>
+<param paramcode="774" name="Продуктивність">400</param>
+<param paramcode="9751" name="Продуктивність" valuecode="9f0c690d54a379524235308b69d3c406">менш ніж 500</param>
+<param paramcode="9753" name="Керування" valuecode="77f82647bbfaedacc3427a648e0d8beb">кнопкове</param>
+<param paramcode="9755" name="Режим роботи" valuecode="43456ba5a029e643927df82e1cbcffd7">відведення/рециркуляція</param>
 <param paramcode="width" name="Ширина"><![CDATA[520]]></param>
 <param paramcode="height" name="Висота"><![CDATA[160]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[520]]></param>
@@ -123029,6 +123265,9 @@
 <param paramcode="10159" name="Гарантія" valuecode="b951209fe78c039dfc728f4d1a2c4dd7">24 місяці</param>
 <param paramcode="15948" name="Іонізація" valuecode="yes">так</param>
 <param paramcode="16097" name="Матеріал корпусу" valuecode="b1bdf645408eb178add8f68512a0b98d">пластик</param>
+<param paramcode="15936" name="Призначення" valuecode="0d244b9eaaba527b3d6c9f8e52cc7599">для дому</param>
+<param paramcode="15949" name="Захист від перегрівання" valuecode="yes">так</param>
+<param paramcode="7317" name="Потужність (Вт)" valuecode="9657bf7cdfeec15b1a650d0caab7dd2f">від 1501 Вт до 2000 Вт</param>
 <param paramcode="width" name="Ширина"><![CDATA[250]]></param>
 <param paramcode="height" name="Висота"><![CDATA[120]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[220]]></param>
@@ -123056,6 +123295,12 @@
 <param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
 <param paramcode="16097" name="Матеріал корпусу" valuecode="b1bdf645408eb178add8f68512a0b98d">пластик</param>
 <param paramcode="12097" name="Базовий колір" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
+<param paramcode="14358" name="Тип живлення" valuecode="74761a570613e0d6456d295b0aea20ec">мережевий</param>
+<param paramcode="15941" name="Тип керування" valuecode="658879faa48f2f8cd4c7db4bbec13cca">кнопки та регулятори</param>
+<param paramcode="15947" name="Режим холодного повітря" valuecode="yes">так</param>
+<param paramcode="15949" name="Захист від перегрівання" valuecode="yes">так</param>
+<param paramcode="15957" name="Концентратор" valuecode="yes">так</param>
+<param paramcode="7317" name="Потужність (Вт)" valuecode="9657bf7cdfeec15b1a650d0caab7dd2f">від 1501 Вт до 2000 Вт</param>
 <param paramcode="width" name="Ширина"><![CDATA[250]]></param>
 <param paramcode="height" name="Висота"><![CDATA[120]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[220]]></param>
@@ -123928,6 +124173,8 @@
 <param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
 <param paramcode="104" name="Об&apos;єм">0.6</param>
 <param paramcode="762" name="Вага">0.78</param>
+<param paramcode="11199" name="Безпека" valuecode="8173c755341051331342b266252f3d07,35d93acca1e1325f5fb39a77a025b1ce">автоматичне відключення,захист від перегріву</param>
+<param paramcode="9635" name="Тип" valuecode="50629d7cc416a95e1c34708725888d6e">дорожній</param>
 <param paramcode="width" name="Ширина"><![CDATA[200]]></param>
 <param paramcode="height" name="Висота"><![CDATA[190]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[180]]></param>
