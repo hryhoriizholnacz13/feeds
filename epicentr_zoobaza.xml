@@ -95857,9 +95857,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT13816" available="true">
+<offer id="HT13816" available="false">
 <price>7563.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="116">М&apos;ясорубки</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000008348_277213431.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000008348_275624685.jpg</picture>
@@ -132218,9 +132218,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="DB00010065" available="false">
+<offer id="DB00010065" available="true">
 <price>394.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="7334">Шампуні для тварин</category>
 <picture>https://b2b.portal.dober-man.com.ua/gallery/product_gallery/zobrazhennya-2026-10-21-145507935-6ad8a82822e8b130819145.webp</picture>
 <name lang="ua">Шампунь для собак і котів Hydra Groomers X-Treme Ultra Deep Cleansing Shampoo 200 мл</name>
