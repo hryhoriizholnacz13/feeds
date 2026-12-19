@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-19 06:51">
+<yml_catalog date="2026-12-19 08:06">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -24211,7 +24211,6 @@
 <currencyId>UAH</currencyId>
 <categoryId>4675999</categoryId>
 <picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/9.png?v=1769118368</picture>
-<picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/8_728c1c45-7372-4573-a9ae-ab8eb16e84bc.png?v=1769118368</picture>
 <picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/10_817193ba-82bc-4d1f-aac6-aa580a5426fe.png?v=1769118368</picture>
 <vendor>PAWEAREA</vendor>
 <name>Лежак-диван PAWEAREA Heritage Leather Bed L 76х106х20 зеленый</name>
@@ -24306,7 +24305,6 @@
 <currencyId>UAH</currencyId>
 <categoryId>4675999</categoryId>
 <picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/9.png?v=1769118368</picture>
-<picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/8_728c1c45-7372-4573-a9ae-ab8eb16e84bc.png?v=1769118368</picture>
 <picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/10_817193ba-82bc-4d1f-aac6-aa580a5426fe.png?v=1769118368</picture>
 <vendor>PAWEAREA</vendor>
 <name>Лежак-диван PAWEAREA Heritage Leather Bed M 56х66х18 зеленый</name>
@@ -26351,26 +26349,6 @@
 <param name="Розмір">28 см</param>
 <param name="EAN">4820177256163</param>
 </offer>
-<offer id="ZBxo4820177256187" available="true">
-<stock_quantity>2</stock_quantity>
-<price>801.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>3935762</categoryId>
-<picture>https://basmati.com.ua/extra/49c191e5e0f014.jpg</picture>
-<vendor>ZooBaza</vendor>
-<name>Дождевик ZooBaza размер 21 см (мини, 21х30-38 см) камуфляж</name>
-<name_ua>Дощовик ZooBaza розмір 21 см (міні, 21х30-38 см) камуфляж</name_ua>
-<description><![CDATA[<p>Дождевик из водоотталкивающей ткани: вода не впитывается, после прогулки достаточно стряхнуть и повесить. Главное — животное приходит домой сухим, и не нужно мыть и сушить его каждый раз. ПОПОНА КАМУФЛЯЖ – ткань плотный оксфорд+синтепон+ткань мягкая плащевая. Цвет: камуфляж. Размер: мини 21х(30-38).</p>]]></description>
-<description_ua><![CDATA[<p>Дощовик із водовідштовхувальної тканини: вода не вбирається, після прогулянки достатньо струсити й повісити. Головне — тварина приходить додому суха, і не треба мити й сушити її щоразу. ПОПОНА КАМУФЛЯЖ – тканина щільний оксфорд+синтепон+тканина м"яка плащова. Колір: камуфляж. Розмір: міні 21х(30-38).</p>]]></description_ua>
-<param name="Вага, кг">0.3</param>
-<param name="Тип">Дощовики</param>
-<param name="Колір">Камуфляж</param>
-<param name="Довжина спини">21 см</param>
-<param name="Обхват грудної клітки">30-38 см</param>
-<param name="Розмір тварини">Маленькі</param>
-<param name="Розмір">21 см</param>
-<param name="EAN">4820177256187</param>
-</offer>
 <offer id="ZBxo4820177256194" available="true">
 <stock_quantity>2</stock_quantity>
 <price>891.00</price>
@@ -26503,26 +26481,6 @@
 <param name="Довжина спини">66 см</param>
 <param name="Обхват грудної клітки">96-104 см</param>
 <param name="EAN">4820177256262</param>
-</offer>
-<offer id="ZBxo4820177256309" available="true">
-<stock_quantity>2</stock_quantity>
-<price>1260.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>3935762</categoryId>
-<picture>https://basmati.com.ua/extra/49c191e5e0f014.jpg</picture>
-<vendor>ZooBaza</vendor>
-<name>Дождевик ZooBaza размер 46 см (такса, 47х54-62 см) камуфляж</name>
-<name_ua>Дощовик ZooBaza розмір 46 см (такса, 47х54-62 см) камуфляж</name_ua>
-<description><![CDATA[<p>Дождевик из водоотталкивающей ткани: вода не впитывается, после прогулки достаточно стряхнуть и повесить. Главное — животное приходит домой сухим, и не нужно мыть и сушить его каждый раз. ПОПОНА КАМУФЛЯЖ – ткань плотный оксфорд+синтепон+ткань мягкая плащевая. Цвет: камуфляж. Размер: такса 47х(54-62).</p>]]></description>
-<description_ua><![CDATA[<p>Дощовик із водовідштовхувальної тканини: вода не вбирається, після прогулянки достатньо струсити й повісити. Головне — тварина приходить додому суха, і не треба мити й сушити її щоразу. ПОПОНА КАМУФЛЯЖ – тканина щільний оксфорд+синтепон+тканина м"яка плащова. Колір: камуфляж. Розмір: такса 47х(54-62).</p>]]></description_ua>
-<param name="Вага, кг">0.3</param>
-<param name="Тип">Дощовики</param>
-<param name="Тварина">Собака</param>
-<param name="Колір">Камуфляж</param>
-<param name="Довжина спини">47 см</param>
-<param name="Обхват грудної клітки">54-62 см</param>
-<param name="Розмір">46 см</param>
-<param name="EAN">4820177256309</param>
 </offer>
 <offer id="ZBxo4820177259546" available="true">
 <stock_quantity>2</stock_quantity>
@@ -28695,6 +28653,224 @@
 <param name="Довжина спини">28 см</param>
 <param name="Обхват грудної клітки">60 см</param>
 <param name="Розмір">28 см</param>
+</offer>
+<offer id="ZBxo900210776570" available="true">
+<stock_quantity>2</stock_quantity>
+<price>1080.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://basmati.com.ua/extra/14e84a64121ad6.jpg</picture>
+<vendor>ZooBaza</vendor>
+<name>Дождевик ZooBaza Люкс размер 1 (№1, 29х44-52 см) бордовый</name>
+<name_ua>Дощовик ZooBaza Люкс розмір 1 (№1, 29х44-52 см) бордовий</name_ua>
+<description><![CDATA[<p>Дождевик из водоотталкивающей ткани: вода не впитывается, после прогулки достаточно стряхнуть и повесить. Главное — животное приходит домой сухим, и не нужно мыть и сушить его каждый раз. ДОЖДЕВИК ЛЮКС - выполняется из двух цветов плащевой ткани, подкладка -. Цвет: бордовый. Размер: №1 29х(44-52).</p>]]></description>
+<description_ua><![CDATA[<p>Дощовик із водовідштовхувальної тканини: вода не вбирається, після прогулянки достатньо струсити й повісити. Головне — тварина приходить додому суха, і не треба мити й сушити її щоразу. ДОЩОВИК ЛЮКС - виконується з двух кольорів плащової тканини, підкладка -. Колір: бордовий. Розмір: №1 29х(44-52).</p>]]></description_ua>
+<param name="Вага, кг">0.3</param>
+<param name="Тип">Дощовики</param>
+<param name="Колір">Бордо</param>
+<param name="Довжина спини">29 см</param>
+<param name="Обхват грудної клітки">44-52 см</param>
+<param name="Розмір">1</param>
+</offer>
+<offer id="ZBxo900997610202" available="true">
+<stock_quantity>2</stock_quantity>
+<price>1499.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://basmati.com.ua/extra/14e84a64121ad6.jpg</picture>
+<vendor>ZooBaza</vendor>
+<name>Дождевик ZooBaza Люкс размер 4 (№4, 51х76-84 см) бордовый</name>
+<name_ua>Дощовик ZooBaza Люкс розмір 4 (№4, 51х76-84 см) бордовий</name_ua>
+<description><![CDATA[<p>Дождевик из водоотталкивающей ткани: вода не впитывается, после прогулки достаточно стряхнуть и повесить. Главное — животное приходит домой сухим, и не нужно мыть и сушить его каждый раз. ДОЖДЕВИК ЛЮКС - выполняется из двух цветов плащевой ткани, подкладка -. Цвет: бордовый. Размер: №4 51х(76-84).</p>]]></description>
+<description_ua><![CDATA[<p>Дощовик із водовідштовхувальної тканини: вода не вбирається, після прогулянки достатньо струсити й повісити. Головне — тварина приходить додому суха, і не треба мити й сушити її щоразу. ДОЩОВИК ЛЮКС - виконується з двух кольорів плащової тканини, підкладка -. Колір: бордовий. Розмір: №4 51х(76-84).</p>]]></description_ua>
+<param name="Вага, кг">0.3</param>
+<param name="Тип">Дощовики</param>
+<param name="Колір">Бордо</param>
+<param name="Довжина спини">51 см</param>
+<param name="Обхват грудної клітки">76-84 см</param>
+<param name="Розмір">4</param>
+</offer>
+<offer id="ZBxo901893066897" available="true">
+<stock_quantity>2</stock_quantity>
+<price>1274.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://basmati.com.ua/extra/14e84a64121ad6.jpg</picture>
+<vendor>ZooBaza</vendor>
+<name>Дождевик ZooBaza Люкс размер 2 (№2, 35х52-60 см) бордовый</name>
+<name_ua>Дощовик ZooBaza Люкс розмір 2 (№2, 35х52-60 см) бордовий</name_ua>
+<description><![CDATA[<p>Дождевик из водоотталкивающей ткани: вода не впитывается, после прогулки достаточно стряхнуть и повесить. Главное — животное приходит домой сухим, и не нужно мыть и сушить его каждый раз. ДОЖДЕВИК ЛЮКС - выполняется из двух цветов плащевой ткани, подкладка -. Цвет: бордовый. Размер: №2 35х(52-60).</p>]]></description>
+<description_ua><![CDATA[<p>Дощовик із водовідштовхувальної тканини: вода не вбирається, після прогулянки достатньо струсити й повісити. Головне — тварина приходить додому суха, і не треба мити й сушити її щоразу. ДОЩОВИК ЛЮКС - виконується з двух кольорів плащової тканини, підкладка -. Колір: бордовий. Розмір: №2 35х(52-60).</p>]]></description_ua>
+<param name="Вага, кг">0.3</param>
+<param name="Тип">Дощовики</param>
+<param name="Колір">Бордо</param>
+<param name="Довжина спини">35 см</param>
+<param name="Обхват грудної клітки">52-60 см</param>
+<param name="Розмір">2</param>
+</offer>
+<offer id="ZBxo902110884648" available="true">
+<stock_quantity>2</stock_quantity>
+<price>1499.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://basmati.com.ua/extra/14e84a64121ad6.jpg</picture>
+<vendor>ZooBaza</vendor>
+<name>Дождевик ZooBaza Люкс размер 4 (№4, 51х76-84 см) желтый</name>
+<name_ua>Дощовик ZooBaza Люкс розмір 4 (№4, 51х76-84 см) жовтий</name_ua>
+<description><![CDATA[<p>Дождевик из водоотталкивающей ткани: вода не впитывается, после прогулки достаточно стряхнуть и повесить. Главное — животное приходит домой сухим, и не нужно мыть и сушить его каждый раз. ДОЖДЕВИК ЛЮКС - выполняется из двух цветов плащевой ткани, подкладка -. Цвет: желтый. Размер: №4 51х(76-84).</p>]]></description>
+<description_ua><![CDATA[<p>Дощовик із водовідштовхувальної тканини: вода не вбирається, після прогулянки достатньо струсити й повісити. Головне — тварина приходить додому суха, і не треба мити й сушити її щоразу. ДОЩОВИК ЛЮКС - виконується з двух кольорів плащової тканини, підкладка -. Колір: жовтий. Розмір: №4 51х(76-84).</p>]]></description_ua>
+<param name="Вага, кг">0.3</param>
+<param name="Тип">Дощовики</param>
+<param name="Колір">Жовтий</param>
+<param name="Довжина спини">51 см</param>
+<param name="Обхват грудної клітки">76-84 см</param>
+<param name="Розмір">4</param>
+</offer>
+<offer id="ZBxo902262987943" available="true">
+<stock_quantity>2</stock_quantity>
+<price>1274.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://basmati.com.ua/extra/14e84a64121ad6.jpg</picture>
+<vendor>ZooBaza</vendor>
+<name>Дождевик ZooBaza Люкс размер 2 (№2, 35х52-60 см) желтый</name>
+<name_ua>Дощовик ZooBaza Люкс розмір 2 (№2, 35х52-60 см) жовтий</name_ua>
+<description><![CDATA[<p>Дождевик из водоотталкивающей ткани: вода не впитывается, после прогулки достаточно стряхнуть и повесить. Главное — животное приходит домой сухим, и не нужно мыть и сушить его каждый раз. ДОЖДЕВИК ЛЮКС - выполняется из двух цветов плащевой ткани, подкладка -. Цвет: желтый. Размер: №2 35х(52-60).</p>]]></description>
+<description_ua><![CDATA[<p>Дощовик із водовідштовхувальної тканини: вода не вбирається, після прогулянки достатньо струсити й повісити. Головне — тварина приходить додому суха, і не треба мити й сушити її щоразу. ДОЩОВИК ЛЮКС - виконується з двух кольорів плащової тканини, підкладка -. Колір: жовтий. Розмір: №2 35х(52-60).</p>]]></description_ua>
+<param name="Вага, кг">0.3</param>
+<param name="Тип">Дощовики</param>
+<param name="Колір">Жовтий</param>
+<param name="Довжина спини">35 см</param>
+<param name="Обхват грудної клітки">52-60 см</param>
+<param name="Розмір">2</param>
+</offer>
+<offer id="ZBxo902637143653" available="true">
+<stock_quantity>2</stock_quantity>
+<price>1395.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://basmati.com.ua/extra/14e84a64121ad6.jpg</picture>
+<vendor>ZooBaza</vendor>
+<name>Дождевик ZooBaza Люкс размер 3 (№3, 43х62-70 см) бордовый</name>
+<name_ua>Дощовик ZooBaza Люкс розмір 3 (№3, 43х62-70 см) бордовий</name_ua>
+<description><![CDATA[<p>Дождевик из водоотталкивающей ткани: вода не впитывается, после прогулки достаточно стряхнуть и повесить. Главное — животное приходит домой сухим, и не нужно мыть и сушить его каждый раз. ДОЖДЕВИК ЛЮКС - выполняется из двух цветов плащевой ткани, подкладка -. Цвет: бордовый. Размер: №3 43х(62-70).</p>]]></description>
+<description_ua><![CDATA[<p>Дощовик із водовідштовхувальної тканини: вода не вбирається, після прогулянки достатньо струсити й повісити. Головне — тварина приходить додому суха, і не треба мити й сушити її щоразу. ДОЩОВИК ЛЮКС - виконується з двух кольорів плащової тканини, підкладка -. Колір: бордовий. Розмір: №3 43х(62-70).</p>]]></description_ua>
+<param name="Вага, кг">0.3</param>
+<param name="Тип">Дощовики</param>
+<param name="Колір">Бордо</param>
+<param name="Довжина спини">43 см</param>
+<param name="Обхват грудної клітки">62-70 см</param>
+<param name="Розмір">3</param>
+</offer>
+<offer id="ZBxo902733608750" available="true">
+<stock_quantity>2</stock_quantity>
+<price>1080.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://basmati.com.ua/extra/14e84a64121ad6.jpg</picture>
+<vendor>ZooBaza</vendor>
+<name>Дождевик ZooBaza Люкс размер 1 (№1, 29х44-52 см) желтый</name>
+<name_ua>Дощовик ZooBaza Люкс розмір 1 (№1, 29х44-52 см) жовтий</name_ua>
+<description><![CDATA[<p>Дождевик из водоотталкивающей ткани: вода не впитывается, после прогулки достаточно стряхнуть и повесить. Главное — животное приходит домой сухим, и не нужно мыть и сушить его каждый раз. ДОЖДЕВИК ЛЮКС - выполняется из двух цветов плащевой ткани, подкладка -. Цвет: желтый. Размер: №1 29х(44-52).</p>]]></description>
+<description_ua><![CDATA[<p>Дощовик із водовідштовхувальної тканини: вода не вбирається, після прогулянки достатньо струсити й повісити. Головне — тварина приходить додому суха, і не треба мити й сушити її щоразу. ДОЩОВИК ЛЮКС - виконується з двух кольорів плащової тканини, підкладка -. Колір: жовтий. Розмір: №1 29х(44-52).</p>]]></description_ua>
+<param name="Вага, кг">0.3</param>
+<param name="Тип">Дощовики</param>
+<param name="Колір">Жовтий</param>
+<param name="Довжина спини">29 см</param>
+<param name="Обхват грудної клітки">44-52 см</param>
+<param name="Розмір">1</param>
+</offer>
+<offer id="ZBxo903390442210" available="true">
+<stock_quantity>2</stock_quantity>
+<price>1013.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://basmati.com.ua/extra/14e84a64121ad6.jpg</picture>
+<vendor>ZooBaza</vendor>
+<name>Дождевик ZooBaza Люкс размер 0 (№0, 25х38-46 см) желтый</name>
+<name_ua>Дощовик ZooBaza Люкс розмір 0 (№0, 25х38-46 см) жовтий</name_ua>
+<description><![CDATA[<p>Дождевик из водоотталкивающей ткани: вода не впитывается, после прогулки достаточно стряхнуть и повесить. Главное — животное приходит домой сухим, и не нужно мыть и сушить его каждый раз. ДОЖДЕВИК ЛЮКС - выполняется из двух цветов плащевой ткани, подкладка -. Цвет: желтый. Размер: №0 25х(38-46).</p>]]></description>
+<description_ua><![CDATA[<p>Дощовик із водовідштовхувальної тканини: вода не вбирається, після прогулянки достатньо струсити й повісити. Головне — тварина приходить додому суха, і не треба мити й сушити її щоразу. ДОЩОВИК ЛЮКС - виконується з двух кольорів плащової тканини, підкладка -. Колір: жовтий. Розмір: №0 25х(38-46).</p>]]></description_ua>
+<param name="Вага, кг">0.3</param>
+<param name="Тип">Дощовики</param>
+<param name="Колір">Жовтий</param>
+<param name="Довжина спини">25 см</param>
+<param name="Обхват грудної клітки">38-46 см</param>
+<param name="Розмір">0</param>
+</offer>
+<offer id="ZBxo903500956386" available="true">
+<stock_quantity>2</stock_quantity>
+<price>918.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://basmati.com.ua/extra/14e84a64121ad6.jpg</picture>
+<vendor>ZooBaza</vendor>
+<name>Дождевик ZooBaza Люкс размер 21 см (мини, 21х30-38 см) бордовый</name>
+<name_ua>Дощовик ZooBaza Люкс розмір 21 см (міні, 21х30-38 см) бордовий</name_ua>
+<description><![CDATA[<p>Дождевик из водоотталкивающей ткани: вода не впитывается, после прогулки достаточно стряхнуть и повесить. Главное — животное приходит домой сухим, и не нужно мыть и сушить его каждый раз. ДОЖДЕВИК ЛЮКС - выполняется из двух цветов плащевой ткани, подкладка -. Цвет: бордовый. Размер: мини 21х(30-38).</p>]]></description>
+<description_ua><![CDATA[<p>Дощовик із водовідштовхувальної тканини: вода не вбирається, після прогулянки достатньо струсити й повісити. Головне — тварина приходить додому суха, і не треба мити й сушити її щоразу. ДОЩОВИК ЛЮКС - виконується з двух кольорів плащової тканини, підкладка -. Колір: бордовий. Розмір: міні 21х(30-38).</p>]]></description_ua>
+<param name="Вага, кг">0.3</param>
+<param name="Тип">Дощовики</param>
+<param name="Колір">Бордо</param>
+<param name="Довжина спини">21 см</param>
+<param name="Обхват грудної клітки">30-38 см</param>
+<param name="Розмір тварини">Маленькі</param>
+<param name="Розмір">21 см</param>
+</offer>
+<offer id="ZBxo903609639164" available="true">
+<stock_quantity>2</stock_quantity>
+<price>918.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://basmati.com.ua/extra/14e84a64121ad6.jpg</picture>
+<vendor>ZooBaza</vendor>
+<name>Дождевик ZooBaza Люкс размер 21 см (мини, 21х30-38 см) желтый</name>
+<name_ua>Дощовик ZooBaza Люкс розмір 21 см (міні, 21х30-38 см) жовтий</name_ua>
+<description><![CDATA[<p>Дождевик из водоотталкивающей ткани: вода не впитывается, после прогулки достаточно стряхнуть и повесить. Главное — животное приходит домой сухим, и не нужно мыть и сушить его каждый раз. ДОЖДЕВИК ЛЮКС - выполняется из двух цветов плащевой ткани, подкладка -. Цвет: желтый. Размер: мини 21х(30-38).</p>]]></description>
+<description_ua><![CDATA[<p>Дощовик із водовідштовхувальної тканини: вода не вбирається, після прогулянки достатньо струсити й повісити. Головне — тварина приходить додому суха, і не треба мити й сушити її щоразу. ДОЩОВИК ЛЮКС - виконується з двух кольорів плащової тканини, підкладка -. Колір: жовтий. Розмір: міні 21х(30-38).</p>]]></description_ua>
+<param name="Вага, кг">0.3</param>
+<param name="Тип">Дощовики</param>
+<param name="Колір">Жовтий</param>
+<param name="Довжина спини">21 см</param>
+<param name="Обхват грудної клітки">30-38 см</param>
+<param name="Розмір тварини">Маленькі</param>
+<param name="Розмір">21 см</param>
+</offer>
+<offer id="ZBxo903850283095" available="true">
+<stock_quantity>2</stock_quantity>
+<price>1013.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://basmati.com.ua/extra/14e84a64121ad6.jpg</picture>
+<vendor>ZooBaza</vendor>
+<name>Дождевик ZooBaza Люкс размер 0 (№0, 25х38-46 см) бордовый</name>
+<name_ua>Дощовик ZooBaza Люкс розмір 0 (№0, 25х38-46 см) бордовий</name_ua>
+<description><![CDATA[<p>Дождевик из водоотталкивающей ткани: вода не впитывается, после прогулки достаточно стряхнуть и повесить. Главное — животное приходит домой сухим, и не нужно мыть и сушить его каждый раз. ДОЖДЕВИК ЛЮКС - выполняется из двух цветов плащевой ткани, подкладка -. Цвет: бордовый. Размер: №0 25х(38-46).</p>]]></description>
+<description_ua><![CDATA[<p>Дощовик із водовідштовхувальної тканини: вода не вбирається, після прогулянки достатньо струсити й повісити. Головне — тварина приходить додому суха, і не треба мити й сушити її щоразу. ДОЩОВИК ЛЮКС - виконується з двух кольорів плащової тканини, підкладка -. Колір: бордовий. Розмір: №0 25х(38-46).</p>]]></description_ua>
+<param name="Вага, кг">0.3</param>
+<param name="Тип">Дощовики</param>
+<param name="Колір">Бордо</param>
+<param name="Довжина спини">25 см</param>
+<param name="Обхват грудної клітки">38-46 см</param>
+<param name="Розмір">0</param>
+</offer>
+<offer id="ZBxo903926859314" available="true">
+<stock_quantity>2</stock_quantity>
+<price>1395.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://basmati.com.ua/extra/14e84a64121ad6.jpg</picture>
+<vendor>ZooBaza</vendor>
+<name>Дождевик ZooBaza Люкс размер 3 (№3, 43х62-70 см) желтый</name>
+<name_ua>Дощовик ZooBaza Люкс розмір 3 (№3, 43х62-70 см) жовтий</name_ua>
+<description><![CDATA[<p>Дождевик из водоотталкивающей ткани: вода не впитывается, после прогулки достаточно стряхнуть и повесить. Главное — животное приходит домой сухим, и не нужно мыть и сушить его каждый раз. ДОЖДЕВИК ЛЮКС - выполняется из двух цветов плащевой ткани, подкладка -. Цвет: желтый. Размер: №3 43х(62-70).</p>]]></description>
+<description_ua><![CDATA[<p>Дощовик із водовідштовхувальної тканини: вода не вбирається, після прогулянки достатньо струсити й повісити. Головне — тварина приходить додому суха, і не треба мити й сушити її щоразу. ДОЩОВИК ЛЮКС - виконується з двух кольорів плащової тканини, підкладка -. Колір: жовтий. Розмір: №3 43х(62-70).</p>]]></description_ua>
+<param name="Вага, кг">0.3</param>
+<param name="Тип">Дощовики</param>
+<param name="Колір">Жовтий</param>
+<param name="Довжина спини">43 см</param>
+<param name="Обхват грудної клітки">62-70 см</param>
+<param name="Розмір">3</param>
 </offer>
 <offer id="ZBxs4820033206011" available="true">
 <stock_quantity>2</stock_quantity>
@@ -33598,6 +33774,24 @@
 <param name="Матеріал">Інший</param>
 <param name="EAN">4823118709278</param>
 </offer>
+<offer id="ZBxs4823118709285" available="true">
+<stock_quantity>2</stock_quantity>
+<price>3060.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>4675999</categoryId>
+<picture>https://basmati.com.ua/extra/d19d8fb384ca5d.jpg</picture>
+<vendor>ZooBaza</vendor>
+<name>Лежак ZooBaza Магнус прямоугольный №6 58х80х33 коричневый и бежевый</name>
+<name_ua>Лежак ZooBaza Магнус прямокутний №6 58х80х33 коричневий і бежевий</name_ua>
+<description><![CDATA[<p>Ткань мебельная рогожка+синтепон матрас вынимается. Дно оксфорд. Ткань мебельная рогожка+поролон+синтепон. Цвет: коричневый+бежевый. Размер: №6 58х80х33.</p>]]></description>
+<description_ua><![CDATA[<p>Тканина меблева рогожка+синтепон матрац достається. Дно оксфорд. Тканина меблева рогожка+поролон+синтепон. Колір: коричневий+бежевий. Розмір: №6 58х80х33.</p>]]></description_ua>
+<param name="Розмір">№6 58х80х33</param>
+<param name="Габарити, см">58х80х33</param>
+<param name="Вага, кг">3.3</param>
+<param name="Тип">Лежак</param>
+<param name="Колір">Різнокольоровий</param>
+<param name="Матеріал">Інший</param>
+</offer>
 <offer id="ZBxs4823118709322" available="true">
 <stock_quantity>2</stock_quantity>
 <price>3650.00</price>
@@ -34049,6 +34243,36 @@
 <param name="Матеріал">Інший</param>
 <param name="EAN">4823118710656</param>
 </offer>
+<offer id="ZBxs4823118711202" available="true">
+<stock_quantity>2</stock_quantity>
+<price>2322.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>4675999</categoryId>
+<picture>https://basmati.com.ua/extra/e3ec81ce325523.jpg</picture>
+<vendor>ZooBaza</vendor>
+<name>Юрта ZooBaza Геросс №1 37х37х33 бирюзовый</name>
+<name_ua>Юрта ZooBaza Геросс №1 37х37х33 бірюзовий</name_ua>
+<description><![CDATA[<p>Ткань мебельный вельвет+велюр. Наполнитель: основа -поролон, матрас- холлофайбер в дополнительном чехле, матрас вынимается. Дно оксфорд. Цвет: бирюзовый. Размер: №1 37х37х33.</p>]]></description>
+<description_ua><![CDATA[<p>Тканина меблевий вельвет+велюр. Наповнювач: основа -поролон, матрац- холлофайбер в додатковому чохлі, матрац достається. Дно оксфорд. Колір: бірюзовий. Розмір: №1 37х37х33.</p>]]></description_ua>
+<param name="Розмір">№1 37х37х33</param>
+<param name="Тип">Будиночок</param>
+<param name="Матеріал">Вельвет</param>
+</offer>
+<offer id="ZBxs4823118711219" available="true">
+<stock_quantity>2</stock_quantity>
+<price>3083.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>4675999</categoryId>
+<picture>https://basmati.com.ua/extra/e3ec81ce325523.jpg</picture>
+<vendor>ZooBaza</vendor>
+<name>Юрта ZooBaza Геросс №2 41х41х37 бирюзовый</name>
+<name_ua>Юрта ZooBaza Геросс №2 41х41х37 бірюзовий</name_ua>
+<description><![CDATA[<p>Ткань мебельный вельвет+велюр. Наполнитель: основа -поролон, матрас- холлофайбер в дополнительном чехле, матрас вынимается. Дно оксфорд. Цвет: бирюзовый. Размер: №2 41х41х37.</p>]]></description>
+<description_ua><![CDATA[<p>Тканина меблевий вельвет+велюр. Наповнювач: основа -поролон, матрац- холлофайбер в додатковому чохлі, матрац достається. Дно оксфорд. Колір: бірюзовий. Розмір: №2 41х41х37.</p>]]></description_ua>
+<param name="Розмір">№2 41х41х37</param>
+<param name="Тип">Будиночок</param>
+<param name="Матеріал">Вельвет</param>
+</offer>
 <offer id="ZBxs4823118711332" available="true">
 <stock_quantity>2</stock_quantity>
 <price>432.00</price>
@@ -34219,6 +34443,37 @@
 <param name="Колір">Коричневий</param>
 <param name="Матеріал">Інший</param>
 <param name="EAN">4823118712117</param>
+</offer>
+<offer id="ZBxs901678267219" available="true">
+<stock_quantity>2</stock_quantity>
+<price>999.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>4675999</categoryId>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/zoobaza/f286d54508974742.jpg</picture>
+<vendor>ZooBaza</vendor>
+<name>Лежак ZooBaza Элегант овал №0 26х37х12 серый</name>
+<name_ua>Лежак ZooBaza Елегант овал №0 26х37х12 сірий</name_ua>
+<description><![CDATA[<p>Мебельная ткань велюр+ поролон основа+матрас синтепон дно оксфорд матрас вынимается. Замена ткани. Поролон +матрас синтепон+ мебельная ткань велюр. Поролон. Цвет: серый. Размер: №0 26х37х12.</p>]]></description>
+<description_ua><![CDATA[<p>Меблева тканина велюр+ поролон основа+матрац синтепон дно оксфорд матрац достається. Заміна тканини. Поролон +матрац синтепон+ меблева тканина велюр. Поролон. Колір: сірий. Розмір: №0 26х37х12.</p>]]></description_ua>
+<param name="Розмір">№0 26х37х12</param>
+<param name="Тип">Лежак</param>
+<param name="Колір">Сірий</param>
+<param name="Матеріал">Велюр</param>
+</offer>
+<offer id="ZBxs904222285731" available="true">
+<stock_quantity>2</stock_quantity>
+<price>675.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3779181</categoryId>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/zoobaza/12954df839b8b6b1.jpg</picture>
+<vendor>ZooBaza</vendor>
+<name>Лоток ZooBaza Турист портативный без крышки 40х30х15</name>
+<name_ua>Лоток ZooBaza Турист портативний без кришки 40х30х15</name_ua>
+<description><![CDATA[<p>Оксфорд, наполнитель войлок. Складывается в кошелёк. Размер: 40х30х15.</p>]]></description>
+<description_ua><![CDATA[<p>Оксфорд, наповнювач повсть. Складається в гаманець. Розмір: 40х30х15.</p>]]></description_ua>
+<param name="Тип">Лоток</param>
+<param name="Розмір">40х30х15</param>
+<param name="Габарити, см">40х30х15</param>
 </offer>
 <offer id="TX26422" available="true">
 <stock_quantity>1</stock_quantity>
@@ -79404,7 +79659,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT22395" available="true">
-<stock_quantity>9</stock_quantity>
+<stock_quantity>8</stock_quantity>
 <price>2303.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80155</categoryId>
@@ -85649,7 +85904,7 @@
 <param name="Матеріал корпусу">Нержавіюча сталь</param>
 </offer>
 <offer id="HT30774" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>1066.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81232</categoryId>
@@ -104212,7 +104467,7 @@
 </offer>
 <offer id="HT35556" available="true">
 <stock_quantity>47</stock_quantity>
-<price>11875.00</price>
+<price>11713.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80131</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000176031.jpg</picture>
@@ -104242,7 +104497,7 @@
 </offer>
 <offer id="HT35557" available="true">
 <stock_quantity>20</stock_quantity>
-<price>8638.00</price>
+<price>8657.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80131</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000176491.jpg</picture>
@@ -104846,7 +105101,7 @@
 </offer>
 <offer id="HT35621" available="true">
 <stock_quantity>71</stock_quantity>
-<price>10625.00</price>
+<price>10694.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80131</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000176041.jpg</picture>
@@ -104880,7 +105135,7 @@
 </offer>
 <offer id="HT35622" available="true">
 <stock_quantity>2</stock_quantity>
-<price>10988.00</price>
+<price>10694.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80131</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000177301.jpg</picture>
@@ -112346,7 +112601,7 @@
 </offer>
 <offer id="HT36342" available="true">
 <stock_quantity>88</stock_quantity>
-<price>9719.00</price>
+<price>9675.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80131</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000191281.jpg</picture>
@@ -112380,7 +112635,7 @@
 </offer>
 <offer id="HT36344" available="true">
 <stock_quantity>15</stock_quantity>
-<price>19438.00</price>
+<price>19350.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80131</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000191323.jpg</picture>
@@ -112412,7 +112667,7 @@
 </offer>
 <offer id="HT36346" available="true">
 <stock_quantity>15</stock_quantity>
-<price>20519.00</price>
+<price>20375.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80131</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000191333.jpg</picture>
