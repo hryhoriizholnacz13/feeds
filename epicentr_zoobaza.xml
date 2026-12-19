@@ -100262,9 +100262,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT29343" available="true">
+<offer id="HT29343" available="false">
 <price>1664.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="89">Праски</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000010776_DBL5003_1200_1200px.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000010776_3ic46J3lc97.jpg</picture>
@@ -115472,9 +115472,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT35166" available="true">
+<offer id="HT35166" available="false">
 <price>24338.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="87">Пилососи</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000169114.jpg</picture>
 <name lang="ua">Порохотяг SHARK Stratos Anti Hair Wrap Plus IZ400EU</name>
