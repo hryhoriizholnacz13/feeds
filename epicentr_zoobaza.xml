@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Чернетка: не публікувати (власник 2026-11-11 — лише після «так» за звітом). Атрибути PIM, країна й габарити упаковки — порожні. -->
-<yml_catalog date="2026-12-19 08:00">
+<yml_catalog date="2026-12-19 12:00">
 <offers>
 <offer id="ZB3401" available="true">
 <price>2220.00</price>
@@ -32203,6 +32203,162 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823118705713]]></param>
 </offer>
+<offer id="ZBpwcharlieMcream" available="true">
+<price>6350.00</price>
+<availability>in_stock</availability>
+<category code="492">Будинки та лежаки для тварин</category>
+<picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/pwr-bed-cha-charlie-interior-3.jpg</picture>
+<picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/4.jpg</picture>
+<picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/7.jpg</picture>
+<name lang="ua">Матрац PAWEAREA Charlie M 65х65х12 молочний</name>
+<name lang="ru">Матрас PAWEAREA Charlie M 65х65х12 молочный</name>
+<description lang="ua"><![CDATA[<p>Charlie — круглий матрац-подушка у фактурній меблевій тканині тедді. Наповнювач із холофайбера лежить у знімному внутрішньому чохлі, дно — з міцної тканини оксфорд.</p><p>Фактурна тканина тедді, 100% поліестер.</p><p>Холофайбер у знімному внутрішньому чохлі.</p><p>Міцне дно з тканини оксфорд.</p><p><b>Склад і матеріали:</b></p><p>Чохол: фактурна меблева тканина тедді, 100% поліестер.</p><p>Дно: тканина оксфорд.</p><p>Наповнювач: холофайбер у знімному внутрішньому чохлі.</p><p>Для кого: Для малих і середніх собак, які люблять згортатися клубочком; підходить чутливим породам — чихуахуа, шпіц, такса, французький бульдог та подібні.</p><p>Особливість: Мінімалістична кругла форма з особливо мʼякою тедді-тканиною; легкий перероблений наповнювач у гігієнічному внутрішньому чохлі.</p><p>Догляд: Машинне прання за 30°C у делікатному режимі, без сушарки.</p><p>Ручна робота.</p><p>PAWEAREA — бренд лежаків і аксесуарів для тварин з Австрії. Кожен виріб шиється вручну.</p>]]></description>
+<description lang="ru"><![CDATA[<p>Charlie — круглый матрас-подушка из фактурной мебельной ткани тедди. Наполнитель из холлофайбера находится в съемном внутреннем чехле, дно — из прочной ткани оксфорд.</p><p>Фактурная ткань тедди, 100% полиэстер.</p><p>Холлофайбер в съемном внутреннем чехле.</p><p>Прочное дно из ткани оксфорд.</p><p><b>Состав и материалы:</b></p><p>Чехол: фактурная мебельная ткань тедди, 100% полиэстер.</p><p>Дно: ткань оксфорд.</p><p>Наполнитель: холлофайбер в съемном внутреннем чехле.</p><p>Для кого: Для маленьких и средних собак, которые любят сворачиваться клубочком; подходит чувствительным породам — чихуахуа, шпиц, такса, французский бульдог и подобные.</p><p>Особенность: Минималистичная круглая форма с особенно мягкой тедди-тканью; легкий переработанный наполнитель в гигиеничном внутреннем чехле.</p><p>Уход: Машинная стирка при 30°C в деликатном режиме, без сушилки.</p><p>Ручная работа.</p><p>PAWEAREA — бренд лежаков и аксессуаров для животных из Австрии. Каждое изделие шьется вручную.</p>]]></description>
+<attribute_set code="492">Будинки та лежаки для тварин</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
+<param paramcode="2481" name="Матеріал" valuecode="e38cdec79bdd76541c0dc306b5f68aa3,arscw9nf">холлофайбер,поліестер</param>
+<param paramcode="2470" name="Довжина">65</param>
+<param paramcode="17268" name="Довжина" valuecode="6d8de75353e1913acadb98e66bc40fb7">61 - 70 см</param>
+<param paramcode="11394" name="Тип" valuecode="a0770b24a1a7d5409b3b475af7c14936">лежак</param>
+<param paramcode="78" name="Колір виробника" valuecode="m1ibfybx">молочний</param>
+<param paramcode="11383" name="Призначення" valuecode="e5c731a39b5b9cea0e5b85adab8d3a0d">для собак</param>
+<param paramcode="width" name="Ширина"><![CDATA[400]]></param>
+<param paramcode="height" name="Висота"><![CDATA[285]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[340]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[1500]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+</offer>
+<offer id="ZBpwcharlieMgrey" available="true">
+<price>6350.00</price>
+<availability>in_stock</availability>
+<category code="492">Будинки та лежаки для тварин</category>
+<picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/6.jpg</picture>
+<picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/5.jpg</picture>
+<name lang="ua">Матрац PAWEAREA Charlie M 65х65х12 сірий</name>
+<name lang="ru">Матрас PAWEAREA Charlie M 65х65х12 серый</name>
+<description lang="ua"><![CDATA[<p>Charlie — круглий матрац-подушка у фактурній меблевій тканині тедді. Наповнювач із холофайбера лежить у знімному внутрішньому чохлі, дно — з міцної тканини оксфорд.</p><p>Фактурна тканина тедді, 100% поліестер.</p><p>Холофайбер у знімному внутрішньому чохлі.</p><p>Міцне дно з тканини оксфорд.</p><p><b>Склад і матеріали:</b></p><p>Чохол: фактурна меблева тканина тедді, 100% поліестер.</p><p>Дно: тканина оксфорд.</p><p>Наповнювач: холофайбер у знімному внутрішньому чохлі.</p><p>Для кого: Для малих і середніх собак, які люблять згортатися клубочком; підходить чутливим породам — чихуахуа, шпіц, такса, французький бульдог та подібні.</p><p>Особливість: Мінімалістична кругла форма з особливо мʼякою тедді-тканиною; легкий перероблений наповнювач у гігієнічному внутрішньому чохлі.</p><p>Догляд: Машинне прання за 30°C у делікатному режимі, без сушарки.</p><p>Ручна робота.</p><p>PAWEAREA — бренд лежаків і аксесуарів для тварин з Австрії. Кожен виріб шиється вручну.</p>]]></description>
+<description lang="ru"><![CDATA[<p>Charlie — круглый матрас-подушка из фактурной мебельной ткани тедди. Наполнитель из холлофайбера находится в съемном внутреннем чехле, дно — из прочной ткани оксфорд.</p><p>Фактурная ткань тедди, 100% полиэстер.</p><p>Холлофайбер в съемном внутреннем чехле.</p><p>Прочное дно из ткани оксфорд.</p><p><b>Состав и материалы:</b></p><p>Чехол: фактурная мебельная ткань тедди, 100% полиэстер.</p><p>Дно: ткань оксфорд.</p><p>Наполнитель: холлофайбер в съемном внутреннем чехле.</p><p>Для кого: Для маленьких и средних собак, которые любят сворачиваться клубочком; подходит чувствительным породам — чихуахуа, шпиц, такса, французский бульдог и подобные.</p><p>Особенность: Минималистичная круглая форма с особенно мягкой тедди-тканью; легкий переработанный наполнитель в гигиеничном внутреннем чехле.</p><p>Уход: Машинная стирка при 30°C в деликатном режиме, без сушилки.</p><p>Ручная работа.</p><p>PAWEAREA — бренд лежаков и аксессуаров для животных из Австрии. Каждое изделие шьется вручную.</p>]]></description>
+<attribute_set code="492">Будинки та лежаки для тварин</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
+<param paramcode="2481" name="Матеріал" valuecode="e38cdec79bdd76541c0dc306b5f68aa3,arscw9nf">холлофайбер,поліестер</param>
+<param paramcode="2470" name="Довжина">65</param>
+<param paramcode="17268" name="Довжина" valuecode="6d8de75353e1913acadb98e66bc40fb7">61 - 70 см</param>
+<param paramcode="11394" name="Тип" valuecode="a0770b24a1a7d5409b3b475af7c14936">лежак</param>
+<param paramcode="78" name="Колір виробника" valuecode="gsyiryzw">сірий</param>
+<param paramcode="11383" name="Призначення" valuecode="e5c731a39b5b9cea0e5b85adab8d3a0d">для собак</param>
+<param paramcode="width" name="Ширина"><![CDATA[400]]></param>
+<param paramcode="height" name="Висота"><![CDATA[285]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[340]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[1500]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+</offer>
+<offer id="ZBpwcharlieScream" available="true">
+<price>4634.00</price>
+<availability>in_stock</availability>
+<category code="492">Будинки та лежаки для тварин</category>
+<picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/pwr-bed-cha-charlie-interior-3.jpg</picture>
+<picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/4.jpg</picture>
+<picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/7.jpg</picture>
+<name lang="ua">Матрац PAWEAREA Charlie S 50х50х12 молочний</name>
+<name lang="ru">Матрас PAWEAREA Charlie S 50х50х12 молочный</name>
+<description lang="ua"><![CDATA[<p>Charlie — круглий матрац-подушка у фактурній меблевій тканині тедді. Наповнювач із холофайбера лежить у знімному внутрішньому чохлі, дно — з міцної тканини оксфорд.</p><p>Фактурна тканина тедді, 100% поліестер.</p><p>Холофайбер у знімному внутрішньому чохлі.</p><p>Міцне дно з тканини оксфорд.</p><p><b>Склад і матеріали:</b></p><p>Чохол: фактурна меблева тканина тедді, 100% поліестер.</p><p>Дно: тканина оксфорд.</p><p>Наповнювач: холофайбер у знімному внутрішньому чохлі.</p><p>Для кого: Для малих і середніх собак, які люблять згортатися клубочком; підходить чутливим породам — чихуахуа, шпіц, такса, французький бульдог та подібні.</p><p>Особливість: Мінімалістична кругла форма з особливо мʼякою тедді-тканиною; легкий перероблений наповнювач у гігієнічному внутрішньому чохлі.</p><p>Догляд: Машинне прання за 30°C у делікатному режимі, без сушарки.</p><p>Ручна робота.</p><p>PAWEAREA — бренд лежаків і аксесуарів для тварин з Австрії. Кожен виріб шиється вручну.</p>]]></description>
+<description lang="ru"><![CDATA[<p>Charlie — круглый матрас-подушка из фактурной мебельной ткани тедди. Наполнитель из холлофайбера находится в съемном внутреннем чехле, дно — из прочной ткани оксфорд.</p><p>Фактурная ткань тедди, 100% полиэстер.</p><p>Холлофайбер в съемном внутреннем чехле.</p><p>Прочное дно из ткани оксфорд.</p><p><b>Состав и материалы:</b></p><p>Чехол: фактурная мебельная ткань тедди, 100% полиэстер.</p><p>Дно: ткань оксфорд.</p><p>Наполнитель: холлофайбер в съемном внутреннем чехле.</p><p>Для кого: Для маленьких и средних собак, которые любят сворачиваться клубочком; подходит чувствительным породам — чихуахуа, шпиц, такса, французский бульдог и подобные.</p><p>Особенность: Минималистичная круглая форма с особенно мягкой тедди-тканью; легкий переработанный наполнитель в гигиеничном внутреннем чехле.</p><p>Уход: Машинная стирка при 30°C в деликатном режиме, без сушилки.</p><p>Ручная работа.</p><p>PAWEAREA — бренд лежаков и аксессуаров для животных из Австрии. Каждое изделие шьется вручную.</p>]]></description>
+<attribute_set code="492">Будинки та лежаки для тварин</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
+<param paramcode="2481" name="Матеріал" valuecode="e38cdec79bdd76541c0dc306b5f68aa3,arscw9nf">холлофайбер,поліестер</param>
+<param paramcode="2470" name="Довжина">50</param>
+<param paramcode="17268" name="Довжина" valuecode="3d2db21fbc2f4135d372335e98061c2f">40 - 50 см</param>
+<param paramcode="11394" name="Тип" valuecode="a0770b24a1a7d5409b3b475af7c14936">лежак</param>
+<param paramcode="78" name="Колір виробника" valuecode="m1ibfybx">молочний</param>
+<param paramcode="11383" name="Призначення" valuecode="e5c731a39b5b9cea0e5b85adab8d3a0d">для собак</param>
+<param paramcode="width" name="Ширина"><![CDATA[400]]></param>
+<param paramcode="height" name="Висота"><![CDATA[285]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[340]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[1500]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+</offer>
+<offer id="ZBpwcharlieSgrey" available="true">
+<price>4634.00</price>
+<availability>in_stock</availability>
+<category code="492">Будинки та лежаки для тварин</category>
+<picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/6.jpg</picture>
+<picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/5.jpg</picture>
+<name lang="ua">Матрац PAWEAREA Charlie S 50х50х12 сірий</name>
+<name lang="ru">Матрас PAWEAREA Charlie S 50х50х12 серый</name>
+<description lang="ua"><![CDATA[<p>Charlie — круглий матрац-подушка у фактурній меблевій тканині тедді. Наповнювач із холофайбера лежить у знімному внутрішньому чохлі, дно — з міцної тканини оксфорд.</p><p>Фактурна тканина тедді, 100% поліестер.</p><p>Холофайбер у знімному внутрішньому чохлі.</p><p>Міцне дно з тканини оксфорд.</p><p><b>Склад і матеріали:</b></p><p>Чохол: фактурна меблева тканина тедді, 100% поліестер.</p><p>Дно: тканина оксфорд.</p><p>Наповнювач: холофайбер у знімному внутрішньому чохлі.</p><p>Для кого: Для малих і середніх собак, які люблять згортатися клубочком; підходить чутливим породам — чихуахуа, шпіц, такса, французький бульдог та подібні.</p><p>Особливість: Мінімалістична кругла форма з особливо мʼякою тедді-тканиною; легкий перероблений наповнювач у гігієнічному внутрішньому чохлі.</p><p>Догляд: Машинне прання за 30°C у делікатному режимі, без сушарки.</p><p>Ручна робота.</p><p>PAWEAREA — бренд лежаків і аксесуарів для тварин з Австрії. Кожен виріб шиється вручну.</p>]]></description>
+<description lang="ru"><![CDATA[<p>Charlie — круглый матрас-подушка из фактурной мебельной ткани тедди. Наполнитель из холлофайбера находится в съемном внутреннем чехле, дно — из прочной ткани оксфорд.</p><p>Фактурная ткань тедди, 100% полиэстер.</p><p>Холлофайбер в съемном внутреннем чехле.</p><p>Прочное дно из ткани оксфорд.</p><p><b>Состав и материалы:</b></p><p>Чехол: фактурная мебельная ткань тедди, 100% полиэстер.</p><p>Дно: ткань оксфорд.</p><p>Наполнитель: холлофайбер в съемном внутреннем чехле.</p><p>Для кого: Для маленьких и средних собак, которые любят сворачиваться клубочком; подходит чувствительным породам — чихуахуа, шпиц, такса, французский бульдог и подобные.</p><p>Особенность: Минималистичная круглая форма с особенно мягкой тедди-тканью; легкий переработанный наполнитель в гигиеничном внутреннем чехле.</p><p>Уход: Машинная стирка при 30°C в деликатном режиме, без сушилки.</p><p>Ручная работа.</p><p>PAWEAREA — бренд лежаков и аксессуаров для животных из Австрии. Каждое изделие шьется вручную.</p>]]></description>
+<attribute_set code="492">Будинки та лежаки для тварин</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
+<param paramcode="2481" name="Матеріал" valuecode="e38cdec79bdd76541c0dc306b5f68aa3,arscw9nf">холлофайбер,поліестер</param>
+<param paramcode="2470" name="Довжина">50</param>
+<param paramcode="17268" name="Довжина" valuecode="3d2db21fbc2f4135d372335e98061c2f">40 - 50 см</param>
+<param paramcode="11394" name="Тип" valuecode="a0770b24a1a7d5409b3b475af7c14936">лежак</param>
+<param paramcode="78" name="Колір виробника" valuecode="gsyiryzw">сірий</param>
+<param paramcode="11383" name="Призначення" valuecode="e5c731a39b5b9cea0e5b85adab8d3a0d">для собак</param>
+<param paramcode="width" name="Ширина"><![CDATA[400]]></param>
+<param paramcode="height" name="Висота"><![CDATA[285]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[340]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[1500]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+</offer>
+<offer id="ZBpwgeorgesonesizeblack" available="true">
+<price>8409.00</price>
+<availability>in_stock</availability>
+<category code="493">Сумки, клітки та переноски для тварин</category>
+<picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/11_14b401a5-ecfc-4de4-9276-b387d09ce2f4.png</picture>
+<picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/10.png</picture>
+<picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/12.png</picture>
+<name lang="ua">Автокрісло-лежак-сумка PAWEAREA Georges 60х50х25 чорний</name>
+<name lang="ru">Автокресло-лежак-сумка PAWEAREA Georges 60х50х25 черный</name>
+<description lang="ua"><![CDATA[<p>Georges — дорожній лежак і переноска для тварин: автокрісло, лежак і сумка в одному виробі. Чохол з водовідштовхувальної тканини оксфорд, бортики з піни, подушка з холофайбером у знімному чохлі.</p><p>3 в 1: автокрісло, лежак, сумка.</p><p>Водовідштовхувальний оксфорд.</p><p>Бортики з піни, знімна подушка.</p><p><b>Склад і матеріали:</b></p><p>Чохол: водовідштовхувальна тканина оксфорд, 100% поліестер.</p><p>Подушка: холофайбер у знімному чохлі (100% перероблений поліестер).</p><p>Бортики: піна.</p><p>Габарити: 60×50×25 см.</p><p>Особливість: 3 в 1: автокрісло, лежак і сумка-переноска. Кріплення до спинки сидіння і ремінь безпеки для авто, бічні кишені для смаколиків/іграшок/повідця; у комплекті — шопер.</p><p>Догляд: Машинне прання за 30°C у делікатному режимі; для щоденного догляду — протирати вологою ганчіркою.</p><p>Ручна робота.</p><p>PAWEAREA — бренд лежаків і аксесуарів для тварин з Австрії. Кожен виріб шиється вручну.</p>]]></description>
+<description lang="ru"><![CDATA[<p>Georges — дорожный лежак и переноска для животных: автокресло, лежак и сумка в одном изделии. Чехол из водоотталкивающей ткани оксфорд, бортики из пены, подушка с холлофайбером в съемном чехле.</p><p>3 в 1: автокресло, лежак, сумка.</p><p>Водоотталкивающий оксфорд.</p><p>Бортики из пены, съемная подушка.</p><p><b>Состав и материалы:</b></p><p>Чехол: водоотталкивающая ткань оксфорд, 100% полиэстер.</p><p>Подушка: холлофайбер в съемном чехле (100% переработанный полиэстер).</p><p>Бортики: пена.</p><p>Габариты: 60×50×25 см.</p><p>Особенность: 3 в 1: автокресло, лежак и сумка-переноска. Крепление к спинке сиденья и ремень безопасности для авто, боковые карманы для лакомств/игрушек/поводка; в комплекте — шопер.</p><p>Уход: Машинная стирка при 30°C в деликатном режиме; для ежедневного ухода — протирать влажной тряпкой.</p><p>Ручная работа.</p><p>PAWEAREA — бренд лежаков и аксессуаров для животных из Австрии. Каждое изделие шьется вручную.</p>]]></description>
+<attribute_set code="493">Сумки, клітки та переноски для тварин</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
+<param paramcode="10792" name="Розмір">60х50х25</param>
+<param paramcode="78" name="Колір виробника" valuecode="ff8cwdpi">чорний</param>
+<param paramcode="11387" name="Тип" valuecode="7884581007b331ec4b0493b5d30fa703">автокрісло</param>
+<param paramcode="11383" name="Призначення" valuecode="8e72422642cdd1a133f7b91b740a334f">для всіх</param>
+<param paramcode="width" name="Ширина"><![CDATA[400]]></param>
+<param paramcode="height" name="Висота"><![CDATA[285]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[340]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[1500]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+</offer>
+<offer id="ZBpwgeorgesonesizeblue" available="true">
+<price>8409.00</price>
+<availability>in_stock</availability>
+<category code="493">Сумки, клітки та переноски для тварин</category>
+<picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/14.png</picture>
+<picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/15.png</picture>
+<picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/13.png</picture>
+<name lang="ua">Автокрісло-лежак-сумка PAWEAREA Georges 60х50х25 синій</name>
+<name lang="ru">Автокресло-лежак-сумка PAWEAREA Georges 60х50х25 синий</name>
+<description lang="ua"><![CDATA[<p>Georges — дорожній лежак і переноска для тварин: автокрісло, лежак і сумка в одному виробі. Чохол з водовідштовхувальної тканини оксфорд, бортики з піни, подушка з холофайбером у знімному чохлі.</p><p>3 в 1: автокрісло, лежак, сумка.</p><p>Водовідштовхувальний оксфорд.</p><p>Бортики з піни, знімна подушка.</p><p><b>Склад і матеріали:</b></p><p>Чохол: водовідштовхувальна тканина оксфорд, 100% поліестер.</p><p>Подушка: холофайбер у знімному чохлі (100% перероблений поліестер).</p><p>Бортики: піна.</p><p>Габарити: 60×50×25 см.</p><p>Особливість: 3 в 1: автокрісло, лежак і сумка-переноска. Кріплення до спинки сидіння і ремінь безпеки для авто, бічні кишені для смаколиків/іграшок/повідця; у комплекті — шопер.</p><p>Догляд: Машинне прання за 30°C у делікатному режимі; для щоденного догляду — протирати вологою ганчіркою.</p><p>Ручна робота.</p><p>PAWEAREA — бренд лежаків і аксесуарів для тварин з Австрії. Кожен виріб шиється вручну.</p>]]></description>
+<description lang="ru"><![CDATA[<p>Georges — дорожный лежак и переноска для животных: автокресло, лежак и сумка в одном изделии. Чехол из водоотталкивающей ткани оксфорд, бортики из пены, подушка с холлофайбером в съемном чехле.</p><p>3 в 1: автокресло, лежак, сумка.</p><p>Водоотталкивающий оксфорд.</p><p>Бортики из пены, съемная подушка.</p><p><b>Состав и материалы:</b></p><p>Чехол: водоотталкивающая ткань оксфорд, 100% полиэстер.</p><p>Подушка: холлофайбер в съемном чехле (100% переработанный полиэстер).</p><p>Бортики: пена.</p><p>Габариты: 60×50×25 см.</p><p>Особенность: 3 в 1: автокресло, лежак и сумка-переноска. Крепление к спинке сиденья и ремень безопасности для авто, боковые карманы для лакомств/игрушек/поводка; в комплекте — шопер.</p><p>Уход: Машинная стирка при 30°C в деликатном режиме; для ежедневного ухода — протирать влажной тряпкой.</p><p>Ручная работа.</p><p>PAWEAREA — бренд лежаков и аксессуаров для животных из Австрии. Каждое изделие шьется вручную.</p>]]></description>
+<attribute_set code="493">Сумки, клітки та переноски для тварин</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
+<param paramcode="10792" name="Розмір">60х50х25</param>
+<param paramcode="78" name="Колір виробника" valuecode="roiaf3xb">синій</param>
+<param paramcode="11387" name="Тип" valuecode="7884581007b331ec4b0493b5d30fa703">автокрісло</param>
+<param paramcode="11383" name="Призначення" valuecode="8e72422642cdd1a133f7b91b740a334f">для всіх</param>
+<param paramcode="width" name="Ширина"><![CDATA[400]]></param>
+<param paramcode="height" name="Висота"><![CDATA[285]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[340]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[1500]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+</offer>
 <offer id="ZBxo4820033206226c1" available="true">
 <price>561.00</price>
 <availability>in_stock</availability>
@@ -43923,6 +44079,7 @@
 <param paramcode="weight" name="Вага"><![CDATA[3630]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="barcodes" name="Штрих код"><![CDATA[4823118709285]]></param>
 </offer>
 <offer id="ZBxs4823118709322" available="true">
 <price>3346.00</price>
@@ -44284,6 +44441,7 @@
 <param paramcode="weight" name="Вага"><![CDATA[1500]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="barcodes" name="Штрих код"><![CDATA[4823118711202]]></param>
 </offer>
 <offer id="ZBxs4823118711219" available="true">
 <price>2826.00</price>
@@ -44309,6 +44467,7 @@
 <param paramcode="weight" name="Вага"><![CDATA[1500]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="barcodes" name="Штрих код"><![CDATA[4823118711219]]></param>
 </offer>
 <offer id="ZBxs4823118711332" available="true">
 <price>396.00</price>
@@ -44661,6 +44820,7 @@
 <param paramcode="weight" name="Вага"><![CDATA[330]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="barcodes" name="Штрих код"><![CDATA[4823118707243]]></param>
 </offer>
 <offer id="ZBxs904222285731" available="true">
 <price>619.00</price>
@@ -73944,36 +74104,6 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[9421016596720]]></param>
 </offer>
-<offer id="TX42174" available="false">
-<price>357.00</price>
-<availability>out_of_stock</availability>
-<category code="4842">Корм для собак</category>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX42174-2.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX42174-5.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX42174-6.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX42174-1.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX42174-3.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX42174-4.jpg</picture>
-<name lang="ua">Повнораціонний вологий корм для собак ZIWI Peak Series Оленина 170 г</name>
-<name lang="ru">Полнорационный влажный корм для собак ZIWI Peak Series Оленина 170 г</name>
-<description lang="ua"><![CDATA[<p><b>Ziwi Peak Venison Dog Petfood Can — Оленина Повнораціонний консервований корм для собак</b></p><p>Величезні простори Нової Зеландії з її помірним кліматом створюють ідеальні умови для вільного випасу оленів, які харчуються травами на рідних пасовищах. Ці тварини вирощуються етично, маючи достатньо простору для вільного руху.</p><p>Ziwi Peak Venison — це моно-білкове харчування, яке ідеально підходить для собак з чутливим шлунком. Завдяки цьому рецепту, ви зможете разом з вашим улюбленцем насолоджуватися пригодами на повну. Повноцінне та збалансоване харчування PeakPrey для собак на будь-якому етапі життя, від цуценят до старших собак.</p><p><b>Основні переваги:</b></p><p><b>Моно-білковий склад з оленини — підходить для собак з чутливим травленням</b></p><p><b>Повноцінне харчування для собак різних вікових категорій — від цуценят до сеньйорів</b></p><p><b>Без зерна, картоплі, гліцерину та м'ясних відходів</b></p><p><b>Можна використовувати як основне харчування, топер до сухого корму або смачні ласощі</b></p><p><b>Ключові нутрієнти та їх користь:</b></p><p>Омега-3 та Омега-6 жирні кислоти.</p><p>Підтримують здоров'я шкіри та шерсті, а також допомагають мозку, серцю та імунній системі працювати належним чином.</p><p>Джерела: морепродукти (зелена мідія з Нової Зеландії), оленина.</p><p><b>Глюкозамін і хондроїтин</b></p><p>Підтримують здоров'я суглобів, запобігають їхньому зношенню, що особливо важливо для старших собак і цуценят.</p><p>Джерела: оленина, м'ясо, кістки.</p>]]></description>
-<description lang="ru"><![CDATA[<p><b>Ziwi Peak Venison Dog Petfood Can - Оленина | Полнорационный консервированный корм для собак</b></p><p>Огромные просторы Новой Зеландии с умеренным климатом создают идеальные условия для свободного выпаса оленей, питающихся травами на родных пастбищах. Эти животные выращиваются нравственно, имея достаточно пространства для свободного движения.</p><p>Ziwi Peak Venison – это моно-белковое питание, которое идеально подходит для собак с чувствительным желудком. Благодаря этому рецепту, вы сможете вместе с вашим любимцем наслаждаться приключениями по полной. Полноценное и сбалансированное питание PeakPrey для собак на любом этапе жизни, от щенков до старших собак.</p><p><b>Основные преимущества:</b></p><p>Моно-белковый состав из оленины – подходит для собак с чувствительным пищеварением.</p><p><b>Полноценное питание для собак разных возрастов — от щенков до сеньоров</b></p><p><b>Без зерна, картофеля, глицерина и мясных отходов</b></p><p>Можно использовать как основное питание, до сухого корма или вкусное лакомство.</p><p><b>Ключевые нутриенты и их польза:</b></p><p>Омега-3 и Омега-6 жирные кислоты.</p><p>Поддерживают здоровье кожи и шерсти, а также помогают мозгу, сердцу и иммунной системе работать должным образом.</p><p>Источники: морепродукты (зеленая мидия из Новой Зеландии), оленина.</p><p><b>Глюкозамин и хондроитин</b></p><p>Поддерживают здоровье суставов, предотвращают их износ, что особенно важно для старших собак и щенков.</p><p>Источники: оленина, мясо, кости.</p>]]></description>
-<attribute_set code="4842">Корм для собак</attribute_set>
-<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
-<param paramcode="country_of_origin" name="Країна-виробник" valuecode="nzl">Нова Зеландія</param>
-<param paramcode="12481" name="Вага" valuecode="c135f9d3245b1438acc95d14a92292f5">170 г</param>
-<param paramcode="11323" name="Тип" valuecode="c598d44391d6aaa4c0d839d46d428930">вологий корм</param>
-<param paramcode="11322" name="Клас" valuecode="72657116936fe6b1920d6d7623f6d896">холістік</param>
-<param paramcode="6777" name="Порода" valuecode="88c189b6b3df67524ca0209887a55656">усі породи</param>
-<param paramcode="11324" name="Вік" valuecode="a8de94c00bfed5f6cad310daced5abed">для всіх</param>
-<param paramcode="width" name="Ширина"><![CDATA[170]]></param>
-<param paramcode="height" name="Висота"><![CDATA[98]]></param>
-<param paramcode="length" name="Глибина"><![CDATA[120]]></param>
-<param paramcode="weight" name="Вага"><![CDATA[187]]></param>
-<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
-<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
-<param paramcode="barcodes" name="Штрих код"><![CDATA[9421016596683]]></param>
-</offer>
 <offer id="TX42180" available="true">
 <price>222.00</price>
 <availability>in_stock</availability>
@@ -79785,32 +79915,6 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[9345719115043]]></param>
-</offer>
-<offer id="TX46385" available="false">
-<price>372.00</price>
-<availability>out_of_stock</availability>
-<category code="7372">Нашийники для тварин</category>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX46385-1.jpg</picture>
-<name lang="ua">Метелик на нашийник для собак FuzzYard Jolly Gingerbread &amp; Canes Зелений L</name>
-<name lang="ru">Бабочка на ошейник для собак FuzzYard Jolly Gingerbread &amp; Canes Зеленый L</name>
-<description lang="ua"><![CDATA[<p>Святковий настрій? Є. Чарівна атмосфера свят? Абсолютно. Jolly Gingerbread &amp; Canes Bowtie — ідеальний акцент для собак, які люблять виглядати стильно та святково. З чарівним принтом імбирних пряників, цукрових тростин та ялинок на глибокому зеленому фоні, цей метелик додає великої святкової енергії до будь-якої події.</p><p>Бренд FuzzYard з Австралії створює стильні та зручні аксесуари для домашніх улюбленців. Легко кріпиться до ошийника і миттєво додає шарму вашому пухнастику, роблячи його центром уваги на будь-якому заході.</p><p><b>Особливості та переваги</b></p><p><b>Дизайн розроблено в Австралії</b></p><p><b>Легко кріпиться до ошийника</b></p><p><b>:</b></p><p>Малий: 1,5 × 10 × 5 см.</p><p>Великий: 1,5 × 13 × 6,5 см.</p>]]></description>
-<description lang="ru"><![CDATA[<p>Праздничное настроение? Есть. Сладкая атмосфера праздников? Абсолютно. Jolly Gingerbread &amp; Canes Bowtie — идеальный штрих для собак, которые любят выглядеть стильно и празднично. С очаровательным принтом имбирных пряников, сахарных тростей и елок на насыщенно-зеленом фоне, этот галстук-бабочка приносит большой праздничный настрой на любое событие.</p><p>Бренд FuzzYard из Австралии создаёт стильные и удобные аксессуары для домашних питомцев. Легко крепится к ошейнику и мгновенно добавляет очарования вашему пушистику, делая его центром внимания на любом празднике.</p><p><b>Особенности и преимущества</b></p><p><b>Дизайн разработан в Австралии</b></p><p><b>Легко крепится к ошейнику</b></p><p><b>:</b></p><p>Малый: 1,5 × 10 × 5 см.</p><p>Большой: 1,5 × 13 × 6,5 см.</p>]]></description>
-<attribute_set code="7372">Нашийники для тварин</attribute_set>
-<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
-<param paramcode="country_of_origin" name="Країна-виробник" valuecode="aus">Австралія</param>
-<param paramcode="78" name="Колір виробника" valuecode="kd4hovsb">зелений</param>
-<param paramcode="9993" name="Колір" valuecode="b9f6zzbllpjc75ur">зелений</param>
-<param paramcode="12097" name="Базовий колір" valuecode="4f06e3a687481542b424687ecf8d0e8e">зелений</param>
-<param paramcode="2481" name="Матеріал" valuecode="arscw9nf">поліестер</param>
-<param paramcode="11397" name="Вид амуніції" valuecode="7acb4785cbd66312c0b685167eccb020">декоративний</param>
-<param paramcode="11398" name="Призначення" valuecode="a4d6641518402653084dd5a7fc3a3c74">для собак</param>
-<param paramcode="width" name="Ширина"><![CDATA[170]]></param>
-<param paramcode="height" name="Висота"><![CDATA[98]]></param>
-<param paramcode="length" name="Глибина"><![CDATA[120]]></param>
-<param paramcode="weight" name="Вага"><![CDATA[200]]></param>
-<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
-<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
-<param paramcode="barcodes" name="Штрих код"><![CDATA[9345719115050]]></param>
 </offer>
 <offer id="TX46393" available="true">
 <price>670.00</price>
@@ -95810,6 +95914,7 @@
 <param paramcode="113" name="Гарантія">24</param>
 <param paramcode="762" name="Вага">1</param>
 <param paramcode="103" name="Потужність">750</param>
+<param paramcode="11134" name="Потужність" valuecode="0471bfc8683c1cb4e7d08a5cd802d5c9">501–750 Вт</param>
 <param paramcode="12097" name="Базовий колір" valuecode="3ec160321d45b95cf3a540ad3a2bf896">чорний</param>
 <param paramcode="163" name="Кількість форм для вафель">2</param>
 <param paramcode="78" name="Колір виробника" valuecode="ff8cwdpi">чорний</param>
@@ -100262,37 +100367,6 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT29343" available="false">
-<price>1664.00</price>
-<availability>out_of_stock</availability>
-<category code="89">Праски</category>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000010776_DBL5003_1200_1200px.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000010776_3ic46J3lc97.jpg</picture>
-<name lang="ua">Праска VOX DBL5003</name>
-<name lang="ru">Утюг VOX DBL5003</name>
-<description lang="ua"><![CDATA[<p>Стильна і практична парова праска VOX DBL 5003 подарує вам можливість швидко привести в ідеальний порядок навіть самий м'ятий одяг. Він відкриє вам секрет бездоганного ковзання і вам більше не доведеться витрачати багато часу на цю процедуру. З цією функціональною праскою від сербського виробника ваш одяг завжди буде виглядати охайним і акуратним. Потужність 2400 Вт та підошва з кераміки щоразу гарантують чудовий результат роботи. Ідеальна форма носика SPECIAL TIP дозволяє легко гладити важкодоступні місця. Ручка має ергономічну форму, вона не ковзає під час роботи, а мережевий шнур на шарнірі довжиною 2,5 метра забезпечує вам повну свободу рухів. Для розгладження щільних складок або пересушеної білизни можна використовувати потужніший паровий удар. Об'єм резервуару для води становить 400 мл. З додаткових можливостей необхідно відзначити систему захисту від накипу, самоочищення, функцію антикапля і автовідключення. VOX DBL 5003 відрізняється привабливим дизайном, його конструкція доповнена зручною ручкою, покритою антиковзним матеріалом.</p>]]></description>
-<description lang="ru"><![CDATA[<p>Стильный и практичный паровой утюг VOX DBL 5003 подарит вам возможность быстро привести в идеальный порядок даже самую мятую одежду. Он откроет вам секрет безупречного скольжения, и вам больше не придется тратить много времени на эту процедуру. С этим функциональным утюгом от сербского производителя ваша одежда всегда будет выглядеть опрятной и аккуратной. Мощность 2400 Вт и подошва из керамики каждый раз гарантируют отличный результат работы. Идеальная форма носика SPECIAL TIP позволяет легко гладить труднодоступные места. Ручка имеет эргономичную форму, она не скользит во время работы, а сетевой шнур на шарнире длиной 2,5 метра обеспечивает вам полную свободу движений. Для разглаживания плотных складок или пересушенного белья можно использовать более мощный паровой удар. Объем резервуара для воды составляет 400 мл. Из дополнительных возможностей необходимо отметить систему защиты от накипи, самоочистку, функцию антикапля и автоотключение. VOX DBL 5003 отличается привлекательным дизайном, его конструкция дополнена удобной ручкой, покрытой противоскользящим материалом.</p>]]></description>
-<attribute_set code="89">Праски</attribute_set>
-<param paramcode="brand" name="Бренд" valuecode="naj9qbe4i3ymtv2w">VOX</param>
-<param paramcode="country_of_origin" name="Країна-виробник" valuecode="chn">Китай</param>
-<param paramcode="78" name="Колір виробника" valuecode="ff8cwdpi">чорний</param>
-<param paramcode="103" name="Потужність">2400</param>
-<param paramcode="113" name="Гарантія">12</param>
-<param paramcode="762" name="Вага">1.04</param>
-<param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
-<param paramcode="208" name="Покриття підошви" valuecode="04f216c8aa8f51dbb6f6cfb988b2f7f0">керамічне</param>
-<param paramcode="12097" name="Базовий колір" valuecode="3ec160321d45b95cf3a540ad3a2bf896">чорний</param>
-<param paramcode="10938" name="Оснащення" valuecode="a88cf4df9911051a1fbfae016dd9d5e5,e18d388874fa4160451ad9f4ce0c1097,2ce347c97ca537722f6c982543a0e650">самоочищення від накипу,протикраплинна система,автоматичне відключення</param>
-<param paramcode="10939" name="Режими" valuecode="5894113e2a8fe0c870c306d7dbac9712,ad4222d044bfe26a2cc384ee7ad0f7be">постійна пара,паровий удар (турбопара)</param>
-<param paramcode="206" name="Тип пристрою" valuecode="4b8ff67a361aea0043ac0cc8f95cba42">із подачею пари</param>
-<param paramcode="207" name="Матеріал підошви" valuecode="1bf70e228d6a35a12d6b98fd1c15789d">кераміка</param>
-<param paramcode="width" name="Ширина"><![CDATA[300]]></param>
-<param paramcode="height" name="Висота"><![CDATA[170]]></param>
-<param paramcode="length" name="Глибина"><![CDATA[130]]></param>
-<param paramcode="weight" name="Вага"><![CDATA[1144]]></param>
-<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
-<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
-</offer>
 <offer id="HT29453" available="true">
 <price>420.00</price>
 <availability>in_stock</availability>
@@ -103181,6 +103255,7 @@
 <param paramcode="762" name="Вага">3.2</param>
 <param paramcode="5551" name="Максимальна потужність">2200</param>
 <param paramcode="7327" name="Максимальна потужність (Вт)" valuecode="05ede05045f2d5d3d1719a0b15f85578">більш ніж 1800</param>
+<param paramcode="7328" name="Продуктивність (кг/хв)" valuecode="e6cb127c2d86181b866aa8d6956651a6">2-3</param>
 <param paramcode="770" name="Продуктивність">3</param>
 <param paramcode="9555" name="Насадки" valuecode="2ff3287fb305c1b78fed278b1192cf5a">для ковбасних виробів</param>
 <param paramcode="width" name="Ширина"><![CDATA[255]]></param>
@@ -112128,6 +112203,65 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
+<offer id="HT34052" available="true">
+<price>6305.00</price>
+<availability>in_stock</availability>
+<category code="117">Кухонні комбайни</category>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000155050.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000155051.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000155052.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000155053.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000155054.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000155055.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000155056.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000155057.jpg</picture>
+<name lang="ua">Морозивниця FIRST Austria FA-5105</name>
+<name lang="ru">Мороженица FIRST Austria FA-5105</name>
+<description lang="ua"><![CDATA[<p>Морозивниця First FA 5105 First FA 5105 - автоматична морозивниця для приготування смачних ласощів. З таким приладом ви зможете готувати будь-яке морозиво швидко і легко. При цьому готове морозиво буде радувати не тільки чудовим смаком, але і ідеальною структурою. Представлена модель морожениці має миттєвою готовністю до роботи і не вимагає попереднього охолодження. Об'єму резервуара достатньо для одночасного приготування до 12 порцій морозива. Апарат працює в режимі Йогурт і здатний приготувати корисний кисломолочний десерт з мінімальним вашою участю. Металева чаша – практичне і довговічне рішення. LED дисплей полегшує експлуатацію приладу, інформуючи про режим і часу роботи. Конструкція морожениці забезпечує легкий доступ до знімних деталей, що гарантує простоту в догляді. Дана морожениця – ідеальний варіант для великої компанії. Такий прилад може використовуватися на дитячих святах, домашніх вечірках. Прийнятне також використання в невеликих кав'ярнях та кафе.</p>]]></description>
+<description lang="ru"><![CDATA[<p>Мороженица First FA 5105 First FA 5105 - автоматическая мороженица для приготовления вкусных лакомств. С таким прибором вы сможете готовить любое мороженое быстро и легко. При этом готовое мороженое будет радовать не только отличным вкусом, но и идеальной структурой. Представленная модель мороженицы обладает мгновенной готовностью к работе и не требует предварительного охлаждения. Объема резервуара достаточно для одновременного приготовления до 12 порций мороженого. Аппарат работает в режиме Йогурт и способен приготовить полезный кисломолочный десерт с минимальным вашим участием. Металлическая чаша – практичное и долговечное решение. LED дисплей облегчает эксплуатацию прибора, информируя о режиме и времени работы. Конструкция мороженицы обеспечивает легкий доступ к съемным деталям, что гарантирует простоту в уходе. Данная мороженица – идеальный вариант для большой компании. Такой прибор может использоваться на детских праздниках, домашних вечеринках. Приемлемо также использование в небольших кофейнях и кафе.</p>]]></description>
+<attribute_set code="117">Кухонні комбайни</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="ee7241d5435840b9b8629aaf9e0a6b35">First</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="chn">Китай</param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
+<param paramcode="113" name="Гарантія">12</param>
+<param paramcode="width" name="Ширина"><![CDATA[245]]></param>
+<param paramcode="height" name="Висота"><![CDATA[248]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[272]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[3750]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+</offer>
+<offer id="HT34056" available="true">
+<price>3362.00</price>
+<availability>in_stock</availability>
+<category code="116">М&apos;ясорубки</category>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000155071.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000155072.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000155073.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000155074.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000155075.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000155076.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000155077.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000155078.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000155079.jpg</picture>
+<name lang="ua">Скиборізка FIRST Austria FA-5110-3</name>
+<name lang="ru">Ломтерезка FIRST Austria FA-5110-3</name>
+<description lang="ua"><![CDATA[<p>Універсальна скиборізка TZS First Austria, кухонний помічник для нарізання продуктів, 120 Вт Завжди ідеальні скибочки. Ця різачка дозволяє вибирати товщину нарізки від 1 до 20 мм. Вона нарізає ніжне філе так само швидко та легко, як і ситний цільнозерновий хліб. Безпека також є головним пріоритетом: практичний тримач для скибочок та запобіжний вимикач гарантують, що ваші пальці не потраплять між ріжучим лезом з нержавіючої сталі. Зубчасте лезо ковзає по хлібу, м'ясу та сиру, але овочі та багато інших продуктів також не є проблемою. Практичний піддон для жиру гарантує, що нічого не пропаде. Елегантний алюмінієвий вигляд доповнює будь-який дизайн кухні та його можна легко зберігати в будь-який час. TZS First Austria – Практичні кухонні помічники для кожного Цей продукт має такі характеристики: » Колір: сірий.» Розміри: 33,5 x 25 x 22,5 см» Вага: 2,6 кг» Потужність: 120 Вт» Довжина кабелю: 90 см» Зі скребком для їжі та піддоном для крапель» Зручна безперервна робота та захисний вимикач Комплектація: 1 х алюмінієва харчова різачка, електричний побутовий прилад для нарізання продуктів від TZS First Austria TZS First Austria вже понад 25 років є синонімом якості, надійності та інновацій. Завдяки сучасному, привабливому дизайну ви можете додати особливий штрих до свого дому – стильно.</p>]]></description>
+<description lang="ru"><![CDATA[<p>Универсальная ломтерезка TZS First Austria, кухонный помощник для нарезки продуктов, 120 Вт Всегда идеальные ломтики. Эта резка позволяет выбирать толщину нарезки от 1 до 20 мм. Она нарезает нежное филе так же быстро и легко, как и сытный цельнозерновой хлеб. Безопасность также является главным приоритетом: практичный держатель для ломтиков и предохранительный выключатель гарантируют, что ваши пальцы не попадут под режущее лезвие из нержавеющей стали. Зубчатое лезвие скользит по хлебу, мясу и сыру, но овощи и многие другие продукты также не являются проблемой. Практичный поддон для жира гарантирует, что ничего не пропадет. Элегантный алюминиевый вид дополняет любой дизайн кухни, и ее можно легко хранить в любое время. TZS First Austria – Практичные кухонные помощники для каждого Этот продукт имеет следующие характеристики: » Цвет: серый.» Размеры: 33,5 x 25 x 22,5 см» Вес: 2,6 кг» Мощность: 120 Вт» Длина кабеля: 90 см» Со скребком для еды и поддоном для капель» Удобная непрерывная работа и защитный выключатель Комплектация: 1 х алюминиевая пищевая резка, электрический бытовой прибор для нарезки продуктов от TZS First Austria TZS First Austria уже более 25 лет является синонимом качества, надежности и инноваций. Благодаря современному, привлекательному дизайну вы можете добавить особый штрих к своему дому – стильно.</p>]]></description>
+<attribute_set code="116">М&apos;ясорубки</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="ee7241d5435840b9b8629aaf9e0a6b35">First</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="chn">Китай</param>
+<param paramcode="12097" name="Базовий колір" valuecode="59474de51f852">сірий</param>
+<param paramcode="78" name="Колір виробника" valuecode="gsyiryzw">сірий</param>
+<param paramcode="113" name="Гарантія">12</param>
+<param paramcode="103" name="Потужність">120</param>
+<param paramcode="width" name="Ширина"><![CDATA[355]]></param>
+<param paramcode="height" name="Висота"><![CDATA[245]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[270]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[4384]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+</offer>
 <offer id="HT34120" available="true">
 <price>4263.00</price>
 <availability>in_stock</availability>
@@ -115472,35 +115606,6 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT35166" available="false">
-<price>24338.00</price>
-<availability>out_of_stock</availability>
-<category code="87">Пилососи</category>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000169114.jpg</picture>
-<name lang="ua">Порохотяг SHARK Stratos Anti Hair Wrap Plus IZ400EU</name>
-<name lang="ru">Пылесос SHARK Stratos Anti Hair Wrap Plus IZ400EU</name>
-<description lang="ua"><![CDATA[<p>Пилосос стік акумуляторний Shark Stratos Anti Hair Wrap Plus IZ400EUВідкрийте для себе інноваційне рішення для ретельного сухого збирання – пилосос Shark Stratos Anti Hair Wrap Plus IZ400EU. Зручний, але потужний бездротовий пристрій легко задовольнить усі ваші потреби. Завдяки спеціальній технології Anti Hair Wrap Plus, яка дозволяє уникнути застрягання волосся та вовни у щітці, ви значно заощадите час. Більш потужна батарея розрахована на тривалу роботу без перерви. Прилад постачатися з кількома насадками для збирання на різних поверхнях.</p><ul><li>Крім того, пилосос оснащений функцією Anti-Odour, завдяки якій ваш будинок завжди буде наповнений свіжим ароматом, а неприємні запахи миттєво усунуться.</li><li>Автоматично прибирає волосся та вовнуЗабудьте про перерви під час збирання.</li></ul><p>З технологією Anti Hair Wrap Plus від Shark ваша щоденна рутина полегшає. Цей інноваційний варіант щітки автоматично видаляє волосся і шерсть і уникає їх застрягання.</p><ul><li>Неважливо, це довге волосся або коротке і тонке, ви можете бути впевнені в бездоганному результаті прибирання в будь-який час.</li><li>Довго тримає зарядПрибирання без обмежень це те, що ви отримаєте з Shark.</li></ul><p>Бездротовий пилосос Stratos має потужний акумулятор, який забезпечить до години безперервної роботи. Забудьте про перерви через нестачу заряду, залишайтеся зосередженими на прибиранні, а не на тому, скільки залишилося енергії.</p>]]></description>
-<description lang="ru"><![CDATA[<p>Пылесос стик аккумуляторный Shark Stratos Anti Hair Wrap Plus IZ400EUОткройте для себя инновационное решение для тщательной сухой уборки – пылесос Shark Stratos Anti Hair Wrap Plus IZ400EU. Удобное, но мощное беспроводное устройство легко удовлетворит все ваши потребности. Благодаря специальной технологии Anti Hair Wrap Plus, которая позволяет избежать застревания волос и шерсти в щетке, вы значительно сэкономите время. Более мощная батарея рассчитана на длительную работу без перерыва. Прибор поставляется с несколькими насадками для уборки на разных поверхностях.</p><ul><li>Кроме того, пылесос оснащен функцией Anti-Odour, благодаря которой ваш дом всегда будет наполнен свежим ароматом, а неприятные запахи мгновенно устранятся.</li><li>Автоматически убирает волосы и шерстьЗабудьте о перерывах во время уборки.</li></ul><p>С технологией Anti Hair Wrap Plus от Shark ваша ежедневная рутина станет легче. Этот инновационный вариант щетки автоматически удаляет волосы и шерсть и избегает их застревания.</p><ul><li>Неважно, длинные это волосы или короткие и тонкие, вы можете быть уверены в безупречном результате уборки в любое время.</li><li>Долго держит зарядУборка без ограничений — это то, что вы получите с Shark.</li></ul><p>Беспроводной пылесос Stratos имеет мощный аккумулятор, который обеспечит до часа непрерывной работы. Забудьте о перерывах из-за нехватки заряда, оставайтесь сосредоточенными на уборке, а не на том, сколько осталось энергии.</p>]]></description>
-<attribute_set code="87">Пилососи</attribute_set>
-<param paramcode="brand" name="Бренд" valuecode="b00e4d8381c4447d86cd88f8f04b68c8">Shark</param>
-<param paramcode="country_of_origin" name="Країна-виробник" valuecode="chn">Китай</param>
-<param paramcode="10937" name="Споживана потужність" valuecode="ad87da7ac758997264dd319f2670f678">менш ніж 1500</param>
-<param paramcode="103" name="Потужність">300</param>
-<param paramcode="113" name="Гарантія">24</param>
-<param paramcode="234" name="Тип прибирання" valuecode="f1339c64b728904ef1b0486074c4b2be">сухе</param>
-<param paramcode="78" name="Колір виробника" valuecode="ff8cwdpi">чорний</param>
-<param paramcode="12097" name="Базовий колір" valuecode="3ec160321d45b95cf3a540ad3a2bf896">чорний</param>
-<param paramcode="244" name="Споживана потужність">300</param>
-<param paramcode="3993" name="Живлення" valuecode="3831f14dd7fcdc13612c8380def1627f">акумулятор</param>
-<param paramcode="10974" name="Тип пилососа" valuecode="8637b2086d8a65ccb2560aa1667b5f8d">вертикальний</param>
-<param paramcode="10973" name="Призначення пилососа" valuecode="10447e3b2f5001ff1b33e0cd8ad0bd20">для дому</param>
-<param paramcode="width" name="Ширина"><![CDATA[330]]></param>
-<param paramcode="height" name="Висота"><![CDATA[360]]></param>
-<param paramcode="length" name="Глибина"><![CDATA[376]]></param>
-<param paramcode="weight" name="Вага"><![CDATA[7000]]></param>
-<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
-<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
-</offer>
 <offer id="HT35173" available="true">
 <price>17834.00</price>
 <availability>in_stock</availability>
@@ -117557,6 +117662,7 @@
 <param paramcode="1551" name="Тип пляшки" valuecode="cea059bfaccd5f5e8f51399e91649ff5">спортивна пляшка</param>
 <param paramcode="3049" name="Матеріал" valuecode="6a573f839f20cebfc929cc3136773c94">пластик</param>
 <param paramcode="4825" name="Дизайн" valuecode="7d66f35849fc26ba7b496b6d45390a17">з малюнком</param>
+<param paramcode="9636" name="Об&apos;єм" valuecode="11f2dcd60e9c70ea081546c1a4ebc8c0">від 501 до 750 мл</param>
 <param paramcode="width" name="Ширина"><![CDATA[75]]></param>
 <param paramcode="height" name="Висота"><![CDATA[239]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[80]]></param>
@@ -121139,6 +121245,45 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
+<offer id="HT36138" available="true">
+<price>427.00</price>
+<availability>in_stock</availability>
+<category code="3097">Засоби для миття посуду</category>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/89228bc7cf13e3de.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/03384735cc5a098c.jpg</picture>
+<name lang="ua">Таблетки для посудомийних машин DENKMIT Classic</name>
+<name lang="ru">Таблетки для посудомоечных машин DENKMIT Classic</name>
+<description lang="ua"><![CDATA[<p>Denkmit Таблетки для посудомийної машини (65шт.) Миючий засіб в таблетках інтенсивно видаляє дуже стійкі забруднення з посуду, при цьому не пошкоджуючи його та художнього оформлення. Результат дії це- ідеальна чистота та сяючий блиск стаканів, посуду і столового приладдя. Засіб підходить для всіх типів посудомийних машин. Таблетки можна використовувати для миття посуду та столового приладдя з срібла.</p><ul><li>Увага:-таблетки зберігати в сухому і прохолодному місці; -заборонено мити в посудомийці алюмінієвий посуд.</li><li>Використання:-Видаліть захисну фольгу і покладіть одну таблетку в дозатор-камеру; однієї таблетки достатньо для одного процесу миття; При сильному забрудненні, виберіть програму миття при температурі 65гр.</li><li>С.</li></ul><ul><li>Заборонено класти таблетку у відділ для посуду, тому що там вона дуже швидко розчиняється.</li><li>Виготовлено у Німеччині.</li></ul>]]></description>
+<description lang="ru"><![CDATA[<p>Denkmit Таблетки для посудомоечной машины (65шт.) Моющее средство в таблетках интенсивно удаляет очень стойкие загрязнения с посуды, при этом не повреждая её и художественное оформление. Результат действия — идеальная чистота и сияющий блеск стаканов, посуды и столовых приборов. Средство подходит для всех типов посудомоечных машин. Таблетки можно использовать для мытья посуды и столовых приборов из серебра.</p><ul><li>Внимание:-таблетки хранить в сухом и прохладном месте; -запрещено мыть в посудомойке алюминиевую посуду.</li><li>Использование:-Удалите защитную фольгу и положите одну таблетку в дозатор-камеру; одной таблетки достаточно для одного процесса мытья; При сильном загрязнении выберите программу мытья при температуре 65гр.</li><li>С.</li></ul><ul><li>Запрещено класть таблетку в отделение для посуды, потому что там она очень быстро растворяется.</li><li>Изготовлено в Германии.</li></ul>]]></description>
+<attribute_set code="3097">Засоби для миття посуду</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="4ae822dc3d41479d88c63d4a94da3fdb">Denkmit</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="deu">Німеччина</param>
+<param paramcode="width" name="Ширина"><![CDATA[80]]></param>
+<param paramcode="height" name="Висота"><![CDATA[224]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[88]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[870]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+</offer>
+<offer id="HT36139" available="true">
+<price>227.00</price>
+<availability>in_stock</availability>
+<category code="3097">Засоби для миття посуду</category>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000187101.jpg</picture>
+<name lang="ua">Таблетки для посудомийних машин Kalyon</name>
+<name lang="ru">Таблетки для посудомоечных машин Kalyon</name>
+<description lang="ua"><![CDATA[<ul><li>Таблетки для посудомийної машини Kalyon ідеально відмиють посуд і бездоганно подолають будь - які забруднення .</li><li>Вони забезпечать глибоку очищення , догляд за склом , яскравий блиск , має функцію ополіскувача , догляд за посудомийною машиною , розщеплює всі типи залишків їжі при низьких температурах , експерт з видаленням жиру , працює як анти-кальк , має ефект відбілювача сталевий блиск .</li><li>Інструкція з використання : Розгорніть захисну плівку.</li></ul><p>Покладіть таблетку прямо в дозатор миючого засобу посудомийної машини.</p><ul><li>Не кладіть таблетку у дозатор солі.</li><li>Країна виробник : Туреччина</li></ul>]]></description>
+<description lang="ru"><![CDATA[<ul><li>Таблетки для посудомоечной машины Kalyon идеально отмоют посуду и безупречно справятся с любыми загрязнениями .</li><li>Они обеспечат глубокую очистку , уход за стеклом , яркий блеск , имеют функцию ополаскивателя , уход за посудомоечной машиной , расщепляют все типы остатков еды при низких температурах , эксперт по удалению жира , работают как анти-кальк , имеют эффект отбеливателя стальной блеск .</li><li>Инструкция по использованию : Разверните защитную плёнку.</li></ul><p>Положите таблетку прямо в дозатор моющего средства посудомоечной машины.</p><ul><li>Не кладите таблетку в дозатор соли.</li><li>Страна производитель : Турция</li></ul>]]></description>
+<attribute_set code="3097">Засоби для миття посуду</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="942b4db978bb488dabb111127aa5350f">Kalyon</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
+<param paramcode="width" name="Ширина"><![CDATA[80]]></param>
+<param paramcode="height" name="Висота"><![CDATA[224]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[88]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[870]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+</offer>
 <offer id="HT36159" available="true">
 <price>3981.00</price>
 <availability>in_stock</availability>
@@ -123275,6 +123420,7 @@
 <param paramcode="6841" name="Тип встановлення" valuecode="075c713ed79b05654f4122ed24afc25a">горизонтальне</param>
 <param paramcode="9686" name="Об&apos;єм морозильної камери" valuecode="ce976d961344b911af427f612cefb99e">від 250 до 299 л</param>
 <param paramcode="9687" name="Висота" valuecode="bdef22959bef53263142c0ac4bb5bf61">від 61 до 100 см</param>
+<param paramcode="9688" name="Ширина" valuecode="ddf7f2d8408e130043e63bc3aeec2227">від 91 до 120 см</param>
 <param paramcode="9689" name="Глибина" valuecode="0ef7aec3865ddc110034564a6cb5a474">від 56 до 65 см</param>
 <param paramcode="9732" name="Кількість ящиків/кошиків">1</param>
 <param paramcode="width" name="Ширина"><![CDATA[1134]]></param>
@@ -123337,6 +123483,8 @@
 <param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
 <param paramcode="762" name="Вага">0.9</param>
 <param paramcode="12342" name="Роздільна здатність матриці" valuecode="6264bcf087e5728012598d51feef82a7">1920 x 1080</param>
+<param paramcode="12343" name="Яскравість" valuecode="3cad484883044d1119dc482b21d28a5b">до 1000 (ANSI lm)</param>
+<param paramcode="12344" name="Контрастність" valuecode="0b9b085eaae66573d3c3beb7eec1ff8b">від 1000:1 до 2000:1</param>
 <param paramcode="12350" name="Проекційне співвідношення" valuecode="2048c0fbc73b3b8d0f9b7575f1b716f2">короткофокусні</param>
 <param paramcode="width" name="Ширина"><![CDATA[350]]></param>
 <param paramcode="height" name="Висота"><![CDATA[160]]></param>
@@ -124429,6 +124577,226 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[100000109564]]></param>
+</offer>
+<offer id="DB00006429" available="true">
+<price>946.00</price>
+<availability>in_stock</availability>
+<category code="7334">Шампуні для тварин</category>
+<picture>https://b2b.portal.dober-man.com.ua/gallery/product_gallery/d4450-1-6a8c23b924b1d913829501.webp</picture>
+<name lang="ua">Шампунь для собак DerMagic Chamomile Sage Shampoo Bar 105 г</name>
+<name lang="ru">Шампунь для собак DerMagic Chamomile Sage Shampoo Bar 105 г</name>
+<description lang="ua"><![CDATA[<p>Шампунь для собак DerMagic Chamomile Sage Shampoo Bar 105 г.</p><p>Тип товару — купання.</p><p>Для собак.</p><p>Бренд — DerMagic.</p>]]></description>
+<description lang="ru"><![CDATA[<p>Шампунь для собак DerMagic Chamomile Sage Shampoo Bar 105 г.</p><p>Тип товара — купание.</p><p>Для собак.</p><p>Бренд — DerMagic.</p>]]></description>
+<attribute_set code="7334">Шампуні для тварин</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="usa">США</param>
+<param paramcode="width" name="Ширина"><![CDATA[50]]></param>
+<param paramcode="height" name="Висота"><![CDATA[190]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[50]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[300]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="barcodes" name="Штрих код"><![CDATA[690100044501]]></param>
+</offer>
+<offer id="DB00006430" available="true">
+<price>952.00</price>
+<availability>in_stock</availability>
+<category code="7334">Шампуні для тварин</category>
+<picture>https://b2b.portal.dober-man.com.ua/gallery/product_gallery/d4460-1-6a8c0002ac67c618824896.webp</picture>
+<name lang="ua">Шампунь протипаразитний для собак DerMagic Diatomaceous Earth 105 г</name>
+<name lang="ru">Шампунь противопаразитный для собак DerMagic Diatomaceous Earth 105 г</name>
+<description lang="ua"><![CDATA[<p>Шампунь протипаразитний для собак DerMagic Diatomaceous Earth 105 г.</p><p>Тип товару — протипаразитарні засоби.</p><p>Для собак.</p><p>Бренд — DerMagic.</p>]]></description>
+<description lang="ru"><![CDATA[<p>Шампунь противопаразитный для собак DerMagic Diatomaceous Earth 105 г.</p><p>Тип товара — противопаразитарные средства.</p><p>Для собак.</p><p>Бренд — DerMagic.</p>]]></description>
+<attribute_set code="7334">Шампуні для тварин</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="usa">США</param>
+<param paramcode="width" name="Ширина"><![CDATA[50]]></param>
+<param paramcode="height" name="Висота"><![CDATA[190]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[50]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[300]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="barcodes" name="Штрих код"><![CDATA[690100044600]]></param>
+</offer>
+<offer id="DB00006432" available="true">
+<price>1062.00</price>
+<availability>in_stock</availability>
+<category code="7335">Бальзами для тварин</category>
+<picture>https://b2b.portal.dober-man.com.ua/gallery/product_gallery/d5501-1-6a8c2850d1101814697850.webp</picture>
+<name lang="ua">Спрей для собак DerMagic Grooming Spritz 237 мл</name>
+<name lang="ru">Спрей для собак DerMagic Grooming Spritz 237 мл</name>
+<description lang="ua"><![CDATA[<p>Спрей для собак DerMagic Grooming Spritz 237 мл.</p><p>Тип товару — засоби догляду.</p><p>Для собак.</p><p>Бренд — DerMagic.</p>]]></description>
+<description lang="ru"><![CDATA[<p>Спрей для собак DerMagic Grooming Spritz 237 мл.</p><p>Тип товара — средства ухода.</p><p>Для собак.</p><p>Бренд — DerMagic.</p>]]></description>
+<attribute_set code="7335">Бальзами для тварин</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="usa">США</param>
+<param paramcode="width" name="Ширина"><![CDATA[50]]></param>
+<param paramcode="height" name="Висота"><![CDATA[190]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[50]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[250]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="barcodes" name="Штрих код"><![CDATA[690100055019]]></param>
+</offer>
+<offer id="DB00006433" available="true">
+<price>1342.00</price>
+<availability>in_stock</availability>
+<category code="7360">Ветпрепарати для тварин</category>
+<picture>https://b2b.portal.dober-man.com.ua/gallery/product_gallery/d1020-1-6a8c288f0306b514681844.webp</picture>
+<name lang="ua">Концентрований засіб для собак DerMagic Hot Spot Salve 55 г</name>
+<name lang="ru">Концентрированное средство для собак DerMagic Hot Spot Salve 55 г</name>
+<description lang="ua"><![CDATA[<p>Концентрований засіб для собак DerMagic Hot Spot Salve 55 г.</p><p>Тип товару — засоби догляду.</p><p>Для собак.</p><p>Бренд — DerMagic.</p>]]></description>
+<description lang="ru"><![CDATA[<p>Концентрированное средство для собак DerMagic Hot Spot Salve 55 г.</p><p>Тип товара — средства ухода.</p><p>Для собак.</p><p>Бренд — DerMagic.</p>]]></description>
+<attribute_set code="7360">Ветпрепарати для тварин</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="usa">США</param>
+<param paramcode="width" name="Ширина"><![CDATA[52]]></param>
+<param paramcode="height" name="Висота"><![CDATA[160]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[52]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[125]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="barcodes" name="Штрих код"><![CDATA[690100010209]]></param>
+</offer>
+<offer id="DB00006434" available="true">
+<price>1529.00</price>
+<availability>in_stock</availability>
+<category code="7335">Бальзами для тварин</category>
+<picture>https://b2b.portal.dober-man.com.ua/gallery/product_gallery/d5402-1-6a8c2631360e0388597906.webp</picture>
+<name lang="ua">Кондиціонер для собак DerMagic Lemongrass Conditioner 105 г</name>
+<name lang="ru">Кондиционер для собак DerMagic Lemongrass Conditioner 105 г</name>
+<description lang="ua"><![CDATA[<p>Кондиціонер для собак DerMagic Lemongrass Conditioner 105 г.</p><p>Тип товару — купання.</p><p>Для собак.</p><p>Бренд — DerMagic.</p>]]></description>
+<description lang="ru"><![CDATA[<p>Кондиционер для собак DerMagic Lemongrass Conditioner 105 г.</p><p>Тип товара — купание.</p><p>Для собак.</p><p>Бренд — DerMagic.</p>]]></description>
+<attribute_set code="7335">Бальзами для тварин</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="usa">США</param>
+<param paramcode="width" name="Ширина"><![CDATA[50]]></param>
+<param paramcode="height" name="Висота"><![CDATA[190]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[50]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[250]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="barcodes" name="Штрих код"><![CDATA[690100954022]]></param>
+</offer>
+<offer id="DB00006435" available="true">
+<price>979.00</price>
+<availability>in_stock</availability>
+<category code="7334">Шампуні для тварин</category>
+<picture>https://b2b.portal.dober-man.com.ua/gallery/product_gallery/d4440-1-6a8c26824e006465402290.webp</picture>
+<name lang="ua">Шампунь для собак DerMagic Lemongrass Shampoo 105 г</name>
+<name lang="ru">Шампунь для собак DerMagic Lemongrass Shampoo 105 г</name>
+<description lang="ua"><![CDATA[<p>Шампунь для собак DerMagic Lemongrass Shampoo 105 г.</p><p>Тип товару — купання.</p><p>Для собак.</p><p>Бренд — DerMagic.</p>]]></description>
+<description lang="ru"><![CDATA[<p>Шампунь для собак DerMagic Lemongrass Shampoo 105 г.</p><p>Тип товара — купание.</p><p>Для собак.</p><p>Бренд — DerMagic.</p>]]></description>
+<attribute_set code="7334">Шампуні для тварин</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="usa">США</param>
+<param paramcode="width" name="Ширина"><![CDATA[50]]></param>
+<param paramcode="height" name="Висота"><![CDATA[190]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[50]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[300]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="barcodes" name="Штрих код"><![CDATA[690100044402]]></param>
+</offer>
+<offer id="DB00006438" available="true">
+<price>946.00</price>
+<availability>in_stock</availability>
+<category code="7334">Шампуні для тварин</category>
+<picture>https://b2b.portal.dober-man.com.ua/gallery/product_gallery/d4420-1-6a8c011d238f5582363478.webp</picture>
+<name lang="ua">Шампунь для собак DerMagic Peppermint and Tea Tree Oil Shampoo 105 г</name>
+<name lang="ru">Шампунь для собак DerMagic Peppermint and Tea Tree Oil Shampoo 105 г</name>
+<description lang="ua"><![CDATA[<p>Шампунь для собак DerMagic Peppermint and Tea Tree Oil Shampoo 105 г.</p><p>Тип товару — купання.</p><p>Для собак.</p><p>Бренд — DerMagic.</p>]]></description>
+<description lang="ru"><![CDATA[<p>Шампунь для собак DerMagic Peppermint and Tea Tree Oil Shampoo 105 г.</p><p>Тип товара — купание.</p><p>Для собак.</p><p>Бренд — DerMagic.</p>]]></description>
+<attribute_set code="7334">Шампуні для тварин</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="usa">США</param>
+<param paramcode="width" name="Ширина"><![CDATA[50]]></param>
+<param paramcode="height" name="Висота"><![CDATA[190]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[50]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[300]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="barcodes" name="Штрих код"><![CDATA[690100044204]]></param>
+</offer>
+<offer id="DB00006439" available="true">
+<price>2112.00</price>
+<availability>in_stock</availability>
+<category code="7334">Шампуні для тварин</category>
+<picture>https://b2b.portal.dober-man.com.ua/gallery/product_gallery/d3040-1-6a8c28162d01e454550198.webp</picture>
+<name lang="ua">Крем для собак DerMagic Restoration Creme 115 г</name>
+<name lang="ru">Крем для собак DerMagic Restoration Creme 115 г</name>
+<description lang="ua"><![CDATA[<p>Крем для собак DerMagic Restoration Creme 115 г.</p><p>Тип товару — засоби догляду.</p><p>Для собак.</p><p>Бренд — DerMagic.</p>]]></description>
+<description lang="ru"><![CDATA[<p>Крем для собак DerMagic Restoration Creme 115 г.</p><p>Тип товара — средства ухода.</p><p>Для собак.</p><p>Бренд — DerMagic.</p>]]></description>
+<attribute_set code="7334">Шампуні для тварин</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="usa">США</param>
+<param paramcode="width" name="Ширина"><![CDATA[50]]></param>
+<param paramcode="height" name="Висота"><![CDATA[190]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[50]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[300]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="barcodes" name="Штрих код"><![CDATA[690100030405]]></param>
+</offer>
+<offer id="DB00006440" available="true">
+<price>1529.00</price>
+<availability>in_stock</availability>
+<category code="7335">Бальзами для тварин</category>
+<picture>https://b2b.portal.dober-man.com.ua/gallery/product_gallery/d5401-1-6a8c273c7aa5a758865073.webp</picture>
+<name lang="ua">Кондиціонер для собак DerMagic Rosemary and Mint Conditioner 99 г</name>
+<name lang="ru">Кондиционер для собак DerMagic Rosemary and Mint Conditioner 99 г</name>
+<description lang="ua"><![CDATA[<p>Кондиціонер для собак DerMagic Rosemary and Mint Conditioner 99 г.</p><p>Тип товару — купання.</p><p>Для собак.</p><p>Бренд — DerMagic.</p>]]></description>
+<description lang="ru"><![CDATA[<p>Кондиционер для собак DerMagic Rosemary and Mint Conditioner 99 г.</p><p>Тип товара — купание.</p><p>Для собак.</p><p>Бренд — DerMagic.</p>]]></description>
+<attribute_set code="7335">Бальзами для тварин</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="usa">США</param>
+<param paramcode="width" name="Ширина"><![CDATA[50]]></param>
+<param paramcode="height" name="Висота"><![CDATA[190]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[50]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[250]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="barcodes" name="Штрих код"><![CDATA[690100954015]]></param>
+</offer>
+<offer id="DB00006441" available="true">
+<price>946.00</price>
+<availability>in_stock</availability>
+<category code="7334">Шампуні для тварин</category>
+<picture>https://b2b.portal.dober-man.com.ua/gallery/product_gallery/d4430-1-6a8c26ebb165f806095977.webp</picture>
+<name lang="ua">Шампунь для собак DerMagic Rosemary Lavender Shampoo 105 г</name>
+<name lang="ru">Шампунь для собак DerMagic Rosemary Lavender Shampoo 105 г</name>
+<description lang="ua"><![CDATA[<p>Шампунь для собак DerMagic Rosemary Lavender Shampoo 105 г.</p><p>Тип товару — купання.</p><p>Для собак.</p><p>Бренд — DerMagic.</p>]]></description>
+<description lang="ru"><![CDATA[<p>Шампунь для собак DerMagic Rosemary Lavender Shampoo 105 г.</p><p>Тип товара — купание.</p><p>Для собак.</p><p>Бренд — DerMagic.</p>]]></description>
+<attribute_set code="7334">Шампуні для тварин</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="usa">США</param>
+<param paramcode="width" name="Ширина"><![CDATA[50]]></param>
+<param paramcode="height" name="Висота"><![CDATA[190]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[50]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[300]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="barcodes" name="Штрих код"><![CDATA[690100044303]]></param>
+</offer>
+<offer id="DB00006443" available="true">
+<price>946.00</price>
+<availability>in_stock</availability>
+<category code="7334">Шампуні для тварин</category>
+<picture>https://b2b.portal.dober-man.com.ua/gallery/product_gallery/d4480-1-6a8c27628449f791024405.webp</picture>
+<name lang="ua">Шампунь для собак DerMagic Shampoo Bar Sensitive Skin Rosemary 105 г</name>
+<name lang="ru">Шампунь для собак DerMagic Shampoo Bar Sensitive Skin Rosemary 105 г</name>
+<description lang="ua"><![CDATA[<p>Шампунь для собак DerMagic Shampoo Bar Sensitive Skin Rosemary 105 г.</p><p>Тип товару — засоби догляду.</p><p>Для собак.</p><p>Бренд — DerMagic.</p>]]></description>
+<description lang="ru"><![CDATA[<p>Шампунь для собак DerMagic Shampoo Bar Sensitive Skin Rosemary 105 г.</p><p>Тип товара — средства ухода.</p><p>Для собак.</p><p>Бренд — DerMagic.</p>]]></description>
+<attribute_set code="7334">Шампуні для тварин</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="usa">США</param>
+<param paramcode="width" name="Ширина"><![CDATA[50]]></param>
+<param paramcode="height" name="Висота"><![CDATA[190]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[50]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[300]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="barcodes" name="Штрих код"><![CDATA[690100044808]]></param>
 </offer>
 <offer id="DB00006782" available="true">
 <price>587.00</price>
@@ -126917,30 +127285,6 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[7898574029243]]></param>
 </offer>
-<offer id="DB00007225" available="false">
-<price>631.00</price>
-<availability>out_of_stock</availability>
-<category code="7334">Шампуні для тварин</category>
-<picture>https://b2b.portal.dober-man.com.ua/gallery/product_gallery/chJYSdSIvV7YAg.webp</picture>
-<name lang="ua">Бустер для собак і котів Hydra Pet Spa Senses Invigorating Booster Bliss 50 мл</name>
-<name lang="ru">Бустер для собак и кошек Hydra Pet Spa Senses Invigorating Booster Bliss 50 мл</name>
-<description lang="ua"><![CDATA[<p>Hydra Pet Spa Senses Bliss Invigorating Booster призначений для використання як покращувальна добавка до кондиціонера Hydra Senses Bliss Conditioner. Bliss Invigorating Booster містить екстракт алое вера, який живить і зволожує шерсть. Почніть із шампуню для собак Hydra Senses і продовжуйте зволожуючою сироваткою Hydra Senses Bliss і одеколоном Hydra Senses Bliss.</p><p>Верхня нота: нектарин, персик, слива, кокос.</p><p>Середня нота: перець, орхідея, лілія, сандалове дерево, праліне.</p><p>Базові ноти: Дамаск, Ваніль, Біла Амбра, Мускус.</p><p><b>Застосування:</b></p><p>Налийте кондиціонер Hydra Bliss Conditioner у чашу для змішування Hydra, доки вона не заповниться приблизно наполовину (приблизно 20 грамів кондиціонера). Додайте Hydra Bliss Invigorating Booster (10-20 крапель) і ретельно перемішайте лопаткою, поки кондиціонер і бустер повністю не поєднаються. Нанесіть невелику кількість продукту між долонями та потріть долоні, щоб зігріти. Обережно помасажуйте шерсть і дайте ненадовго відпочити перед полосканням.</p>]]></description>
-<description lang="ru"><![CDATA[<p>Hydra Pet Spa Senses Bliss Invigorating Booster предназначен для использования как улучшающая добавка к кондиционеру Hydra Senses Bliss Conditioner. Bliss Invigorating Booster содержит экстракт алоэ вера, который питает и увлажняет шерсть. Начните с шампуня для собак Hydra Senses и продолжайте увлажняющей сывороткой Hydra Senses Bliss и одеколоном Hydra Senses Bliss.</p><p>Верхняя нота: нектарин, персик, слива, кокос.</p><p>Средняя нота: перец, орхидея, лилия, сандаловое дерево, пралине.</p><p>Базовые ноты: Дамаск, Ваниль, Белая Амбра, Мускус.</p><p><b>Применение:</b></p><p>Налейте кондиционер Hydra Bliss Conditioner в чашу для смешивания Hydra, пока она не заполнится примерно наполовину (примерно 20 граммов кондиционера). Добавьте Hydra Bliss Invigorating Booster (10-20 капель) и тщательно перемешайте лопаткой, пока кондиционер и бустер полностью не соединятся. Нанесите небольшое количество продукта между ладонями и потрите ладони, чтобы согреть. Осторожно помассируйте шерсть и дайте ненадолго отдохнуть перед ополаскиванием.</p>]]></description>
-<attribute_set code="7334">Шампуні для тварин</attribute_set>
-<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
-<param paramcode="country_of_origin" name="Країна-виробник" valuecode="bra">Бразилія</param>
-<param paramcode="1098" name="Об&apos;єм">50</param>
-<param paramcode="11416" name="Тип тварини" valuecode="94dc51e9793472b8d4e58c01de983aa9,698c6f19632b1577a1a0d8c4efe49bbd">для собак,для котів</param>
-<param paramcode="11418" name="Призначення" valuecode="d8ffbf4f8e5ab7b4d5b4992706a5bda9,d6ea9aa54b7a90d22f0a4be2abadca5c">зволожувальний,живильний</param>
-<param paramcode="2305" name="Вид упаковки" valuecode="6b4e21f65717ead1d368f85322c15aea">флакон</param>
-<param paramcode="width" name="Ширина"><![CDATA[50]]></param>
-<param paramcode="height" name="Висота"><![CDATA[190]]></param>
-<param paramcode="length" name="Глибина"><![CDATA[50]]></param>
-<param paramcode="weight" name="Вага"><![CDATA[300]]></param>
-<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
-<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
-<param paramcode="barcodes" name="Штрих код"><![CDATA[7898574026464]]></param>
-</offer>
 <offer id="DB00007229" available="true">
 <price>600.00</price>
 <availability>in_stock</availability>
@@ -127015,6 +127359,46 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[7898945056984]]></param>
 </offer>
+<offer id="DB00007273" available="true">
+<price>715.00</price>
+<availability>in_stock</availability>
+<category code="4854">Інструменти для догляду за тваринами</category>
+<picture>https://b2b.portal.dober-man.com.ua/gallery/product_gallery/650-0130-002-1-6b12ea3655769573060279.webp</picture>
+<name lang="ua">Щітка двостороння для собак і котів Inodorina Double Dog Brush L</name>
+<name lang="ru">Щетка двусторонняя для собак и кошек Inodorina Double Dog Brush L</name>
+<description lang="ua"><![CDATA[<p>Універсальна двостороння щітка для розплутування та розгладжування всіх типів шерсті, а також м'якого масажу шкіри. Країна-виробник: Італія.</p><p>Ця двостороння щітка ідеально підходить як для щоденного догляду за шерстю, так як завершальний етап після використання фурмінатора або пуходерки. Одна сторона – металеві зубці з кульками на кінчиках, друга сторона – густа пластикова щетина.</p><p>Розчешіть шерсть від голови до хвоста стороною з металевими зубцями, щоб видалити бруд і лупу, помасажувати шкіру і забезпечити приплив крові до волосяних цибулин. Потім розгладьте шерсть щіткою зі щетиною.</p><p><b>Розміри щіток (робочої поверхні):</b></p><p>Маленька - 9 см * 6 см.</p><p>Велика - 11 см * 7,5 см.</p><p>Довжина металевих зубців – близько 2 см.</p>]]></description>
+<description lang="ru"><![CDATA[<p>Универсальная двусторонняя щетка для распутывания и разглаживания всех типов шерсти, а также мягкого массажа кожи. Страна-производитель: Италия.</p><p>Эта двусторонняя щетка идеально подходит как для ежедневного ухода за шерстью, так и как завершающий этап после использования фурминатора или пуходерки. Одна сторона – металлические зубцы с шариками на кончиках, другая сторона – густая пластиковая щетина.</p><p>Расчешите шерсть от головы до хвоста стороной с металлическими зубцами, чтобы удалить грязь и перхоть, помассировать кожу и обеспечить приток крови к волосяным луковицам. Затем разгладьте шерсть щеткой со щетиной.</p><p><b>Размеры щеток (рабочей поверхности):</b></p><p>Маленькая - 9 см * 6 см.</p><p>Большая - 11 см * 7,5 см.</p><p>Длина металлических зубцов – около 2 см.</p>]]></description>
+<attribute_set code="4854">Інструменти для догляду за тваринами</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="ita">Італія</param>
+<param paramcode="width" name="Ширина"><![CDATA[170]]></param>
+<param paramcode="height" name="Висота"><![CDATA[98]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[120]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[200]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="barcodes" name="Штрих код"><![CDATA[8031398125350]]></param>
+</offer>
+<offer id="DB00007274" available="true">
+<price>576.00</price>
+<availability>in_stock</availability>
+<category code="4854">Інструменти для догляду за тваринами</category>
+<picture>https://b2b.portal.dober-man.com.ua/gallery/product_gallery/650-0130-001-1-6b12e7a27601e173239310.webp</picture>
+<name lang="ua">Щітка двостороння для собак і котів Inodorina Double Dog Brush S</name>
+<name lang="ru">Щетка двусторонняя для собак и кошек Inodorina Double Dog Brush S</name>
+<description lang="ua"><![CDATA[<p>Універсальна двостороння щітка для розплутування та розгладжування всіх типів шерсті, а також м'якого масажу шкіри. Країна-виробник: Італія.</p><p>Ця двостороння щітка ідеально підходить як для щоденного догляду за шерстю, так як завершальний етап після використання фурмінатора або пуходерки. Одна сторона – металеві зубці з кульками на кінчиках, друга сторона – густа пластикова щетина.</p><p>Розчешіть шерсть від голови до хвоста стороною з металевими зубцями, щоб видалити бруд і лупу, помасажувати шкіру і забезпечити приплив крові до волосяних цибулин. Потім розгладьте шерсть щіткою зі щетиною.</p><p><b>Розміри щіток (робочої поверхні):</b></p><p>Маленька - 9 см * 6 см.</p><p>Велика - 11 см * 7,5 см.</p><p>Довжина металевих зубців – близько 2 см.</p>]]></description>
+<description lang="ru"><![CDATA[<p>Универсальная двусторонняя щетка для распутывания и разглаживания всех типов шерсти, а также мягкого массажа кожи. Страна-производитель: Италия.</p><p>Эта двусторонняя щетка идеально подходит как для ежедневного ухода за шерстью, так и как завершающий этап после использования фурминатора или пуходерки. Одна сторона – металлические зубцы с шариками на кончиках, другая сторона – густая пластиковая щетина.</p><p>Расчешите шерсть от головы до хвоста стороной с металлическими зубцами, чтобы удалить грязь и перхоть, помассировать кожу и обеспечить приток крови к волосяным луковицам. Затем разгладьте шерсть щеткой со щетиной.</p><p><b>Размеры щеток (рабочей поверхности):</b></p><p>Маленькая - 9 см * 6 см.</p><p>Большая - 11 см * 7,5 см.</p><p>Длина металлических зубцов – около 2 см.</p>]]></description>
+<attribute_set code="4854">Інструменти для догляду за тваринами</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="ita">Італія</param>
+<param paramcode="width" name="Ширина"><![CDATA[170]]></param>
+<param paramcode="height" name="Висота"><![CDATA[98]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[120]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[200]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="barcodes" name="Штрих код"><![CDATA[8031398125367]]></param>
+</offer>
 <offer id="DB00007307" available="true">
 <price>2659.00</price>
 <availability>in_stock</availability>
@@ -127058,6 +127442,291 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[8031398252742]]></param>
+</offer>
+<offer id="DB00007337" available="true">
+<price>578.00</price>
+<availability>in_stock</availability>
+<category code="7335">Бальзами для тварин</category>
+<picture>https://b2b.portal.dober-man.com.ua/gallery/product_gallery/34p5SGcL90kmQ.webp</picture>
+<name lang="ua">Кондиціонер з олією жожоба для собак Inodorina Rituals Balsam 250 мл</name>
+<name lang="ru">Кондиционер с маслом жожоба для собак Inodorina Rituals Balsam 250 мл</name>
+<description lang="ua"><![CDATA[<p>Inodorina Кондиціонер для розплутування шерсті у собак з олією жожоба 250мл.</p><p>Кондиціонер створений на основі натуральних екстрактів підходить для всіх порід собак. Хміль робить шерсть еластичною , а олія жожоба знімає подразнення і свербіж шкіри.</p><p>Завдяки УФ-фільтру запобігає негативному впливу ультрафіолетових променів. Без парабенів.</p><p><b>Поради щодо використання:</b></p><p>Нанесіть шампунь на шерсть, попередньо змочену теплою водою (25 °). Рівномірно помасажуйте всю шерсть до утворення піни, потім змийте чистою водою.</p><p>Склад: Aqua, Cetearyl Alcohol,Distearoylethyl Hydroxyethylmonium Methosulfate,Cetrimonium Chloride, Parfum,Simmondsia Chinensis Seed Oil,Humulus Lupulus Extract, Panthenol, Propylene Glycol, Benzophenone-4,Tocopheryl Acetate, Triethanolamine, Solodium Benzoale, Methylisothiazolinone, Phenoxyethanol.</p>]]></description>
+<description lang="ru"><![CDATA[<p>Inodorina Кондиционер для распутывания шерсти у собак с маслом жожоба 250мл.</p><p>Кондиционер, созданный на основе натуральных экстрактов, подходит для всех пород собак. Хмель делает шерсть эластичной, а масло жожоба снимает раздражение и зуд кожи.</p><p>Благодаря УФ-фильтру предотвращает негативное влияние ультрафиолетовых лучей. Без парабенов.</p><p><b>Советы по использованию:</b></p><p>Нанесите шампунь на шерсть, предварительно смоченную теплой водой (25 °). Равномерно помассируйте всю шерсть до образования пены, затем смойте чистой водой.</p><p>Состав: Aqua, Cetearyl Alcohol,Distearoylethyl Hydroxyethylmonium Methosulfate,Cetrimonium Chloride, Parfum,Simmondsia Chinensis Seed Oil,Humulus Lupulus Extract, Panthenol, Propylene Glycol, Benzophenone-4,Tocopheryl Acetate, Triethanolamine, Solodium Benzoale, Methylisothiazolinone, Phenoxyethanol.</p>]]></description>
+<attribute_set code="7335">Бальзами для тварин</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="ita">Італія</param>
+<param paramcode="width" name="Ширина"><![CDATA[50]]></param>
+<param paramcode="height" name="Висота"><![CDATA[190]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[50]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[250]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="barcodes" name="Штрих код"><![CDATA[8031398125244]]></param>
+</offer>
+<offer id="DB00007338" available="true">
+<price>617.00</price>
+<availability>in_stock</availability>
+<category code="7360">Ветпрепарати для тварин</category>
+<picture>https://b2b.portal.dober-man.com.ua/gallery/product_gallery/zobrazhennya-2026-12-04-183033223-6b12eaabb4700130275287.webp</picture>
+<name lang="ua">Лосьйон для собак і котів Inodorina Rituals Ear Lotion 100 мл</name>
+<name lang="ru">Лосьон для собак и кошек Inodorina Rituals Ear Lotion 100 мл</name>
+<description lang="ua"><![CDATA[<p>Лосьйон для очищення вух котів та собак з маслом чайного дерева та мигдалю Inodorina Lozione Green Orecchie 100 мл.</p><p>Лосьйон з унікальним поєднанням активних інгредієнтів для глибоко очищення вушок. Лосьйон містить масло чайного дерева, яке відоме завдяки своїм природним антибактеріальним властивостям та мигдальне масло, котре відоме своїми протизапальними, регенеруючими і тонізуючими.</p><p>Властивостями.</p><p><b>Спосіб використання:</b></p><p><b>нанесіть невелику кількість рідини на чистий тампон/бинт/марлю</b></p><p><b>обережно очистьте вушко</b></p><p><b>використовуйте чистий тампон/бинт/марлю для кожного вушка новий</b></p><p>Склад: олія солодкого мигдалю, сафлорова олія, олія чайного дерева.</p><p><b>Застереженя:</b></p><p><b>Перед застосування потрусіть балончик</b></p><p><b>не наносьте на пошкоджену або роздратовану шкіру</b></p><p><b>тільки для зовнішнього використання</b></p><p>Зберігати в недоступному для дітей місці.</p>]]></description>
+<description lang="ru"><![CDATA[<p>Лосьон для очищения ушей кошек и собак с маслом чайного дерева и миндаля Inodorina Lozione Green Orecchie 100 мл.</p><p>Лосьон с уникальным сочетанием активных ингредиентов для глубокого очищения ушек. Лосьон содержит масло чайного дерева, которое известно своими природными антибактериальными свойствами, и миндальное масло, которое известно своими противовоспалительными, регенерирующими и тонизирующими.</p><p>Свойствами.</p><p><b>Способ использования:</b></p><p><b>нанесите небольшое количество жидкости на чистый тампон/бинт/марлю</b></p><p><b>осторожно очистите ушко</b></p><p><b>используйте новый чистый тампон/бинт/марлю для каждого ушка</b></p><p>Состав: масло сладкого миндаля, сафлоровое масло, масло чайного дерева.</p><p><b>Предостережения:</b></p><p><b>Перед применением встряхните баллончик</b></p><p><b>не наносите на поврежденную или раздраженную кожу</b></p><p><b>только для наружного использования</b></p><p>Хранить в недоступном для детей месте.</p>]]></description>
+<attribute_set code="7360">Ветпрепарати для тварин</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="ita">Італія</param>
+<param paramcode="width" name="Ширина"><![CDATA[52]]></param>
+<param paramcode="height" name="Висота"><![CDATA[160]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[52]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[125]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="barcodes" name="Штрих код"><![CDATA[8031398252711]]></param>
+</offer>
+<offer id="DB00007340" available="true">
+<price>499.00</price>
+<availability>in_stock</availability>
+<category code="7334">Шампуні для тварин</category>
+<picture>https://b2b.portal.dober-man.com.ua/gallery/product_gallery/26cuvTtmB3WA.webp</picture>
+<name lang="ua">Шампунь для собак Inodorina Rituals Shampoo all breeds 250 мл</name>
+<name lang="ru">Шампунь для собак Inodorina Rituals Shampoo all breeds 250 мл</name>
+<description lang="ua"><![CDATA[<p>Inodorina Шампунь для всіх порід собак із екстрактом чебрецю та ефірними оліями 250 мл.</p><p>Шампунь створений на основі натуральних екстрактів підходить для всіх порід собак. Завдяки комбінованій дії екстракту чебрецю та ефірної олії Maleleuca, а також його особливого свіжого аромату, він ретельно очищає шерсть,маючи оздоровлюючу дію. Завдяки УФ-фільтру запобігає негативному впливу ультрафіолетових променів. Без парабенів.</p><p><b>Поради щодо використання:</b></p><p>Нанесіть шампунь на шерсть, попередньо змочену теплою водою (25 °). Рівномірно помасажуйте всю шерсть до утворення піни, потім змийте чистою водою.</p><p>Склад: Aqua,Sodium Laureth Sulfate,Cocamidopropyl Betaine,Cocamide DEA,Sodium Chloride,Disodium Laureth Sulfosuccinate,Parfum,Glycerin,Maleleuca Alternifolia ( Tea Tree) Leaf Oil,Thymus Vulgaris Flower\Leaf Extract, Glycol,PEG-200 Hydrogenated Glyceryl Palmate,Benzophenone-4,PEG-7 Glyceryl Cocoate,Polyquaternium-10,Tetrasodium EDTA,Sodium Benzoate,Methylisothiazolinone,Phenoxyethanol,Aroma, CI 42090, CI 19140.</p>]]></description>
+<description lang="ru"><![CDATA[<p>Inodorina Шампунь для всех пород собак с экстрактом чабреца и эфирными маслами 250 мл.</p><p>Шампунь, созданный на основе натуральных экстрактов, подходит для всех пород собак. Благодаря комбинированному действию экстракта чабреца и эфирного масла Maleleuca, а также его особому свежему аромату, он тщательно очищает шерсть, оказывая оздоравливающее действие. Благодаря УФ-фильтру предотвращает негативное влияние ультрафиолетовых лучей. Без парабенов.</p><p><b>Советы по использованию:</b></p><p>Нанесите шампунь на шерсть, предварительно смоченную теплой водой (25 °). Равномерно помассируйте всю шерсть до образования пены, затем смойте чистой водой.</p><p>Состав: Aqua,Sodium Laureth Sulfate,Cocamidopropyl Betaine,Cocamide DEA,Sodium Chloride,Disodium Laureth Sulfosuccinate,Parfum,Glycerin,Maleleuca Alternifolia ( Tea Tree) Leaf Oil,Thymus Vulgaris Flower\Leaf Extract, Glycol,PEG-200 Hydrogenated Glyceryl Palmate,Benzophenone-4,PEG-7 Glyceryl Cocoate,Polyquaternium-10,Tetrasodium EDTA,Sodium Benzoate,Methylisothiazolinone,Phenoxyethanol,Aroma, CI 42090, CI 19140.</p>]]></description>
+<attribute_set code="7334">Шампуні для тварин</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="ita">Італія</param>
+<param paramcode="width" name="Ширина"><![CDATA[50]]></param>
+<param paramcode="height" name="Висота"><![CDATA[190]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[50]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[300]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="barcodes" name="Штрих код"><![CDATA[8031398125190]]></param>
+</offer>
+<offer id="DB00007341" available="true">
+<price>588.00</price>
+<availability>in_stock</availability>
+<category code="7334">Шампуні для тварин</category>
+<picture>https://b2b.portal.dober-man.com.ua/gallery/product_gallery/brCVUdoKcPElQ.webp</picture>
+<name lang="ua">Шампунь-кондиціонер для собак Inodorina Rituals Shampoo and Conditioner 2 in 1 250 мл</name>
+<name lang="ru">Шампунь-кондиционер для собак Inodorina Rituals Shampoo and Conditioner 2 in 1 250 мл</name>
+<description lang="ua"><![CDATA[<p>Inodorina Шампунь бальзам 2 в 1 для собак 250 мл.</p><p>Шампунь 2в1 ретельно очищує шерсть, роблячи її м’якою та легкою для розчісування. Екстракт ромашки відновлює структуру шерсті, надаючи їй яскравості та життєвої сили. Шампунь-кондиціонер створений на основі натуральних екстрактів. Завдяки УФ-фільтру запобігає негативному впливу ультрафіолетових променів. Без парабенів.</p><p><b>Поради щодо використання:</b></p><p>Нанесіть шампунь на шерсть, попередньо змочену теплою водою (25 °).</p><p>Рівномірно помасажуйте всю шерсть до утворення піни, потім змийте чистою водою.</p><p>Склад: Aqua,Sodium Laureth Sulfate,Cocamidopropyl Betaine,Cocamide DEA, Glycerin,Sodium Lauroyl Glutamate, Sodium Chloride, PEG-200 Hydrogenated Glyceryl Palmate, Disodium Laureth Sulfosuccinate, Parfum, Styrene\Acrylates Copolymer,PEG-7 Glyceryl Cocoate, Polyquaternium-10, Chamomilla Recutita Flower Extract, Tetrasodium EDTA, Benzophenone-4,Sodium Benzoate, Potassium Sorbate, Methylisothiazolinone, Phenoxyethanol,Hexyl Cinnamal.</p>]]></description>
+<description lang="ru"><![CDATA[<p>Inodorina Шампунь-бальзам 2 в 1 для собак 250 мл.</p><p>Шампунь 2в1 тщательно очищает шерсть, делая ее мягкой и легкой для расчесывания. Экстракт ромашки восстанавливает структуру шерсти, придавая ей яркость и жизненную силу. Шампунь-кондиционер создан на основе натуральных экстрактов. Благодаря УФ-фильтру предотвращает негативное влияние ультрафиолетовых лучей. Без парабенов.</p><p><b>Советы по использованию:</b></p><p>Нанесите шампунь на шерсть, предварительно смоченную теплой водой (25 °).</p><p>Равномерно помассируйте всю шерсть до образования пены, затем смойте чистой водой.</p><p>Состав: Aqua,Sodium Laureth Sulfate,Cocamidopropyl Betaine,Cocamide DEA, Glycerin,Sodium Lauroyl Glutamate, Sodium Chloride, PEG-200 Hydrogenated Glyceryl Palmate, Disodium Laureth Sulfosuccinate, Parfum, Styrene\Acrylates Copolymer,PEG-7 Glyceryl Cocoate, Polyquaternium-10, Chamomilla Recutita Flower Extract, Tetrasodium EDTA, Benzophenone-4,Sodium Benzoate, Potassium Sorbate, Methylisothiazolinone, Phenoxyethanol,Hexyl Cinnamal.</p>]]></description>
+<attribute_set code="7334">Шампуні для тварин</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="ita">Італія</param>
+<param paramcode="width" name="Ширина"><![CDATA[50]]></param>
+<param paramcode="height" name="Висота"><![CDATA[190]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[50]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[300]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="barcodes" name="Штрих код"><![CDATA[8031398128054]]></param>
+</offer>
+<offer id="DB00007343" available="true">
+<price>499.00</price>
+<availability>in_stock</availability>
+<category code="7334">Шампуні для тварин</category>
+<picture>https://b2b.portal.dober-man.com.ua/gallery/product_gallery/yHbZWBpJ0FSKiw.webp</picture>
+<name lang="ua">Шампунь для собак Inodorina Rituals Shampoo Puppy 250 мл</name>
+<name lang="ru">Шампунь для собак Inodorina Rituals Shampoo Puppy 250 мл</name>
+<description lang="ua"><![CDATA[<p>Шампунь для цуценят з медом, ромашкою та гліцерином Inodorina Dog Shampooing Cuccioli 250 мл.</p><p>Шампунь підходить для цуценят та для собак із пошкодженою шерстю та чутливою ​​шкірою. Завдяки меду та екстракту ромашки має розслаблюючу та заспокійливу дію.</p><p>Завдяки УФ-фільтру запобігає негативному впливу ультрафіолетових променів. Без парабенів.</p><p><b>Поради щодо використання:</b></p><p>Нанесіть шампунь на шерсть, попередньо змочену теплою водою (25 °). Рівномірно помасажуйте всю шерсть до утворення піни, потім змийте чистою водою.</p><p>Склад: Aqua,Sodium Laureth Sulfate,Cocamidopropyl Betaine,Cocamide DEA,Sodium Chloride,Disodium Laureth Sulfosuccinate,Parfum,Glycerin,Propylene Glycol,PEG-200 Hydrogenated Glyceryl Palmate,Chamomilla Recutita Flower Extract,Mel Extract,Benzophenone-4,PEG-7 Glyceryl Cocoate,Polyquaternium-10,Tetrasodium EDTA,Sodium Benzoate,Methylisothiazolinone,Phenoxyethanol,Hexyl Cinnamal CI 19140.</p>]]></description>
+<description lang="ru"><![CDATA[<p>Шампунь для щенков с медом, ромашкой и глицерином Inodorina Dog Shampooing Cuccioli 250 мл.</p><p>Шампунь подходит для щенков и для собак с поврежденной шерстью и чувствительной кожей. Благодаря меду и экстракту ромашки обладает расслабляющим и успокаивающим действием.</p><p>Благодаря УФ-фильтру предотвращает негативное влияние ультрафиолетовых лучей. Без парабенов.</p><p><b>Советы по использованию:</b></p><p>Нанесите шампунь на шерсть, предварительно смоченную теплой водой (25 °). Равномерно помассируйте всю шерсть до образования пены, затем смойте чистой водой.</p><p>Состав: Aqua,Sodium Laureth Sulfate,Cocamidopropyl Betaine,Cocamide DEA,Sodium Chloride,Disodium Laureth Sulfosuccinate,Parfum,Glycerin,Propylene Glycol,PEG-200 Hydrogenated Glyceryl Palmate,Chamomilla Recutita Flower Extract,Mel Extract,Benzophenone-4,PEG-7 Glyceryl Cocoate,Polyquaternium-10,Tetrasodium EDTA,Sodium Benzoate,Methylisothiazolinone,Phenoxyethanol,Hexyl Cinnamal CI 19140.</p>]]></description>
+<attribute_set code="7334">Шампуні для тварин</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="ita">Італія</param>
+<param paramcode="width" name="Ширина"><![CDATA[50]]></param>
+<param paramcode="height" name="Висота"><![CDATA[190]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[50]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[300]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="barcodes" name="Штрих код"><![CDATA[8031398125213]]></param>
+</offer>
+<offer id="DB00007344" available="true">
+<price>499.00</price>
+<availability>in_stock</availability>
+<category code="7334">Шампуні для тварин</category>
+<picture>https://b2b.portal.dober-man.com.ua/gallery/product_gallery/8CR0sedZRBmjg.webp</picture>
+<name lang="ua">Шампунь з олією дерева Нім для собак Inodorina Rituals Shampoo Shield 250 мл</name>
+<name lang="ru">Шампунь с маслом дерева Ним для собак Inodorina Rituals Shampoo Shield 250 мл</name>
+<description lang="ua"><![CDATA[<p>Inodorina шампунь для собак всіх порід з олією німу 250 мл.</p><p>Шампунь створений на основі натуральних екстрактів. Шампунь з олією німу є дієвимприродним засобом протидії паразитам і комахам на собаці. Шампунь глибоко очищає, надаючи блиску, життєвої сили та захисту шерсті вашої собаки. Завдяки УФ-фільтру запобігає негативному впливу ультрафіолетових променів. Без парабенів.</p><p><b>Поради щодо використання:</b></p><p>Нанесіть шампунь на шерсть, попередньо змочену теплою водою (25 °). Рівномірно помасажуйте всю шерсть до утворення піни, потім змийте чистою водою.</p><p>Склад: Aqua,Sodium Laureth Sulfate,Cocamidopropyl Betaine,Cocamide DEA,Sodium Chloride,Disodium Laureth Sulfosuccinate,Parfum,Glycerin,Propylene Glycol,PEG-200 Hydrogenated Glyceryl Palmate, Calendula Officinalis Flower Extract, Hydrolyzed Wheat Protein,Benzophenone-4,PEG-7 Glyceryl Cocoate,Polyquaternium-10,Tetrasodium EDTA,Sodium Benzoate,Methylisothiazolinone,Phenoxyethanol, CI 14700, CI 60730.</p>]]></description>
+<description lang="ru"><![CDATA[<p>Inodorina шампунь для собак всех пород с маслом нима 250 мл.</p><p>Шампунь создан на основе натуральных экстрактов. Шампунь с маслом нима является действенным природным средством противодействия паразитам и насекомым на собаке. Шампунь глубоко очищает, придавая блеск, жизненную силу и защиту шерсти вашей собаки. Благодаря УФ-фильтру предотвращает негативное влияние ультрафиолетовых лучей. Без парабенов.</p><p><b>Советы по использованию:</b></p><p>Нанесите шампунь на шерсть, предварительно смоченную теплой водой (25 °). Равномерно помассируйте всю шерсть до образования пены, затем смойте чистой водой.</p><p>Состав: Aqua,Sodium Laureth Sulfate,Cocamidopropyl Betaine,Cocamide DEA,Sodium Chloride,Disodium Laureth Sulfosuccinate,Parfum,Glycerin,Propylene Glycol,PEG-200 Hydrogenated Glyceryl Palmate, Calendula Officinalis Flower Extract, Hydrolyzed Wheat Protein,Benzophenone-4,PEG-7 Glyceryl Cocoate,Polyquaternium-10,Tetrasodium EDTA,Sodium Benzoate,Methylisothiazolinone,Phenoxyethanol, CI 14700, CI 60730.</p>]]></description>
+<attribute_set code="7334">Шампуні для тварин</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="ita">Італія</param>
+<param paramcode="width" name="Ширина"><![CDATA[50]]></param>
+<param paramcode="height" name="Висота"><![CDATA[190]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[50]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[300]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="barcodes" name="Штрих код"><![CDATA[8031398128047]]></param>
+</offer>
+<offer id="DB00007345" available="true">
+<price>499.00</price>
+<availability>in_stock</availability>
+<category code="7334">Шампуні для тварин</category>
+<picture>https://b2b.portal.dober-man.com.ua/gallery/product_gallery/yvgRGd243izaAg.webp</picture>
+<name lang="ua">Шампунь для собак Inodorina Rituals Shampoo Short Coat 250 мл</name>
+<name lang="ru">Шампунь для собак Inodorina Rituals Shampoo Short Coat 250 мл</name>
+<description lang="ua"><![CDATA[<p>Шампунь для короткошерстних собак із календулою та паростками пшениці Inodorina Dog Shampooing Сorto 250 мл.</p><p>Шампунь створений на основі натуральних екстрактів. Екстракт календули та паростки пшениці забезпечують надійний захист шкіри та роблять шерсть м`якою. Завдяки УФ-фільтру запобігає негативному впливу ультрафіолетових променів. Без парабенів.</p><p><b>Поради щодо використання:</b></p><p>Нанесіть шампунь на шерсть, попередньо змочену теплою водою (25 °). Рівномірно помасажуйте всю шерсть до утворення піни, потім змийте чистою водою.</p><p>Склад: Aqua,Sodium Laureth Sulfate,Cocamidopropyl Betaine,Cocamide DEA,Sodium Chloride,Disodium Laureth Sulfosuccinate,Parfum,Glycerin,Propylene Glycol,PEG-200 Hydrogenated Glyceryl Palmate, Calendula Officinalis Flower Extract, Hydrolyzed Wheat Protein,Benzophenone-4,PEG-7 Glyceryl Cocoate,Polyquaternium-10,Tetrasodium EDTA,Sodium Benzoate,Methylisothiazolinone,Phenoxyethanol, CI 14700, CI 60730.</p>]]></description>
+<description lang="ru"><![CDATA[<p>Шампунь для короткошерстных собак с календулой и ростками пшеницы Inodorina Dog Shampooing Сorto 250 мл.</p><p>Шампунь создан на основе натуральных экстрактов. Экстракт календулы и ростки пшеницы обеспечивают надежную защиту кожи и делают шерсть мягкой. Благодаря УФ-фильтру предотвращает негативное влияние ультрафиолетовых лучей. Без парабенов.</p><p><b>Советы по использованию:</b></p><p>Нанесите шампунь на шерсть, предварительно смоченную теплой водой (25 °). Равномерно помассируйте всю шерсть до образования пены, затем смойте чистой водой.</p><p>Состав: Aqua,Sodium Laureth Sulfate,Cocamidopropyl Betaine,Cocamide DEA,Sodium Chloride,Disodium Laureth Sulfosuccinate,Parfum,Glycerin,Propylene Glycol,PEG-200 Hydrogenated Glyceryl Palmate, Calendula Officinalis Flower Extract, Hydrolyzed Wheat Protein,Benzophenone-4,PEG-7 Glyceryl Cocoate,Polyquaternium-10,Tetrasodium EDTA,Sodium Benzoate,Methylisothiazolinone,Phenoxyethanol, CI 14700, CI 60730.</p>]]></description>
+<attribute_set code="7334">Шампуні для тварин</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="ita">Італія</param>
+<param paramcode="width" name="Ширина"><![CDATA[50]]></param>
+<param paramcode="height" name="Висота"><![CDATA[190]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[50]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[300]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="barcodes" name="Штрих код"><![CDATA[8031398125206]]></param>
+</offer>
+<offer id="DB00007347" available="true">
+<price>557.00</price>
+<availability>in_stock</availability>
+<category code="7334">Шампуні для тварин</category>
+<picture>https://b2b.portal.dober-man.com.ua/gallery/product_gallery/J7oUOR3kdvVQhg.webp</picture>
+<name lang="ua">Шампунь для собак Inodorina Rituals Shampoo With Chlorhexidine 250 мл</name>
+<name lang="ru">Шампунь для собак Inodorina Rituals Shampoo With Chlorhexidine 250 мл</name>
+<description lang="ua"><![CDATA[<p>Inodorina шампунь для собак всіх порід з хлоргексидином 250 мл.</p><p>Шампунь з хлоргексидином - дезінфікуючий і очищаючий засіб зі збалансованою формулою для всіх типів шерсті. Гліцерин надає шерсті вашої собаки яскравості, життєву силу та захист. Завдяки УФ-фільтру запобігає негативному впливу ультрафіолетових променів. Без парабенів.</p><p><b>Поради щодо використання:</b></p><p>Нанесіть шампунь на шерсть, попередньо змочену теплою водою (25 °). Рівномірно помасажуйте всю шерсть до утворення піни, потім змийте чистою водою.</p><p>Склад: Aqua,Sodium Laureth Sulfate,Cocamidopropyl Betaine,Cocamide DEA, PEG-200 Hydrogenated Glyceryl Palmate, Sodium Chloride, Chlorexidine Digluconate, Disodium Laureth Sulfosuccinate, Parfum, Glycerin, PEG-7 Glyceryl Cocoate, Polyquaternium-10, Tetrasodium EDTA, Benzophenone-4, Sodium Benzoate, Methylisothiazolinone, Phenoxyethanol, Butylphenyl, Methylpropional, Benzyl Salicylate, Alpha-Isomethyl Lonone. Cl 42090.</p>]]></description>
+<description lang="ru"><![CDATA[<p>Inodorina шампунь для собак всех пород с хлоргексидином 250 мл.</p><p>Шампунь с хлоргексидином — дезинфицирующее и очищающее средство со сбалансированной формулой для всех типов шерсти. Глицерин придает шерсти вашей собаки яркость, жизненную силу и защиту. Благодаря УФ-фильтру предотвращает негативное влияние ультрафиолетовых лучей. Без парабенов.</p><p><b>Советы по использованию:</b></p><p>Нанесите шампунь на шерсть, предварительно смоченную теплой водой (25 °). Равномерно помассируйте всю шерсть до образования пены, затем смойте чистой водой.</p><p>Состав: Aqua,Sodium Laureth Sulfate,Cocamidopropyl Betaine,Cocamide DEA, PEG-200 Hydrogenated Glyceryl Palmate, Sodium Chloride, Chlorexidine Digluconate, Disodium Laureth Sulfosuccinate, Parfum, Glycerin, PEG-7 Glyceryl Cocoate, Polyquaternium-10, Tetrasodium EDTA, Benzophenone-4, Sodium Benzoate, Methylisothiazolinone, Phenoxyethanol, Butylphenyl, Methylpropional, Benzyl Salicylate, Alpha-Isomethyl Lonone. Cl 42090.</p>]]></description>
+<attribute_set code="7334">Шампуні для тварин</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="ita">Італія</param>
+<param paramcode="width" name="Ширина"><![CDATA[50]]></param>
+<param paramcode="height" name="Висота"><![CDATA[190]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[50]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[300]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="barcodes" name="Штрих код"><![CDATA[8031398128030]]></param>
+</offer>
+<offer id="DB00007362" available="true">
+<price>540.00</price>
+<availability>in_stock</availability>
+<category code="2416">Засоби для миття підлоги</category>
+<picture>https://b2b.portal.dober-man.com.ua/gallery/product_gallery/zobrazhennya-2026-12-04-190950092-6b12f3e010916476758323.webp</picture>
+<name lang="ua">Засіб для чищення поверхонь Inodorina Spray Multiuso 500 мл</name>
+<name lang="ru">Средство для чистки поверхностей Inodorina Spray Multiuso 500 мл</name>
+<description lang="ua"><![CDATA[<p>Inodorina — це універсальний засіб, створений для ідеальної чистоти в домі, де живуть домашні улюбленці. Його унікальна формула не лише ефективно очищає, прибирає неприємні запахи, але й піклується про здоров’я тварин та екологію. Засіб підходить для будь-яких поверхонь, що миються, і не потребує змивання.</p><p>Чому варто обрати Inodorina?</p><p>Безпека для ваших улюбленців: Делікатний склад засобу розроблено з урахуванням чутливого нюху тварин, тому він не подразнює їхні дихальні шляхи та є абсолютно безпечним. Ідеально підходить для чищення кліток гризунів, птахів, лотків, вольєрів, а також будь-яких твердих поверхонь, де буває ваш улюбленець.</p><p>Екологічна відповідальність: Ми використовуємо поверхнево-активні речовини (ПАР) рослинного походження, які швидко біорозкладаються, не завдаючи шкоди навколишньому середовищу. Це підтверджено відповідністю Регламенту (ЄС) № 648/2004 — найсуворішим європейським стандартам якості та безпеки.</p><p>Висока ефективність: Засіб легко справляється з брудом і плямами, залишаючи після себе приємний, свіжий аромат. Більше не потрібно витрачати час на змивання — просто розпиліть і витріть.</p><p>Простота використання: Засіб готовий до застосування. Просто нанесіть його на поверхню, залиште на кілька хвилин для стійких забруднень, а потім витріть вологою ганчіркою.</p><p><b>Склад та безпека</b></p><p>Склад продукту відповідає Регламенту (ЄС) № 648/2004, що є гарантією його якості та безпеки.</p>]]></description>
+<description lang="ru"><![CDATA[<p>Inodorina — это универсальное средство, созданное для идеальной чистоты в доме, где живут домашние любимцы. Его уникальная формула не только эффективно очищает, убирает неприятные запахи, но и заботится о здоровье животных и экологии. Средство подходит для любых моющихся поверхностей и не требует смывания.</p><p>Почему стоит выбрать Inodorina?</p><p>Безопасность для ваших любимцев: Деликатный состав средства разработан с учетом чувствительного обоняния животных, поэтому он не раздражает их дыхательные пути и является абсолютно безопасным. Идеально подходит для чистки клеток грызунов, птиц, лотков, вольеров, а также любых твердых поверхностей, где бывает ваш любимец.</p><p>Экологическая ответственность: Мы используем поверхностно-активные вещества (ПАВ) растительного происхождения, которые быстро биоразлагаются, не нанося вреда окружающей среде. Это подтверждено соответствием Регламенту (ЕС) № 648/2004 — строжайшим европейским стандартам качества и безопасности.</p><p>Высокая эффективность: Средство легко справляется с грязью и пятнами, оставляя после себя приятный свежий аромат. Больше не нужно тратить время на смывание — просто распылите и вытрите.</p><p>Простота использования: Средство готово к применению. Просто нанесите его на поверхность, оставьте на несколько минут для стойких загрязнений, а затем протрите влажной тряпкой.</p>]]></description>
+<attribute_set code="2416">Засоби для миття підлоги</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="ita">Італія</param>
+<param paramcode="width" name="Ширина"><![CDATA[95]]></param>
+<param paramcode="height" name="Висота"><![CDATA[255]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[78]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[1080]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="barcodes" name="Штрих код"><![CDATA[8031398253893]]></param>
+</offer>
+<offer id="DB00007610" available="true">
+<price>400.00</price>
+<availability>in_stock</availability>
+<category code="7933">Ласощі для собак</category>
+<picture>https://b2b.portal.dober-man.com.ua/gallery/product_gallery/q21muhn0AcJWOQ.webp</picture>
+<name lang="ua">Ласощі для собак Mavsy сир за гімалайським рецептом з кропом 70 г</name>
+<name lang="ru">Лакомства для собак Mavsy сыр за гималайскому рецепту с укропом 70 г</name>
+<description lang="ua"><![CDATA[<p>Сирні палички для собак Mavsy з кропом: удосконалена гімалайська традиція для вашого улюбленця.</p><p>Сирні палички Mavsy — це ласощі, створені на основі традиційного рецепту, якому вже тисячі років. Їх виготовляють вручну в Непалі, де цей сир спочатку створювався для людського споживання. У гірських регіонах фермери досі використовують його як поживний перекус під час подорожей в Гімалаях.</p><p>Наші палички не лише смачні, але й надзвичайно корисні. Завдяки процесу тривалого сушіння, під час якого з сиру видаляється зайва волога та більшість лактози, сирні палички набувають неймовірного смаку, що так подобається собакам. Натуральний склад робить їх ідеальним вибором для улюбленців із чутливим травленням чи алергіями.</p><p>Сирні палички для собак Mavsy з кропом — справжній подарунок для чотирилапих гурманів. Кроп надає освіжаючий аромат та ніжний смак, а також має корисні властивості для травлення та здоров'я ясен вашого улюбленця.</p><p><b>Як створюються сирні палички Mavsy з кропом:</b></p><p><b>Підготовка молока:</b></p><ul><li>Використовується свіже коров’яче молоко.</li><li>Його нагрівають до температури 72°С і варять при цій температурі близько години.</li></ul><p>Це необхідно для пастеризації продукту та видалення зайвого жиру.</p><p><b>Додавання речовини для згортання:</b></p><p>У гаряче молоко додають невелику кількість соку лайма (близько 0,01% від об'єму молока) та дрібку солі. Ці інгредієнти сприяють природному згортанню молока, утворюючи сирний згусток.</p>]]></description>
+<description lang="ru"><![CDATA[<p>Сырные палочки для собак Mavsy с укропом: усовершенствованная гималайская традиция для вашего любимца.</p><p>Сырные палочки Mavsy — это лакомство, созданное на основе традиционного рецепта, которому уже тысячи лет. Их изготавливают вручную в Непале, где этот сыр изначально создавался для употребления людьми. В горных регионах фермеры до сих пор используют его как питательный перекус во время путешествий в Гималаях.</p><p>Наши палочки не только вкусные, но и чрезвычайно полезные. Благодаря процессу длительной сушки, во время которого из сыра удаляется лишняя влага и большая часть лактозы, сырные палочки приобретают невероятный вкус, который так нравится собакам. Натуральный состав делает их идеальным выбором для любимцев с чувствительным пищеварением или аллергиями.</p><p>Сырные палочки для собак Mavsy с укропом — настоящий подарок для четвероногих гурманов. Укроп придает освежающий аромат и нежный вкус, а также обладает полезными свойствами для пищеварения и здоровья десен вашего любимца.</p><p><b>Как создаются сырные палочки Mavsy с укропом:</b></p><p><b>Подготовка молока:</b></p><ul><li>Используется свежее коровье молоко.</li><li>Его нагревают до температуры 72°С и варят при этой температуре около часа.</li></ul><p>Это необходимо для пастеризации продукта и удаления лишнего жира.</p><p><b>Добавление вещества для свертывания:</b></p><p>В горячее молоко добавляют небольшое количество сока лайма (около 0,01% от объема молока) и щепотку соли.</p>]]></description>
+<attribute_set code="7933">Ласощі для собак</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="npl">Непал</param>
+<param paramcode="11324" name="Вік" valuecode="a8de94c00bfed5f6cad310daced5abed">для всіх</param>
+<param paramcode="width" name="Ширина"><![CDATA[170]]></param>
+<param paramcode="height" name="Висота"><![CDATA[98]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[120]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[77]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="barcodes" name="Штрих код"><![CDATA[4820266800895]]></param>
+</offer>
+<offer id="DB00007612" available="true">
+<price>680.00</price>
+<availability>in_stock</availability>
+<category code="7933">Ласощі для собак</category>
+<picture>https://b2b.portal.dober-man.com.ua/gallery/product_gallery/dgGa9KtXwFscWQ.webp</picture>
+<name lang="ua">Ласощі для собак Mavsy сир за гімалайським рецептом з куркумою 125 г</name>
+<name lang="ru">Лакомства для собак Mavsy сыр за гималайскому рецепту с куркумой 125 г</name>
+<description lang="ua"><![CDATA[<p>Сирні палички для собак Mavsy з куркумою : удосконалена гімалайська традиція для вашого улюбленця.</p><p>Сирні палички Mavsy — це ласощі, створені на основі традиційного рецепту, якому вже тисячі років. Їх виготовляють вручну в Непалі, де цей сир спочатку створювався для людського споживання. У гірських регіонах фермери досі використовують його як поживний перекус під час подорожей в Гімалаях.</p><p>Наші палички не лише смачні, але й надзвичайно корисні. Завдяки процесу тривалого сушіння, під час якого з сиру видаляється зайва волога та більшість лактози, сирні палички набувають неймовірного смаку, що так подобається собакам. Натуральний склад робить їх ідеальним вибором для улюбленців із чутливим травленням чи алергіями.</p><p>Сирні палички для собак Mavsy з куркумою - куркума надає ласощам насичений смак та яскравий колір, а також має потужні антиоксидантні властивості. Вона підтримує імунітет, сприяє здоров’ю суглобів і покращує травлення вашого чотирилапого друга.</p><p><b>Як створюються сирні палички Mavsy з куркумою:</b></p><p><b>Підготовка молока:</b></p><p>Використовується свіже коров’яче молоко. Його нагрівають до температури 72°С і варять при цій температурі близько години. Це необхідно для пастеризації продукту та видалення зайвого жиру.</p><p><b>Додавання речовини для згортання:</b></p><p>У гаряче молоко додають невелику кількість соку лайма (близько 0,01% від об'єму молока) та дрібку солі.</p>]]></description>
+<description lang="ru"><![CDATA[<p>Сырные палочки для собак Mavsy с куркумой : усовершенствованная гималайская традиция для вашего любимца.</p><p>Сырные палочки Mavsy — это лакомство, созданное на основе традиционного рецепта, которому уже тысячи лет. Их изготавливают вручную в Непале, где этот сыр изначально создавался для употребления людьми. В горных регионах фермеры до сих пор используют его как питательный перекус во время путешествий в Гималаях.</p><p>Наши палочки не только вкусные, но и чрезвычайно полезные. Благодаря процессу длительной сушки, во время которого из сыра удаляется лишняя влага и большая часть лактозы, сырные палочки приобретают невероятный вкус, который так нравится собакам. Натуральный состав делает их идеальным выбором для любимцев с чувствительным пищеварением или аллергиями.</p><p>Сырные палочки для собак Mavsy с куркумой — куркума придает лакомству насыщенный вкус и яркий цвет, а также обладает мощными антиоксидантными свойствами. Она поддерживает иммунитет, способствует здоровью суставов и улучшает пищеварение вашего четвероногого друга.</p><p><b>Как создаются сырные палочки Mavsy с куркумой:</b></p><p><b>Подготовка молока:</b></p><p>Используется свежее коровье молоко. Его нагревают до температуры 72°С и варят при этой температуре около часа. Это необходимо для пастеризации продукта и удаления лишнего жира.</p><p><b>Добавление вещества для свертывания:</b></p><p>В горячее молоко добавляют небольшое количество сока лайма (около 0,01% от объема молока) и щепотку соли.</p>]]></description>
+<attribute_set code="7933">Ласощі для собак</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="npl">Непал</param>
+<param paramcode="11324" name="Вік" valuecode="a8de94c00bfed5f6cad310daced5abed">для всіх</param>
+<param paramcode="width" name="Ширина"><![CDATA[170]]></param>
+<param paramcode="height" name="Висота"><![CDATA[98]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[120]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[138]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="barcodes" name="Штрих код"><![CDATA[4820266800925]]></param>
+</offer>
+<offer id="DB00007613" available="true">
+<price>240.00</price>
+<availability>in_stock</availability>
+<category code="7933">Ласощі для собак</category>
+<picture>https://b2b.portal.dober-man.com.ua/gallery/product_gallery/Uc3DMGaEFTqBA.webp</picture>
+<name lang="ua">Ласощі для собак Mavsy сир за гімалайським рецептом з куркумою 45 г</name>
+<name lang="ru">Лакомства для собак Mavsy сыр за гималайскому рецепту с куркумой 45 г</name>
+<description lang="ua"><![CDATA[<p>Сирні палички для собак Mavsy з куркумою : удосконалена гімалайська традиція для вашого улюбленця.</p><p>Сирні палички Mavsy — це ласощі, створені на основі традиційного рецепту, якому вже тисячі років. Їх виготовляють вручну в Непалі, де цей сир спочатку створювався для людського споживання. У гірських регіонах фермери досі використовують його як поживний перекус під час подорожей в Гімалаях.</p><p>Наші палички не лише смачні, але й надзвичайно корисні. Завдяки процесу тривалого сушіння, під час якого з сиру видаляється зайва волога та більшість лактози, сирні палички набувають неймовірного смаку, що так подобається собакам. Натуральний склад робить їх ідеальним вибором для улюбленців із чутливим травленням чи алергіями.</p><p>Сирні палички для собак Mavsy з куркумою - куркума надає ласощам насичений смак та яскравий колір, а також має потужні антиоксидантні властивості. Вона підтримує імунітет, сприяє здоров’ю суглобів і покращує травлення вашого чотирилапого друга.</p><p><b>Як створюються сирні палички Mavsy з куркумою:</b></p><p><b>Підготовка молока:</b></p><p>Використовується свіже коров’яче молоко. Його нагрівають до температури 72°С і варять при цій температурі близько години. Це необхідно для пастеризації продукту та видалення зайвого жиру.</p><p><b>Додавання речовини для згортання:</b></p><p>У гаряче молоко додають невелику кількість соку лайма (близько 0,01% від об'єму молока) та дрібку солі.</p>]]></description>
+<description lang="ru"><![CDATA[<p>Сырные палочки для собак Mavsy с куркумой : усовершенствованная гималайская традиция для вашего любимца.</p><p>Сырные палочки Mavsy — это лакомство, созданное на основе традиционного рецепта, которому уже тысячи лет. Их изготавливают вручную в Непале, где этот сыр изначально создавался для употребления людьми. В горных регионах фермеры до сих пор используют его как питательный перекус во время путешествий в Гималаях.</p><p>Наши палочки не только вкусные, но и чрезвычайно полезные. Благодаря процессу длительной сушки, во время которого из сыра удаляется лишняя влага и большая часть лактозы, сырные палочки приобретают невероятный вкус, который так нравится собакам. Натуральный состав делает их идеальным выбором для любимцев с чувствительным пищеварением или аллергиями.</p><p>Сырные палочки для собак Mavsy с куркумой — куркума придает лакомству насыщенный вкус и яркий цвет, а также обладает мощными антиоксидантными свойствами. Она поддерживает иммунитет, способствует здоровью суставов и улучшает пищеварение вашего четвероногого друга.</p><p><b>Как создаются сырные палочки Mavsy с куркумой:</b></p><p><b>Подготовка молока:</b></p><p>Используется свежее коровье молоко. Его нагревают до температуры 72°С и варят при этой температуре около часа. Это необходимо для пастеризации продукта и удаления лишнего жира.</p><p><b>Добавление вещества для свертывания:</b></p><p>В горячее молоко добавляют небольшое количество сока лайма (около 0,01% от объема молока) и щепотку соли.</p>]]></description>
+<attribute_set code="7933">Ласощі для собак</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="npl">Непал</param>
+<param paramcode="11324" name="Вік" valuecode="a8de94c00bfed5f6cad310daced5abed">для всіх</param>
+<param paramcode="width" name="Ширина"><![CDATA[170]]></param>
+<param paramcode="height" name="Висота"><![CDATA[98]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[120]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[50]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="barcodes" name="Штрих код"><![CDATA[4820266800956]]></param>
+</offer>
+<offer id="DB00007614" available="true">
+<price>400.00</price>
+<availability>in_stock</availability>
+<category code="7933">Ласощі для собак</category>
+<picture>https://b2b.portal.dober-man.com.ua/gallery/product_gallery/tiiZOC5uq6QNw.webp</picture>
+<name lang="ua">Ласощі для собак Mavsy сир за гімалайським рецептом з куркумою 70 г</name>
+<name lang="ru">Лакомства для собак Mavsy сыр за гималайскому рецепту с куркумой 70 г</name>
+<description lang="ua"><![CDATA[<p>Сирні палички для собак Mavsy з куркумою : удосконалена гімалайська традиція для вашого улюбленця.</p><p>Сирні палички Mavsy — це ласощі, створені на основі традиційного рецепту, якому вже тисячі років. Їх виготовляють вручну в Непалі, де цей сир спочатку створювався для людського споживання. У гірських регіонах фермери досі використовують його як поживний перекус під час подорожей в Гімалаях.</p><p>Наші палички не лише смачні, але й надзвичайно корисні. Завдяки процесу тривалого сушіння, під час якого з сиру видаляється зайва волога та більшість лактози, сирні палички набувають неймовірного смаку, що так подобається собакам. Натуральний склад робить їх ідеальним вибором для улюбленців із чутливим травленням чи алергіями.</p><p>Сирні палички для собак Mavsy з куркумою - куркума надає ласощам насичений смак та яскравий колір, а також має потужні антиоксидантні властивості. Вона підтримує імунітет, сприяє здоров’ю суглобів і покращує травлення вашого чотирилапого друга.</p><p><b>Як створюються сирні палички Mavsy з куркумою:</b></p><p><b>Підготовка молока:</b></p><p>Використовується свіже коров’яче молоко. Його нагрівають до температури 72°С і варять при цій температурі близько години. Це необхідно для пастеризації продукту та видалення зайвого жиру.</p><p><b>Додавання речовини для згортання:</b></p><p>У гаряче молоко додають невелику кількість соку лайма (близько 0,01% від об'єму молока) та дрібку солі.</p>]]></description>
+<description lang="ru"><![CDATA[<p>Сырные палочки для собак Mavsy с куркумой : усовершенствованная гималайская традиция для вашего любимца.</p><p>Сырные палочки Mavsy — это лакомство, созданное на основе традиционного рецепта, которому уже тысячи лет. Их изготавливают вручную в Непале, где этот сыр изначально создавался для употребления людьми. В горных регионах фермеры до сих пор используют его как питательный перекус во время путешествий в Гималаях.</p><p>Наши палочки не только вкусные, но и чрезвычайно полезные. Благодаря процессу длительной сушки, во время которого из сыра удаляется лишняя влага и большая часть лактозы, сырные палочки приобретают невероятный вкус, который так нравится собакам. Натуральный состав делает их идеальным выбором для любимцев с чувствительным пищеварением или аллергиями.</p><p>Сырные палочки для собак Mavsy с куркумой — куркума придает лакомству насыщенный вкус и яркий цвет, а также обладает мощными антиоксидантными свойствами. Она поддерживает иммунитет, способствует здоровью суставов и улучшает пищеварение вашего четвероногого друга.</p><p><b>Как создаются сырные палочки Mavsy с куркумой:</b></p><p><b>Подготовка молока:</b></p><p>Используется свежее коровье молоко. Его нагревают до температуры 72°С и варят при этой температуре около часа. Это необходимо для пастеризации продукта и удаления лишнего жира.</p><p><b>Добавление вещества для свертывания:</b></p><p>В горячее молоко добавляют небольшое количество сока лайма (около 0,01% от объема молока) и щепотку соли.</p>]]></description>
+<attribute_set code="7933">Ласощі для собак</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="npl">Непал</param>
+<param paramcode="11324" name="Вік" valuecode="a8de94c00bfed5f6cad310daced5abed">для всіх</param>
+<param paramcode="width" name="Ширина"><![CDATA[170]]></param>
+<param paramcode="height" name="Висота"><![CDATA[98]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[120]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[77]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="barcodes" name="Штрих код"><![CDATA[4820266800949]]></param>
+</offer>
+<offer id="DB00007615" available="true">
+<price>550.00</price>
+<availability>in_stock</availability>
+<category code="7933">Ласощі для собак</category>
+<picture>https://b2b.portal.dober-man.com.ua/gallery/product_gallery/IDbLlxnVsB39aA.webp</picture>
+<name lang="ua">Ласощі для собак Mavsy сир за гімалайським рецептом з куркумою 95 г</name>
+<name lang="ru">Лакомства для собак Mavsy сыр за гималайскому рецепту с куркумой 95 г</name>
+<description lang="ua"><![CDATA[<p>Сирні палички для собак Mavsy з куркумою : удосконалена гімалайська традиція для вашого улюбленця.</p><p>Сирні палички Mavsy — це ласощі, створені на основі традиційного рецепту, якому вже тисячі років. Їх виготовляють вручну в Непалі, де цей сир спочатку створювався для людського споживання. У гірських регіонах фермери досі використовують його як поживний перекус під час подорожей в Гімалаях.</p><p>Наші палички не лише смачні, але й надзвичайно корисні. Завдяки процесу тривалого сушіння, під час якого з сиру видаляється зайва волога та більшість лактози, сирні палички набувають неймовірного смаку, що так подобається собакам. Натуральний склад робить їх ідеальним вибором для улюбленців із чутливим травленням чи алергіями.</p><p>Сирні палички для собак Mavsy з куркумою - куркума надає ласощам насичений смак та яскравий колір, а також має потужні антиоксидантні властивості. Вона підтримує імунітет, сприяє здоров’ю суглобів і покращує травлення вашого чотирилапого друга.</p><p><b>Як створюються сирні палички Mavsy з куркумою:</b></p><p><b>Підготовка молока:</b></p><p>Використовується свіже коров’яче молоко. Його нагрівають до температури 72°С і варять при цій температурі близько години. Це необхідно для пастеризації продукту та видалення зайвого жиру.</p><p><b>Додавання речовини для згортання:</b></p><p>У гаряче молоко додають невелику кількість соку лайма (близько 0,01% від об'єму молока) та дрібку солі.</p>]]></description>
+<description lang="ru"><![CDATA[<p>Сырные палочки для собак Mavsy с куркумой : усовершенствованная гималайская традиция для вашего любимца.</p><p>Сырные палочки Mavsy — это лакомство, созданное на основе традиционного рецепта, которому уже тысячи лет. Их изготавливают вручную в Непале, где этот сыр изначально создавался для употребления людьми. В горных регионах фермеры до сих пор используют его как питательный перекус во время путешествий в Гималаях.</p><p>Наши палочки не только вкусные, но и чрезвычайно полезные. Благодаря процессу длительной сушки, во время которого из сыра удаляется лишняя влага и большая часть лактозы, сырные палочки приобретают невероятный вкус, который так нравится собакам. Натуральный состав делает их идеальным выбором для любимцев с чувствительным пищеварением или аллергиями.</p><p>Сырные палочки для собак Mavsy с куркумой — куркума придает лакомству насыщенный вкус и яркий цвет, а также обладает мощными антиоксидантными свойствами. Она поддерживает иммунитет, способствует здоровью суставов и улучшает пищеварение вашего четвероногого друга.</p><p><b>Как создаются сырные палочки Mavsy с куркумой:</b></p><p><b>Подготовка молока:</b></p><p>Используется свежее коровье молоко. Его нагревают до температуры 72°С и варят при этой температуре около часа. Это необходимо для пастеризации продукта и удаления лишнего жира.</p><p><b>Добавление вещества для свертывания:</b></p><p>В горячее молоко добавляют небольшое количество сока лайма (около 0,01% от объема молока) и щепотку соли.</p>]]></description>
+<attribute_set code="7933">Ласощі для собак</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="npl">Непал</param>
+<param paramcode="11324" name="Вік" valuecode="a8de94c00bfed5f6cad310daced5abed">для всіх</param>
+<param paramcode="width" name="Ширина"><![CDATA[170]]></param>
+<param paramcode="height" name="Висота"><![CDATA[98]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[120]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[104]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="barcodes" name="Штрих код"><![CDATA[4820266800932]]></param>
 </offer>
 <offer id="DB00009644" available="true">
 <price>642.00</price>
@@ -127464,9 +128133,149 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZBxo4820177256187" available="true">
+<offer id="TX42174" available="false">
+<price>357.00</price>
+<availability>out_of_stock</availability>
+<category code="4842">Корм для собак</category>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX42174-2.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX42174-5.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX42174-6.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX42174-1.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX42174-3.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX42174-4.jpg</picture>
+<name lang="ua">Повнораціонний вологий корм для собак ZIWI Peak Series Оленина 170 г</name>
+<name lang="ru">Полнорационный влажный корм для собак ZIWI Peak Series Оленина 170 г</name>
+<description lang="ua"><![CDATA[<p><b>Ziwi Peak Venison Dog Petfood Can — Оленина Повнораціонний консервований корм для собак</b></p><p>Величезні простори Нової Зеландії з її помірним кліматом створюють ідеальні умови для вільного випасу оленів, які харчуються травами на рідних пасовищах. Ці тварини вирощуються етично, маючи достатньо простору для вільного руху.</p><p>Ziwi Peak Venison — це моно-білкове харчування, яке ідеально підходить для собак з чутливим шлунком. Завдяки цьому рецепту, ви зможете разом з вашим улюбленцем насолоджуватися пригодами на повну. Повноцінне та збалансоване харчування PeakPrey для собак на будь-якому етапі життя, від цуценят до старших собак.</p><p><b>Основні переваги:</b></p><p><b>Моно-білковий склад з оленини — підходить для собак з чутливим травленням</b></p><p><b>Повноцінне харчування для собак різних вікових категорій — від цуценят до сеньйорів</b></p><p><b>Без зерна, картоплі, гліцерину та м'ясних відходів</b></p><p><b>Можна використовувати як основне харчування, топер до сухого корму або смачні ласощі</b></p><p><b>Ключові нутрієнти та їх користь:</b></p><p>Омега-3 та Омега-6 жирні кислоти.</p><p>Підтримують здоров'я шкіри та шерсті, а також допомагають мозку, серцю та імунній системі працювати належним чином.</p><p>Джерела: морепродукти (зелена мідія з Нової Зеландії), оленина.</p><p><b>Глюкозамін і хондроїтин</b></p><p>Підтримують здоров'я суглобів, запобігають їхньому зношенню, що особливо важливо для старших собак і цуценят.</p><p>Джерела: оленина, м'ясо, кістки.</p>]]></description>
+<description lang="ru"><![CDATA[<p><b>Ziwi Peak Venison Dog Petfood Can - Оленина | Полнорационный консервированный корм для собак</b></p><p>Огромные просторы Новой Зеландии с умеренным климатом создают идеальные условия для свободного выпаса оленей, питающихся травами на родных пастбищах. Эти животные выращиваются нравственно, имея достаточно пространства для свободного движения.</p><p>Ziwi Peak Venison – это моно-белковое питание, которое идеально подходит для собак с чувствительным желудком. Благодаря этому рецепту, вы сможете вместе с вашим любимцем наслаждаться приключениями по полной. Полноценное и сбалансированное питание PeakPrey для собак на любом этапе жизни, от щенков до старших собак.</p><p><b>Основные преимущества:</b></p><p>Моно-белковый состав из оленины – подходит для собак с чувствительным пищеварением.</p><p><b>Полноценное питание для собак разных возрастов — от щенков до сеньоров</b></p><p><b>Без зерна, картофеля, глицерина и мясных отходов</b></p><p>Можно использовать как основное питание, до сухого корма или вкусное лакомство.</p><p><b>Ключевые нутриенты и их польза:</b></p><p>Омега-3 и Омега-6 жирные кислоты.</p><p>Поддерживают здоровье кожи и шерсти, а также помогают мозгу, сердцу и иммунной системе работать должным образом.</p><p>Источники: морепродукты (зеленая мидия из Новой Зеландии), оленина.</p><p><b>Глюкозамин и хондроитин</b></p><p>Поддерживают здоровье суставов, предотвращают их износ, что особенно важно для старших собак и щенков.</p><p>Источники: оленина, мясо, кости.</p>]]></description>
+<attribute_set code="4842">Корм для собак</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="nzl">Нова Зеландія</param>
+<param paramcode="12481" name="Вага" valuecode="c135f9d3245b1438acc95d14a92292f5">170 г</param>
+<param paramcode="11323" name="Тип" valuecode="c598d44391d6aaa4c0d839d46d428930">вологий корм</param>
+<param paramcode="11322" name="Клас" valuecode="72657116936fe6b1920d6d7623f6d896">холістік</param>
+<param paramcode="6777" name="Порода" valuecode="88c189b6b3df67524ca0209887a55656">усі породи</param>
+<param paramcode="11324" name="Вік" valuecode="a8de94c00bfed5f6cad310daced5abed">для всіх</param>
+<param paramcode="width" name="Ширина"><![CDATA[170]]></param>
+<param paramcode="height" name="Висота"><![CDATA[98]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[120]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[187]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="barcodes" name="Штрих код"><![CDATA[9421016596683]]></param>
+</offer>
+<offer id="TX46385" available="false">
+<price>372.00</price>
+<availability>out_of_stock</availability>
+<category code="7372">Нашийники для тварин</category>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX46385-1.jpg</picture>
+<name lang="ua">Метелик на нашийник для собак FuzzYard Jolly Gingerbread &amp; Canes Зелений L</name>
+<name lang="ru">Бабочка на ошейник для собак FuzzYard Jolly Gingerbread &amp; Canes Зеленый L</name>
+<description lang="ua"><![CDATA[<p>Святковий настрій? Є. Чарівна атмосфера свят? Абсолютно. Jolly Gingerbread &amp; Canes Bowtie — ідеальний акцент для собак, які люблять виглядати стильно та святково. З чарівним принтом імбирних пряників, цукрових тростин та ялинок на глибокому зеленому фоні, цей метелик додає великої святкової енергії до будь-якої події.</p><p>Бренд FuzzYard з Австралії створює стильні та зручні аксесуари для домашніх улюбленців. Легко кріпиться до ошийника і миттєво додає шарму вашому пухнастику, роблячи його центром уваги на будь-якому заході.</p><p><b>Особливості та переваги</b></p><p><b>Дизайн розроблено в Австралії</b></p><p><b>Легко кріпиться до ошийника</b></p><p><b>:</b></p><p>Малий: 1,5 × 10 × 5 см.</p><p>Великий: 1,5 × 13 × 6,5 см.</p>]]></description>
+<description lang="ru"><![CDATA[<p>Праздничное настроение? Есть. Сладкая атмосфера праздников? Абсолютно. Jolly Gingerbread &amp; Canes Bowtie — идеальный штрих для собак, которые любят выглядеть стильно и празднично. С очаровательным принтом имбирных пряников, сахарных тростей и елок на насыщенно-зеленом фоне, этот галстук-бабочка приносит большой праздничный настрой на любое событие.</p><p>Бренд FuzzYard из Австралии создаёт стильные и удобные аксессуары для домашних питомцев. Легко крепится к ошейнику и мгновенно добавляет очарования вашему пушистику, делая его центром внимания на любом празднике.</p><p><b>Особенности и преимущества</b></p><p><b>Дизайн разработан в Австралии</b></p><p><b>Легко крепится к ошейнику</b></p><p><b>:</b></p><p>Малый: 1,5 × 10 × 5 см.</p><p>Большой: 1,5 × 13 × 6,5 см.</p>]]></description>
+<attribute_set code="7372">Нашийники для тварин</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="aus">Австралія</param>
+<param paramcode="78" name="Колір виробника" valuecode="kd4hovsb">зелений</param>
+<param paramcode="9993" name="Колір" valuecode="b9f6zzbllpjc75ur">зелений</param>
+<param paramcode="12097" name="Базовий колір" valuecode="4f06e3a687481542b424687ecf8d0e8e">зелений</param>
+<param paramcode="2481" name="Матеріал" valuecode="arscw9nf">поліестер</param>
+<param paramcode="11397" name="Вид амуніції" valuecode="7acb4785cbd66312c0b685167eccb020">декоративний</param>
+<param paramcode="11398" name="Призначення" valuecode="a4d6641518402653084dd5a7fc3a3c74">для собак</param>
+<param paramcode="width" name="Ширина"><![CDATA[170]]></param>
+<param paramcode="height" name="Висота"><![CDATA[98]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[120]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[200]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="barcodes" name="Штрих код"><![CDATA[9345719115050]]></param>
+</offer>
+<offer id="HT29343" available="false">
+<price>1664.00</price>
+<availability>out_of_stock</availability>
+<category code="89">Праски</category>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000010776_DBL5003_1200_1200px.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000010776_3ic46J3lc97.jpg</picture>
+<name lang="ua">Праска VOX DBL5003</name>
+<name lang="ru">Утюг VOX DBL5003</name>
+<description lang="ua"><![CDATA[<p>Стильна і практична парова праска VOX DBL 5003 подарує вам можливість швидко привести в ідеальний порядок навіть самий м'ятий одяг. Він відкриє вам секрет бездоганного ковзання і вам більше не доведеться витрачати багато часу на цю процедуру. З цією функціональною праскою від сербського виробника ваш одяг завжди буде виглядати охайним і акуратним. Потужність 2400 Вт та підошва з кераміки щоразу гарантують чудовий результат роботи. Ідеальна форма носика SPECIAL TIP дозволяє легко гладити важкодоступні місця. Ручка має ергономічну форму, вона не ковзає під час роботи, а мережевий шнур на шарнірі довжиною 2,5 метра забезпечує вам повну свободу рухів. Для розгладження щільних складок або пересушеної білизни можна використовувати потужніший паровий удар. Об'єм резервуару для води становить 400 мл. З додаткових можливостей необхідно відзначити систему захисту від накипу, самоочищення, функцію антикапля і автовідключення. VOX DBL 5003 відрізняється привабливим дизайном, його конструкція доповнена зручною ручкою, покритою антиковзним матеріалом.</p>]]></description>
+<description lang="ru"><![CDATA[<p>Стильный и практичный паровой утюг VOX DBL 5003 подарит вам возможность быстро привести в идеальный порядок даже самую мятую одежду. Он откроет вам секрет безупречного скольжения, и вам больше не придется тратить много времени на эту процедуру. С этим функциональным утюгом от сербского производителя ваша одежда всегда будет выглядеть опрятной и аккуратной. Мощность 2400 Вт и подошва из керамики каждый раз гарантируют отличный результат работы. Идеальная форма носика SPECIAL TIP позволяет легко гладить труднодоступные места. Ручка имеет эргономичную форму, она не скользит во время работы, а сетевой шнур на шарнире длиной 2,5 метра обеспечивает вам полную свободу движений. Для разглаживания плотных складок или пересушенного белья можно использовать более мощный паровой удар. Объем резервуара для воды составляет 400 мл. Из дополнительных возможностей необходимо отметить систему защиты от накипи, самоочистку, функцию антикапля и автоотключение. VOX DBL 5003 отличается привлекательным дизайном, его конструкция дополнена удобной ручкой, покрытой противоскользящим материалом.</p>]]></description>
+<attribute_set code="89">Праски</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="naj9qbe4i3ymtv2w">VOX</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="chn">Китай</param>
+<param paramcode="78" name="Колір виробника" valuecode="ff8cwdpi">чорний</param>
+<param paramcode="103" name="Потужність">2400</param>
+<param paramcode="113" name="Гарантія">12</param>
+<param paramcode="762" name="Вага">1.04</param>
+<param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="208" name="Покриття підошви" valuecode="04f216c8aa8f51dbb6f6cfb988b2f7f0">керамічне</param>
+<param paramcode="12097" name="Базовий колір" valuecode="3ec160321d45b95cf3a540ad3a2bf896">чорний</param>
+<param paramcode="10938" name="Оснащення" valuecode="a88cf4df9911051a1fbfae016dd9d5e5,e18d388874fa4160451ad9f4ce0c1097,2ce347c97ca537722f6c982543a0e650">самоочищення від накипу,протикраплинна система,автоматичне відключення</param>
+<param paramcode="10939" name="Режими" valuecode="5894113e2a8fe0c870c306d7dbac9712,ad4222d044bfe26a2cc384ee7ad0f7be">постійна пара,паровий удар (турбопара)</param>
+<param paramcode="206" name="Тип пристрою" valuecode="4b8ff67a361aea0043ac0cc8f95cba42">із подачею пари</param>
+<param paramcode="207" name="Матеріал підошви" valuecode="1bf70e228d6a35a12d6b98fd1c15789d">кераміка</param>
+<param paramcode="width" name="Ширина"><![CDATA[300]]></param>
+<param paramcode="height" name="Висота"><![CDATA[170]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[130]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[1144]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+</offer>
+<offer id="HT35166" available="false">
+<price>24338.00</price>
+<availability>out_of_stock</availability>
+<category code="87">Пилососи</category>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000169114.jpg</picture>
+<name lang="ua">Порохотяг SHARK Stratos Anti Hair Wrap Plus IZ400EU</name>
+<name lang="ru">Пылесос SHARK Stratos Anti Hair Wrap Plus IZ400EU</name>
+<description lang="ua"><![CDATA[<p>Пилосос стік акумуляторний Shark Stratos Anti Hair Wrap Plus IZ400EUВідкрийте для себе інноваційне рішення для ретельного сухого збирання – пилосос Shark Stratos Anti Hair Wrap Plus IZ400EU. Зручний, але потужний бездротовий пристрій легко задовольнить усі ваші потреби. Завдяки спеціальній технології Anti Hair Wrap Plus, яка дозволяє уникнути застрягання волосся та вовни у щітці, ви значно заощадите час. Більш потужна батарея розрахована на тривалу роботу без перерви. Прилад постачатися з кількома насадками для збирання на різних поверхнях.</p><ul><li>Крім того, пилосос оснащений функцією Anti-Odour, завдяки якій ваш будинок завжди буде наповнений свіжим ароматом, а неприємні запахи миттєво усунуться.</li><li>Автоматично прибирає волосся та вовнуЗабудьте про перерви під час збирання.</li></ul><p>З технологією Anti Hair Wrap Plus від Shark ваша щоденна рутина полегшає. Цей інноваційний варіант щітки автоматично видаляє волосся і шерсть і уникає їх застрягання.</p><ul><li>Неважливо, це довге волосся або коротке і тонке, ви можете бути впевнені в бездоганному результаті прибирання в будь-який час.</li><li>Довго тримає зарядПрибирання без обмежень це те, що ви отримаєте з Shark.</li></ul><p>Бездротовий пилосос Stratos має потужний акумулятор, який забезпечить до години безперервної роботи. Забудьте про перерви через нестачу заряду, залишайтеся зосередженими на прибиранні, а не на тому, скільки залишилося енергії.</p>]]></description>
+<description lang="ru"><![CDATA[<p>Пылесос стик аккумуляторный Shark Stratos Anti Hair Wrap Plus IZ400EUОткройте для себя инновационное решение для тщательной сухой уборки – пылесос Shark Stratos Anti Hair Wrap Plus IZ400EU. Удобное, но мощное беспроводное устройство легко удовлетворит все ваши потребности. Благодаря специальной технологии Anti Hair Wrap Plus, которая позволяет избежать застревания волос и шерсти в щетке, вы значительно сэкономите время. Более мощная батарея рассчитана на длительную работу без перерыва. Прибор поставляется с несколькими насадками для уборки на разных поверхностях.</p><ul><li>Кроме того, пылесос оснащен функцией Anti-Odour, благодаря которой ваш дом всегда будет наполнен свежим ароматом, а неприятные запахи мгновенно устранятся.</li><li>Автоматически убирает волосы и шерстьЗабудьте о перерывах во время уборки.</li></ul><p>С технологией Anti Hair Wrap Plus от Shark ваша ежедневная рутина станет легче. Этот инновационный вариант щетки автоматически удаляет волосы и шерсть и избегает их застревания.</p><ul><li>Неважно, длинные это волосы или короткие и тонкие, вы можете быть уверены в безупречном результате уборки в любое время.</li><li>Долго держит зарядУборка без ограничений — это то, что вы получите с Shark.</li></ul><p>Беспроводной пылесос Stratos имеет мощный аккумулятор, который обеспечит до часа непрерывной работы. Забудьте о перерывах из-за нехватки заряда, оставайтесь сосредоточенными на уборке, а не на том, сколько осталось энергии.</p>]]></description>
+<attribute_set code="87">Пилососи</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="b00e4d8381c4447d86cd88f8f04b68c8">Shark</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="chn">Китай</param>
+<param paramcode="10937" name="Споживана потужність" valuecode="ad87da7ac758997264dd319f2670f678">менш ніж 1500</param>
+<param paramcode="103" name="Потужність">300</param>
+<param paramcode="113" name="Гарантія">24</param>
+<param paramcode="234" name="Тип прибирання" valuecode="f1339c64b728904ef1b0486074c4b2be">сухе</param>
+<param paramcode="78" name="Колір виробника" valuecode="ff8cwdpi">чорний</param>
+<param paramcode="12097" name="Базовий колір" valuecode="3ec160321d45b95cf3a540ad3a2bf896">чорний</param>
+<param paramcode="244" name="Споживана потужність">300</param>
+<param paramcode="3993" name="Живлення" valuecode="3831f14dd7fcdc13612c8380def1627f">акумулятор</param>
+<param paramcode="10974" name="Тип пилососа" valuecode="8637b2086d8a65ccb2560aa1667b5f8d">вертикальний</param>
+<param paramcode="10973" name="Призначення пилососа" valuecode="10447e3b2f5001ff1b33e0cd8ad0bd20">для дому</param>
+<param paramcode="width" name="Ширина"><![CDATA[330]]></param>
+<param paramcode="height" name="Висота"><![CDATA[360]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[376]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[7000]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+</offer>
+<offer id="DB00007225" available="false">
+<price>631.00</price>
+<availability>out_of_stock</availability>
+<category code="7334">Шампуні для тварин</category>
+<picture>https://b2b.portal.dober-man.com.ua/gallery/product_gallery/chJYSdSIvV7YAg.webp</picture>
+<name lang="ua">Бустер для собак і котів Hydra Pet Spa Senses Invigorating Booster Bliss 50 мл</name>
+<name lang="ru">Бустер для собак и кошек Hydra Pet Spa Senses Invigorating Booster Bliss 50 мл</name>
+<description lang="ua"><![CDATA[<p>Hydra Pet Spa Senses Bliss Invigorating Booster призначений для використання як покращувальна добавка до кондиціонера Hydra Senses Bliss Conditioner. Bliss Invigorating Booster містить екстракт алое вера, який живить і зволожує шерсть. Почніть із шампуню для собак Hydra Senses і продовжуйте зволожуючою сироваткою Hydra Senses Bliss і одеколоном Hydra Senses Bliss.</p><p>Верхня нота: нектарин, персик, слива, кокос.</p><p>Середня нота: перець, орхідея, лілія, сандалове дерево, праліне.</p><p>Базові ноти: Дамаск, Ваніль, Біла Амбра, Мускус.</p><p><b>Застосування:</b></p><p>Налийте кондиціонер Hydra Bliss Conditioner у чашу для змішування Hydra, доки вона не заповниться приблизно наполовину (приблизно 20 грамів кондиціонера). Додайте Hydra Bliss Invigorating Booster (10-20 крапель) і ретельно перемішайте лопаткою, поки кондиціонер і бустер повністю не поєднаються. Нанесіть невелику кількість продукту між долонями та потріть долоні, щоб зігріти. Обережно помасажуйте шерсть і дайте ненадовго відпочити перед полосканням.</p>]]></description>
+<description lang="ru"><![CDATA[<p>Hydra Pet Spa Senses Bliss Invigorating Booster предназначен для использования как улучшающая добавка к кондиционеру Hydra Senses Bliss Conditioner. Bliss Invigorating Booster содержит экстракт алоэ вера, который питает и увлажняет шерсть. Начните с шампуня для собак Hydra Senses и продолжайте увлажняющей сывороткой Hydra Senses Bliss и одеколоном Hydra Senses Bliss.</p><p>Верхняя нота: нектарин, персик, слива, кокос.</p><p>Средняя нота: перец, орхидея, лилия, сандаловое дерево, пралине.</p><p>Базовые ноты: Дамаск, Ваниль, Белая Амбра, Мускус.</p><p><b>Применение:</b></p><p>Налейте кондиционер Hydra Bliss Conditioner в чашу для смешивания Hydra, пока она не заполнится примерно наполовину (примерно 20 граммов кондиционера). Добавьте Hydra Bliss Invigorating Booster (10-20 капель) и тщательно перемешайте лопаткой, пока кондиционер и бустер полностью не соединятся. Нанесите небольшое количество продукта между ладонями и потрите ладони, чтобы согреть. Осторожно помассируйте шерсть и дайте ненадолго отдохнуть перед ополаскиванием.</p>]]></description>
+<attribute_set code="7334">Шампуні для тварин</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="bra">Бразилія</param>
+<param paramcode="1098" name="Об&apos;єм">50</param>
+<param paramcode="11416" name="Тип тварини" valuecode="94dc51e9793472b8d4e58c01de983aa9,698c6f19632b1577a1a0d8c4efe49bbd">для собак,для котів</param>
+<param paramcode="11418" name="Призначення" valuecode="d8ffbf4f8e5ab7b4d5b4992706a5bda9,d6ea9aa54b7a90d22f0a4be2abadca5c">зволожувальний,живильний</param>
+<param paramcode="2305" name="Вид упаковки" valuecode="6b4e21f65717ead1d368f85322c15aea">флакон</param>
+<param paramcode="width" name="Ширина"><![CDATA[50]]></param>
+<param paramcode="height" name="Висота"><![CDATA[190]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[50]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[300]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="barcodes" name="Штрих код"><![CDATA[7898574026464]]></param>
+</offer>
+<offer id="ZBxo4820177256187" available="false">
 <price>735.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/7f2436664c626830.jpg</picture>
 <name lang="ua">Дощовик ЗооБаза міні 21х30-38 камуфляж</name>
@@ -127488,9 +128297,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820177256187]]></param>
 </offer>
-<offer id="ZBxo4820177256309" available="true">
+<offer id="ZBxo4820177256309" available="false">
 <price>1155.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/7f2436664c626830.jpg</picture>
 <name lang="ua">Дощовик ЗооБаза такса 47х54-62 камуфляж</name>
@@ -127760,6 +128569,7 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="9555" name="Насадки" valuecode="cd663acd509ada49b2e27e4e0fde770f,2ff3287fb305c1b78fed278b1192cf5a">для тертки і шинкування,для ковбасних виробів</param>
+<param paramcode="7328" name="Продуктивність (кг/хв)" valuecode="e6cb127c2d86181b866aa8d6956651a6">2-3</param>
 </offer>
 <offer id="HT24771" available="false">
 <price>3115.00</price>
@@ -127927,9 +128737,9 @@
 <param paramcode="12342" name="Роздільна здатність матриці" valuecode="6264bcf087e5728012598d51feef82a7">1920 x 1080</param>
 <param paramcode="1807" name="Призначення проектора" valuecode="01fa75a53a24e4240db3ac6a87ca391b">універсальний</param>
 </offer>
-<offer id="ZB4852" available="true">
+<offer id="ZB4852" available="false">
 <price>908.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="492">Будинки та лежаки для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/cf5d0406ce5d60f5.jpg</picture>
 <name lang="ua">Будка ЗооБаза Геросс 42х37х37 см</name>
@@ -128589,6 +129399,7 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="9484" name="Насадки" valuecode="88935ccee7149d617ff07bdf59369d45">подрібнювач</param>
+<param paramcode="9479" name="Кількість швидкостей" valuecode="f90587fc9e3d2350b010f70f207c18d5">більш ніж 6</param>
 </offer>
 <offer id="HT36207" available="false">
 <price>5088.00</price>
@@ -128754,9 +129565,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB3780" available="true">
+<offer id="ZB3780" available="false">
 <price>1572.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="493">Сумки, клітки та переноски для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/b2928b8ac36f0161.jpg</picture>
 <name lang="ua">Сумка-переноска ЗооБаза Баллу 23х35х30 см сірий (304242)</name>
@@ -132777,6 +133588,7 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="144" name="Тип капучинатора" valuecode="934ff4513a4a4d42db0b49c46db912f8">автокапучинатор</param>
+<param paramcode="400" name="Об&apos;єм резервуара для води">1800</param>
 </offer>
 <offer id="HT35137" available="false">
 <price>475.00</price>
@@ -138063,9 +138875,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="9926" name="Тип" valuecode="ba1af6c4a413dac6c6a423cb271670df">ручні</param>
 </offer>
-<offer id="ZB4851" available="true">
+<offer id="ZB4851" available="false">
 <price>825.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="492">Будинки та лежаки для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/cf5d0406ce5d60f5.jpg</picture>
 <name lang="ua">Будка ЗооБаза Геросс 36х32х32 см</name>
@@ -139658,9 +140470,9 @@
 <param paramcode="657" name="Завантаження білизни (max)">6</param>
 <param paramcode="78" name="Колір виробника" valuecode="676">білий із синім</param>
 </offer>
-<offer id="HT30466" available="true">
+<offer id="HT30466" available="false">
 <price>255.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="93">Аксесуари до техніки для догляду за домом</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000011902_20338_.jpg</picture>
 <name lang="ua">Мішок д/пилососа б/р СЛОН P-03 C-I c до Philips</name>
