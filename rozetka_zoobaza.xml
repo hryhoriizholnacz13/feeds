@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-19 08:06">
+<yml_catalog date="2026-12-19 12:06">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -33791,6 +33791,7 @@
 <param name="Тип">Лежак</param>
 <param name="Колір">Різнокольоровий</param>
 <param name="Матеріал">Інший</param>
+<param name="EAN">4823118709285</param>
 </offer>
 <offer id="ZBxs4823118709322" available="true">
 <stock_quantity>2</stock_quantity>
@@ -34257,6 +34258,7 @@
 <param name="Розмір">№1 37х37х33</param>
 <param name="Тип">Будиночок</param>
 <param name="Матеріал">Вельвет</param>
+<param name="EAN">4823118711202</param>
 </offer>
 <offer id="ZBxs4823118711219" available="true">
 <stock_quantity>2</stock_quantity>
@@ -34272,6 +34274,7 @@
 <param name="Розмір">№2 41х41х37</param>
 <param name="Тип">Будиночок</param>
 <param name="Матеріал">Вельвет</param>
+<param name="EAN">4823118711219</param>
 </offer>
 <offer id="ZBxs4823118711332" available="true">
 <stock_quantity>2</stock_quantity>
@@ -34459,6 +34462,7 @@
 <param name="Тип">Лежак</param>
 <param name="Колір">Сірий</param>
 <param name="Матеріал">Велюр</param>
+<param name="EAN">4823118707243</param>
 </offer>
 <offer id="ZBxs904222285731" available="true">
 <stock_quantity>2</stock_quantity>
@@ -81656,7 +81660,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT26639" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>23438.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -116900,7 +116904,7 @@
 <param name="EAN">4894512025783</param>
 </offer>
 <offer id="DB00004960" available="true">
-<stock_quantity>39</stock_quantity>
+<stock_quantity>38</stock_quantity>
 <price>506.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3439219</categoryId>
@@ -119948,7 +119952,7 @@
 <param name="EAN">7898574028468</param>
 </offer>
 <offer id="DB00007139" available="true">
-<stock_quantity>61</stock_quantity>
+<stock_quantity>24</stock_quantity>
 <price>1129.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -119964,7 +119968,7 @@
 <param name="EAN">7898574028499</param>
 </offer>
 <offer id="DB00007142" available="true">
-<stock_quantity>12</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>2112.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -120012,7 +120016,7 @@
 <param name="EAN">7898574027447</param>
 </offer>
 <offer id="DB00007145" available="true">
-<stock_quantity>53</stock_quantity>
+<stock_quantity>23</stock_quantity>
 <price>1242.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -120817,7 +120821,7 @@
 <param name="Розмір">S</param>
 </offer>
 <offer id="DB00007204" available="true">
-<stock_quantity>51</stock_quantity>
+<stock_quantity>50</stock_quantity>
 <price>819.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -121105,7 +121109,7 @@
 <param name="Вид тварин">Собаки/Коти</param>
 <param name="EAN">7898574026037</param>
 </offer>
-<offer id="DB00007225" available="true">
+<offer id="DB00007225" available="false">
 <stock_quantity>25</stock_quantity>
 <price>645.00</price>
 <currencyId>UAH</currencyId>
@@ -121413,7 +121417,7 @@
 <param name="EAN">8031398125350</param>
 </offer>
 <offer id="DB00007274" available="true">
-<stock_quantity>47</stock_quantity>
+<stock_quantity>42</stock_quantity>
 <price>581.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4626409</categoryId>
@@ -121496,7 +121500,7 @@
 <param name="EAN">8031398128078</param>
 </offer>
 <offer id="DB00007282" available="true">
-<stock_quantity>27</stock_quantity>
+<stock_quantity>24</stock_quantity>
 <price>617.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -121663,7 +121667,7 @@
 <param name="EAN">8031398127668</param>
 </offer>
 <offer id="DB00007295" available="true">
-<stock_quantity>100</stock_quantity>
+<stock_quantity>93</stock_quantity>
 <price>177.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -121679,7 +121683,7 @@
 <param name="EAN">8031398123134</param>
 </offer>
 <offer id="DB00007296" available="true">
-<stock_quantity>27</stock_quantity>
+<stock_quantity>23</stock_quantity>
 <price>311.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -121871,7 +121875,7 @@
 <param name="EAN">8031398150079</param>
 </offer>
 <offer id="DB00007318" available="true">
-<stock_quantity>68</stock_quantity>
+<stock_quantity>67</stock_quantity>
 <price>792.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4626409</categoryId>
@@ -122065,7 +122069,7 @@
 <param name="EAN">8031398252728</param>
 </offer>
 <offer id="DB00007340" available="true">
-<stock_quantity>43</stock_quantity>
+<stock_quantity>38</stock_quantity>
 <price>512.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -122081,7 +122085,7 @@
 <param name="EAN">8031398125190</param>
 </offer>
 <offer id="DB00007341" available="true">
-<stock_quantity>67</stock_quantity>
+<stock_quantity>62</stock_quantity>
 <price>592.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -122193,7 +122197,7 @@
 <param name="EAN">8031398123967</param>
 </offer>
 <offer id="DB00007359" available="true">
-<stock_quantity>39</stock_quantity>
+<stock_quantity>29</stock_quantity>
 <price>623.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -122209,7 +122213,7 @@
 <param name="EAN">8031398128023</param>
 </offer>
 <offer id="DB00007361" available="true">
-<stock_quantity>10</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>554.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -122225,7 +122229,7 @@
 <param name="EAN">8031398123455</param>
 </offer>
 <offer id="DB00007362" available="true">
-<stock_quantity>57</stock_quantity>
+<stock_quantity>56</stock_quantity>
 <price>549.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>196466</categoryId>
@@ -122487,7 +122491,7 @@
 <param name="EAN">4820266800871</param>
 </offer>
 <offer id="DB00007610" available="true">
-<stock_quantity>10</stock_quantity>
+<stock_quantity>9</stock_quantity>
 <price>400.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675022</categoryId>
@@ -122519,7 +122523,7 @@
 <param name="EAN">4820266800925</param>
 </offer>
 <offer id="DB00007613" available="true">
-<stock_quantity>93</stock_quantity>
+<stock_quantity>92</stock_quantity>
 <price>267.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675022</categoryId>
@@ -123073,7 +123077,7 @@
 <param name="EAN">4820266800314</param>
 </offer>
 <offer id="DB00007664" available="true">
-<stock_quantity>38</stock_quantity>
+<stock_quantity>35</stock_quantity>
 <price>221.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675022</categoryId>
@@ -123122,7 +123126,7 @@
 <price>246.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675022</categoryId>
-<picture>https://b2b.portal.dober-man.com.ua/gallery/product_gallery/ZWKhzMovDZYwcQ.webp</picture>
+<picture>https://b2b.portal.dober-man.com.ua/gallery/product_gallery/xucE4XeRAxT6Q.webp</picture>
 <vendor>Mavsy</vendor>
 <article>LSR05</article>
 <name>Лакомства для собак Mavsy Rabbit Ears with Lamb 100 г (LSR05)</name>
@@ -124189,7 +124193,7 @@
 <param name="Вид тварин">Коти</param>
 <param name="EAN">4255636825060</param>
 </offer>
-<offer id="DB00007771" available="true">
+<offer id="DB00007771" available="false">
 <stock_quantity>1</stock_quantity>
 <price>562.00</price>
 <currencyId>UAH</currencyId>
@@ -125554,7 +125558,7 @@
 <param name="Фасовка">XL</param>
 <param name="EAN">4255636810981</param>
 </offer>
-<offer id="DB00008726" available="true">
+<offer id="DB00008726" available="false">
 <stock_quantity>1</stock_quantity>
 <price>506.00</price>
 <currencyId>UAH</currencyId>
@@ -125571,7 +125575,7 @@
 <param name="EAN">4255636808841</param>
 </offer>
 <offer id="DB00008727" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>506.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3439219</categoryId>
@@ -125587,7 +125591,7 @@
 <param name="EAN">4255636808827</param>
 </offer>
 <offer id="DB00008728" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>506.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3439219</categoryId>
