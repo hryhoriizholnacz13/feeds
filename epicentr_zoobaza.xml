@@ -19028,6 +19028,7 @@
 <param paramcode="10792" name="Розмір">16х35х21 см</param>
 <param paramcode="11383" name="Призначення" valuecode="8e72422642cdd1a133f7b91b740a334f">для всіх</param>
 <param paramcode="11387" name="Тип" valuecode="6afd490bd4c9b491bc398b9bb459c368">сумка переносна</param>
+<param paramcode="2481" name="Матеріал" valuecode="e9sbkmyk28y84fvh">тканина оксфорд</param>
 <param paramcode="width" name="Ширина"><![CDATA[180]]></param>
 <param paramcode="height" name="Висота"><![CDATA[230]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[370]]></param>
@@ -44673,6 +44674,11 @@
 <attribute_set code="8007">Лотки для тварин</attribute_set>
 <param paramcode="brand" name="Бренд" valuecode="4d6bf879bafb46ea860438132d2abb37">Zoobaza</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
+<param paramcode="1120" name="Призначення" valuecode="32800b8b14187e11bd4fd5d4151c7140,9c56e48db68e01952127ae928cd477d8">для собак,для котів</param>
+<param paramcode="11327" name="Вид туалета" valuecode="cacb940ac8b0f1226ed2b30c6a76572d">відкритий</param>
+<param paramcode="12097" name="Базовий колір" valuecode="4f06e3a687481542b424687ecf8d0e8e">зелений</param>
+<param paramcode="2481" name="Матеріал" valuecode="oakqn4wmcucrrubl">текстиль</param>
+<param paramcode="78" name="Колір виробника" valuecode="e6zxjitn">оливковий</param>
 <param paramcode="width" name="Ширина"><![CDATA[400]]></param>
 <param paramcode="height" name="Висота"><![CDATA[208]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[240]]></param>
@@ -74701,6 +74707,7 @@
 <param paramcode="11324" name="Вік" valuecode="002e4c36a8cffc6a8a3e2f35173d8a74">дорослі</param>
 <param paramcode="12481" name="Вага" valuecode="67ad9e145c39265f964e761db1e4e73d">500 г</param>
 <param paramcode="11357" name="Розмір" valuecode="58f875b9e149880d5fc48a426749888b">для усіх порід</param>
+<param paramcode="11322" name="Клас" valuecode="ea046dbc8d58499c0124e91a598d7b82">преміум</param>
 <param paramcode="11359" name="Призначення корму" valuecode="9e3492b6d7996a07b111553f479fa043,c53ecc7ac2159c90fc8300c2f5ecee56,4299537583348623545809aa315dcc11,d6e8994e11111798722fa1417f1f993e">для чистки зубів,турбота про шкіру та шерсть,для дресури,гіпоалергенний</param>
 <param paramcode="width" name="Ширина"><![CDATA[240]]></param>
 <param paramcode="height" name="Висота"><![CDATA[98]]></param>
@@ -98208,6 +98215,7 @@
 <param paramcode="762" name="Вага">14</param>
 <param paramcode="111" name="Ширина">54.5</param>
 <param paramcode="168" name="Керування" valuecode="26278d2d5b19fa4382210af095be4768">механічне</param>
+<param paramcode="104" name="Об&apos;єм">36</param>
 <param paramcode="9763" name="Функції" valuecode="ca010d9327ca07d29a031165b88c8d44,9e0736c48f8f43bdddabd44a1f489625">конвекція,гриль</param>
 <param paramcode="width" name="Ширина"><![CDATA[565]]></param>
 <param paramcode="height" name="Висота"><![CDATA[366]]></param>
@@ -108766,7 +108774,13 @@
 <param paramcode="113" name="Гарантія">12</param>
 <param paramcode="9993" name="Колір" valuecode="bciyymzdchgtwleq">нержавіюча сталь</param>
 <param paramcode="78" name="Колір виробника" valuecode="660">нержавіюча сталь</param>
+<param paramcode="104" name="Об&apos;єм">1.5</param>
+<param paramcode="10957" name="Тип" valuecode="f612e6b047d5eb26140c1cf19576333b">ківш</param>
+<param paramcode="11011" name="Об&apos;єм" valuecode="45b72fa4523c90aaca35e1433d13804b">від 1,1 до 2</param>
+<param paramcode="4905" name="Матеріал" valuecode="vvnasook">нержавіюча сталь</param>
 <param paramcode="4915" name="Матеріал кришки" valuecode="60dc399bdeb9243586b2a05fa653b8e4">скло</param>
+<param paramcode="4989" name="Сфера застосування" valuecode="1ef398fc6a853e75c86ecf83694fa502">для всіх різновидів плит</param>
+<param paramcode="6089" name="Наявність кришки" valuecode="7ba8280ad412d47d11f97d13053ebf66">з кришкою</param>
 <param paramcode="width" name="Ширина"><![CDATA[180]]></param>
 <param paramcode="height" name="Висота"><![CDATA[100]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[180]]></param>
@@ -112255,7 +112269,14 @@
 <param paramcode="113" name="Гарантія">12</param>
 <param paramcode="9993" name="Колір" valuecode="bciyymzdchgtwleq">нержавіюча сталь</param>
 <param paramcode="78" name="Колір виробника" valuecode="660">нержавіюча сталь</param>
+<param paramcode="104" name="Об&apos;єм">1.5</param>
+<param paramcode="10957" name="Тип" valuecode="f612e6b047d5eb26140c1cf19576333b">ківш</param>
+<param paramcode="11011" name="Об&apos;єм" valuecode="45b72fa4523c90aaca35e1433d13804b">від 1,1 до 2</param>
+<param paramcode="4905" name="Матеріал" valuecode="vvnasook">нержавіюча сталь</param>
 <param paramcode="4915" name="Матеріал кришки" valuecode="60dc399bdeb9243586b2a05fa653b8e4">скло</param>
+<param paramcode="4931" name="Матеріал покриття" valuecode="f579ecba020e0b75a953394933fae816">без покриття</param>
+<param paramcode="4936" name="Матеріал ручки" valuecode="e4b01a0309d705ea098bca9fb31f4285">нержавіюча сталь з силіконовими вставками</param>
+<param paramcode="6089" name="Наявність кришки" valuecode="7ba8280ad412d47d11f97d13053ebf66">з кришкою</param>
 <param paramcode="width" name="Ширина"><![CDATA[180]]></param>
 <param paramcode="height" name="Висота"><![CDATA[100]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[180]]></param>
@@ -112278,7 +112299,12 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="chn">Китай</param>
 <param paramcode="2195" name="Діаметр">16</param>
 <param paramcode="113" name="Гарантія">12</param>
+<param paramcode="104" name="Об&apos;єм">1.5</param>
+<param paramcode="13718" name="Об&apos;єм каструль" valuecode="77eac8ed2c430973e5894f85b978ba8b">1,1-2</param>
+<param paramcode="4905" name="Матеріал" valuecode="vvnasook">нержавіюча сталь</param>
 <param paramcode="4915" name="Матеріал кришки" valuecode="60dc399bdeb9243586b2a05fa653b8e4">скло</param>
+<param paramcode="5195" name="Тип" valuecode="301d1808d43171a8f075081e613030fa">каструля</param>
+<param paramcode="6089" name="Наявність кришки" valuecode="7ba8280ad412d47d11f97d13053ebf66">з кришкою</param>
 <param paramcode="78" name="Колір виробника" valuecode="660">нержавіюча сталь</param>
 <param paramcode="width" name="Ширина"><![CDATA[240]]></param>
 <param paramcode="height" name="Висота"><![CDATA[180]]></param>
@@ -112396,6 +112422,11 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="chn">Китай</param>
 <param paramcode="2195" name="Діаметр">24</param>
 <param paramcode="113" name="Гарантія">12</param>
+<param paramcode="104" name="Об&apos;єм">5</param>
+<param paramcode="13718" name="Об&apos;єм каструль" valuecode="16d16188089690321b6d47ca71a81687">3,1-5</param>
+<param paramcode="4905" name="Матеріал" valuecode="vvnasook">нержавіюча сталь</param>
+<param paramcode="5195" name="Тип" valuecode="301d1808d43171a8f075081e613030fa">каструля</param>
+<param paramcode="6089" name="Наявність кришки" valuecode="7ba8280ad412d47d11f97d13053ebf66">з кришкою</param>
 <param paramcode="width" name="Ширина"><![CDATA[260]]></param>
 <param paramcode="height" name="Висота"><![CDATA[150]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[260]]></param>
@@ -116367,6 +116398,7 @@
 <param paramcode="6077" name="Потужність">20000</param>
 <param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
 <param paramcode="113" name="Гарантія">12</param>
+<param paramcode="2514" name="Матеріал бака і покриття" valuecode="a4b607882c9dcbc9dc1ebd998756e867">склокераміка (сталь з емальованим покриттям)</param>
 <param paramcode="2562" name="Тип керування" valuecode="edab354b2e4a0106da6395378c0bf58f">механічний</param>
 <param paramcode="2563" name="Тип установки" valuecode="e297d88ff1fb00050ed765ebfe3c52a1">вертикальний</param>
 <param paramcode="4360" name="Діапазон потужностей" valuecode="723ced9aee0ba003542a380ea8c960aa">більше 3000</param>
@@ -119104,6 +119136,7 @@
 <param paramcode="14883" name="Захист від перепадів напруги" valuecode="no">ні</param>
 <param paramcode="14886" name="Перенавішувані дверцята" valuecode="yes">так</param>
 <param paramcode="14889" name="Дисплей" valuecode="d7cba2448ffa15f160896ce9cbc084d6">немає</param>
+<param paramcode="16499" name="Глибина" valuecode="841af99198d3aa1aeffb8ed659526ac8">до 50 см</param>
 <param paramcode="16500" name="Ширина" valuecode="39c26161490e463dfa12df13502261c6">45–50 см</param>
 <param paramcode="5401" name="Тип керування" valuecode="0270377d984b07d2df88df88d0a0aafd">кнопки / регулятори</param>
 <param paramcode="6637" name="Клас енергоспоживання" valuecode="28f9a0788406f15454dd32e7f232e92b">A+</param>
@@ -121599,6 +121632,7 @@
 <param paramcode="11686" name="Кількість режимів роботи">3</param>
 <param paramcode="3101" name="Вид" valuecode="fe5042ee799cb3e23d97e202c1bdbe2f">електричний</param>
 <param paramcode="4901" name="Площа основного обігріву, до">22</param>
+<param paramcode="50" name="Тип" valuecode="buc3l8ikdm7cotln">з електрообігрівом</param>
 <param paramcode="width" name="Ширина"><![CDATA[178]]></param>
 <param paramcode="height" name="Висота"><![CDATA[232]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[220]]></param>
@@ -121809,6 +121843,7 @@
 <param paramcode="9919" name="Призначення" valuecode="42994b25f3f84ca7bb4336e1ba97ae99,538d503540216fb512f24dfec829c204,c755429c0c847e58eca0b9b766b307e1">для вусів і бороди,для голови,для носа і вух</param>
 <param paramcode="9920" name="Тип керування" valuecode="f910686e0316aeae990bcab415ba9cb0">кнопкове</param>
 <param paramcode="9924" name="Живлення" valuecode="42e7c4d61b1d36e509791eda65e439b3">від акумулятора</param>
+<param paramcode="9964" name="Оснащення" valuecode="1484704e61171793cdcbe9fb657488ff">футляр</param>
 <param paramcode="width" name="Ширина"><![CDATA[180]]></param>
 <param paramcode="height" name="Висота"><![CDATA[220]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[155]]></param>
@@ -134276,6 +134311,7 @@
 <param paramcode="weight" name="Вага"><![CDATA[550]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="7317" name="Потужність (Вт)" valuecode="9657bf7cdfeec15b1a650d0caab7dd2f">від 1501 Вт до 2000 Вт</param>
 </offer>
 <offer id="HT35084" available="false">
 <price>4806.00</price>
@@ -134898,6 +134934,7 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="12977" name="Тип" valuecode="bb86a81596b38fdafa91e4a4f7ea6d89">універсальний</param>
 <param paramcode="2905" name="Тип тканини" valuecode="eef78b8f3a6050056156394cf6ba0eeb">для всіх типів тканин</param>
+<param paramcode="2908" name="Кількість прання">150</param>
 </offer>
 <offer id="HT36082" available="false">
 <price>3053.00</price>
@@ -136970,6 +137007,7 @@
 <param paramcode="weight" name="Вага"><![CDATA[2750]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="2129" name="Особливості" valuecode="163b6f257c7ccee988d484e493538607">компактні</param>
 </offer>
 <offer id="HT32761" available="false">
 <price>929.00</price>
