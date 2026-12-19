@@ -32327,6 +32327,7 @@
 <param paramcode="78" name="Колір виробника" valuecode="ff8cwdpi">чорний</param>
 <param paramcode="11387" name="Тип" valuecode="7884581007b331ec4b0493b5d30fa703">автокрісло</param>
 <param paramcode="11383" name="Призначення" valuecode="8e72422642cdd1a133f7b91b740a334f">для всіх</param>
+<param paramcode="2481" name="Матеріал" valuecode="e9sbkmyk28y84fvh,arscw9nf">тканина оксфорд,поліестер</param>
 <param paramcode="width" name="Ширина"><![CDATA[400]]></param>
 <param paramcode="height" name="Висота"><![CDATA[285]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[340]]></param>
@@ -32352,6 +32353,7 @@
 <param paramcode="78" name="Колір виробника" valuecode="roiaf3xb">синій</param>
 <param paramcode="11387" name="Тип" valuecode="7884581007b331ec4b0493b5d30fa703">автокрісло</param>
 <param paramcode="11383" name="Призначення" valuecode="8e72422642cdd1a133f7b91b740a334f">для всіх</param>
+<param paramcode="2481" name="Матеріал" valuecode="e9sbkmyk28y84fvh,arscw9nf">тканина оксфорд,поліестер</param>
 <param paramcode="width" name="Ширина"><![CDATA[400]]></param>
 <param paramcode="height" name="Висота"><![CDATA[285]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[340]]></param>
@@ -112224,6 +112226,11 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="chn">Китай</param>
 <param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
 <param paramcode="113" name="Гарантія">12</param>
+<param paramcode="103" name="Потужність">100</param>
+<param paramcode="11133" name="Потужність" valuecode="49c79e95e502974d7e318de42d15b044">менш ніж 500 Вт</param>
+<param paramcode="169" name="Матеріал чаші" valuecode="1d1524601432ae2a401ec3a3f1c60c7f">метал</param>
+<param paramcode="173" name="Об&apos;єм чаші">1</param>
+<param paramcode="9700" name="Об&apos;єм чаші (л)" valuecode="14d8241c737af4ca787494ec89f48588">1-2</param>
 <param paramcode="width" name="Ширина"><![CDATA[245]]></param>
 <param paramcode="height" name="Висота"><![CDATA[248]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[272]]></param>
@@ -112255,6 +112262,8 @@
 <param paramcode="78" name="Колір виробника" valuecode="gsyiryzw">сірий</param>
 <param paramcode="113" name="Гарантія">12</param>
 <param paramcode="103" name="Потужність">120</param>
+<param paramcode="5551" name="Максимальна потужність">120</param>
+<param paramcode="7327" name="Максимальна потужність (Вт)" valuecode="25ec45cdb7dfedad188ac2d9ecd9c7b5">менш ніж 1200</param>
 <param paramcode="width" name="Ширина"><![CDATA[355]]></param>
 <param paramcode="height" name="Висота"><![CDATA[245]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[270]]></param>
@@ -121258,6 +121267,10 @@
 <attribute_set code="3097">Засоби для миття посуду</attribute_set>
 <param paramcode="brand" name="Бренд" valuecode="4ae822dc3d41479d88c63d4a94da3fdb">Denkmit</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="deu">Німеччина</param>
+<param paramcode="11963" name="Особливості" valuecode="ee640ceec6bd1517248dac0c7b216eea">з ензимами</param>
+<param paramcode="13182" name="Вид миючого засобу" valuecode="44df413c16efb4716655fd45fd0ce84d">таблетки</param>
+<param paramcode="2847" name="Кількість в упаковці">65</param>
+<param paramcode="9814" name="Тип засобу" valuecode="b0d4dbcfc4b4e3bdc7b50c0b538f2a7b">безфосфатний</param>
 <param paramcode="width" name="Ширина"><![CDATA[80]]></param>
 <param paramcode="height" name="Висота"><![CDATA[224]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[88]]></param>
@@ -121277,6 +121290,11 @@
 <attribute_set code="3097">Засоби для миття посуду</attribute_set>
 <param paramcode="brand" name="Бренд" valuecode="942b4db978bb488dabb111127aa5350f">Kalyon</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="tur">Туреччина</param>
+<param paramcode="11963" name="Особливості" valuecode="b96d449bad83eeaf17e5fac818cc866b,143ec7ba37b1d0b7d868f806bb9963ce">безфосфатний,без хлору</param>
+<param paramcode="13182" name="Вид миючого засобу" valuecode="44df413c16efb4716655fd45fd0ce84d">таблетки</param>
+<param paramcode="2847" name="Кількість в упаковці">15</param>
+<param paramcode="2911" name="Миття дитячого посуду" valuecode="1799f446ccf1a7a72ddbbddc76959d42">так</param>
+<param paramcode="9814" name="Тип засобу" valuecode="b0d4dbcfc4b4e3bdc7b50c0b538f2a7b,0c944819a96716d01908ee725913ec30,d5d14ff5546b2ea28b0be9734394419a">безфосфатний,без хлору,гіпоалергенний</param>
 <param paramcode="width" name="Ширина"><![CDATA[80]]></param>
 <param paramcode="height" name="Висота"><![CDATA[224]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[88]]></param>
@@ -124590,6 +124608,7 @@
 <attribute_set code="7334">Шампуні для тварин</attribute_set>
 <param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="usa">США</param>
+<param paramcode="11416" name="Тип тварини" valuecode="94dc51e9793472b8d4e58c01de983aa9">для собак</param>
 <param paramcode="width" name="Ширина"><![CDATA[50]]></param>
 <param paramcode="height" name="Висота"><![CDATA[190]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[50]]></param>
@@ -124610,6 +124629,7 @@
 <attribute_set code="7334">Шампуні для тварин</attribute_set>
 <param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="usa">США</param>
+<param paramcode="11416" name="Тип тварини" valuecode="94dc51e9793472b8d4e58c01de983aa9">для собак</param>
 <param paramcode="width" name="Ширина"><![CDATA[50]]></param>
 <param paramcode="height" name="Висота"><![CDATA[190]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[50]]></param>
@@ -124630,6 +124650,9 @@
 <attribute_set code="7335">Бальзами для тварин</attribute_set>
 <param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="usa">США</param>
+<param paramcode="1098" name="Об&apos;єм">237</param>
+<param paramcode="11416" name="Тип тварини" valuecode="94dc51e9793472b8d4e58c01de983aa9">для собак</param>
+<param paramcode="11417" name="Тип" valuecode="aab7b8027f0499b3e399fbc7f9386782">спрей</param>
 <param paramcode="width" name="Ширина"><![CDATA[50]]></param>
 <param paramcode="height" name="Висота"><![CDATA[190]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[50]]></param>
@@ -124650,6 +124673,8 @@
 <attribute_set code="7360">Ветпрепарати для тварин</attribute_set>
 <param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="usa">США</param>
+<param paramcode="11404" name="Тип" valuecode="a6db36cf838a52c1ad3e170d286e0115">шкірні хвороби</param>
+<param paramcode="11416" name="Тип тварини" valuecode="94dc51e9793472b8d4e58c01de983aa9">для собак</param>
 <param paramcode="width" name="Ширина"><![CDATA[52]]></param>
 <param paramcode="height" name="Висота"><![CDATA[160]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[52]]></param>
@@ -124670,6 +124695,8 @@
 <attribute_set code="7335">Бальзами для тварин</attribute_set>
 <param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="usa">США</param>
+<param paramcode="11416" name="Тип тварини" valuecode="94dc51e9793472b8d4e58c01de983aa9">для собак</param>
+<param paramcode="11417" name="Тип" valuecode="d9cc9732e08349ac1d3ae4f9a79181e2">кондиціонер</param>
 <param paramcode="width" name="Ширина"><![CDATA[50]]></param>
 <param paramcode="height" name="Висота"><![CDATA[190]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[50]]></param>
@@ -124690,6 +124717,8 @@
 <attribute_set code="7334">Шампуні для тварин</attribute_set>
 <param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="usa">США</param>
+<param paramcode="11416" name="Тип тварини" valuecode="94dc51e9793472b8d4e58c01de983aa9">для собак</param>
+<param paramcode="11417" name="Тип" valuecode="c343ecada69d812117cb48e51df97147">шампунь</param>
 <param paramcode="width" name="Ширина"><![CDATA[50]]></param>
 <param paramcode="height" name="Висота"><![CDATA[190]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[50]]></param>
@@ -124710,6 +124739,7 @@
 <attribute_set code="7334">Шампуні для тварин</attribute_set>
 <param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="usa">США</param>
+<param paramcode="11416" name="Тип тварини" valuecode="94dc51e9793472b8d4e58c01de983aa9">для собак</param>
 <param paramcode="width" name="Ширина"><![CDATA[50]]></param>
 <param paramcode="height" name="Висота"><![CDATA[190]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[50]]></param>
@@ -124730,6 +124760,7 @@
 <attribute_set code="7334">Шампуні для тварин</attribute_set>
 <param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="usa">США</param>
+<param paramcode="11416" name="Тип тварини" valuecode="94dc51e9793472b8d4e58c01de983aa9">для собак</param>
 <param paramcode="width" name="Ширина"><![CDATA[50]]></param>
 <param paramcode="height" name="Висота"><![CDATA[190]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[50]]></param>
@@ -124750,6 +124781,8 @@
 <attribute_set code="7335">Бальзами для тварин</attribute_set>
 <param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="usa">США</param>
+<param paramcode="11416" name="Тип тварини" valuecode="94dc51e9793472b8d4e58c01de983aa9">для собак</param>
+<param paramcode="11417" name="Тип" valuecode="d9cc9732e08349ac1d3ae4f9a79181e2">кондиціонер</param>
 <param paramcode="width" name="Ширина"><![CDATA[50]]></param>
 <param paramcode="height" name="Висота"><![CDATA[190]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[50]]></param>
@@ -124770,6 +124803,7 @@
 <attribute_set code="7334">Шампуні для тварин</attribute_set>
 <param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="usa">США</param>
+<param paramcode="11416" name="Тип тварини" valuecode="94dc51e9793472b8d4e58c01de983aa9">для собак</param>
 <param paramcode="width" name="Ширина"><![CDATA[50]]></param>
 <param paramcode="height" name="Висота"><![CDATA[190]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[50]]></param>
@@ -124790,6 +124824,7 @@
 <attribute_set code="7334">Шампуні для тварин</attribute_set>
 <param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="usa">США</param>
+<param paramcode="11416" name="Тип тварини" valuecode="94dc51e9793472b8d4e58c01de983aa9">для собак</param>
 <param paramcode="width" name="Ширина"><![CDATA[50]]></param>
 <param paramcode="height" name="Висота"><![CDATA[190]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[50]]></param>
@@ -127371,6 +127406,9 @@
 <attribute_set code="4854">Інструменти для догляду за тваринами</attribute_set>
 <param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ita">Італія</param>
+<param paramcode="11383" name="Призначення" valuecode="e5c731a39b5b9cea0e5b85adab8d3a0d,3c3a9247c867d2f7cfcc582bb0b7868f">для собак,для котів</param>
+<param paramcode="11415" name="Тип" valuecode="0556d6c5c0743b52d99aec2c59248816">щітка</param>
+<param paramcode="2481" name="Матеріал" valuecode="ohpuwj1j,cwcwxpvb">метал,пластик</param>
 <param paramcode="width" name="Ширина"><![CDATA[170]]></param>
 <param paramcode="height" name="Висота"><![CDATA[98]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[120]]></param>
@@ -127391,6 +127429,9 @@
 <attribute_set code="4854">Інструменти для догляду за тваринами</attribute_set>
 <param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ita">Італія</param>
+<param paramcode="11383" name="Призначення" valuecode="e5c731a39b5b9cea0e5b85adab8d3a0d,3c3a9247c867d2f7cfcc582bb0b7868f">для собак,для котів</param>
+<param paramcode="11415" name="Тип" valuecode="0556d6c5c0743b52d99aec2c59248816">щітка</param>
+<param paramcode="2481" name="Матеріал" valuecode="ohpuwj1j,cwcwxpvb">метал,пластик</param>
 <param paramcode="width" name="Ширина"><![CDATA[170]]></param>
 <param paramcode="height" name="Висота"><![CDATA[98]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[120]]></param>
@@ -127455,6 +127496,10 @@
 <attribute_set code="7335">Бальзами для тварин</attribute_set>
 <param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ita">Італія</param>
+<param paramcode="1098" name="Об&apos;єм">250</param>
+<param paramcode="11416" name="Тип тварини" valuecode="94dc51e9793472b8d4e58c01de983aa9">для собак</param>
+<param paramcode="11417" name="Тип" valuecode="d9cc9732e08349ac1d3ae4f9a79181e2">кондиціонер</param>
+<param paramcode="11418" name="Призначення" valuecode="a2b9a18fa34cb24464cb1296b3bc0339">розплутуючий</param>
 <param paramcode="width" name="Ширина"><![CDATA[50]]></param>
 <param paramcode="height" name="Висота"><![CDATA[190]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[50]]></param>
@@ -127475,6 +127520,8 @@
 <attribute_set code="7360">Ветпрепарати для тварин</attribute_set>
 <param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ita">Італія</param>
+<param paramcode="11404" name="Тип" valuecode="3b24fec557197145c4cd446839b48261">для вух</param>
+<param paramcode="11416" name="Тип тварини" valuecode="94dc51e9793472b8d4e58c01de983aa9,698c6f19632b1577a1a0d8c4efe49bbd">для собак,для котів</param>
 <param paramcode="width" name="Ширина"><![CDATA[52]]></param>
 <param paramcode="height" name="Висота"><![CDATA[160]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[52]]></param>
@@ -127495,6 +127542,11 @@
 <attribute_set code="7334">Шампуні для тварин</attribute_set>
 <param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ita">Італія</param>
+<param paramcode="1098" name="Об&apos;єм">250</param>
+<param paramcode="11416" name="Тип тварини" valuecode="94dc51e9793472b8d4e58c01de983aa9">для собак</param>
+<param paramcode="11417" name="Тип" valuecode="c343ecada69d812117cb48e51df97147">шампунь</param>
+<param paramcode="11418" name="Призначення" valuecode="4e166f6d6e71f4773fdb50b548a34174">універсальний</param>
+<param paramcode="2305" name="Вид упаковки" valuecode="b1571faaab7583cd38e597fb07f2bfa0">тюбик</param>
 <param paramcode="width" name="Ширина"><![CDATA[50]]></param>
 <param paramcode="height" name="Висота"><![CDATA[190]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[50]]></param>
@@ -127515,6 +127567,11 @@
 <attribute_set code="7334">Шампуні для тварин</attribute_set>
 <param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ita">Італія</param>
+<param paramcode="1098" name="Об&apos;єм">250</param>
+<param paramcode="11416" name="Тип тварини" valuecode="94dc51e9793472b8d4e58c01de983aa9">для собак</param>
+<param paramcode="11417" name="Тип" valuecode="85b8f2a02c31058dda99a2e5ef181d8c">шампунь-кондиціонер</param>
+<param paramcode="11418" name="Призначення" valuecode="f23ce343e1d2e1e255537fd7a7a1d0fe">відновлюючий</param>
+<param paramcode="2305" name="Вид упаковки" valuecode="b1571faaab7583cd38e597fb07f2bfa0">тюбик</param>
 <param paramcode="width" name="Ширина"><![CDATA[50]]></param>
 <param paramcode="height" name="Висота"><![CDATA[190]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[50]]></param>
@@ -127535,6 +127592,11 @@
 <attribute_set code="7334">Шампуні для тварин</attribute_set>
 <param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ita">Італія</param>
+<param paramcode="1098" name="Об&apos;єм">250</param>
+<param paramcode="11416" name="Тип тварини" valuecode="94dc51e9793472b8d4e58c01de983aa9,712c87ebf121a42e261ba3421110720c">для собак,для цуценят</param>
+<param paramcode="11417" name="Тип" valuecode="c343ecada69d812117cb48e51df97147">шампунь</param>
+<param paramcode="11418" name="Призначення" valuecode="d430eb7205a841f7366a9076f4781931,2a025d5c63eb23e05858b8f749bcc04a">для пошкодженої шерсті,заспокійливий</param>
+<param paramcode="2305" name="Вид упаковки" valuecode="b1571faaab7583cd38e597fb07f2bfa0">тюбик</param>
 <param paramcode="width" name="Ширина"><![CDATA[50]]></param>
 <param paramcode="height" name="Висота"><![CDATA[190]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[50]]></param>
@@ -127555,6 +127617,10 @@
 <attribute_set code="7334">Шампуні для тварин</attribute_set>
 <param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ita">Італія</param>
+<param paramcode="1098" name="Об&apos;єм">250</param>
+<param paramcode="11416" name="Тип тварини" valuecode="94dc51e9793472b8d4e58c01de983aa9">для собак</param>
+<param paramcode="11417" name="Тип" valuecode="c343ecada69d812117cb48e51df97147">шампунь</param>
+<param paramcode="2305" name="Вид упаковки" valuecode="b1571faaab7583cd38e597fb07f2bfa0">тюбик</param>
 <param paramcode="width" name="Ширина"><![CDATA[50]]></param>
 <param paramcode="height" name="Висота"><![CDATA[190]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[50]]></param>
@@ -127575,6 +127641,11 @@
 <attribute_set code="7334">Шампуні для тварин</attribute_set>
 <param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ita">Італія</param>
+<param paramcode="1098" name="Об&apos;єм">250</param>
+<param paramcode="11416" name="Тип тварини" valuecode="94dc51e9793472b8d4e58c01de983aa9">для собак</param>
+<param paramcode="11417" name="Тип" valuecode="c343ecada69d812117cb48e51df97147">шампунь</param>
+<param paramcode="11418" name="Призначення" valuecode="624d06ef842fc90c4d84e38cc6615607">для короткошерстих</param>
+<param paramcode="2305" name="Вид упаковки" valuecode="b1571faaab7583cd38e597fb07f2bfa0">тюбик</param>
 <param paramcode="width" name="Ширина"><![CDATA[50]]></param>
 <param paramcode="height" name="Висота"><![CDATA[190]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[50]]></param>
@@ -127595,6 +127666,10 @@
 <attribute_set code="7334">Шампуні для тварин</attribute_set>
 <param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ita">Італія</param>
+<param paramcode="1098" name="Об&apos;єм">250</param>
+<param paramcode="11416" name="Тип тварини" valuecode="94dc51e9793472b8d4e58c01de983aa9">для собак</param>
+<param paramcode="11417" name="Тип" valuecode="c343ecada69d812117cb48e51df97147">шампунь</param>
+<param paramcode="2305" name="Вид упаковки" valuecode="b1571faaab7583cd38e597fb07f2bfa0">тюбик</param>
 <param paramcode="width" name="Ширина"><![CDATA[50]]></param>
 <param paramcode="height" name="Висота"><![CDATA[190]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[50]]></param>
@@ -127615,6 +127690,7 @@
 <attribute_set code="2416">Засоби для миття підлоги</attribute_set>
 <param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ita">Італія</param>
+<param paramcode="104" name="Об&apos;єм">0.5</param>
 <param paramcode="width" name="Ширина"><![CDATA[95]]></param>
 <param paramcode="height" name="Висота"><![CDATA[255]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[78]]></param>
@@ -127636,6 +127712,8 @@
 <param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="npl">Непал</param>
 <param paramcode="11324" name="Вік" valuecode="a8de94c00bfed5f6cad310daced5abed">для всіх</param>
+<param paramcode="12481" name="Вага" valuecode="091ed5449a6fd6d9429a72be35e79ebd">70 г</param>
+<param paramcode="51" name="Вид" valuecode="pihpamyjlrotxpjd">палички</param>
 <param paramcode="width" name="Ширина"><![CDATA[170]]></param>
 <param paramcode="height" name="Висота"><![CDATA[98]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[120]]></param>
@@ -127657,6 +127735,9 @@
 <param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="npl">Непал</param>
 <param paramcode="11324" name="Вік" valuecode="a8de94c00bfed5f6cad310daced5abed">для всіх</param>
+<param paramcode="11359" name="Призначення корму" valuecode="05ca774803eb5e626e54723f02ed0f0d,89d53c2d36233adfb721e776d27f9e93,7b412eb6e4b96a339a3b74485ec125d5,6f81ac7c955f840f10d5d91b13590cbf,ab6b91c46f47b7f028933238f512ffde">здоров&amp;#039;я ротової порожнини/зубів,для жування,для імунітету,турбота про травлення,турбота про суглоби</param>
+<param paramcode="12481" name="Вага" valuecode="cec41b6a08fef19417e25a073427e63c">125 г</param>
+<param paramcode="51" name="Вид" valuecode="pihpamyjlrotxpjd">палички</param>
 <param paramcode="width" name="Ширина"><![CDATA[170]]></param>
 <param paramcode="height" name="Висота"><![CDATA[98]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[120]]></param>
@@ -127678,6 +127759,10 @@
 <param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="npl">Непал</param>
 <param paramcode="11324" name="Вік" valuecode="a8de94c00bfed5f6cad310daced5abed">для всіх</param>
+<param paramcode="11357" name="Розмір" valuecode="cd016a229dc1ba3a2f97cc2400d00f8e">для малих порід</param>
+<param paramcode="11359" name="Призначення корму" valuecode="7b412eb6e4b96a339a3b74485ec125d5,6f81ac7c955f840f10d5d91b13590cbf,ab6b91c46f47b7f028933238f512ffde">для імунітету,турбота про травлення,турбота про суглоби</param>
+<param paramcode="12481" name="Вага" valuecode="007d7cc9dea512bd2c67ce8cf522d078">45 г</param>
+<param paramcode="51" name="Вид" valuecode="pihpamyjlrotxpjd">палички</param>
 <param paramcode="width" name="Ширина"><![CDATA[170]]></param>
 <param paramcode="height" name="Висота"><![CDATA[98]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[120]]></param>
@@ -127699,6 +127784,9 @@
 <param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="npl">Непал</param>
 <param paramcode="11324" name="Вік" valuecode="a8de94c00bfed5f6cad310daced5abed">для всіх</param>
+<param paramcode="11359" name="Призначення корму" valuecode="7b412eb6e4b96a339a3b74485ec125d5,ab6b91c46f47b7f028933238f512ffde,6f81ac7c955f840f10d5d91b13590cbf">для імунітету,турбота про суглоби,турбота про травлення</param>
+<param paramcode="12481" name="Вага" valuecode="091ed5449a6fd6d9429a72be35e79ebd">70 г</param>
+<param paramcode="51" name="Вид" valuecode="pihpamyjlrotxpjd">палички</param>
 <param paramcode="width" name="Ширина"><![CDATA[170]]></param>
 <param paramcode="height" name="Висота"><![CDATA[98]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[120]]></param>
@@ -127720,6 +127808,8 @@
 <param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="npl">Непал</param>
 <param paramcode="11324" name="Вік" valuecode="a8de94c00bfed5f6cad310daced5abed">для всіх</param>
+<param paramcode="12481" name="Вага" valuecode="45c13031e3fbd2d618ff6a797e4c4586">95 г</param>
+<param paramcode="51" name="Вид" valuecode="pihpamyjlrotxpjd">палички</param>
 <param paramcode="width" name="Ширина"><![CDATA[170]]></param>
 <param paramcode="height" name="Висота"><![CDATA[98]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[120]]></param>
