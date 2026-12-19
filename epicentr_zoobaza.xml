@@ -73944,9 +73944,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[9421016596720]]></param>
 </offer>
-<offer id="TX42174" available="true">
+<offer id="TX42174" available="false">
 <price>357.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="4842">Корм для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX42174-2.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX42174-5.jpg</picture>
@@ -79786,9 +79786,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[9345719115043]]></param>
 </offer>
-<offer id="TX46385" available="true">
+<offer id="TX46385" available="false">
 <price>372.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7372">Нашийники для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX46385-1.jpg</picture>
 <name lang="ua">Метелик на нашийник для собак FuzzYard Jolly Gingerbread &amp; Canes Зелений L</name>
