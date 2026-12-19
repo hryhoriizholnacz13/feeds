@@ -115043,6 +115043,32 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
+<offer id="HT35118" available="true">
+<price>10677.00</price>
+<availability>in_stock</availability>
+<category code="8750">Мультипечі</category>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000168961.jpg</picture>
+<name lang="ua">Аерофритюрниця NINJA Crispi FN101EUGY</name>
+<name lang="ru">Аэрофритюрница NINJA Crispi FN101EUGY</name>
+<description lang="ua"><![CDATA[<p>Система «все в одному»У комплекті: Ninja CRISPi PowerPod, контейнери CleanCrisp на 3,8 л та 1,4 л, знімний адаптер для ємності, 2 кришки для зберігання та решітки-піддони для хрусткої скоринкиФункції 4-в-1Roast (запікання), Air Fry (повітряне смаження), ReCrisp (відновлення хрусткості) та Keep Warm (підтримання тепла)Два контейнери для малих та великих порційКонтейнер 1,4 л готує персональну порцію за 7 хвилин, а великий контейнер на 3,8 л вміщує цілу курку на 1,2 кг з овочами - ідеально для сімейної вечеріКонтейнери CleanCrispКонтейнери, стійкі до термошоку, створені для безпечного, нетоксичного приготування та зберігання: від заморожених продуктів до хрусткої скоринки за лічені хвилиниПортативна мультипіч CRISPi PowerPodПотужність повнорозмірної аерофритюрниці — тепер у вашій долоніПродуманий термозахистСтаціонарні термостійкі ніжки дають змогу безпечно ставити прилад на граніт, ламінат, кварц, дерев’яну стільницю та інші покриттяНасолоджуйтеся процесом приготуванняСпостерігайте за приготуванням у реальному часі та подавайте в ідеальний моментСтабільно хрусткий результатГерметичні кришкиКришки з фіксатором snap-lock забезпечують, що їжа не проллється під час транспортуванняЗручне зберіганняМультипіч Ninja CRISPi PowerPod і скляні контейнери CleanCrisp вкладаються один в один для компактного зберігання у шафі без безладуБезпечно для посудомийки та холодильникаСкляні контейнери CleanCrisp можна мити в посудомийній машині та зручно зберігати страви в холодильнику.</p>]]></description>
+<attribute_set code="8750">Мультипечі</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="ba3f7d7902884d2faa25078c6d5b77e3">NINJA</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="usa">США</param>
+<param paramcode="78" name="Колір виробника" valuecode="gsyiryzw">сірий</param>
+<param paramcode="111" name="Ширина">30</param>
+<param paramcode="762" name="Вага">5</param>
+<param paramcode="150" name="Вага">5</param>
+<param paramcode="715" name="Ширина">30</param>
+<param paramcode="10159" name="Гарантія" valuecode="4c9e6bca0c54c30668a9b5faee0a5ff6">60 місяців</param>
+<param paramcode="12097" name="Базовий колір" valuecode="59474de51f852">сірий</param>
+<param paramcode="9562" name="Об&apos;єм чаші" valuecode="0cf86c57fce41b32ec141c3c14d4f64b">5 л</param>
+<param paramcode="width" name="Ширина"><![CDATA[320]]></param>
+<param paramcode="height" name="Висота"><![CDATA[375]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[405]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[5500]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+</offer>
 <offer id="HT35124" available="true">
 <price>2063.00</price>
 <availability>in_stock</availability>
