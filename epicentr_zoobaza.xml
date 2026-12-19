@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Чернетка: не публікувати (власник 2026-11-11 — лише після «так» за звітом). Атрибути PIM, країна й габарити упаковки — порожні. -->
-<yml_catalog date="2026-12-18 20:00">
+<yml_catalog date="2026-12-19 08:00">
 <offers>
 <offer id="ZB3401" available="true">
 <price>2220.00</price>
@@ -7030,7 +7030,6 @@
 <param paramcode="weight" name="Вага"><![CDATA[1540]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
-<param paramcode="barcodes" name="Штрих код"><![CDATA[4823118706086]]></param>
 </offer>
 <offer id="ZB3785" available="true">
 <price>2566.00</price>
@@ -7062,7 +7061,6 @@
 <param paramcode="weight" name="Вага"><![CDATA[1210]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
-<param paramcode="barcodes" name="Штрих код"><![CDATA[4823118705706]]></param>
 </offer>
 <offer id="ZB3786" available="true">
 <price>2269.00</price>
@@ -7094,7 +7092,6 @@
 <param paramcode="weight" name="Вага"><![CDATA[880]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
-<param paramcode="barcodes" name="Штрих код"><![CDATA[4823118706093]]></param>
 </offer>
 <offer id="ZB3787" available="true">
 <price>2220.00</price>
@@ -10037,8 +10034,8 @@
 <availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3914-1.jpg</picture>
-<name lang="ua">Дощовик ЗооБаза Сілвер 43х64 синій (305498)</name>
-<name lang="ru">Дождевик ЗооБаза Силвер 43х64 синий (305498)</name>
+<name lang="ua">Дощовик ЗооБаза Сілвер №3 43х64 см синій (305498)</name>
+<name lang="ru">Дождевик ЗооБаза Силвер №3 43х64 см синий (305498)</name>
 <description lang="ua"><![CDATA[<p>Дощовик із водовідштовхувальної тканини: вода не вбирається, після прогулянки достатньо струсити й повісити. Головне — тварина приходить додому суха, і не треба мити й сушити її щоразу. Розмір беріть за довжиною спини — від холки до основи хвоста.</p><p><b>Переваги</b></p><ul><li>Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати.</li><li>Можна прати — не сідає й тримає форму.</li><li>Продумані застібки — вдягати одній людині.</li></ul>]]></description>
 <description lang="ru"><![CDATA[<p>Дождевик из водоотталкивающей ткани: вода не впитывается, после прогулки достаточно стряхнуть и повесить. Главное — животное приходит домой сухим, и не нужно мыть и сушить его каждый раз. Размер берите по длине спины — от холки до основания хвоста.</p><p><b>Преимущества</b></p><ul><li>Без химического запаха — ткань без пропитки, животное не отказывается надевать.</li><li>Можно стирать — не садится и держит форму.</li><li>Продуманные застёжки — надевать одному человеку.</li></ul>]]></description>
 <attribute_set code="7366">Одяг для собак</attribute_set>
@@ -10057,14 +10054,15 @@
 <param paramcode="weight" name="Вага"><![CDATA[330]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="barcodes" name="Штрих код"><![CDATA[4823118704013]]></param>
 </offer>
 <offer id="ZB3915" available="true">
 <price>780.00</price>
 <availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3915-1.jpg</picture>
-<name lang="ua">Дощовик ЗооБаза Сілвер 35х54 синій (305499)</name>
-<name lang="ru">Дождевик ЗооБаза Силвер 35х54 синий (305499)</name>
+<name lang="ua">Дощовик ЗооБаза Сілвер №2 35х54 см синій (305499)</name>
+<name lang="ru">Дождевик ЗооБаза Силвер №2 35х54 см синий (305499)</name>
 <description lang="ua"><![CDATA[<p>Дощовик із водовідштовхувальної тканини: вода не вбирається, після прогулянки достатньо струсити й повісити. Головне — тварина приходить додому суха, і не треба мити й сушити її щоразу. Розмір беріть за довжиною спини — від холки до основи хвоста.</p><p><b>Переваги</b></p><ul><li>Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати.</li><li>Можна прати — не сідає й тримає форму.</li><li>Продумані застібки — вдягати одній людині.</li></ul>]]></description>
 <description lang="ru"><![CDATA[<p>Дождевик из водоотталкивающей ткани: вода не впитывается, после прогулки достаточно стряхнуть и повесить. Главное — животное приходит домой сухим, и не нужно мыть и сушить его каждый раз. Размер берите по длине спины — от холки до основания хвоста.</p><p><b>Преимущества</b></p><ul><li>Без химического запаха — ткань без пропитки, животное не отказывается надевать.</li><li>Можно стирать — не садится и держит форму.</li><li>Продуманные застёжки — надевать одному человеку.</li></ul>]]></description>
 <attribute_set code="7366">Одяг для собак</attribute_set>
@@ -10083,14 +10081,15 @@
 <param paramcode="weight" name="Вага"><![CDATA[330]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="barcodes" name="Штрих код"><![CDATA[4823118703993]]></param>
 </offer>
 <offer id="ZB3916" available="true">
 <price>739.00</price>
 <availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3916-1.jpg</picture>
-<name lang="ua">Дощовик ЗооБаза Сілвер 29х46 синій (305500)</name>
-<name lang="ru">Дождевик ЗооБаза Силвер 29х46 синий (305500)</name>
+<name lang="ua">Дощовик ЗооБаза Сілвер №1 29х46 см синій (305500)</name>
+<name lang="ru">Дождевик ЗооБаза Силвер №1 29х46 см синий (305500)</name>
 <description lang="ua"><![CDATA[<p>Дощовик із водовідштовхувальної тканини: вода не вбирається, після прогулянки достатньо струсити й повісити. Головне — тварина приходить додому суха, і не треба мити й сушити її щоразу. Розмір беріть за довжиною спини — від холки до основи хвоста.</p><p><b>Переваги</b></p><ul><li>Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати.</li><li>Можна прати — не сідає й тримає форму.</li><li>Продумані застібки — вдягати одній людині.</li></ul>]]></description>
 <description lang="ru"><![CDATA[<p>Дождевик из водоотталкивающей ткани: вода не впитывается, после прогулки достаточно стряхнуть и повесить. Главное — животное приходит домой сухим, и не нужно мыть и сушить его каждый раз. Размер берите по длине спины — от холки до основания хвоста.</p><p><b>Преимущества</b></p><ul><li>Без химического запаха — ткань без пропитки, животное не отказывается надевать.</li><li>Можно стирать — не садится и держит форму.</li><li>Продуманные застёжки — надевать одному человеку.</li></ul>]]></description>
 <attribute_set code="7366">Одяг для собак</attribute_set>
@@ -10109,14 +10108,15 @@
 <param paramcode="weight" name="Вага"><![CDATA[330]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="barcodes" name="Штрих код"><![CDATA[4823118703986]]></param>
 </offer>
 <offer id="ZB3917" available="true">
 <price>702.00</price>
 <availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3917-1.jpg</picture>
-<name lang="ua">Дощовик ЗооБаза Сілвер 25х40 синій (305501)</name>
-<name lang="ru">Дождевик ЗооБаза Силвер 25х40 синий (305501)</name>
+<name lang="ua">Дощовик ЗооБаза Сілвер №0 25х40 см синій (305501)</name>
+<name lang="ru">Дождевик ЗооБаза Силвер №0 25х40 см синий (305501)</name>
 <description lang="ua"><![CDATA[<p>Дощовик із водовідштовхувальної тканини: вода не вбирається, після прогулянки достатньо струсити й повісити. Головне — тварина приходить додому суха, і не треба мити й сушити її щоразу. Розмір беріть за довжиною спини — від холки до основи хвоста.</p><p><b>Переваги</b></p><ul><li>Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати.</li><li>Можна прати — не сідає й тримає форму.</li><li>Продумані застібки — вдягати одній людині.</li></ul>]]></description>
 <description lang="ru"><![CDATA[<p>Дождевик из водоотталкивающей ткани: вода не впитывается, после прогулки достаточно стряхнуть и повесить. Главное — животное приходит домой сухим, и не нужно мыть и сушить его каждый раз. Размер берите по длине спины — от холки до основания хвоста.</p><p><b>Преимущества</b></p><ul><li>Без химического запаха — ткань без пропитки, животное не отказывается надевать.</li><li>Можно стирать — не садится и держит форму.</li><li>Продуманные застёжки — надевать одному человеку.</li></ul>]]></description>
 <attribute_set code="7366">Одяг для собак</attribute_set>
@@ -10135,14 +10135,15 @@
 <param paramcode="weight" name="Вага"><![CDATA[330]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="barcodes" name="Штрих код"><![CDATA[4823118703955]]></param>
 </offer>
 <offer id="ZB3918" available="true">
 <price>669.00</price>
 <availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3918-1.jpg</picture>
-<name lang="ua">Дощовик ЗооБаза Сілвер 25х34 синій (305502)</name>
-<name lang="ru">Дождевик ЗооБаза Силвер 25х34 синий (305502)</name>
+<name lang="ua">Дощовик ЗооБаза Сілвер той-тер&apos;єр 25х34 см синій (305502)</name>
+<name lang="ru">Дождевик ЗооБаза Силвер той-терьер 25х34 см синий (305502)</name>
 <description lang="ua"><![CDATA[<p>Дощовик із водовідштовхувальної тканини: вода не вбирається, після прогулянки достатньо струсити й повісити. Головне — тварина приходить додому суха, і не треба мити й сушити її щоразу. Розмір беріть за довжиною спини — від холки до основи хвоста.</p><p><b>Переваги</b></p><ul><li>Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати.</li><li>Можна прати — не сідає й тримає форму.</li><li>Продумані застібки — вдягати одній людині.</li></ul>]]></description>
 <description lang="ru"><![CDATA[<p>Дождевик из водоотталкивающей ткани: вода не впитывается, после прогулки достаточно стряхнуть и повесить. Главное — животное приходит домой сухим, и не нужно мыть и сушить его каждый раз. Размер берите по длине спины — от холки до основания хвоста.</p><p><b>Преимущества</b></p><ul><li>Без химического запаха — ткань без пропитки, животное не отказывается надевать.</li><li>Можно стирать — не садится и держит форму.</li><li>Продуманные застёжки — надевать одному человеку.</li></ul>]]></description>
 <attribute_set code="7366">Одяг для собак</attribute_set>
@@ -10161,14 +10162,15 @@
 <param paramcode="weight" name="Вага"><![CDATA[330]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="barcodes" name="Штрих код"><![CDATA[4823118703917]]></param>
 </offer>
 <offer id="ZB3919" available="true">
 <price>632.00</price>
 <availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3919-1.jpg</picture>
-<name lang="ua">Дощовик ЗооБаза Сілвер 21х27 синій (305503)</name>
-<name lang="ru">Дождевик ЗооБаза Силвер 21х27 синий (305503)</name>
+<name lang="ua">Дощовик ЗооБаза Сілвер міні 21х27 см синій (305503)</name>
+<name lang="ru">Дождевик ЗооБаза Силвер мини 21х27 см синий (305503)</name>
 <description lang="ua"><![CDATA[<p>Дощовик із водовідштовхувальної тканини: вода не вбирається, після прогулянки достатньо струсити й повісити. Головне — тварина приходить додому суха, і не треба мити й сушити її щоразу. Розмір беріть за довжиною спини — від холки до основи хвоста.</p><p><b>Переваги</b></p><ul><li>Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати.</li><li>Можна прати — не сідає й тримає форму.</li><li>Продумані застібки — вдягати одній людині.</li></ul>]]></description>
 <description lang="ru"><![CDATA[<p>Дождевик из водоотталкивающей ткани: вода не впитывается, после прогулки достаточно стряхнуть и повесить. Главное — животное приходит домой сухим, и не нужно мыть и сушить его каждый раз. Размер берите по длине спины — от холки до основания хвоста.</p><p><b>Преимущества</b></p><ul><li>Без химического запаха — ткань без пропитки, животное не отказывается надевать.</li><li>Можно стирать — не садится и держит форму.</li><li>Продуманные застёжки — надевать одному человеку.</li></ul>]]></description>
 <attribute_set code="7366">Одяг для собак</attribute_set>
@@ -10187,6 +10189,7 @@
 <param paramcode="weight" name="Вага"><![CDATA[330]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="barcodes" name="Штрих код"><![CDATA[4823118703931]]></param>
 </offer>
 <offer id="ZB3920" available="true">
 <price>858.00</price>
@@ -11279,6 +11282,7 @@
 <param paramcode="5117" name="Сезон" valuecode="3f12f16d16a12b55d7d076fb6a685e33,9f936dee0f5373d5dfa0d21bbeff7409">зима,літо</param>
 <param paramcode="78" name="Колір виробника" valuecode="roiaf3xb">синій</param>
 <param paramcode="51" name="Вид" valuecode="595bb1adaad02">черевики</param>
+<param paramcode="12599" name="Розмір" valuecode="ecc480e43c6985dba2481266fd75d531">XXS</param>
 <param paramcode="width" name="Ширина"><![CDATA[50]]></param>
 <param paramcode="height" name="Висота"><![CDATA[90]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[60]]></param>
@@ -11311,6 +11315,7 @@
 <param paramcode="weight" name="Вага"><![CDATA[165]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="barcodes" name="Штрих код"><![CDATA[4823118705454]]></param>
 </offer>
 <offer id="ZB3968" available="false">
 <price>1069.00</price>
@@ -11336,6 +11341,7 @@
 <param paramcode="weight" name="Вага"><![CDATA[165]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="barcodes" name="Штрих код"><![CDATA[4823118705447]]></param>
 </offer>
 <offer id="ZB3969" available="false">
 <price>875.00</price>
@@ -13475,8 +13481,8 @@
 <availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB4114-1.jpg</picture>
-<name lang="ua">Жилет ЗооБаза з капюшоном №2 35х60 см синій (305976)</name>
-<name lang="ru">Жилет ЗооБаза с капюшоном №2 35х60 см синий (305976)</name>
+<name lang="ua">Жилет ЗооБаза з капюшоном 35х60 синій (305976)</name>
+<name lang="ru">Жилет ЗооБаза с капюшоном 35х60 синий (305976)</name>
 <description lang="ua"><![CDATA[<p>Жилет гріє спину й груди, лишаючи лапи вільними. Це одяг для швидких виходів: вдягнути за кілька секунд, без боротьби з рукавами. Розмір беріть за довжиною спини — від холки до основи хвоста — і обхватом грудей за передніми лапами.</p><p><b>Переваги</b></p><ul><li>Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати.</li><li>Можна прати — не сідає й тримає форму.</li><li>Продумані застібки — вдягати одній людині.</li><li>Акуратні шви — не тре під лапами, де шкіра найтонша.</li></ul>]]></description>
 <description lang="ru"><![CDATA[<p>Жилет греет спину и грудь, оставляя лапы свободными. Это одежда для быстрых выходов: надеть за несколько секунд, без борьбы с рукавами. Размер берите по длине спины — от холки до основания хвоста — и обхвату груди за передними лапами.</p><p><b>Преимущества</b></p><ul><li>Без химического запаха — ткань без пропитки, животное не отказывается надевать.</li><li>Можно стирать — не садится и держит форму.</li><li>Продуманные застёжки — надевать одному человеку.</li><li>Аккуратные швы — не натирают под лапами, где кожа самая тонкая.</li></ul>]]></description>
 <attribute_set code="7366">Одяг для собак</attribute_set>
@@ -13484,7 +13490,7 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="11357" name="Розмір" valuecode="e3d045c40679e25ef2e96d724eca500b">для середніх порід</param>
 <param paramcode="12097" name="Базовий колір" valuecode="7474159555fd1f85a1773df29241afbb">синій</param>
-<param paramcode="12599" name="Розмір" valuecode="3a053e0f3cae06057705df5ee934506f">2</param>
+<param paramcode="12599" name="Розмір" valuecode="3e54338903387fd18f1d5056209d7c9d">M</param>
 <param paramcode="9993" name="Колір" valuecode="k8o4cmkygbfzn296">синій</param>
 <param paramcode="5117" name="Сезон" valuecode="bdbbe8c30d26f0313b747b35d3aade8d,ecc5aee1c13bf91c6bc37c77a8ed8065">весна,осінь</param>
 <param paramcode="51" name="Вид" valuecode="59474de50bf2c">жилет</param>
@@ -13495,15 +13501,14 @@
 <param paramcode="weight" name="Вага"><![CDATA[330]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
-<param paramcode="barcodes" name="Штрих код"><![CDATA[4823118706253]]></param>
 </offer>
 <offer id="ZB4115" available="true">
 <price>850.00</price>
 <availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB4115-1.jpg</picture>
-<name lang="ua">Жилет ЗооБаза з капюшоном №3 43х70 см синій (305978)</name>
-<name lang="ru">Жилет ЗооБаза с капюшоном №3 43х70 см синий (305978)</name>
+<name lang="ua">Жилет ЗооБаза з капюшоном 43х70 синій (305978)</name>
+<name lang="ru">Жилет ЗооБаза с капюшоном 43х70 синий (305978)</name>
 <description lang="ua"><![CDATA[<p>Жилет гріє спину й груди, лишаючи лапи вільними. Це одяг для швидких виходів: вдягнути за кілька секунд, без боротьби з рукавами. Розмір беріть за довжиною спини — від холки до основи хвоста — і обхватом грудей за передніми лапами.</p><p><b>Переваги</b></p><ul><li>Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати.</li><li>Можна прати — не сідає й тримає форму.</li><li>Продумані застібки — вдягати одній людині.</li><li>Акуратні шви — не тре під лапами, де шкіра найтонша.</li></ul>]]></description>
 <description lang="ru"><![CDATA[<p>Жилет греет спину и грудь, оставляя лапы свободными. Это одежда для быстрых выходов: надеть за несколько секунд, без борьбы с рукавами. Размер берите по длине спины — от холки до основания хвоста — и обхвату груди за передними лапами.</p><p><b>Преимущества</b></p><ul><li>Без химического запаха — ткань без пропитки, животное не отказывается надевать.</li><li>Можно стирать — не садится и держит форму.</li><li>Продуманные застёжки — надевать одному человеку.</li><li>Аккуратные швы — не натирают под лапами, где кожа самая тонкая.</li></ul>]]></description>
 <attribute_set code="7366">Одяг для собак</attribute_set>
@@ -13511,7 +13516,7 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="11357" name="Розмір" valuecode="e3d045c40679e25ef2e96d724eca500b">для середніх порід</param>
 <param paramcode="12097" name="Базовий колір" valuecode="7474159555fd1f85a1773df29241afbb">синій</param>
-<param paramcode="12599" name="Розмір" valuecode="4b6aede4cf3f18a2ac61de6e6a1d2027">3</param>
+<param paramcode="12599" name="Розмір" valuecode="bc113f53a7eba7e43c13dff8510adf05">L</param>
 <param paramcode="9993" name="Колір" valuecode="k8o4cmkygbfzn296">синій</param>
 <param paramcode="5117" name="Сезон" valuecode="bdbbe8c30d26f0313b747b35d3aade8d,ecc5aee1c13bf91c6bc37c77a8ed8065">весна,осінь</param>
 <param paramcode="51" name="Вид" valuecode="59474de50bf2c">жилет</param>
@@ -13522,15 +13527,14 @@
 <param paramcode="weight" name="Вага"><![CDATA[330]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
-<param paramcode="barcodes" name="Штрих код"><![CDATA[4823118706260]]></param>
 </offer>
 <offer id="ZB4116" available="true">
 <price>850.00</price>
 <availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB4116-1.jpg</picture>
-<name lang="ua">Жилет ЗооБаза з капюшоном №3 43х70 см бірюзовий (305979)</name>
-<name lang="ru">Жилет ЗооБаза с капюшоном №3 43х70 см бирюзовый (305979)</name>
+<name lang="ua">Жилет ЗооБаза з капюшоном 43х70 бірюзовий (305979)</name>
+<name lang="ru">Жилет ЗооБаза с капюшоном 43х70 бирюзовый (305979)</name>
 <description lang="ua"><![CDATA[<p>Жилет гріє спину й груди, лишаючи лапи вільними. Це одяг для швидких виходів: вдягнути за кілька секунд, без боротьби з рукавами. Розмір беріть за довжиною спини — від холки до основи хвоста — і обхватом грудей за передніми лапами.</p><p><b>Переваги</b></p><ul><li>Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати.</li><li>Можна прати — не сідає й тримає форму.</li><li>Продумані застібки — вдягати одній людині.</li><li>Акуратні шви — не тре під лапами, де шкіра найтонша.</li></ul>]]></description>
 <description lang="ru"><![CDATA[<p>Жилет греет спину и грудь, оставляя лапы свободными. Это одежда для быстрых выходов: надеть за несколько секунд, без борьбы с рукавами. Размер берите по длине спины — от холки до основания хвоста — и обхвату груди за передними лапами.</p><p><b>Преимущества</b></p><ul><li>Без химического запаха — ткань без пропитки, животное не отказывается надевать.</li><li>Можно стирать — не садится и держит форму.</li><li>Продуманные застёжки — надевать одному человеку.</li><li>Аккуратные швы — не натирают под лапами, где кожа самая тонкая.</li></ul>]]></description>
 <attribute_set code="7366">Одяг для собак</attribute_set>
@@ -13538,7 +13542,7 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="11357" name="Розмір" valuecode="e3d045c40679e25ef2e96d724eca500b">для середніх порід</param>
 <param paramcode="12097" name="Базовий колір" valuecode="1bb311a4e0544d0fd17fe471fa81299c">блакитний</param>
-<param paramcode="12599" name="Розмір" valuecode="4b6aede4cf3f18a2ac61de6e6a1d2027">3</param>
+<param paramcode="12599" name="Розмір" valuecode="bc113f53a7eba7e43c13dff8510adf05">L</param>
 <param paramcode="9993" name="Колір" valuecode="jt33nxzvygrjsm0m">бірюзовий</param>
 <param paramcode="5117" name="Сезон" valuecode="bdbbe8c30d26f0313b747b35d3aade8d,ecc5aee1c13bf91c6bc37c77a8ed8065">весна,осінь</param>
 <param paramcode="51" name="Вид" valuecode="59474de50bf2c">жилет</param>
@@ -13549,7 +13553,6 @@
 <param paramcode="weight" name="Вага"><![CDATA[330]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
-<param paramcode="barcodes" name="Штрих код"><![CDATA[4823118706260]]></param>
 </offer>
 <offer id="ZB4117" available="true">
 <price>693.00</price>
@@ -13718,8 +13721,8 @@
 <availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB4123-1.jpg</picture>
-<name lang="ua">Жилет ЗооБаза з капюшоном №2 35х60 см бірюзовий (305977)</name>
-<name lang="ru">Жилет ЗооБаза с капюшоном №2 35х60 см бирюзовый (305977)</name>
+<name lang="ua">Жилет ЗооБаза з капюшоном 35х60 бірюзовий (305977)</name>
+<name lang="ru">Жилет ЗооБаза с капюшоном 35х60 бирюзовый (305977)</name>
 <description lang="ua"><![CDATA[<p>Жилет гріє спину й груди, лишаючи лапи вільними. Це одяг для швидких виходів: вдягнути за кілька секунд, без боротьби з рукавами. Розмір беріть за довжиною спини — від холки до основи хвоста — і обхватом грудей за передніми лапами.</p><p><b>Переваги</b></p><ul><li>Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати.</li><li>Можна прати — не сідає й тримає форму.</li><li>Продумані застібки — вдягати одній людині.</li><li>Акуратні шви — не тре під лапами, де шкіра найтонша.</li></ul>]]></description>
 <description lang="ru"><![CDATA[<p>Жилет греет спину и грудь, оставляя лапы свободными. Это одежда для быстрых выходов: надеть за несколько секунд, без борьбы с рукавами. Размер берите по длине спины — от холки до основания хвоста — и обхвату груди за передними лапами.</p><p><b>Преимущества</b></p><ul><li>Без химического запаха — ткань без пропитки, животное не отказывается надевать.</li><li>Можно стирать — не садится и держит форму.</li><li>Продуманные застёжки — надевать одному человеку.</li><li>Аккуратные швы — не натирают под лапами, где кожа самая тонкая.</li></ul>]]></description>
 <attribute_set code="7366">Одяг для собак</attribute_set>
@@ -13727,7 +13730,7 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="11357" name="Розмір" valuecode="e3d045c40679e25ef2e96d724eca500b">для середніх порід</param>
 <param paramcode="12097" name="Базовий колір" valuecode="1bb311a4e0544d0fd17fe471fa81299c">блакитний</param>
-<param paramcode="12599" name="Розмір" valuecode="3a053e0f3cae06057705df5ee934506f">2</param>
+<param paramcode="12599" name="Розмір" valuecode="3e54338903387fd18f1d5056209d7c9d">M</param>
 <param paramcode="9993" name="Колір" valuecode="jt33nxzvygrjsm0m">бірюзовий</param>
 <param paramcode="5117" name="Сезон" valuecode="bdbbe8c30d26f0313b747b35d3aade8d,ecc5aee1c13bf91c6bc37c77a8ed8065">весна,осінь</param>
 <param paramcode="51" name="Вид" valuecode="59474de50bf2c">жилет</param>
@@ -13738,7 +13741,6 @@
 <param paramcode="weight" name="Вага"><![CDATA[330]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
-<param paramcode="barcodes" name="Штрих код"><![CDATA[4823118706253]]></param>
 </offer>
 <offer id="ZB4231" available="false">
 <price>1126.00</price>
@@ -13759,6 +13761,7 @@
 <param paramcode="12479" name="Вага" valuecode="8ffcfc45b46fc60d3c34ad0bba41f0bb">1,5 кг</param>
 <param paramcode="11357" name="Розмір" valuecode="58f875b9e149880d5fc48a426749888b">для усіх порід</param>
 <param paramcode="11323" name="Тип" valuecode="fa1442ff48f1626772e88ab8d5affb92">сухий корм</param>
+<param paramcode="11361" name="Призначення корму" valuecode="64616fdf65ff179097333a21e6bf66bd">основне годування</param>
 <param paramcode="2305" name="Вид упаковки" valuecode="f0727564a8d022455c2e47fc3bb3f118">пачка</param>
 <param paramcode="width" name="Ширина"><![CDATA[340]]></param>
 <param paramcode="height" name="Висота"><![CDATA[98]]></param>
@@ -15309,6 +15312,7 @@
 <param paramcode="6777" name="Порода" valuecode="88c189b6b3df67524ca0209887a55656">усі породи</param>
 <param paramcode="11322" name="Клас" valuecode="ea046dbc8d58499c0124e91a598d7b82">преміум</param>
 <param paramcode="11323" name="Тип" valuecode="fa1442ff48f1626772e88ab8d5affb92">сухий корм</param>
+<param paramcode="11357" name="Розмір" valuecode="58f875b9e149880d5fc48a426749888b">для усіх порід</param>
 <param paramcode="2305" name="Вид упаковки" valuecode="f0727564a8d022455c2e47fc3bb3f118">пачка</param>
 <param paramcode="width" name="Ширина"><![CDATA[240]]></param>
 <param paramcode="height" name="Висота"><![CDATA[208]]></param>
@@ -15814,6 +15818,8 @@
 <param paramcode="12479" name="Вага" valuecode="8ffcfc45b46fc60d3c34ad0bba41f0bb">1,5 кг</param>
 <param paramcode="11357" name="Розмір" valuecode="58f875b9e149880d5fc48a426749888b">для усіх порід</param>
 <param paramcode="11361" name="Призначення корму" valuecode="c0e76f97e6959fa2b7f1d7c1c03cc4ea">для контролю утворення грудок шерсті</param>
+<param paramcode="11323" name="Тип" valuecode="fa1442ff48f1626772e88ab8d5affb92">сухий корм</param>
+<param paramcode="2305" name="Вид упаковки" valuecode="57e249844e0d08ecf2d0406737c57775">мішок</param>
 <param paramcode="width" name="Ширина"><![CDATA[340]]></param>
 <param paramcode="height" name="Висота"><![CDATA[98]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[240]]></param>
@@ -19011,8 +19017,8 @@
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/4e8f33499a5a0b72.jpg</picture>
 <name lang="ua">Сумка-слінг ЗооБаза Турист 16х35х21 см</name>
 <name lang="ru">Сумка-слинг ЗооБаза Турист 16х35х21 см</name>
-<description lang="ua"><![CDATA[<ul><li>Сумка-слінг для перенесення невеликих тварин: носиться через плече на широкому регульованому ремені, тому руки лишаються вільними.</li><li>Розмір у всіх варіантів однаковий, тож орієнтуйтеся на довжину тварини й вагу, яку вам зручно носити на одному плечі.</li></ul>]]></description>
-<description lang="ru"><![CDATA[<ul><li>Сумка-слинг для переноски небольших животных: носится через плечо на широком регулируемом ремне, поэтому руки остаются свободными.</li><li>Размер у всех вариантов одинаковый, поэтому ориентируйтесь на длину животного и вес, который вам удобно носить на одном плече.</li></ul>]]></description>
+<description lang="ua"><![CDATA[<p>Сумка-слінг для перенесення невеликих тварин: носиться через плече на широкому регульованому ремені, тому руки лишаються вільними.</p><ul><li>у верхній частині є круглий виріз, у який тварина може висунути голову</li><li>на передній стінці — кишеня на блискавці</li><li>Гросс пошитий з тканини оксфорд із сіткою 3D</li><li>Турист представлений у сірому та зеленому кольорах.</li></ul><p>Розмір у всіх варіантів однаковий, тож орієнтуйтеся на довжину тварини й вагу, яку вам зручно носити на одному плечі.</p>]]></description>
+<description lang="ru"><![CDATA[<p>Сумка-слинг для переноски небольших животных: носится через плечо на широком регулируемом ремне, поэтому руки остаются свободными.</p><ul><li>в верхней части есть круглый вырез, в который животное может высунуть голову</li><li>на передней стенке — карман на молнии</li><li>Гросс пошит из ткани оксфорд с сеткой 3D</li><li>Турист представлен в сером и зеленом цветах.</li></ul><p>Размер у всех вариантов одинаковый, поэтому ориентируйтесь на длину животного и вес, который вам удобно носить на одном плече.</p>]]></description>
 <attribute_set code="493">Сумки, клітки та переноски для тварин</attribute_set>
 <param paramcode="brand" name="Бренд" valuecode="4d6bf879bafb46ea860438132d2abb37">Zoobaza</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
@@ -20566,6 +20572,7 @@
 <param paramcode="12097" name="Базовий колір" valuecode="3ec160321d45b95cf3a540ad3a2bf896,7474159555fd1f85a1773df29241afbb">чорний,синій</param>
 <param paramcode="5117" name="Сезон" valuecode="3f12f16d16a12b55d7d076fb6a685e33">зима</param>
 <param paramcode="51" name="Вид" valuecode="595bb1adaad02">черевики</param>
+<param paramcode="78" name="Колір виробника" valuecode="a3974c8c5fb2f5b9d525b4859de8d5a0">темно-синій</param>
 <param paramcode="width" name="Ширина"><![CDATA[50]]></param>
 <param paramcode="height" name="Висота"><![CDATA[95]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[60]]></param>
@@ -20613,6 +20620,7 @@
 <param paramcode="12599" name="Розмір" valuecode="e0cb3864527b2566b517d9a0cc7a88f7">1</param>
 <param paramcode="5117" name="Сезон" valuecode="3f12f16d16a12b55d7d076fb6a685e33">зима</param>
 <param paramcode="51" name="Вид" valuecode="595bb1adaad02">черевики</param>
+<param paramcode="78" name="Колір виробника" valuecode="a3974c8c5fb2f5b9d525b4859de8d5a0">темно-синій</param>
 <param paramcode="width" name="Ширина"><![CDATA[65]]></param>
 <param paramcode="height" name="Висота"><![CDATA[130]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[85]]></param>
@@ -20637,6 +20645,7 @@
 <param paramcode="12599" name="Розмір" valuecode="3a053e0f3cae06057705df5ee934506f">2</param>
 <param paramcode="5117" name="Сезон" valuecode="3f12f16d16a12b55d7d076fb6a685e33">зима</param>
 <param paramcode="51" name="Вид" valuecode="595bb1adaad02">черевики</param>
+<param paramcode="78" name="Колір виробника" valuecode="a3974c8c5fb2f5b9d525b4859de8d5a0">темно-синій</param>
 <param paramcode="width" name="Ширина"><![CDATA[75]]></param>
 <param paramcode="height" name="Висота"><![CDATA[150]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[100]]></param>
@@ -20661,6 +20670,7 @@
 <param paramcode="12599" name="Розмір" valuecode="4b6aede4cf3f18a2ac61de6e6a1d2027">3</param>
 <param paramcode="5117" name="Сезон" valuecode="3f12f16d16a12b55d7d076fb6a685e33">зима</param>
 <param paramcode="51" name="Вид" valuecode="595bb1adaad02">черевики</param>
+<param paramcode="78" name="Колір виробника" valuecode="a3974c8c5fb2f5b9d525b4859de8d5a0">темно-синій</param>
 <param paramcode="width" name="Ширина"><![CDATA[85]]></param>
 <param paramcode="height" name="Висота"><![CDATA[165]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[110]]></param>
@@ -23511,8 +23521,8 @@
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB4675-1.jpg</picture>
 <name lang="ua">Сумка ЗооБаза Капсула 23х40х31 см</name>
 <name lang="ru">Сумка ЗооБаза Капсула 23х40х31 см</name>
-<description lang="ua"><![CDATA[<p><b>Сумка-переноска Капсула</b></p><p>Модель з прозорою напівкруглою стінкою, крізь яку тварина бачить усе навколо, а ви бачите її.</p><ul><li>Вирізьблена форма з жорстким на вигляд низом, зверху — зручна пластикова ручка.</li><li>Розмір: 23х40х31 см.</li><li>Металеві люверси по боках для доступу повітря.</li><li>Застібка на блискавку з двома бігунками.</li><li>Світловідбивна смуга зверху й короткий повідець із карабіном усередині.</li><li>М'який зелений килимок на дні.</li><li>Розмір один, тож перед покупкою зіставте його з габаритами тварини: вона має вміщатися лежачи й мати змогу розвернутися, а вага має бути такою, яку вам зручно нести в руці.</li></ul>]]></description>
-<description lang="ru"><![CDATA[<p><b>Сумка-переноска Капсула</b></p><p>Модель с прозрачной полукруглой стенкой, сквозь которую животное видит все вокруг, а вы видите его.</p><ul><li>Фигурная форма с жестким на вид низом, сверху — удобная пластиковая ручка.</li><li>Размер: 23х40х31 см.</li><li>Металлические люверсы по бокам для доступа воздуха.</li><li>Застежка на молнию с двумя бегунками.</li><li>Светоотражающая полоса сверху и короткий поводок с карабином внутри.</li><li>Мягкий зеленый коврик на дне.</li><li>Размер один, поэтому перед покупкой сопоставьте его с габаритами животного: оно должно помещаться лежа и иметь возможность развернуться, а вес должен быть таким, который вам удобно нести в руке.</li></ul>]]></description>
+<description lang="ua"><![CDATA[<p>Сумка-переноска «Капсула» — модель з прозорою напівкруглою стінкою, крізь яку тварина бачить усе навколо, а ви бачите її. Вирізьблена форма з жорстким на вигляд низом, зверху — зручна пластикова ручка.</p><ul><li>Розмір: 23х40х31 см.</li><li>Металеві люверси по боках для доступу повітря.</li><li>Застібка на блискавку з двома бігунками.</li><li>Світловідбивна смуга зверху й короткий повідець із карабіном усередині.</li><li>М'який зелений килимок на дні.</li></ul><p>Розмір один, тож перед покупкою зіставте його з габаритами тварини: вона має вміщатися лежачи й мати змогу розвернутися, а вага має бути такою, яку вам зручно нести в руці.</p>]]></description>
+<description lang="ru"><![CDATA[<p>Сумка-переноска «Капсула» — модель с прозрачной полукруглой стенкой, сквозь которую животное видит все вокруг, а вы видите его. Вырезная форма с жестким на вид низом, сверху — удобная пластиковая ручка.</p><ul><li>Размер: 23х40х31 см.</li><li>Металлические люверсы по бокам для доступа воздуха.</li><li>Застежка на молнию с двумя бегунками.</li><li>Светоотражающая полоса сверху и короткий поводок с карабином внутри.</li><li>Мягкий зеленый коврик на дне.</li></ul><p>Размер один, поэтому перед покупкой сопоставьте его с габаритами животного: оно должно помещаться лежа и иметь возможность развернуться, а вес должен быть таким, который вам удобно нести в руке.</p>]]></description>
 <attribute_set code="493">Сумки, клітки та переноски для тварин</attribute_set>
 <param paramcode="brand" name="Бренд" valuecode="4d6bf879bafb46ea860438132d2abb37">Zoobaza</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
@@ -31972,6 +31982,7 @@
 <param paramcode="weight" name="Вага"><![CDATA[660]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="barcodes" name="Штрих код"><![CDATA[4823118707984]]></param>
 </offer>
 <offer id="ZB5080" available="false">
 <price>623.00</price>
@@ -33735,30 +33746,6 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820177256163]]></param>
 </offer>
-<offer id="ZBxo4820177256187" available="true">
-<price>735.00</price>
-<availability>in_stock</availability>
-<category code="7366">Одяг для собак</category>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/7f2436664c626830.jpg</picture>
-<name lang="ua">Дощовик ЗооБаза міні 21х30-38 камуфляж</name>
-<name lang="ru">Дождевик ЗооБаза мини 21х30-38 камуфляж</name>
-<description lang="ua"><![CDATA[<p>Дощовик із водовідштовхувальної тканини: вода не вбирається, після прогулянки достатньо струсити й повісити. Головне — тварина приходить додому суха, і не треба мити й сушити її щоразу. ПОПОНА КАМУФЛЯЖ – тканина щільний оксфорд+синтепон+тканина м"яка плащова. Колір: камуфляж. Розмір: міні 21х(30-38).</p>]]></description>
-<description lang="ru"><![CDATA[<p>Дождевик из водоотталкивающей ткани: вода не впитывается, после прогулки достаточно стряхнуть и повесить. Главное — животное приходит домой сухим, и не нужно мыть и сушить его каждый раз. ПОПОНА КАМУФЛЯЖ – ткань плотный оксфорд+синтепон+ткань мягкая плащевая. Цвет: камуфляж. Размер: мини 21х(30-38).</p>]]></description>
-<attribute_set code="7366">Одяг для собак</attribute_set>
-<param paramcode="brand" name="Бренд" valuecode="4d6bf879bafb46ea860438132d2abb37">Zoobaza</param>
-<param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
-<param paramcode="11357" name="Розмір" valuecode="cd016a229dc1ba3a2f97cc2400d00f8e">для малих порід</param>
-<param paramcode="12097" name="Базовий колір" valuecode="5e9692ab552d40c07b097adea08524ac">різнокольоровий</param>
-<param paramcode="51" name="Вид" valuecode="t0zwbhprb9grx5ss">дощовик</param>
-<param paramcode="78" name="Колір виробника" valuecode="hbrprb2v">різнокольоровий</param>
-<param paramcode="width" name="Ширина"><![CDATA[340]]></param>
-<param paramcode="height" name="Висота"><![CDATA[98]]></param>
-<param paramcode="length" name="Глибина"><![CDATA[240]]></param>
-<param paramcode="weight" name="Вага"><![CDATA[330]]></param>
-<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
-<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
-<param paramcode="barcodes" name="Штрих код"><![CDATA[4820177256187]]></param>
-</offer>
 <offer id="ZBxo4820177256194" available="true">
 <price>817.00</price>
 <availability>in_stock</availability>
@@ -33832,30 +33819,6 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820177256248]]></param>
-</offer>
-<offer id="ZBxo4820177256309" available="true">
-<price>1155.00</price>
-<availability>in_stock</availability>
-<category code="7366">Одяг для собак</category>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/7f2436664c626830.jpg</picture>
-<name lang="ua">Дощовик ЗооБаза такса 47х54-62 камуфляж</name>
-<name lang="ru">Дождевик ЗооБаза такса 47х54-62 камуфляж</name>
-<description lang="ua"><![CDATA[<p>Дощовик із водовідштовхувальної тканини: вода не вбирається, після прогулянки достатньо струсити й повісити. Головне — тварина приходить додому суха, і не треба мити й сушити її щоразу. ПОПОНА КАМУФЛЯЖ – тканина щільний оксфорд+синтепон+тканина м"яка плащова. Колір: камуфляж. Розмір: такса 47х(54-62).</p>]]></description>
-<description lang="ru"><![CDATA[<p>Дождевик из водоотталкивающей ткани: вода не впитывается, после прогулки достаточно стряхнуть и повесить. Главное — животное приходит домой сухим, и не нужно мыть и сушить его каждый раз. ПОПОНА КАМУФЛЯЖ – ткань плотный оксфорд+синтепон+ткань мягкая плащевая. Цвет: камуфляж. Размер: такса 47х(54-62).</p>]]></description>
-<attribute_set code="7366">Одяг для собак</attribute_set>
-<param paramcode="brand" name="Бренд" valuecode="4d6bf879bafb46ea860438132d2abb37">Zoobaza</param>
-<param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
-<param paramcode="11357" name="Розмір" valuecode="7e05977dcad83446f5f18e922335f8dc">для великих порід</param>
-<param paramcode="12097" name="Базовий колір" valuecode="5e9692ab552d40c07b097adea08524ac">різнокольоровий</param>
-<param paramcode="51" name="Вид" valuecode="t0zwbhprb9grx5ss">дощовик</param>
-<param paramcode="78" name="Колір виробника" valuecode="hbrprb2v">різнокольоровий</param>
-<param paramcode="width" name="Ширина"><![CDATA[340]]></param>
-<param paramcode="height" name="Висота"><![CDATA[98]]></param>
-<param paramcode="length" name="Глибина"><![CDATA[240]]></param>
-<param paramcode="weight" name="Вага"><![CDATA[330]]></param>
-<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
-<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
-<param paramcode="barcodes" name="Штрих код"><![CDATA[4820177256309]]></param>
 </offer>
 <offer id="ZBxo4820177259102" available="true">
 <price>805.00</price>
@@ -42386,31 +42349,6 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823118706772]]></param>
 </offer>
-<offer id="ZBxs4823118706901" available="false">
-<price>784.00</price>
-<availability>out_of_stock</availability>
-<category code="492">Будинки та лежаки для тварин</category>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/092d0362f9d3606f.jpg</picture>
-<name lang="ua">Лежак-килим ЗооБаза Вінстон шестикутний №1 43х43х10</name>
-<name lang="ru">Лежак-коврик ЗооБаза Винстон шестиугольный №1 43х43х10</name>
-<description lang="ua"><![CDATA[<p>Розмір: №1 43х43х10.</p>]]></description>
-<description lang="ru"><![CDATA[<p>Размер: №1 43х43х10.</p>]]></description>
-<attribute_set code="492">Будинки та лежаки для тварин</attribute_set>
-<param paramcode="brand" name="Бренд" valuecode="4d6bf879bafb46ea860438132d2abb37">Zoobaza</param>
-<param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
-<param paramcode="2470" name="Довжина">43</param>
-<param paramcode="17268" name="Довжина" valuecode="3d2db21fbc2f4135d372335e98061c2f">40 - 50 см</param>
-<param paramcode="11394" name="Тип" valuecode="a0770b24a1a7d5409b3b475af7c14936">лежак</param>
-<param paramcode="11383" name="Призначення" valuecode="3c3a9247c867d2f7cfcc582bb0b7868f,e5c731a39b5b9cea0e5b85adab8d3a0d">для котів,для собак</param>
-<param paramcode="78" name="Колір виробника" valuecode="f23d748dafd17cb96739b28c3f5eaee3">бежево-сірий</param>
-<param paramcode="width" name="Ширина"><![CDATA[400]]></param>
-<param paramcode="height" name="Висота"><![CDATA[285]]></param>
-<param paramcode="length" name="Глибина"><![CDATA[340]]></param>
-<param paramcode="weight" name="Вага"><![CDATA[1500]]></param>
-<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
-<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
-<param paramcode="barcodes" name="Штрих код"><![CDATA[4823118706901]]></param>
-</offer>
 <offer id="ZBxs4823118707045" available="true">
 <price>1022.00</price>
 <availability>in_stock</availability>
@@ -43953,6 +43891,31 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823118709278]]></param>
 </offer>
+<offer id="ZBxs4823118709285" available="true">
+<price>2805.00</price>
+<availability>in_stock</availability>
+<category code="492">Будинки та лежаки для тварин</category>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/f2dff3e380120470.jpg</picture>
+<name lang="ua">Лежак ЗооБаза Магнус прямокутний №6 58х80х33 коричневий і бежевий</name>
+<name lang="ru">Лежак ЗооБаза Магнус прямоугольный №6 58х80х33 коричневый и бежевый</name>
+<description lang="ua"><![CDATA[<p>Тканина меблева рогожка+синтепон матрац достається. Дно оксфорд. Тканина меблева рогожка+поролон+синтепон. Колір: коричневий+бежевий. Розмір: №6 58х80х33.</p>]]></description>
+<description lang="ru"><![CDATA[<p>Ткань мебельная рогожка+синтепон матрас вынимается. Дно оксфорд. Ткань мебельная рогожка+поролон+синтепон. Цвет: коричневый+бежевый. Размер: №6 58х80х33.</p>]]></description>
+<attribute_set code="492">Будинки та лежаки для тварин</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="4d6bf879bafb46ea860438132d2abb37">Zoobaza</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
+<param paramcode="2481" name="Матеріал" valuecode="bi3cn6fi">синтепон</param>
+<param paramcode="2470" name="Довжина">80</param>
+<param paramcode="17268" name="Довжина" valuecode="01ad203634bf255b1ca7c34c8e89f191">71 - 80 см</param>
+<param paramcode="11394" name="Тип" valuecode="a0770b24a1a7d5409b3b475af7c14936">лежак</param>
+<param paramcode="78" name="Колір виробника" valuecode="hbrprb2v">різнокольоровий</param>
+<param paramcode="11383" name="Призначення" valuecode="3c3a9247c867d2f7cfcc582bb0b7868f,e5c731a39b5b9cea0e5b85adab8d3a0d">для котів,для собак</param>
+<param paramcode="width" name="Ширина"><![CDATA[600]]></param>
+<param paramcode="height" name="Висота"><![CDATA[350]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[820]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[3630]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+</offer>
 <offer id="ZBxs4823118709322" available="true">
 <price>3346.00</price>
 <availability>in_stock</availability>
@@ -44290,6 +44253,55 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823118710656]]></param>
 </offer>
+<offer id="ZBxs4823118711202" available="true">
+<price>2129.00</price>
+<availability>in_stock</availability>
+<category code="492">Будинки та лежаки для тварин</category>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/033ac0b2b201f5d7.jpg</picture>
+<name lang="ua">Юрта ЗооБаза Геросс №1 37х37х33 бірюзовий</name>
+<name lang="ru">Юрта ЗооБаза Геросс №1 37х37х33 бирюзовый</name>
+<description lang="ua"><![CDATA[<p>Тканина меблевий вельвет+велюр. Наповнювач: основа -поролон, матрац- холлофайбер в додатковому чохлі, матрац достається. Дно оксфорд. Колір: бірюзовий. Розмір: №1 37х37х33.</p>]]></description>
+<description lang="ru"><![CDATA[<p>Ткань мебельный вельвет+велюр. Наполнитель: основа -поролон, матрас- холлофайбер в дополнительном чехле, матрас вынимается. Дно оксфорд. Цвет: бирюзовый. Размер: №1 37х37х33.</p>]]></description>
+<attribute_set code="492">Будинки та лежаки для тварин</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="4d6bf879bafb46ea860438132d2abb37">Zoobaza</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
+<param paramcode="2481" name="Матеріал" valuecode="xzo7zfvxv7qqxclg">вельвет</param>
+<param paramcode="2470" name="Довжина">37</param>
+<param paramcode="11394" name="Тип" valuecode="2a5de7fcc9ffbe1bfc5cbcd5404d3e35">будиночок</param>
+<param paramcode="78" name="Колір виробника" valuecode="rty37clq">бірюзовий</param>
+<param paramcode="11383" name="Призначення" valuecode="3c3a9247c867d2f7cfcc582bb0b7868f,e5c731a39b5b9cea0e5b85adab8d3a0d">для котів,для собак</param>
+<param paramcode="width" name="Ширина"><![CDATA[400]]></param>
+<param paramcode="height" name="Висота"><![CDATA[285]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[340]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[1500]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+</offer>
+<offer id="ZBxs4823118711219" available="true">
+<price>2826.00</price>
+<availability>in_stock</availability>
+<category code="492">Будинки та лежаки для тварин</category>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/033ac0b2b201f5d7.jpg</picture>
+<name lang="ua">Юрта ЗооБаза Геросс №2 41х41х37 бірюзовий</name>
+<name lang="ru">Юрта ЗооБаза Геросс №2 41х41х37 бирюзовый</name>
+<description lang="ua"><![CDATA[<p>Тканина меблевий вельвет+велюр. Наповнювач: основа -поролон, матрац- холлофайбер в додатковому чохлі, матрац достається. Дно оксфорд. Колір: бірюзовий. Розмір: №2 41х41х37.</p>]]></description>
+<description lang="ru"><![CDATA[<p>Ткань мебельный вельвет+велюр. Наполнитель: основа -поролон, матрас- холлофайбер в дополнительном чехле, матрас вынимается. Дно оксфорд. Цвет: бирюзовый. Размер: №2 41х41х37.</p>]]></description>
+<attribute_set code="492">Будинки та лежаки для тварин</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="4d6bf879bafb46ea860438132d2abb37">Zoobaza</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
+<param paramcode="2481" name="Матеріал" valuecode="xzo7zfvxv7qqxclg">вельвет</param>
+<param paramcode="2470" name="Довжина">41</param>
+<param paramcode="17268" name="Довжина" valuecode="3d2db21fbc2f4135d372335e98061c2f">40 - 50 см</param>
+<param paramcode="11394" name="Тип" valuecode="2a5de7fcc9ffbe1bfc5cbcd5404d3e35">будиночок</param>
+<param paramcode="78" name="Колір виробника" valuecode="rty37clq">бірюзовий</param>
+<param paramcode="11383" name="Призначення" valuecode="3c3a9247c867d2f7cfcc582bb0b7868f,e5c731a39b5b9cea0e5b85adab8d3a0d">для котів,для собак</param>
+<param paramcode="width" name="Ширина"><![CDATA[400]]></param>
+<param paramcode="height" name="Висота"><![CDATA[285]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[340]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[1500]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+</offer>
 <offer id="ZBxs4823118711332" available="true">
 <price>396.00</price>
 <availability>in_stock</availability>
@@ -44618,6 +44630,49 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823118712131]]></param>
 </offer>
+<offer id="ZBxs901678267219" available="true">
+<price>916.00</price>
+<availability>in_stock</availability>
+<category code="492">Будинки та лежаки для тварин</category>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/f286d54508974742.jpg</picture>
+<name lang="ua">Лежак ЗооБаза Елегант овал №0 26х37х12 сірий</name>
+<name lang="ru">Лежак ЗооБаза Элегант овал №0 26х37х12 серый</name>
+<description lang="ua"><![CDATA[<p>Меблева тканина велюр+ поролон основа+матрац синтепон дно оксфорд матрац достається. Заміна тканини. Поролон +матрац синтепон+ меблева тканина велюр. Поролон. Колір: сірий. Розмір: №0 26х37х12.</p>]]></description>
+<description lang="ru"><![CDATA[<p>Мебельная ткань велюр+ поролон основа+матрас синтепон дно оксфорд матрас вынимается. Замена ткани. Поролон +матрас синтепон+ мебельная ткань велюр. Поролон. Цвет: серый. Размер: №0 26х37х12.</p>]]></description>
+<attribute_set code="492">Будинки та лежаки для тварин</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="4d6bf879bafb46ea860438132d2abb37">Zoobaza</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
+<param paramcode="2481" name="Матеріал" valuecode="ivgvmowo">велюр</param>
+<param paramcode="2470" name="Довжина">37</param>
+<param paramcode="11394" name="Тип" valuecode="a0770b24a1a7d5409b3b475af7c14936">лежак</param>
+<param paramcode="78" name="Колір виробника" valuecode="gsyiryzw">сірий</param>
+<param paramcode="11383" name="Призначення" valuecode="3c3a9247c867d2f7cfcc582bb0b7868f,e5c731a39b5b9cea0e5b85adab8d3a0d">для котів,для собак</param>
+<param paramcode="width" name="Ширина"><![CDATA[280]]></param>
+<param paramcode="height" name="Висота"><![CDATA[140]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[390]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[330]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+</offer>
+<offer id="ZBxs904222285731" available="true">
+<price>619.00</price>
+<availability>in_stock</availability>
+<category code="8007">Лотки для тварин</category>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/12954df839b8b6b1.jpg</picture>
+<name lang="ua">Лоток ЗооБаза Турист портативний без кришки 40х30х15</name>
+<name lang="ru">Лоток ЗооБаза Турист портативный без крышки 40х30х15</name>
+<description lang="ua"><![CDATA[<p>Оксфорд, наповнювач повсть. Складається в гаманець. Розмір: 40х30х15.</p>]]></description>
+<description lang="ru"><![CDATA[<p>Оксфорд, наполнитель войлок. Складывается в кошелёк. Размер: 40х30х15.</p>]]></description>
+<attribute_set code="8007">Лотки для тварин</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="4d6bf879bafb46ea860438132d2abb37">Zoobaza</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
+<param paramcode="width" name="Ширина"><![CDATA[400]]></param>
+<param paramcode="height" name="Висота"><![CDATA[208]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[240]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[1000]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+</offer>
 <offer id="TX26422" available="true">
 <price>385.00</price>
 <availability>in_stock</availability>
@@ -44635,7 +44690,7 @@
 <param paramcode="12097" name="Базовий колір" valuecode="4f06e3a687481542b424687ecf8d0e8e">зелений</param>
 <param paramcode="12599" name="Розмір" valuecode="f3ae92accec7bd385193fc7756c28265">XS</param>
 <param paramcode="9993" name="Колір" valuecode="b9f6zzbllpjc75ur">зелений</param>
-<param paramcode="5117" name="Сезон" valuecode="3f12f16d16a12b55d7d076fb6a685e33,ecc5aee1c13bf91c6bc37c77a8ed8065,9f936dee0f5373d5dfa0d21bbeff7409,bdbbe8c30d26f0313b747b35d3aade8d">зима,осінь,літо,весна</param>
+<param paramcode="5117" name="Сезон" valuecode="9f936dee0f5373d5dfa0d21bbeff7409,bdbbe8c30d26f0313b747b35d3aade8d,3f12f16d16a12b55d7d076fb6a685e33,ecc5aee1c13bf91c6bc37c77a8ed8065">літо,весна,зима,осінь</param>
 <param paramcode="51" name="Вид" valuecode="yl46w7be9s9cedmm">бандана</param>
 <param paramcode="78" name="Колір виробника" valuecode="kd4hovsb">зелений</param>
 <param paramcode="4905" name="Матеріал" valuecode="jrsq52ul">бавовна</param>
@@ -44664,7 +44719,7 @@
 <param paramcode="12097" name="Базовий колір" valuecode="4f06e3a687481542b424687ecf8d0e8e">зелений</param>
 <param paramcode="12599" name="Розмір" valuecode="98161f74b9bbde8af4d60229d76c8654">S</param>
 <param paramcode="9993" name="Колір" valuecode="b9f6zzbllpjc75ur">зелений</param>
-<param paramcode="5117" name="Сезон" valuecode="3f12f16d16a12b55d7d076fb6a685e33,ecc5aee1c13bf91c6bc37c77a8ed8065,9f936dee0f5373d5dfa0d21bbeff7409,bdbbe8c30d26f0313b747b35d3aade8d">зима,осінь,літо,весна</param>
+<param paramcode="5117" name="Сезон" valuecode="9f936dee0f5373d5dfa0d21bbeff7409,bdbbe8c30d26f0313b747b35d3aade8d,3f12f16d16a12b55d7d076fb6a685e33,ecc5aee1c13bf91c6bc37c77a8ed8065">літо,весна,зима,осінь</param>
 <param paramcode="51" name="Вид" valuecode="yl46w7be9s9cedmm">бандана</param>
 <param paramcode="78" name="Колір виробника" valuecode="kd4hovsb">зелений</param>
 <param paramcode="4905" name="Матеріал" valuecode="jrsq52ul">бавовна</param>
@@ -44693,7 +44748,7 @@
 <param paramcode="12097" name="Базовий колір" valuecode="4f06e3a687481542b424687ecf8d0e8e">зелений</param>
 <param paramcode="12599" name="Розмір" valuecode="3e54338903387fd18f1d5056209d7c9d">M</param>
 <param paramcode="9993" name="Колір" valuecode="b9f6zzbllpjc75ur">зелений</param>
-<param paramcode="5117" name="Сезон" valuecode="3f12f16d16a12b55d7d076fb6a685e33,ecc5aee1c13bf91c6bc37c77a8ed8065,9f936dee0f5373d5dfa0d21bbeff7409,bdbbe8c30d26f0313b747b35d3aade8d">зима,осінь,літо,весна</param>
+<param paramcode="5117" name="Сезон" valuecode="9f936dee0f5373d5dfa0d21bbeff7409,bdbbe8c30d26f0313b747b35d3aade8d,3f12f16d16a12b55d7d076fb6a685e33,ecc5aee1c13bf91c6bc37c77a8ed8065">літо,весна,зима,осінь</param>
 <param paramcode="51" name="Вид" valuecode="yl46w7be9s9cedmm">бандана</param>
 <param paramcode="78" name="Колір виробника" valuecode="kd4hovsb">зелений</param>
 <param paramcode="4905" name="Матеріал" valuecode="jrsq52ul">бавовна</param>
@@ -44722,7 +44777,7 @@
 <param paramcode="12097" name="Базовий колір" valuecode="4f06e3a687481542b424687ecf8d0e8e">зелений</param>
 <param paramcode="12599" name="Розмір" valuecode="bc113f53a7eba7e43c13dff8510adf05">L</param>
 <param paramcode="9993" name="Колір" valuecode="b9f6zzbllpjc75ur">зелений</param>
-<param paramcode="5117" name="Сезон" valuecode="3f12f16d16a12b55d7d076fb6a685e33,ecc5aee1c13bf91c6bc37c77a8ed8065,9f936dee0f5373d5dfa0d21bbeff7409,bdbbe8c30d26f0313b747b35d3aade8d">зима,осінь,літо,весна</param>
+<param paramcode="5117" name="Сезон" valuecode="9f936dee0f5373d5dfa0d21bbeff7409,bdbbe8c30d26f0313b747b35d3aade8d,3f12f16d16a12b55d7d076fb6a685e33,ecc5aee1c13bf91c6bc37c77a8ed8065">літо,весна,зима,осінь</param>
 <param paramcode="51" name="Вид" valuecode="yl46w7be9s9cedmm">бандана</param>
 <param paramcode="78" name="Колір виробника" valuecode="kd4hovsb">зелений</param>
 <param paramcode="4905" name="Матеріал" valuecode="jrsq52ul">бавовна</param>
@@ -44751,7 +44806,7 @@
 <param paramcode="12097" name="Базовий колір" valuecode="5e9692ab552d40c07b097adea08524ac">різнокольоровий</param>
 <param paramcode="12599" name="Розмір" valuecode="f3ae92accec7bd385193fc7756c28265">XS</param>
 <param paramcode="9993" name="Колір" valuecode="zdpc0cznop7j4nfr">різнокольоровий</param>
-<param paramcode="5117" name="Сезон" valuecode="3f12f16d16a12b55d7d076fb6a685e33,ecc5aee1c13bf91c6bc37c77a8ed8065,9f936dee0f5373d5dfa0d21bbeff7409,bdbbe8c30d26f0313b747b35d3aade8d">зима,осінь,літо,весна</param>
+<param paramcode="5117" name="Сезон" valuecode="9f936dee0f5373d5dfa0d21bbeff7409,bdbbe8c30d26f0313b747b35d3aade8d,3f12f16d16a12b55d7d076fb6a685e33,ecc5aee1c13bf91c6bc37c77a8ed8065">літо,весна,зима,осінь</param>
 <param paramcode="51" name="Вид" valuecode="yl46w7be9s9cedmm">бандана</param>
 <param paramcode="78" name="Колір виробника" valuecode="hbrprb2v">різнокольоровий</param>
 <param paramcode="4905" name="Матеріал" valuecode="jrsq52ul">бавовна</param>
@@ -44780,7 +44835,7 @@
 <param paramcode="12097" name="Базовий колір" valuecode="5e9692ab552d40c07b097adea08524ac">різнокольоровий</param>
 <param paramcode="12599" name="Розмір" valuecode="98161f74b9bbde8af4d60229d76c8654">S</param>
 <param paramcode="9993" name="Колір" valuecode="zdpc0cznop7j4nfr">різнокольоровий</param>
-<param paramcode="5117" name="Сезон" valuecode="3f12f16d16a12b55d7d076fb6a685e33,ecc5aee1c13bf91c6bc37c77a8ed8065,9f936dee0f5373d5dfa0d21bbeff7409,bdbbe8c30d26f0313b747b35d3aade8d">зима,осінь,літо,весна</param>
+<param paramcode="5117" name="Сезон" valuecode="9f936dee0f5373d5dfa0d21bbeff7409,bdbbe8c30d26f0313b747b35d3aade8d,3f12f16d16a12b55d7d076fb6a685e33,ecc5aee1c13bf91c6bc37c77a8ed8065">літо,весна,зима,осінь</param>
 <param paramcode="51" name="Вид" valuecode="yl46w7be9s9cedmm">бандана</param>
 <param paramcode="78" name="Колір виробника" valuecode="hbrprb2v">різнокольоровий</param>
 <param paramcode="4905" name="Матеріал" valuecode="jrsq52ul">бавовна</param>
@@ -44809,7 +44864,7 @@
 <param paramcode="12097" name="Базовий колір" valuecode="5e9692ab552d40c07b097adea08524ac">різнокольоровий</param>
 <param paramcode="12599" name="Розмір" valuecode="3e54338903387fd18f1d5056209d7c9d">M</param>
 <param paramcode="9993" name="Колір" valuecode="zdpc0cznop7j4nfr">різнокольоровий</param>
-<param paramcode="5117" name="Сезон" valuecode="3f12f16d16a12b55d7d076fb6a685e33,ecc5aee1c13bf91c6bc37c77a8ed8065,9f936dee0f5373d5dfa0d21bbeff7409,bdbbe8c30d26f0313b747b35d3aade8d">зима,осінь,літо,весна</param>
+<param paramcode="5117" name="Сезон" valuecode="9f936dee0f5373d5dfa0d21bbeff7409,bdbbe8c30d26f0313b747b35d3aade8d,3f12f16d16a12b55d7d076fb6a685e33,ecc5aee1c13bf91c6bc37c77a8ed8065">літо,весна,зима,осінь</param>
 <param paramcode="51" name="Вид" valuecode="yl46w7be9s9cedmm">бандана</param>
 <param paramcode="78" name="Колір виробника" valuecode="hbrprb2v">різнокольоровий</param>
 <param paramcode="4905" name="Матеріал" valuecode="jrsq52ul">бавовна</param>
@@ -44838,7 +44893,7 @@
 <param paramcode="12097" name="Базовий колір" valuecode="5e9692ab552d40c07b097adea08524ac">різнокольоровий</param>
 <param paramcode="12599" name="Розмір" valuecode="f3ae92accec7bd385193fc7756c28265">XS</param>
 <param paramcode="9993" name="Колір" valuecode="zdpc0cznop7j4nfr">різнокольоровий</param>
-<param paramcode="5117" name="Сезон" valuecode="3f12f16d16a12b55d7d076fb6a685e33,ecc5aee1c13bf91c6bc37c77a8ed8065,9f936dee0f5373d5dfa0d21bbeff7409,bdbbe8c30d26f0313b747b35d3aade8d">зима,осінь,літо,весна</param>
+<param paramcode="5117" name="Сезон" valuecode="9f936dee0f5373d5dfa0d21bbeff7409,bdbbe8c30d26f0313b747b35d3aade8d,3f12f16d16a12b55d7d076fb6a685e33,ecc5aee1c13bf91c6bc37c77a8ed8065">літо,весна,зима,осінь</param>
 <param paramcode="51" name="Вид" valuecode="yl46w7be9s9cedmm">бандана</param>
 <param paramcode="78" name="Колір виробника" valuecode="hbrprb2v">різнокольоровий</param>
 <param paramcode="4905" name="Матеріал" valuecode="jrsq52ul">бавовна</param>
@@ -44867,7 +44922,7 @@
 <param paramcode="12097" name="Базовий колір" valuecode="5e9692ab552d40c07b097adea08524ac">різнокольоровий</param>
 <param paramcode="12599" name="Розмір" valuecode="98161f74b9bbde8af4d60229d76c8654">S</param>
 <param paramcode="9993" name="Колір" valuecode="zdpc0cznop7j4nfr">різнокольоровий</param>
-<param paramcode="5117" name="Сезон" valuecode="3f12f16d16a12b55d7d076fb6a685e33,ecc5aee1c13bf91c6bc37c77a8ed8065,9f936dee0f5373d5dfa0d21bbeff7409,bdbbe8c30d26f0313b747b35d3aade8d">зима,осінь,літо,весна</param>
+<param paramcode="5117" name="Сезон" valuecode="9f936dee0f5373d5dfa0d21bbeff7409,bdbbe8c30d26f0313b747b35d3aade8d,3f12f16d16a12b55d7d076fb6a685e33,ecc5aee1c13bf91c6bc37c77a8ed8065">літо,весна,зима,осінь</param>
 <param paramcode="51" name="Вид" valuecode="yl46w7be9s9cedmm">бандана</param>
 <param paramcode="78" name="Колір виробника" valuecode="hbrprb2v">різнокольоровий</param>
 <param paramcode="4905" name="Матеріал" valuecode="jrsq52ul">бавовна</param>
@@ -44896,7 +44951,7 @@
 <param paramcode="12097" name="Базовий колір" valuecode="5e9692ab552d40c07b097adea08524ac">різнокольоровий</param>
 <param paramcode="12599" name="Розмір" valuecode="3e54338903387fd18f1d5056209d7c9d">M</param>
 <param paramcode="9993" name="Колір" valuecode="zdpc0cznop7j4nfr">різнокольоровий</param>
-<param paramcode="5117" name="Сезон" valuecode="3f12f16d16a12b55d7d076fb6a685e33,ecc5aee1c13bf91c6bc37c77a8ed8065,9f936dee0f5373d5dfa0d21bbeff7409,bdbbe8c30d26f0313b747b35d3aade8d">зима,осінь,літо,весна</param>
+<param paramcode="5117" name="Сезон" valuecode="9f936dee0f5373d5dfa0d21bbeff7409,bdbbe8c30d26f0313b747b35d3aade8d,3f12f16d16a12b55d7d076fb6a685e33,ecc5aee1c13bf91c6bc37c77a8ed8065">літо,весна,зима,осінь</param>
 <param paramcode="51" name="Вид" valuecode="yl46w7be9s9cedmm">бандана</param>
 <param paramcode="78" name="Колір виробника" valuecode="hbrprb2v">різнокольоровий</param>
 <param paramcode="4905" name="Матеріал" valuecode="jrsq52ul">бавовна</param>
@@ -45621,7 +45676,7 @@
 <param paramcode="12097" name="Базовий колір" valuecode="5e9692ab552d40c07b097adea08524ac">різнокольоровий</param>
 <param paramcode="12599" name="Розмір" valuecode="f3ae92accec7bd385193fc7756c28265">XS</param>
 <param paramcode="9993" name="Колір" valuecode="zdpc0cznop7j4nfr">різнокольоровий</param>
-<param paramcode="5117" name="Сезон" valuecode="3f12f16d16a12b55d7d076fb6a685e33,ecc5aee1c13bf91c6bc37c77a8ed8065,9f936dee0f5373d5dfa0d21bbeff7409,bdbbe8c30d26f0313b747b35d3aade8d">зима,осінь,літо,весна</param>
+<param paramcode="5117" name="Сезон" valuecode="9f936dee0f5373d5dfa0d21bbeff7409,bdbbe8c30d26f0313b747b35d3aade8d,3f12f16d16a12b55d7d076fb6a685e33,ecc5aee1c13bf91c6bc37c77a8ed8065">літо,весна,зима,осінь</param>
 <param paramcode="51" name="Вид" valuecode="yl46w7be9s9cedmm">бандана</param>
 <param paramcode="78" name="Колір виробника" valuecode="hbrprb2v">різнокольоровий</param>
 <param paramcode="4905" name="Матеріал" valuecode="jrsq52ul">бавовна</param>
@@ -45650,7 +45705,7 @@
 <param paramcode="12097" name="Базовий колір" valuecode="5e9692ab552d40c07b097adea08524ac">різнокольоровий</param>
 <param paramcode="12599" name="Розмір" valuecode="98161f74b9bbde8af4d60229d76c8654">S</param>
 <param paramcode="9993" name="Колір" valuecode="zdpc0cznop7j4nfr">різнокольоровий</param>
-<param paramcode="5117" name="Сезон" valuecode="3f12f16d16a12b55d7d076fb6a685e33,ecc5aee1c13bf91c6bc37c77a8ed8065,9f936dee0f5373d5dfa0d21bbeff7409,bdbbe8c30d26f0313b747b35d3aade8d">зима,осінь,літо,весна</param>
+<param paramcode="5117" name="Сезон" valuecode="9f936dee0f5373d5dfa0d21bbeff7409,bdbbe8c30d26f0313b747b35d3aade8d,3f12f16d16a12b55d7d076fb6a685e33,ecc5aee1c13bf91c6bc37c77a8ed8065">літо,весна,зима,осінь</param>
 <param paramcode="51" name="Вид" valuecode="yl46w7be9s9cedmm">бандана</param>
 <param paramcode="78" name="Колір виробника" valuecode="hbrprb2v">різнокольоровий</param>
 <param paramcode="4905" name="Матеріал" valuecode="jrsq52ul">бавовна</param>
@@ -51191,6 +51246,38 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[748960833480]]></param>
 </offer>
+<offer id="TX30583" available="true">
+<price>2455.00</price>
+<availability>in_stock</availability>
+<category code="7366">Одяг для собак</category>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30583-1.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30583-2.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30583-5.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30583-3.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30583-6.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30583-7.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30583-8.jpg</picture>
+<name lang="ua">Черевики для собак Ruffwear Grip Trex 38 мм Чорний</name>
+<name lang="ru">Ботинки для собак Ruffwear Grip Trex 38 мм Черный</name>
+<description lang="ua"><![CDATA[<p>Черевики для собак Grip Trex встановлюють нові стандарти взуття для собак, призначених для подорожей пішки, велосипедних прогулянок, бігу або подорожей природою разом з господарями.</p><p>З черевиками Grip Trex ваші вихованці можуть легко долати далекі відстані завдяки міцній і гнучкій підошві Vibram, розробленій Ruffwear, що забезпечує виняткове зчеплення та захист на різноманітній місцевості. Дихаючий верх із сітки забезпечує хорошу вентиляцію, а система застібок поєднує в собі липучку та фурнітуру, яка охоплює найвужчу частину ноги собаки, забезпечуючи надійну посадку.</p><p>Рекомендується перевірити систему застібки та, при необхідності, відрегулювати її через 15 хвилин після початку носіння та протягом усього часу пригоди.</p><p>Черевики поставляються комплектом із двох штук. Оскільки у багатьох собак передні лапи ширші за задні, ми рекомендуємо замовляти черевики комплектами по два, щоб забезпечити відповідну посадку як для передніх, так і для задніх лап.</p>]]></description>
+<description lang="ru"><![CDATA[<p>Ботинки для собак Grip Trex устанавливают новые стандарты обуви для собак, предназначенной для путешествий пешком, велосипедных прогулок, бега или путешествий по природе вместе с хозяевами.</p><p>С ботинками Grip Trex ваши питомцы могут без труда преодолевать дальние расстояния благодаря прочной и гибкой подошве Vibram, разработанной Ruffwear, обеспечивающей исключительное сцепление и защиту на разнообразной местности. Дышащий верх из сетки обеспечивает хорошую вентиляцию, а система застежек сочетает в себе липучку и фурнитуру, которая обхватывает самую узкую часть ноги собаки, обеспечивая надежную посадку.</p><p>Рекомендуется проверить систему застежки и, при необходимости, отрегулировать ее через 15 минут после начала ношения и в течение всего времени приключения.</p><p>Ботинки поставляются комплектом из двух штук. Поскольку у многих собак передние лапы шире задних, мы рекомендуем заказывать ботинки комплектами по два, чтобы обеспечить подходящую посадку как для передних, так и для задних лап.</p>]]></description>
+<attribute_set code="7366">Одяг для собак</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="vnm">В&amp;#039;єтнам</param>
+<param paramcode="12097" name="Базовий колір" valuecode="3ec160321d45b95cf3a540ad3a2bf896">чорний</param>
+<param paramcode="9993" name="Колір" valuecode="dthtgp8p">чорний</param>
+<param paramcode="5117" name="Сезон" valuecode="3f12f16d16a12b55d7d076fb6a685e33,ecc5aee1c13bf91c6bc37c77a8ed8065,bdbbe8c30d26f0313b747b35d3aade8d,9f936dee0f5373d5dfa0d21bbeff7409">зима,осінь,весна,літо</param>
+<param paramcode="78" name="Колір виробника" valuecode="ff8cwdpi">чорний</param>
+<param paramcode="4905" name="Матеріал" valuecode="ypkjca4o">поліестер</param>
+<param paramcode="51" name="Вид" valuecode="595bb1adaad02">черевики</param>
+<param paramcode="width" name="Ширина"><![CDATA[340]]></param>
+<param paramcode="height" name="Висота"><![CDATA[98]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[240]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[300]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="barcodes" name="Штрих код"><![CDATA[748960859855]]></param>
+</offer>
 <offer id="TX30584" available="true">
 <price>2455.00</price>
 <availability>in_stock</availability>
@@ -53237,42 +53324,6 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[748960106614]]></param>
-</offer>
-<offer id="TX30894" available="false">
-<price>1921.00</price>
-<availability>out_of_stock</availability>
-<category code="7373">Повідці для тварин</category>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30894-1.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30894-2.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30894-3.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30894-4.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30894-7.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30894-5.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30894-6.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30894-8.jpg</picture>
-<name lang="ua">Рефлекторний повідець для собак Ruffwear Crag Бірюзово-зелений</name>
-<name lang="ru">Рефлективный поводок для собак Ruffwear Crag Бирюзово-зеленый</name>
-<description lang="ua"><![CDATA[<p>Crag - це повсякденний повідець для собак зі світловідбиваючими елементами, що поєднує довговічність, універсальність і естетику активного відпочинку. Цей повідець можна використовувати як у руках, так і носити на поясі для прогулянок без використання рук.</p><p>Бічна пряжка легка у використанні та посилюється алюмінієвою петлею для максимальної міцності. Унікальний затискач Talon Clip від Ruffwear забезпечує надійне та безпечне з'єднання з вашим вихованцем.</p><p>У ньому є характерні особливості повідця Ruffwear, такі як м'яка ручка, петля для кріплення аксесуарів або маленьких предметів, а також міцна стрічка, що зберігає свій колір і обіцяє служити вам протягом багатьох років. Вбудовані світловідбиваючі елементи допомагає підвищити видимість в умовах недостатнього освітлення як для собаки, так і для її власника.</p><p>Довжина: 1,8 м;</p><p>Ширина: 25 мм.</p>]]></description>
-<description lang="ru"><![CDATA[<p>Crag - это повседневный поводок для собак со светоотражающими элементами, объединяющий в себе долговечность, универсальность и эстетику активного отдыха. Этот поводок можно использовать как в руках, так и носить на поясе для прогулок без использования рук.</p><p>Боковая пряжка легка в использовании и усиливается алюминиевой петлей для максимальной прочности. Уникальный зажим Talon Clip от Ruffwear обеспечивает надежное и безопасное соединение с вашим питомцем.</p><p>В нем присутствуют характерные особенности поводка Ruffwear, такие как мягкая ручка, петля для крепления аксессуаров или маленьких предметов, а также прочная лента, сохраняющая свой цвет и обещающая служить вам на протяжении многих лет. Встроенные светоотражающие элементы помогает повысить видимость в условиях недостаточного освещения как для собаки, так и для ее владельца.</p><p>Длина: 1,8 м;</p><p>Ширина: 25 мм.</p>]]></description>
-<attribute_set code="7373">Повідці для тварин</attribute_set>
-<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
-<param paramcode="country_of_origin" name="Країна-виробник" valuecode="vnm">В&amp;#039;єтнам</param>
-<param paramcode="2481" name="Матеріал" valuecode="arscw9nf">поліестер</param>
-<param paramcode="9993" name="Колір" valuecode="bqz476ap1drpwlmv">бірюзово-зелений</param>
-<param paramcode="11398" name="Призначення" valuecode="a4d6641518402653084dd5a7fc3a3c74">для собак</param>
-<param paramcode="11400" name="Сезон" valuecode="7a9b3f70f5c96a689d0ae74c651586b4">демісезон</param>
-<param paramcode="1172" name="Довжина">1.8</param>
-<param paramcode="11396" name="Тип амуніції" valuecode="98e3d3cfba7bed19382f6fec95692d24">повідець</param>
-<param paramcode="2470" name="Довжина">180</param>
-<param paramcode="1120" name="Призначення" valuecode="32800b8b14187e11bd4fd5d4151c7140">для собак</param>
-<param paramcode="11397" name="Вид амуніції" valuecode="37c5bdb41ff0e5cc93a9d59fc3f58792">звичайний</param>
-<param paramcode="width" name="Ширина"><![CDATA[170]]></param>
-<param paramcode="height" name="Висота"><![CDATA[98]]></param>
-<param paramcode="length" name="Глибина"><![CDATA[120]]></param>
-<param paramcode="weight" name="Вага"><![CDATA[200]]></param>
-<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
-<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
-<param paramcode="barcodes" name="Штрих код"><![CDATA[748960844080]]></param>
 </offer>
 <offer id="TX30895" available="true">
 <price>1921.00</price>
@@ -63254,7 +63305,7 @@
 <param paramcode="12097" name="Базовий колір" valuecode="c0ac579117df213cfe2a942ace8f1eca">червоний</param>
 <param paramcode="12599" name="Розмір" valuecode="ff6bf62bf265c1fd0874bc971a743325">XL</param>
 <param paramcode="9993" name="Колір" valuecode="ffddd3d2164c9d78ffcfff6336344c94">бордовий</param>
-<param paramcode="5117" name="Сезон" valuecode="3f12f16d16a12b55d7d076fb6a685e33,ecc5aee1c13bf91c6bc37c77a8ed8065,bdbbe8c30d26f0313b747b35d3aade8d">зима,осінь,весна</param>
+<param paramcode="5117" name="Сезон" valuecode="bdbbe8c30d26f0313b747b35d3aade8d,ecc5aee1c13bf91c6bc37c77a8ed8065,3f12f16d16a12b55d7d076fb6a685e33">весна,осінь,зима</param>
 <param paramcode="51" name="Вид" valuecode="59474de50c575">куртка</param>
 <param paramcode="78" name="Колір виробника" valuecode="hbac10n7">бордовий</param>
 <param paramcode="4905" name="Матеріал" valuecode="ypkjca4o">поліестер</param>
@@ -63379,7 +63430,7 @@
 <param paramcode="12097" name="Базовий колір" valuecode="4f06e3a687481542b424687ecf8d0e8e">зелений</param>
 <param paramcode="12599" name="Розмір" valuecode="bc113f53a7eba7e43c13dff8510adf05">L</param>
 <param paramcode="9993" name="Колір" valuecode="v681k8k550pgjocv">оливковий</param>
-<param paramcode="5117" name="Сезон" valuecode="3f12f16d16a12b55d7d076fb6a685e33,ecc5aee1c13bf91c6bc37c77a8ed8065,bdbbe8c30d26f0313b747b35d3aade8d">зима,осінь,весна</param>
+<param paramcode="5117" name="Сезон" valuecode="bdbbe8c30d26f0313b747b35d3aade8d,ecc5aee1c13bf91c6bc37c77a8ed8065,3f12f16d16a12b55d7d076fb6a685e33">весна,осінь,зима</param>
 <param paramcode="51" name="Вид" valuecode="t0zwbhprb9grx5ss">дощовик</param>
 <param paramcode="78" name="Колір виробника" valuecode="e6zxjitn">оливковий</param>
 <param paramcode="4905" name="Матеріал" valuecode="ypkjca4o">поліестер</param>
@@ -63566,7 +63617,7 @@
 <param paramcode="12097" name="Базовий колір" valuecode="4f06e3a687481542b424687ecf8d0e8e">зелений</param>
 <param paramcode="12599" name="Розмір" valuecode="ff6bf62bf265c1fd0874bc971a743325">XL</param>
 <param paramcode="9993" name="Колір" valuecode="v681k8k550pgjocv">оливковий</param>
-<param paramcode="5117" name="Сезон" valuecode="3f12f16d16a12b55d7d076fb6a685e33,ecc5aee1c13bf91c6bc37c77a8ed8065,bdbbe8c30d26f0313b747b35d3aade8d">зима,осінь,весна</param>
+<param paramcode="5117" name="Сезон" valuecode="bdbbe8c30d26f0313b747b35d3aade8d,ecc5aee1c13bf91c6bc37c77a8ed8065,3f12f16d16a12b55d7d076fb6a685e33">весна,осінь,зима</param>
 <param paramcode="51" name="Вид" valuecode="t0zwbhprb9grx5ss">дощовик</param>
 <param paramcode="78" name="Колір виробника" valuecode="e6zxjitn">оливковий</param>
 <param paramcode="4905" name="Матеріал" valuecode="ypkjca4o">поліестер</param>
@@ -66693,7 +66744,7 @@
 <param paramcode="11357" name="Розмір" valuecode="cd016a229dc1ba3a2f97cc2400d00f8e">для малих порід</param>
 <param paramcode="12097" name="Базовий колір" valuecode="7474159555fd1f85a1773df29241afbb">синій</param>
 <param paramcode="9993" name="Колір" valuecode="k8o4cmkygbfzn296">синій</param>
-<param paramcode="5117" name="Сезон" valuecode="3f12f16d16a12b55d7d076fb6a685e33,ecc5aee1c13bf91c6bc37c77a8ed8065,bdbbe8c30d26f0313b747b35d3aade8d,9f936dee0f5373d5dfa0d21bbeff7409">зима,осінь,весна,літо</param>
+<param paramcode="5117" name="Сезон" valuecode="bdbbe8c30d26f0313b747b35d3aade8d,ecc5aee1c13bf91c6bc37c77a8ed8065,9f936dee0f5373d5dfa0d21bbeff7409,3f12f16d16a12b55d7d076fb6a685e33">весна,осінь,літо,зима</param>
 <param paramcode="78" name="Колір виробника" valuecode="roiaf3xb">синій</param>
 <param paramcode="4905" name="Матеріал" valuecode="dgxi0inu">нейлон</param>
 <param paramcode="51" name="Вид" valuecode="595bb1adaad02">черевики</param>
@@ -66729,7 +66780,7 @@
 <param paramcode="12097" name="Базовий колір" valuecode="0820c9c4601c3f21afd927638b26c101">помаранчевий</param>
 <param paramcode="12599" name="Розмір" valuecode="f3ae92accec7bd385193fc7756c28265">XS</param>
 <param paramcode="9993" name="Колір" valuecode="k86pofjvxdhklcbp">помаранчевий</param>
-<param paramcode="5117" name="Сезон" valuecode="3f12f16d16a12b55d7d076fb6a685e33,ecc5aee1c13bf91c6bc37c77a8ed8065,bdbbe8c30d26f0313b747b35d3aade8d,9f936dee0f5373d5dfa0d21bbeff7409">зима,осінь,весна,літо</param>
+<param paramcode="5117" name="Сезон" valuecode="bdbbe8c30d26f0313b747b35d3aade8d,ecc5aee1c13bf91c6bc37c77a8ed8065,9f936dee0f5373d5dfa0d21bbeff7409,3f12f16d16a12b55d7d076fb6a685e33">весна,осінь,літо,зима</param>
 <param paramcode="78" name="Колір виробника" valuecode="lcjfhn4e">помаранчевий</param>
 <param paramcode="4905" name="Матеріал" valuecode="ypkjca4o">поліестер</param>
 <param paramcode="51" name="Вид" valuecode="59474de50f612">шкарпетки</param>
@@ -66765,7 +66816,7 @@
 <param paramcode="12097" name="Базовий колір" valuecode="0820c9c4601c3f21afd927638b26c101">помаранчевий</param>
 <param paramcode="12599" name="Розмір" valuecode="98161f74b9bbde8af4d60229d76c8654">S</param>
 <param paramcode="9993" name="Колір" valuecode="k86pofjvxdhklcbp">помаранчевий</param>
-<param paramcode="5117" name="Сезон" valuecode="3f12f16d16a12b55d7d076fb6a685e33,ecc5aee1c13bf91c6bc37c77a8ed8065,bdbbe8c30d26f0313b747b35d3aade8d,9f936dee0f5373d5dfa0d21bbeff7409">зима,осінь,весна,літо</param>
+<param paramcode="5117" name="Сезон" valuecode="bdbbe8c30d26f0313b747b35d3aade8d,ecc5aee1c13bf91c6bc37c77a8ed8065,9f936dee0f5373d5dfa0d21bbeff7409,3f12f16d16a12b55d7d076fb6a685e33">весна,осінь,літо,зима</param>
 <param paramcode="78" name="Колір виробника" valuecode="lcjfhn4e">помаранчевий</param>
 <param paramcode="4905" name="Матеріал" valuecode="ypkjca4o">поліестер</param>
 <param paramcode="51" name="Вид" valuecode="59474de50f612">шкарпетки</param>
@@ -66801,7 +66852,7 @@
 <param paramcode="12097" name="Базовий колір" valuecode="0820c9c4601c3f21afd927638b26c101">помаранчевий</param>
 <param paramcode="12599" name="Розмір" valuecode="3e54338903387fd18f1d5056209d7c9d">M</param>
 <param paramcode="9993" name="Колір" valuecode="k86pofjvxdhklcbp">помаранчевий</param>
-<param paramcode="5117" name="Сезон" valuecode="3f12f16d16a12b55d7d076fb6a685e33,ecc5aee1c13bf91c6bc37c77a8ed8065,bdbbe8c30d26f0313b747b35d3aade8d,9f936dee0f5373d5dfa0d21bbeff7409">зима,осінь,весна,літо</param>
+<param paramcode="5117" name="Сезон" valuecode="bdbbe8c30d26f0313b747b35d3aade8d,ecc5aee1c13bf91c6bc37c77a8ed8065,9f936dee0f5373d5dfa0d21bbeff7409,3f12f16d16a12b55d7d076fb6a685e33">весна,осінь,літо,зима</param>
 <param paramcode="78" name="Колір виробника" valuecode="lcjfhn4e">помаранчевий</param>
 <param paramcode="4905" name="Матеріал" valuecode="ypkjca4o">поліестер</param>
 <param paramcode="51" name="Вид" valuecode="59474de50f612">шкарпетки</param>
@@ -66837,7 +66888,7 @@
 <param paramcode="12097" name="Базовий колір" valuecode="0820c9c4601c3f21afd927638b26c101">помаранчевий</param>
 <param paramcode="12599" name="Розмір" valuecode="bc113f53a7eba7e43c13dff8510adf05">L</param>
 <param paramcode="9993" name="Колір" valuecode="k86pofjvxdhklcbp">помаранчевий</param>
-<param paramcode="5117" name="Сезон" valuecode="3f12f16d16a12b55d7d076fb6a685e33,ecc5aee1c13bf91c6bc37c77a8ed8065,bdbbe8c30d26f0313b747b35d3aade8d,9f936dee0f5373d5dfa0d21bbeff7409">зима,осінь,весна,літо</param>
+<param paramcode="5117" name="Сезон" valuecode="bdbbe8c30d26f0313b747b35d3aade8d,ecc5aee1c13bf91c6bc37c77a8ed8065,9f936dee0f5373d5dfa0d21bbeff7409,3f12f16d16a12b55d7d076fb6a685e33">весна,осінь,літо,зима</param>
 <param paramcode="78" name="Колір виробника" valuecode="lcjfhn4e">помаранчевий</param>
 <param paramcode="4905" name="Матеріал" valuecode="ypkjca4o">поліестер</param>
 <param paramcode="51" name="Вид" valuecode="59474de50f612">шкарпетки</param>
@@ -66872,7 +66923,7 @@
 <param paramcode="12097" name="Базовий колір" valuecode="0820c9c4601c3f21afd927638b26c101">помаранчевий</param>
 <param paramcode="12599" name="Розмір" valuecode="f3ae92accec7bd385193fc7756c28265">XS</param>
 <param paramcode="9993" name="Колір" valuecode="k86pofjvxdhklcbp">помаранчевий</param>
-<param paramcode="5117" name="Сезон" valuecode="3f12f16d16a12b55d7d076fb6a685e33,ecc5aee1c13bf91c6bc37c77a8ed8065,bdbbe8c30d26f0313b747b35d3aade8d,9f936dee0f5373d5dfa0d21bbeff7409">зима,осінь,весна,літо</param>
+<param paramcode="5117" name="Сезон" valuecode="bdbbe8c30d26f0313b747b35d3aade8d,ecc5aee1c13bf91c6bc37c77a8ed8065,9f936dee0f5373d5dfa0d21bbeff7409,3f12f16d16a12b55d7d076fb6a685e33">весна,осінь,літо,зима</param>
 <param paramcode="78" name="Колір виробника" valuecode="lcjfhn4e">помаранчевий</param>
 <param paramcode="4905" name="Матеріал" valuecode="ypkjca4o">поліестер</param>
 <param paramcode="51" name="Вид" valuecode="59474de50f612">шкарпетки</param>
@@ -66907,7 +66958,7 @@
 <param paramcode="12097" name="Базовий колір" valuecode="0820c9c4601c3f21afd927638b26c101">помаранчевий</param>
 <param paramcode="12599" name="Розмір" valuecode="98161f74b9bbde8af4d60229d76c8654">S</param>
 <param paramcode="9993" name="Колір" valuecode="k86pofjvxdhklcbp">помаранчевий</param>
-<param paramcode="5117" name="Сезон" valuecode="3f12f16d16a12b55d7d076fb6a685e33,ecc5aee1c13bf91c6bc37c77a8ed8065,bdbbe8c30d26f0313b747b35d3aade8d,9f936dee0f5373d5dfa0d21bbeff7409">зима,осінь,весна,літо</param>
+<param paramcode="5117" name="Сезон" valuecode="bdbbe8c30d26f0313b747b35d3aade8d,ecc5aee1c13bf91c6bc37c77a8ed8065,9f936dee0f5373d5dfa0d21bbeff7409,3f12f16d16a12b55d7d076fb6a685e33">весна,осінь,літо,зима</param>
 <param paramcode="78" name="Колір виробника" valuecode="lcjfhn4e">помаранчевий</param>
 <param paramcode="4905" name="Матеріал" valuecode="ypkjca4o">поліестер</param>
 <param paramcode="51" name="Вид" valuecode="59474de50f612">шкарпетки</param>
@@ -66942,7 +66993,7 @@
 <param paramcode="12097" name="Базовий колір" valuecode="0820c9c4601c3f21afd927638b26c101">помаранчевий</param>
 <param paramcode="12599" name="Розмір" valuecode="3e54338903387fd18f1d5056209d7c9d">M</param>
 <param paramcode="9993" name="Колір" valuecode="k86pofjvxdhklcbp">помаранчевий</param>
-<param paramcode="5117" name="Сезон" valuecode="3f12f16d16a12b55d7d076fb6a685e33,ecc5aee1c13bf91c6bc37c77a8ed8065,bdbbe8c30d26f0313b747b35d3aade8d,9f936dee0f5373d5dfa0d21bbeff7409">зима,осінь,весна,літо</param>
+<param paramcode="5117" name="Сезон" valuecode="bdbbe8c30d26f0313b747b35d3aade8d,ecc5aee1c13bf91c6bc37c77a8ed8065,9f936dee0f5373d5dfa0d21bbeff7409,3f12f16d16a12b55d7d076fb6a685e33">весна,осінь,літо,зима</param>
 <param paramcode="78" name="Колір виробника" valuecode="lcjfhn4e">помаранчевий</param>
 <param paramcode="4905" name="Матеріал" valuecode="ypkjca4o">поліестер</param>
 <param paramcode="51" name="Вид" valuecode="59474de50f612">шкарпетки</param>
@@ -66977,7 +67028,7 @@
 <param paramcode="11357" name="Розмір" valuecode="cd016a229dc1ba3a2f97cc2400d00f8e">для малих порід</param>
 <param paramcode="12097" name="Базовий колір" valuecode="0820c9c4601c3f21afd927638b26c101">помаранчевий</param>
 <param paramcode="9993" name="Колір" valuecode="k86pofjvxdhklcbp">помаранчевий</param>
-<param paramcode="5117" name="Сезон" valuecode="3f12f16d16a12b55d7d076fb6a685e33,ecc5aee1c13bf91c6bc37c77a8ed8065,bdbbe8c30d26f0313b747b35d3aade8d,9f936dee0f5373d5dfa0d21bbeff7409">зима,осінь,весна,літо</param>
+<param paramcode="5117" name="Сезон" valuecode="bdbbe8c30d26f0313b747b35d3aade8d,ecc5aee1c13bf91c6bc37c77a8ed8065,9f936dee0f5373d5dfa0d21bbeff7409,3f12f16d16a12b55d7d076fb6a685e33">весна,осінь,літо,зима</param>
 <param paramcode="78" name="Колір виробника" valuecode="lcjfhn4e">помаранчевий</param>
 <param paramcode="4905" name="Матеріал" valuecode="dgxi0inu">нейлон</param>
 <param paramcode="51" name="Вид" valuecode="595bb1adaad02">черевики</param>
@@ -79746,37 +79797,6 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[9345719115050]]></param>
 </offer>
-<offer id="TX46386" available="false">
-<price>863.00</price>
-<availability>out_of_stock</availability>
-<category code="7366">Одяг для собак</category>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX46386-1.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX46386-2.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX46386-3.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX46386-4.jpg</picture>
-<name lang="ua">Піжама для собак FuzzYard Jolly Gingerbread &amp; Canes Зелений 1</name>
-<name lang="ru">Пижама для собак FuzzYard Jolly Gingerbread &amp; Canes Зеленый 1</name>
-<description lang="ua"><![CDATA[<p>Піжами FuzzYard виготовлені з надзвичайно м’якого матеріалу з невеликим еластичним ефектом, а застібки на кнопки на животі забезпечують зручну та комфортну посадку для всіх пухнастиків. І великому виборі дизайнів, ці піжами поєднують практичність та стиль.</p><p><b>Особливості та переваги</b></p><p><b>Відправляються з Каліфорнії</b></p><p><b>, щоб підходити більшості порід собак</b></p><p>100% поліестер.</p><p><b>Легке одягання завдяки кнопкам-застібкам</b></p><p><b>Машинне прання</b></p><p>Розміри1: Комір: 32,8–34 см, Під пахвами: 39–39,8 см, Довжина: 28–29 см, Довжина низу: 19–20 см2: Комір: 34–35 см, Під пахвами: 47–48 см, Довжина: 32–33 см, Довжина низу: 22–23 см3: Комір: 38–39 см, Під пахвами: 51–52 см, Довжина: 38–39 см, Довжина низу: 23–24 см4: Комір: 42–43 см, Під пахвами: 57–58 см, Довжина: 41–42 см, Довжина низу: 28–29 см5: Комір: 51–52 см, Під пахвами: 67–68 см, Довжина: 47–48 см, Довжина низу: 33–34 см6: Комір: 52–53 см, Під пахвами: 77–78 см, Довжина: 62–63 см, Довжина низу: 42–43 см7: Комір: 53–54 см, Під пахвами: 87–88 см, Довжина: 69–70 см, Довжина низу: 46–47 см.</p>]]></description>
-<description lang="ru"><![CDATA[<p>Пижамы FuzzYard изготовлены из супер мягкого материала с небольшим эластичным эффектом, а застежки на кнопки на животе обеспечивают удобную посадку для всех пушистиков. И большом разнообразии дизайнов, эти пижамы сочетают практичность и стиль.</p><p><b>Особенности и преимущества</b></p><p><b>Отправляются из Калифорнии</b></p><p><b>, чтобы подходить большинству пород собак</b></p><p>100% полиэстер.</p><p><b>Легко надевать благодаря кнопкам-застежкам</b></p><p><b>Машинная стирка</b></p><p>Размеры1: Воротник: 32,8–34 см, Подмышки: 39–39,8 см, Длина: 28–29 см, Длина низа: 19–20 см2: Воротник: 34–35 см, Подмышки: 47–48 см, Длина: 32–33 см, Длина низа: 22–23 см3: Воротник: 38–39 см, Подмышки: 51–52 см, Длина: 38–39 см, Длина низа: 23–24 см4: Воротник: 42–43 см, Подмышки: 57–58 см, Длина: 41–42 см, Длина низа: 28–29 см5: Воротник: 51–52 см, Подмышки: 67–68 см, Длина: 47–48 см, Длина низа: 33–34 см6: Воротник: 52–53 см, Подмышки: 77–78 см, Длина: 62–63 см, Длина низа: 42–43 см7: Воротник: 53–54 см, Подмышки: 87–88 см, Длина: 69–70 см, Длина низа: 46–47 см.</p>]]></description>
-<attribute_set code="7366">Одяг для собак</attribute_set>
-<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
-<param paramcode="country_of_origin" name="Країна-виробник" valuecode="aus">Австралія</param>
-<param paramcode="11357" name="Розмір" valuecode="cd016a229dc1ba3a2f97cc2400d00f8e">для малих порід</param>
-<param paramcode="12097" name="Базовий колір" valuecode="4f06e3a687481542b424687ecf8d0e8e">зелений</param>
-<param paramcode="12599" name="Розмір" valuecode="e0cb3864527b2566b517d9a0cc7a88f7">1</param>
-<param paramcode="9993" name="Колір" valuecode="b9f6zzbllpjc75ur">зелений</param>
-<param paramcode="5117" name="Сезон" valuecode="3f12f16d16a12b55d7d076fb6a685e33">зима</param>
-<param paramcode="78" name="Колір виробника" valuecode="kd4hovsb">зелений</param>
-<param paramcode="4905" name="Матеріал" valuecode="ypkjca4o">поліестер</param>
-<param paramcode="51" name="Вид" valuecode="59474de50c710">піжама</param>
-<param paramcode="width" name="Ширина"><![CDATA[340]]></param>
-<param paramcode="height" name="Висота"><![CDATA[98]]></param>
-<param paramcode="length" name="Глибина"><![CDATA[240]]></param>
-<param paramcode="weight" name="Вага"><![CDATA[300]]></param>
-<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
-<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
-<param paramcode="barcodes" name="Штрих код"><![CDATA[9345719115777]]></param>
-</offer>
 <offer id="TX46393" available="true">
 <price>670.00</price>
 <availability>in_stock</availability>
@@ -90809,6 +90829,7 @@
 <param paramcode="11324" name="Вік" valuecode="002e4c36a8cffc6a8a3e2f35173d8a74">дорослі</param>
 <param paramcode="11322" name="Клас" valuecode="7e660bbb7cfc61c1cbf5691e7632f19e">суперпреміум</param>
 <param paramcode="2305" name="Вид упаковки" valuecode="57e249844e0d08ecf2d0406737c57775">мішок</param>
+<param paramcode="11357" name="Розмір" valuecode="cd016a229dc1ba3a2f97cc2400d00f8e">для малих порід</param>
 <param paramcode="6777" name="Порода" valuecode="2fd1b56095041d4ae7dd9ebaad2d9ebd">такса</param>
 <param paramcode="width" name="Ширина"><![CDATA[190]]></param>
 <param paramcode="height" name="Висота"><![CDATA[250]]></param>
@@ -92338,6 +92359,7 @@
 <param paramcode="11324" name="Вік" valuecode="002e4c36a8cffc6a8a3e2f35173d8a74">дорослі</param>
 <param paramcode="11322" name="Клас" valuecode="7e660bbb7cfc61c1cbf5691e7632f19e">суперпреміум</param>
 <param paramcode="2305" name="Вид упаковки" valuecode="57e249844e0d08ecf2d0406737c57775">мішок</param>
+<param paramcode="11357" name="Розмір" valuecode="e713ead23059b45633de9f045beb5ca7">для крупних порід</param>
 <param paramcode="6777" name="Порода" valuecode="84d273b3b6132f2cf8c61e368c1eadaf">золотистий ретривер</param>
 <param paramcode="width" name="Ширина"><![CDATA[390]]></param>
 <param paramcode="height" name="Висота"><![CDATA[150]]></param>
@@ -92461,6 +92483,7 @@
 <param paramcode="11324" name="Вік" valuecode="002e4c36a8cffc6a8a3e2f35173d8a74">дорослі</param>
 <param paramcode="11322" name="Клас" valuecode="7e660bbb7cfc61c1cbf5691e7632f19e">суперпреміум</param>
 <param paramcode="2305" name="Вид упаковки" valuecode="57e249844e0d08ecf2d0406737c57775">мішок</param>
+<param paramcode="11357" name="Розмір" valuecode="cd016a229dc1ba3a2f97cc2400d00f8e">для малих порід</param>
 <param paramcode="6777" name="Порода" valuecode="d943c97e67ced0198e71013f6cfc21e7">вест-хайленд-вайт-тер&amp;#039;єр</param>
 <param paramcode="width" name="Ширина"><![CDATA[130]]></param>
 <param paramcode="height" name="Висота"><![CDATA[400]]></param>
@@ -92643,6 +92666,7 @@
 <param paramcode="11322" name="Клас" valuecode="7e660bbb7cfc61c1cbf5691e7632f19e">суперпреміум</param>
 <param paramcode="2305" name="Вид упаковки" valuecode="57e249844e0d08ecf2d0406737c57775">мішок</param>
 <param paramcode="6777" name="Порода" valuecode="13822d5d927001db3dd9666a1d35ad00">мальтійська болонка</param>
+<param paramcode="11357" name="Розмір" valuecode="cd016a229dc1ba3a2f97cc2400d00f8e">для малих порід</param>
 <param paramcode="width" name="Ширина"><![CDATA[140]]></param>
 <param paramcode="height" name="Висота"><![CDATA[180]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[70]]></param>
@@ -93647,6 +93671,7 @@
 <param paramcode="12479" name="Вага" valuecode="998ade36b326ff42a4448be73c770a7c">85 г</param>
 <param paramcode="11357" name="Розмір" valuecode="58f875b9e149880d5fc48a426749888b">для усіх порід</param>
 <param paramcode="11324" name="Вік" valuecode="002e4c36a8cffc6a8a3e2f35173d8a74">дорослі</param>
+<param paramcode="2305" name="Вид упаковки" valuecode="069372634d6bfc9211bca259e3daf01b">пауч</param>
 <param paramcode="width" name="Ширина"><![CDATA[20]]></param>
 <param paramcode="height" name="Висота"><![CDATA[140]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[90]]></param>
@@ -93707,6 +93732,7 @@
 <param paramcode="11357" name="Розмір" valuecode="58f875b9e149880d5fc48a426749888b">для усіх порід</param>
 <param paramcode="11361" name="Призначення корму" valuecode="64616fdf65ff179097333a21e6bf66bd">основне годування</param>
 <param paramcode="11324" name="Вік" valuecode="e218bae7e984b730953eb0bea3fe76eb">зрілі</param>
+<param paramcode="2305" name="Вид упаковки" valuecode="069372634d6bfc9211bca259e3daf01b">пауч</param>
 <param paramcode="width" name="Ширина"><![CDATA[170]]></param>
 <param paramcode="height" name="Висота"><![CDATA[98]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[120]]></param>
@@ -94191,6 +94217,7 @@
 <param paramcode="2305" name="Вид упаковки" valuecode="57e249844e0d08ecf2d0406737c57775">мішок</param>
 <param paramcode="6777" name="Порода" valuecode="88c189b6b3df67524ca0209887a55656">усі породи</param>
 <param paramcode="11324" name="Вік" valuecode="002e4c36a8cffc6a8a3e2f35173d8a74">дорослі</param>
+<param paramcode="11357" name="Розмір" valuecode="58f875b9e149880d5fc48a426749888b">для усіх порід</param>
 <param paramcode="width" name="Ширина"><![CDATA[200]]></param>
 <param paramcode="height" name="Висота"><![CDATA[300]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[200]]></param>
@@ -94340,6 +94367,8 @@
 <param paramcode="12479" name="Вага" valuecode="998ade36b326ff42a4448be73c770a7c">85 г</param>
 <param paramcode="11357" name="Розмір" valuecode="58f875b9e149880d5fc48a426749888b">для усіх порід</param>
 <param paramcode="11361" name="Призначення корму" valuecode="f7f0ed1d1db6c68edc6e54fef0aa9b94">для зниження ваги</param>
+<param paramcode="11324" name="Вік" valuecode="002e4c36a8cffc6a8a3e2f35173d8a74">дорослі</param>
+<param paramcode="2305" name="Вид упаковки" valuecode="069372634d6bfc9211bca259e3daf01b">пауч</param>
 <param paramcode="width" name="Ширина"><![CDATA[20]]></param>
 <param paramcode="height" name="Висота"><![CDATA[140]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[90]]></param>
@@ -94492,6 +94521,7 @@
 <param paramcode="11324" name="Вік" valuecode="a8de94c00bfed5f6cad310daced5abed">для всіх</param>
 <param paramcode="11357" name="Розмір" valuecode="58f875b9e149880d5fc48a426749888b">для усіх порід</param>
 <param paramcode="11361" name="Призначення корму" valuecode="f7f0ed1d1db6c68edc6e54fef0aa9b94">для зниження ваги</param>
+<param paramcode="2305" name="Вид упаковки" valuecode="069372634d6bfc9211bca259e3daf01b">пауч</param>
 <param paramcode="width" name="Ширина"><![CDATA[150]]></param>
 <param paramcode="height" name="Висота"><![CDATA[20]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[80]]></param>
@@ -94582,6 +94612,8 @@
 <param paramcode="12479" name="Вага" valuecode="998ade36b326ff42a4448be73c770a7c">85 г</param>
 <param paramcode="11357" name="Розмір" valuecode="58f875b9e149880d5fc48a426749888b">для усіх порід</param>
 <param paramcode="11361" name="Призначення корму" valuecode="c7ed018e3f9edc72f12445900ad4d301">для турботи про травлення</param>
+<param paramcode="11324" name="Вік" valuecode="002e4c36a8cffc6a8a3e2f35173d8a74">дорослі</param>
+<param paramcode="2305" name="Вид упаковки" valuecode="069372634d6bfc9211bca259e3daf01b">пауч</param>
 <param paramcode="width" name="Ширина"><![CDATA[150]]></param>
 <param paramcode="height" name="Висота"><![CDATA[20]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[80]]></param>
@@ -94612,6 +94644,7 @@
 <param paramcode="11357" name="Розмір" valuecode="e3d045c40679e25ef2e96d724eca500b">для середніх порід</param>
 <param paramcode="2305" name="Вид упаковки" valuecode="57e249844e0d08ecf2d0406737c57775">мішок</param>
 <param paramcode="6777" name="Порода" valuecode="88c189b6b3df67524ca0209887a55656">усі породи</param>
+<param paramcode="11324" name="Вік" valuecode="002e4c36a8cffc6a8a3e2f35173d8a74">дорослі</param>
 <param paramcode="width" name="Ширина"><![CDATA[400]]></param>
 <param paramcode="height" name="Висота"><![CDATA[200]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[800]]></param>
@@ -94947,6 +94980,7 @@
 <param paramcode="11322" name="Клас" valuecode="7e660bbb7cfc61c1cbf5691e7632f19e">суперпреміум</param>
 <param paramcode="2305" name="Вид упаковки" valuecode="57e249844e0d08ecf2d0406737c57775">мішок</param>
 <param paramcode="6777" name="Порода" valuecode="88c189b6b3df67524ca0209887a55656">усі породи</param>
+<param paramcode="11357" name="Розмір" valuecode="58f875b9e149880d5fc48a426749888b">для усіх порід</param>
 <param paramcode="width" name="Ширина"><![CDATA[200]]></param>
 <param paramcode="height" name="Висота"><![CDATA[200]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[200]]></param>
@@ -95219,6 +95253,7 @@
 <param paramcode="11323" name="Тип" valuecode="fa1442ff48f1626772e88ab8d5affb92">сухий корм</param>
 <param paramcode="12479" name="Вага" valuecode="bc99a00551876e587a94e16d9b7431d5">4 кг</param>
 <param paramcode="11361" name="Призначення корму" valuecode="64616fdf65ff179097333a21e6bf66bd">основне годування</param>
+<param paramcode="11357" name="Розмір" valuecode="e713ead23059b45633de9f045beb5ca7">для крупних порід</param>
 <param paramcode="2305" name="Вид упаковки" valuecode="f0727564a8d022455c2e47fc3bb3f118">пачка</param>
 <param paramcode="width" name="Ширина"><![CDATA[250]]></param>
 <param paramcode="height" name="Висота"><![CDATA[290]]></param>
@@ -101864,6 +101899,9 @@
 <attribute_set code="7352">Сушарки для посуду</attribute_set>
 <param paramcode="brand" name="Бренд" valuecode="7e1634d5f47044f7b7f9c3a785da3cd2">Eco Fabric</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="chn">Китай</param>
+<param paramcode="78" name="Колір виробника" valuecode="hbrprb2v">різнокольоровий</param>
+<param paramcode="9993" name="Колір" valuecode="zdpc0cznop7j4nfr">різнокольоровий</param>
+<param paramcode="12097" name="Базовий колір" valuecode="5e9692ab552d40c07b097adea08524ac">різнокольоровий</param>
 <param paramcode="width" name="Ширина"><![CDATA[360]]></param>
 <param paramcode="height" name="Висота"><![CDATA[150]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[365]]></param>
@@ -102523,6 +102561,11 @@
 <attribute_set code="92">Електросушарки для взуття</attribute_set>
 <param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
+<param paramcode="78" name="Колір виробника" valuecode="ff8cwdpi">чорний</param>
+<param paramcode="103" name="Потужність">8</param>
+<param paramcode="113" name="Гарантія">12</param>
+<param paramcode="9924" name="Живлення" valuecode="5c9ed0b170ec405243a247c067a70628">від мережі</param>
+<param paramcode="11091" name="Спосіб сушіння" valuecode="9b82d88effd00ebfd620f2e2c0cd7dd6">за допомогою нагрівального елементу</param>
 <param paramcode="width" name="Ширина"><![CDATA[310]]></param>
 <param paramcode="height" name="Висота"><![CDATA[310]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[370]]></param>
@@ -102543,6 +102586,11 @@
 <attribute_set code="92">Електросушарки для взуття</attribute_set>
 <param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
+<param paramcode="103" name="Потужність">8</param>
+<param paramcode="113" name="Гарантія">12</param>
+<param paramcode="150" name="Вага">300</param>
+<param paramcode="9924" name="Живлення" valuecode="5c9ed0b170ec405243a247c067a70628">від мережі</param>
 <param paramcode="width" name="Ширина"><![CDATA[55]]></param>
 <param paramcode="height" name="Висота"><![CDATA[90]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[175]]></param>
@@ -103467,6 +103515,20 @@
 <attribute_set code="79">Морозильні камери та скрині</attribute_set>
 <param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="chn">Китай</param>
+<param paramcode="113" name="Гарантія">36</param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
+<param paramcode="610" name="Об&apos;єм морозильної камери">60</param>
+<param paramcode="762" name="Вага">24</param>
+<param paramcode="2845" name="Колір" valuecode="4522f37e0cef4c399508533910e85df8">білий</param>
+<param paramcode="168" name="Керування" valuecode="26278d2d5b19fa4382210af095be4768">механічне</param>
+<param paramcode="596" name="Клас енергоспоживання" valuecode="0dc654b3ec875c2b58d0f9040f6c10a4">A+</param>
+<param paramcode="603" name="Тип" valuecode="3db2ec484aa92f04d4a6a988bc1487a5">шафа</param>
+<param paramcode="6841" name="Тип встановлення" valuecode="4080f50c33e577959541a23fb28dafad">вертикальне</param>
+<param paramcode="9686" name="Об&apos;єм морозильної камери" valuecode="2b698868af3c28a2ea1dea6c4932b43e">від 60 до 99 л</param>
+<param paramcode="9687" name="Висота" valuecode="bdef22959bef53263142c0ac4bb5bf61">від 61 до 100 см</param>
+<param paramcode="9688" name="Ширина" valuecode="b7f822c01de05108615f6a956c8293dc">менш ніж 55 см</param>
+<param paramcode="9689" name="Глибина" valuecode="a7dffad5e4d81029191e4ba1f85fb5bd">менш ніж 55 см</param>
+<param paramcode="9732" name="Кількість ящиків/кошиків">3</param>
 <param paramcode="width" name="Ширина"><![CDATA[860]]></param>
 <param paramcode="height" name="Висота"><![CDATA[520]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[500]]></param>
@@ -108685,9 +108747,14 @@
 <attribute_set code="1711">Ковші</attribute_set>
 <param paramcode="brand" name="Бренд" valuecode="h20aaj0hoaqotcjy">Maxmark</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="chn">Китай</param>
+<param paramcode="113" name="Гарантія">12</param>
 <param paramcode="9993" name="Колір" valuecode="bciyymzdchgtwleq">нержавіюча сталь</param>
 <param paramcode="78" name="Колір виробника" valuecode="660">нержавіюча сталь</param>
 <param paramcode="4915" name="Матеріал кришки" valuecode="60dc399bdeb9243586b2a05fa653b8e4">скло</param>
+<param paramcode="width" name="Ширина"><![CDATA[180]]></param>
+<param paramcode="height" name="Висота"><![CDATA[100]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[180]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[438]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
@@ -112169,9 +112236,14 @@
 <attribute_set code="1711">Ковші</attribute_set>
 <param paramcode="brand" name="Бренд" valuecode="h20aaj0hoaqotcjy">Maxmark</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="chn">Китай</param>
+<param paramcode="113" name="Гарантія">12</param>
 <param paramcode="9993" name="Колір" valuecode="bciyymzdchgtwleq">нержавіюча сталь</param>
 <param paramcode="78" name="Колір виробника" valuecode="660">нержавіюча сталь</param>
 <param paramcode="4915" name="Матеріал кришки" valuecode="60dc399bdeb9243586b2a05fa653b8e4">скло</param>
+<param paramcode="width" name="Ширина"><![CDATA[180]]></param>
+<param paramcode="height" name="Висота"><![CDATA[100]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[180]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[438]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
@@ -121861,6 +121933,23 @@
 <attribute_set code="79">Морозильні камери та скрині</attribute_set>
 <param paramcode="brand" name="Бренд" valuecode="5caffab0a4d211e580cf42f2e9bc64ff">Castle</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="chn">Китай</param>
+<param paramcode="111" name="Ширина">81.7</param>
+<param paramcode="113" name="Гарантія">24</param>
+<param paramcode="168" name="Керування" valuecode="26278d2d5b19fa4382210af095be4768">механічне</param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
+<param paramcode="762" name="Вага">27</param>
+<param paramcode="110" name="Висота">84.5</param>
+<param paramcode="112" name="Глибина">55.8</param>
+<param paramcode="2845" name="Колір" valuecode="4522f37e0cef4c399508533910e85df8">білий</param>
+<param paramcode="11118" name="Система розморожування" valuecode="1bdd7bad99cc51a1d5b5aab232bfb55b">ручне</param>
+<param paramcode="1120" name="Призначення" valuecode="dcaac800a56ceadeb9f91ce5462a3abd">побутовий</param>
+<param paramcode="596" name="Клас енергоспоживання" valuecode="632bbe65ce867914358683ccd77e0b41">A++</param>
+<param paramcode="603" name="Тип" valuecode="b8811ad445270a09cc54da8afeb7ce11">скриня</param>
+<param paramcode="6841" name="Тип встановлення" valuecode="075c713ed79b05654f4122ed24afc25a">горизонтальне</param>
+<param paramcode="9686" name="Об&apos;єм морозильної камери" valuecode="4a95adc79cc81d0e66fba09fd2a9aab3">від 150 до 199 л</param>
+<param paramcode="9687" name="Висота" valuecode="bdef22959bef53263142c0ac4bb5bf61">від 61 до 100 см</param>
+<param paramcode="9688" name="Ширина" valuecode="31085af758af4d8d67a70840ed24d681">від 70 до 90 см</param>
+<param paramcode="9732" name="Кількість ящиків/кошиків">1</param>
 <param paramcode="width" name="Ширина"><![CDATA[837]]></param>
 <param paramcode="height" name="Висота"><![CDATA[865]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[578]]></param>
@@ -123116,6 +123205,22 @@
 <attribute_set code="79">Морозильні камери та скрині</attribute_set>
 <param paramcode="brand" name="Бренд" valuecode="5caffab0a4d211e580cf42f2e9bc64ff">Castle</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="chn">Китай</param>
+<param paramcode="111" name="Ширина">111.4</param>
+<param paramcode="113" name="Гарантія">24</param>
+<param paramcode="168" name="Керування" valuecode="26278d2d5b19fa4382210af095be4768">механічне</param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
+<param paramcode="762" name="Вага">46</param>
+<param paramcode="110" name="Висота">84</param>
+<param paramcode="112" name="Глибина">63.5</param>
+<param paramcode="2845" name="Колір" valuecode="4522f37e0cef4c399508533910e85df8">білий</param>
+<param paramcode="11118" name="Система розморожування" valuecode="1bdd7bad99cc51a1d5b5aab232bfb55b">ручне</param>
+<param paramcode="1120" name="Призначення" valuecode="dcaac800a56ceadeb9f91ce5462a3abd">побутовий</param>
+<param paramcode="603" name="Тип" valuecode="b8811ad445270a09cc54da8afeb7ce11">скриня</param>
+<param paramcode="6841" name="Тип встановлення" valuecode="075c713ed79b05654f4122ed24afc25a">горизонтальне</param>
+<param paramcode="9686" name="Об&apos;єм морозильної камери" valuecode="ce976d961344b911af427f612cefb99e">від 250 до 299 л</param>
+<param paramcode="9687" name="Висота" valuecode="bdef22959bef53263142c0ac4bb5bf61">від 61 до 100 см</param>
+<param paramcode="9689" name="Глибина" valuecode="0ef7aec3865ddc110034564a6cb5a474">від 56 до 65 см</param>
+<param paramcode="9732" name="Кількість ящиків/кошиків">1</param>
 <param paramcode="width" name="Ширина"><![CDATA[1134]]></param>
 <param paramcode="height" name="Висота"><![CDATA[860]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[655]]></param>
@@ -127303,6 +127408,146 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
+<offer id="ZBxo4820177256187" available="false">
+<price>735.00</price>
+<availability>out_of_stock</availability>
+<category code="7366">Одяг для собак</category>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/7f2436664c626830.jpg</picture>
+<name lang="ua">Дощовик ЗооБаза міні 21х30-38 камуфляж</name>
+<name lang="ru">Дождевик ЗооБаза мини 21х30-38 камуфляж</name>
+<description lang="ua"><![CDATA[<p>Дощовик із водовідштовхувальної тканини: вода не вбирається, після прогулянки достатньо струсити й повісити. Головне — тварина приходить додому суха, і не треба мити й сушити її щоразу. ПОПОНА КАМУФЛЯЖ – тканина щільний оксфорд+синтепон+тканина м"яка плащова. Колір: камуфляж. Розмір: міні 21х(30-38).</p>]]></description>
+<description lang="ru"><![CDATA[<p>Дождевик из водоотталкивающей ткани: вода не впитывается, после прогулки достаточно стряхнуть и повесить. Главное — животное приходит домой сухим, и не нужно мыть и сушить его каждый раз. ПОПОНА КАМУФЛЯЖ – ткань плотный оксфорд+синтепон+ткань мягкая плащевая. Цвет: камуфляж. Размер: мини 21х(30-38).</p>]]></description>
+<attribute_set code="7366">Одяг для собак</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="4d6bf879bafb46ea860438132d2abb37">Zoobaza</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
+<param paramcode="11357" name="Розмір" valuecode="cd016a229dc1ba3a2f97cc2400d00f8e">для малих порід</param>
+<param paramcode="12097" name="Базовий колір" valuecode="5e9692ab552d40c07b097adea08524ac">різнокольоровий</param>
+<param paramcode="51" name="Вид" valuecode="t0zwbhprb9grx5ss">дощовик</param>
+<param paramcode="78" name="Колір виробника" valuecode="hbrprb2v">різнокольоровий</param>
+<param paramcode="width" name="Ширина"><![CDATA[340]]></param>
+<param paramcode="height" name="Висота"><![CDATA[98]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[240]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[330]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="barcodes" name="Штрих код"><![CDATA[4820177256187]]></param>
+</offer>
+<offer id="ZBxo4820177256309" available="false">
+<price>1155.00</price>
+<availability>out_of_stock</availability>
+<category code="7366">Одяг для собак</category>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/7f2436664c626830.jpg</picture>
+<name lang="ua">Дощовик ЗооБаза такса 47х54-62 камуфляж</name>
+<name lang="ru">Дождевик ЗооБаза такса 47х54-62 камуфляж</name>
+<description lang="ua"><![CDATA[<p>Дощовик із водовідштовхувальної тканини: вода не вбирається, після прогулянки достатньо струсити й повісити. Головне — тварина приходить додому суха, і не треба мити й сушити її щоразу. ПОПОНА КАМУФЛЯЖ – тканина щільний оксфорд+синтепон+тканина м"яка плащова. Колір: камуфляж. Розмір: такса 47х(54-62).</p>]]></description>
+<description lang="ru"><![CDATA[<p>Дождевик из водоотталкивающей ткани: вода не впитывается, после прогулки достаточно стряхнуть и повесить. Главное — животное приходит домой сухим, и не нужно мыть и сушить его каждый раз. ПОПОНА КАМУФЛЯЖ – ткань плотный оксфорд+синтепон+ткань мягкая плащевая. Цвет: камуфляж. Размер: такса 47х(54-62).</p>]]></description>
+<attribute_set code="7366">Одяг для собак</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="4d6bf879bafb46ea860438132d2abb37">Zoobaza</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
+<param paramcode="11357" name="Розмір" valuecode="7e05977dcad83446f5f18e922335f8dc">для великих порід</param>
+<param paramcode="12097" name="Базовий колір" valuecode="5e9692ab552d40c07b097adea08524ac">різнокольоровий</param>
+<param paramcode="51" name="Вид" valuecode="t0zwbhprb9grx5ss">дощовик</param>
+<param paramcode="78" name="Колір виробника" valuecode="hbrprb2v">різнокольоровий</param>
+<param paramcode="width" name="Ширина"><![CDATA[340]]></param>
+<param paramcode="height" name="Висота"><![CDATA[98]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[240]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[330]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="barcodes" name="Штрих код"><![CDATA[4820177256309]]></param>
+</offer>
+<offer id="ZBxs4823118706901" available="false">
+<price>784.00</price>
+<availability>out_of_stock</availability>
+<category code="492">Будинки та лежаки для тварин</category>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/092d0362f9d3606f.jpg</picture>
+<name lang="ua">Лежак-килим ЗооБаза Вінстон шестикутний №1 43х43х10</name>
+<name lang="ru">Лежак-коврик ЗооБаза Винстон шестиугольный №1 43х43х10</name>
+<description lang="ua"><![CDATA[<p>Розмір: №1 43х43х10.</p>]]></description>
+<description lang="ru"><![CDATA[<p>Размер: №1 43х43х10.</p>]]></description>
+<attribute_set code="492">Будинки та лежаки для тварин</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="4d6bf879bafb46ea860438132d2abb37">Zoobaza</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
+<param paramcode="2470" name="Довжина">43</param>
+<param paramcode="17268" name="Довжина" valuecode="3d2db21fbc2f4135d372335e98061c2f">40 - 50 см</param>
+<param paramcode="11394" name="Тип" valuecode="a0770b24a1a7d5409b3b475af7c14936">лежак</param>
+<param paramcode="11383" name="Призначення" valuecode="3c3a9247c867d2f7cfcc582bb0b7868f,e5c731a39b5b9cea0e5b85adab8d3a0d">для котів,для собак</param>
+<param paramcode="78" name="Колір виробника" valuecode="f23d748dafd17cb96739b28c3f5eaee3">бежево-сірий</param>
+<param paramcode="width" name="Ширина"><![CDATA[400]]></param>
+<param paramcode="height" name="Висота"><![CDATA[285]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[340]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[1500]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="barcodes" name="Штрих код"><![CDATA[4823118706901]]></param>
+</offer>
+<offer id="TX30894" available="false">
+<price>1921.00</price>
+<availability>out_of_stock</availability>
+<category code="7373">Повідці для тварин</category>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30894-1.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30894-2.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30894-3.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30894-4.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30894-7.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30894-5.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30894-6.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30894-8.jpg</picture>
+<name lang="ua">Рефлекторний повідець для собак Ruffwear Crag Бірюзово-зелений</name>
+<name lang="ru">Рефлективный поводок для собак Ruffwear Crag Бирюзово-зеленый</name>
+<description lang="ua"><![CDATA[<p>Crag - це повсякденний повідець для собак зі світловідбиваючими елементами, що поєднує довговічність, універсальність і естетику активного відпочинку. Цей повідець можна використовувати як у руках, так і носити на поясі для прогулянок без використання рук.</p><p>Бічна пряжка легка у використанні та посилюється алюмінієвою петлею для максимальної міцності. Унікальний затискач Talon Clip від Ruffwear забезпечує надійне та безпечне з'єднання з вашим вихованцем.</p><p>У ньому є характерні особливості повідця Ruffwear, такі як м'яка ручка, петля для кріплення аксесуарів або маленьких предметів, а також міцна стрічка, що зберігає свій колір і обіцяє служити вам протягом багатьох років. Вбудовані світловідбиваючі елементи допомагає підвищити видимість в умовах недостатнього освітлення як для собаки, так і для її власника.</p><p>Довжина: 1,8 м;</p><p>Ширина: 25 мм.</p>]]></description>
+<description lang="ru"><![CDATA[<p>Crag - это повседневный поводок для собак со светоотражающими элементами, объединяющий в себе долговечность, универсальность и эстетику активного отдыха. Этот поводок можно использовать как в руках, так и носить на поясе для прогулок без использования рук.</p><p>Боковая пряжка легка в использовании и усиливается алюминиевой петлей для максимальной прочности. Уникальный зажим Talon Clip от Ruffwear обеспечивает надежное и безопасное соединение с вашим питомцем.</p><p>В нем присутствуют характерные особенности поводка Ruffwear, такие как мягкая ручка, петля для крепления аксессуаров или маленьких предметов, а также прочная лента, сохраняющая свой цвет и обещающая служить вам на протяжении многих лет. Встроенные светоотражающие элементы помогает повысить видимость в условиях недостаточного освещения как для собаки, так и для ее владельца.</p><p>Длина: 1,8 м;</p><p>Ширина: 25 мм.</p>]]></description>
+<attribute_set code="7373">Повідці для тварин</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="vnm">В&amp;#039;єтнам</param>
+<param paramcode="2481" name="Матеріал" valuecode="arscw9nf">поліестер</param>
+<param paramcode="9993" name="Колір" valuecode="bqz476ap1drpwlmv">бірюзово-зелений</param>
+<param paramcode="11398" name="Призначення" valuecode="a4d6641518402653084dd5a7fc3a3c74">для собак</param>
+<param paramcode="11400" name="Сезон" valuecode="7a9b3f70f5c96a689d0ae74c651586b4">демісезон</param>
+<param paramcode="1172" name="Довжина">1.8</param>
+<param paramcode="11396" name="Тип амуніції" valuecode="98e3d3cfba7bed19382f6fec95692d24">повідець</param>
+<param paramcode="2470" name="Довжина">180</param>
+<param paramcode="1120" name="Призначення" valuecode="32800b8b14187e11bd4fd5d4151c7140">для собак</param>
+<param paramcode="11397" name="Вид амуніції" valuecode="37c5bdb41ff0e5cc93a9d59fc3f58792">звичайний</param>
+<param paramcode="width" name="Ширина"><![CDATA[170]]></param>
+<param paramcode="height" name="Висота"><![CDATA[98]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[120]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[200]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="barcodes" name="Штрих код"><![CDATA[748960844080]]></param>
+</offer>
+<offer id="TX46386" available="false">
+<price>863.00</price>
+<availability>out_of_stock</availability>
+<category code="7366">Одяг для собак</category>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX46386-1.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX46386-2.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX46386-3.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX46386-4.jpg</picture>
+<name lang="ua">Піжама для собак FuzzYard Jolly Gingerbread &amp; Canes Зелений 1</name>
+<name lang="ru">Пижама для собак FuzzYard Jolly Gingerbread &amp; Canes Зеленый 1</name>
+<description lang="ua"><![CDATA[<p>Піжами FuzzYard виготовлені з надзвичайно м’якого матеріалу з невеликим еластичним ефектом, а застібки на кнопки на животі забезпечують зручну та комфортну посадку для всіх пухнастиків. І великому виборі дизайнів, ці піжами поєднують практичність та стиль.</p><p><b>Особливості та переваги</b></p><p><b>Відправляються з Каліфорнії</b></p><p><b>, щоб підходити більшості порід собак</b></p><p>100% поліестер.</p><p><b>Легке одягання завдяки кнопкам-застібкам</b></p><p><b>Машинне прання</b></p><p>Розміри1: Комір: 32,8–34 см, Під пахвами: 39–39,8 см, Довжина: 28–29 см, Довжина низу: 19–20 см2: Комір: 34–35 см, Під пахвами: 47–48 см, Довжина: 32–33 см, Довжина низу: 22–23 см3: Комір: 38–39 см, Під пахвами: 51–52 см, Довжина: 38–39 см, Довжина низу: 23–24 см4: Комір: 42–43 см, Під пахвами: 57–58 см, Довжина: 41–42 см, Довжина низу: 28–29 см5: Комір: 51–52 см, Під пахвами: 67–68 см, Довжина: 47–48 см, Довжина низу: 33–34 см6: Комір: 52–53 см, Під пахвами: 77–78 см, Довжина: 62–63 см, Довжина низу: 42–43 см7: Комір: 53–54 см, Під пахвами: 87–88 см, Довжина: 69–70 см, Довжина низу: 46–47 см.</p>]]></description>
+<description lang="ru"><![CDATA[<p>Пижамы FuzzYard изготовлены из супер мягкого материала с небольшим эластичным эффектом, а застежки на кнопки на животе обеспечивают удобную посадку для всех пушистиков. И большом разнообразии дизайнов, эти пижамы сочетают практичность и стиль.</p><p><b>Особенности и преимущества</b></p><p><b>Отправляются из Калифорнии</b></p><p><b>, чтобы подходить большинству пород собак</b></p><p>100% полиэстер.</p><p><b>Легко надевать благодаря кнопкам-застежкам</b></p><p><b>Машинная стирка</b></p><p>Размеры1: Воротник: 32,8–34 см, Подмышки: 39–39,8 см, Длина: 28–29 см, Длина низа: 19–20 см2: Воротник: 34–35 см, Подмышки: 47–48 см, Длина: 32–33 см, Длина низа: 22–23 см3: Воротник: 38–39 см, Подмышки: 51–52 см, Длина: 38–39 см, Длина низа: 23–24 см4: Воротник: 42–43 см, Подмышки: 57–58 см, Длина: 41–42 см, Длина низа: 28–29 см5: Воротник: 51–52 см, Подмышки: 67–68 см, Длина: 47–48 см, Длина низа: 33–34 см6: Воротник: 52–53 см, Подмышки: 77–78 см, Длина: 62–63 см, Длина низа: 42–43 см7: Воротник: 53–54 см, Подмышки: 87–88 см, Длина: 69–70 см, Длина низа: 46–47 см.</p>]]></description>
+<attribute_set code="7366">Одяг для собак</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="aus">Австралія</param>
+<param paramcode="11357" name="Розмір" valuecode="cd016a229dc1ba3a2f97cc2400d00f8e">для малих порід</param>
+<param paramcode="12097" name="Базовий колір" valuecode="4f06e3a687481542b424687ecf8d0e8e">зелений</param>
+<param paramcode="12599" name="Розмір" valuecode="e0cb3864527b2566b517d9a0cc7a88f7">1</param>
+<param paramcode="9993" name="Колір" valuecode="b9f6zzbllpjc75ur">зелений</param>
+<param paramcode="5117" name="Сезон" valuecode="3f12f16d16a12b55d7d076fb6a685e33">зима</param>
+<param paramcode="78" name="Колір виробника" valuecode="kd4hovsb">зелений</param>
+<param paramcode="4905" name="Матеріал" valuecode="ypkjca4o">поліестер</param>
+<param paramcode="51" name="Вид" valuecode="59474de50c710">піжама</param>
+<param paramcode="width" name="Ширина"><![CDATA[340]]></param>
+<param paramcode="height" name="Висота"><![CDATA[98]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[240]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[300]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="barcodes" name="Штрих код"><![CDATA[9345719115777]]></param>
+</offer>
 <offer id="TX30083" available="false">
 <price>3899.00</price>
 <availability>out_of_stock</availability>
@@ -127624,9 +127869,9 @@
 <param paramcode="12342" name="Роздільна здатність матриці" valuecode="6264bcf087e5728012598d51feef82a7">1920 x 1080</param>
 <param paramcode="1807" name="Призначення проектора" valuecode="01fa75a53a24e4240db3ac6a87ca391b">універсальний</param>
 </offer>
-<offer id="ZB4852" available="true">
+<offer id="ZB4852" available="false">
 <price>908.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="492">Будинки та лежаки для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/cf5d0406ce5d60f5.jpg</picture>
 <name lang="ua">Будка ЗооБаза Геросс 42х37х37 см</name>
@@ -127681,38 +127926,6 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4019008707350]]></param>
-</offer>
-<offer id="TX30583" available="true">
-<price>2455.00</price>
-<availability>in_stock</availability>
-<category code="7366">Одяг для собак</category>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30583-1.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30583-2.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30583-5.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30583-3.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30583-6.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30583-7.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30583-8.jpg</picture>
-<name lang="ua">Черевики для собак Ruffwear Grip Trex 38 мм Чорний</name>
-<name lang="ru">Ботинки для собак Ruffwear Grip Trex 38 мм Черный</name>
-<description lang="ua"><![CDATA[<p>Черевики для собак Grip Trex встановлюють нові стандарти взуття для собак, призначених для подорожей пішки, велосипедних прогулянок, бігу або подорожей природою разом з господарями.</p><p>З черевиками Grip Trex ваші вихованці можуть легко долати далекі відстані завдяки міцній і гнучкій підошві Vibram, розробленій Ruffwear, що забезпечує виняткове зчеплення та захист на різноманітній місцевості. Дихаючий верх із сітки забезпечує хорошу вентиляцію, а система застібок поєднує в собі липучку та фурнітуру, яка охоплює найвужчу частину ноги собаки, забезпечуючи надійну посадку.</p><p>Рекомендується перевірити систему застібки та, при необхідності, відрегулювати її через 15 хвилин після початку носіння та протягом усього часу пригоди.</p><p>Черевики поставляються комплектом із двох штук. Оскільки у багатьох собак передні лапи ширші за задні, ми рекомендуємо замовляти черевики комплектами по два, щоб забезпечити відповідну посадку як для передніх, так і для задніх лап.</p>]]></description>
-<description lang="ru"><![CDATA[<p>Ботинки для собак Grip Trex устанавливают новые стандарты обуви для собак, предназначенной для путешествий пешком, велосипедных прогулок, бега или путешествий по природе вместе с хозяевами.</p><p>С ботинками Grip Trex ваши питомцы могут без труда преодолевать дальние расстояния благодаря прочной и гибкой подошве Vibram, разработанной Ruffwear, обеспечивающей исключительное сцепление и защиту на разнообразной местности. Дышащий верх из сетки обеспечивает хорошую вентиляцию, а система застежек сочетает в себе липучку и фурнитуру, которая обхватывает самую узкую часть ноги собаки, обеспечивая надежную посадку.</p><p>Рекомендуется проверить систему застежки и, при необходимости, отрегулировать ее через 15 минут после начала ношения и в течение всего времени приключения.</p><p>Ботинки поставляются комплектом из двух штук. Поскольку у многих собак передние лапы шире задних, мы рекомендуем заказывать ботинки комплектами по два, чтобы обеспечить подходящую посадку как для передних, так и для задних лап.</p>]]></description>
-<attribute_set code="7366">Одяг для собак</attribute_set>
-<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
-<param paramcode="country_of_origin" name="Країна-виробник" valuecode="vnm">В&amp;#039;єтнам</param>
-<param paramcode="12097" name="Базовий колір" valuecode="3ec160321d45b95cf3a540ad3a2bf896">чорний</param>
-<param paramcode="9993" name="Колір" valuecode="dthtgp8p">чорний</param>
-<param paramcode="5117" name="Сезон" valuecode="3f12f16d16a12b55d7d076fb6a685e33,ecc5aee1c13bf91c6bc37c77a8ed8065,bdbbe8c30d26f0313b747b35d3aade8d,9f936dee0f5373d5dfa0d21bbeff7409">зима,осінь,весна,літо</param>
-<param paramcode="78" name="Колір виробника" valuecode="ff8cwdpi">чорний</param>
-<param paramcode="4905" name="Матеріал" valuecode="ypkjca4o">поліестер</param>
-<param paramcode="51" name="Вид" valuecode="595bb1adaad02">черевики</param>
-<param paramcode="width" name="Ширина"><![CDATA[340]]></param>
-<param paramcode="height" name="Висота"><![CDATA[98]]></param>
-<param paramcode="length" name="Глибина"><![CDATA[240]]></param>
-<param paramcode="weight" name="Вага"><![CDATA[300]]></param>
-<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
-<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
-<param paramcode="barcodes" name="Штрих код"><![CDATA[748960859855]]></param>
 </offer>
 <offer id="TX30585" available="false">
 <price>2455.00</price>
@@ -127813,6 +128026,7 @@
 <param paramcode="weight" name="Вага"><![CDATA[4378]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="16576" name="Тип живлення" valuecode="64fb3a448022b3889e9d16af257c4d71">від мережі</param>
 </offer>
 <offer id="HT18681" available="false">
 <price>2537.00</price>
@@ -127848,6 +128062,7 @@
 <param paramcode="weight" name="Вага"><![CDATA[1100]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="9734" name="Насадки" valuecode="97f8eb7484e99a2550dfdfc1badd64ec,24ee4e9ee3752900d3ded1944526ac6a">вінчик,гаки для тіста</param>
 </offer>
 <offer id="HT22394" available="false">
 <price>1712.00</price>
@@ -128030,6 +128245,7 @@
 <param paramcode="weight" name="Вага"><![CDATA[935]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="202" name="Функції тостера" valuecode="sm3gnpmedsdickx5,9nkxcmbd">автоматичне центрування тостів,кнопка скасування</param>
 </offer>
 <offer id="HT29540" available="false">
 <price>14637.00</price>
@@ -128215,6 +128431,7 @@
 <param paramcode="weight" name="Вага"><![CDATA[8989]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="9760" name="Глибина (см)" valuecode="4db36e69a9ff116f96a9b58b491f05b8">менш ніж 47</param>
 </offer>
 <offer id="HT35491" available="false">
 <price>1135.00</price>
@@ -128469,9 +128686,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB3780" available="true">
+<offer id="ZB3780" available="false">
 <price>1572.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="493">Сумки, клітки та переноски для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/b2928b8ac36f0161.jpg</picture>
 <name lang="ua">Сумка-переноска ЗооБаза Баллу 23х35х30 см сірий (304242)</name>
@@ -128967,6 +129184,8 @@
 <param paramcode="weight" name="Вага"><![CDATA[8800]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="243" name="Рівень шуму">61</param>
+<param paramcode="5134" name="Стиль" valuecode="2716f6e200be1b53631409764dbd7735,ae1579b997193dee0204e434bc6b2b7a,3c4d0761ef7c777f1b3d36ad78a3d82a,f338f268110fc41c6e91f858e91c21c1,5e0650993092d7d8fb38ac6674843995">класика,хай-тек,лофт,модерн,формальний</param>
 </offer>
 <offer id="HT23361" available="false">
 <price>4497.00</price>
@@ -129151,6 +129370,7 @@
 <param paramcode="weight" name="Вага"><![CDATA[23100]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="13470" name="Матеріал полиць" valuecode="159ed46a3b2ff5b084ba65067314f989">удароміцне скло</param>
 </offer>
 <offer id="HT30166" available="false">
 <price>963.00</price>
@@ -129535,6 +129755,7 @@
 <param paramcode="weight" name="Вага"><![CDATA[2020]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="4987" name="Сфера застосування" valuecode="31480140198cc11f820dfb772a43c896">побутові</param>
 </offer>
 <offer id="HT34281" available="false">
 <price>19237.00</price>
@@ -129669,6 +129890,8 @@
 <param paramcode="weight" name="Вага"><![CDATA[4653]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="6443" name="Колір" valuecode="e50dbb36d72507435a4881d04f18bbf1">чорний</param>
+<param paramcode="78" name="Колір виробника" valuecode="678">чорний із візерунком</param>
 </offer>
 <offer id="HT34902" available="false">
 <price>990.00</price>
@@ -129814,6 +130037,7 @@
 <param paramcode="weight" name="Вага"><![CDATA[3910]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="770" name="Продуктивність">2.5</param>
 </offer>
 <offer id="HT35267" available="false">
 <price>1039.00</price>
@@ -129878,6 +130102,7 @@
 <param paramcode="weight" name="Вага"><![CDATA[1300]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="12097" name="Базовий колір" valuecode="19065f9e37ca53ebf067c60a7881edcc">золото</param>
 </offer>
 <offer id="HT35492" available="false">
 <price>1135.00</price>
@@ -130028,6 +130253,7 @@
 <param paramcode="weight" name="Вага"><![CDATA[14850]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="9859" name="Вид варильної поверхні" valuecode="16caf2ade290902602f2b981f22cfada">традиційна</param>
 </offer>
 <offer id="HT36036" available="false">
 <price>8381.00</price>
@@ -131531,6 +131757,7 @@
 <param paramcode="weight" name="Вага"><![CDATA[4180]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="243" name="Рівень шуму">63</param>
 </offer>
 <offer id="HT23625" available="false">
 <price>6044.00</price>
@@ -132224,6 +132451,7 @@
 <param paramcode="weight" name="Вага"><![CDATA[1287]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="9850" name="Матеріал колби" valuecode="0c194001646da53792ca352b6f0baaa6">метал</param>
 </offer>
 <offer id="HT33306" available="false">
 <price>722.00</price>
@@ -132294,6 +132522,8 @@
 <param paramcode="weight" name="Вага"><![CDATA[950]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="3169" name="Призначення" valuecode="dbpzgti0vniuihf9">для дитячого харчування</param>
+<param paramcode="9484" name="Насадки" valuecode="95930c004c53984f599982f65aa7ffe6">вінчик/подрібнювач</param>
 </offer>
 <offer id="HT33887" available="false">
 <price>28078.00</price>
@@ -132481,6 +132711,7 @@
 <param paramcode="weight" name="Вага"><![CDATA[2720]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="770" name="Продуктивність">1.8</param>
 </offer>
 <offer id="HT35529" available="false">
 <price>3493.00</price>
@@ -132542,6 +132773,7 @@
 <param paramcode="weight" name="Вага"><![CDATA[4300]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="5134" name="Стиль" valuecode="f338f268110fc41c6e91f858e91c21c1,2716f6e200be1b53631409764dbd7735,ae1579b997193dee0204e434bc6b2b7a,b8d8905ddc34c6043ab9d492983fd949,3c4d0761ef7c777f1b3d36ad78a3d82a,90545cdc71e542b44cd780916354c998,5e0650993092d7d8fb38ac6674843995">модерн,класика,хай-тек,ретро,лофт,вінтажний,формальний</param>
 </offer>
 <offer id="HT35723" available="false">
 <price>75075.00</price>
@@ -132707,6 +132939,7 @@
 <param paramcode="weight" name="Вага"><![CDATA[1449]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="168" name="Керування" valuecode="2cb7a4804d6b9a716da58612d4267d2d">поворотні перемикачі</param>
 </offer>
 <offer id="HT35974" available="false">
 <price>14122.00</price>
@@ -132927,6 +133160,12 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="chn">Китай</param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="103" name="Потужність">1000</param>
+<param paramcode="78" name="Колір виробника" valuecode="gsyiryzw">сірий</param>
+<param paramcode="111" name="Ширина">26</param>
+<param paramcode="113" name="Гарантія">24</param>
+<param paramcode="762" name="Вага">9.8</param>
+<param paramcode="11133" name="Потужність" valuecode="5d0f645de927561364c869c40a63e799">800-1000 Вт</param>
 </offer>
 <offer id="HT36332" available="false">
 <price>14025.00</price>
@@ -133155,6 +133394,7 @@
 <param paramcode="weight" name="Вага"><![CDATA[363]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="9740" name="Вибір одиниці виміру ваг" valuecode="691b9cb1459b8b385915f3a55e28a4b5,76965ecbaf7c366470eedad946b380b4,ea6ae3e85f3c356fb6222945c75d67bf,727516e25d00b73d2aa63b6340fc7cad">кілограми,грами,фунти,унції</param>
 </offer>
 <offer id="HT6412" available="false">
 <price>310.00</price>
@@ -133847,6 +134087,7 @@
 <param paramcode="weight" name="Вага"><![CDATA[750]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="6183" name="Тип мотора" valuecode="170818950b8e9b1e3cf5827a516f7a18">вібраційний</param>
 </offer>
 <offer id="HT34279" available="false">
 <price>14844.00</price>
@@ -134024,6 +134265,8 @@
 <param paramcode="weight" name="Вага"><![CDATA[1900]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="4987" name="Сфера застосування" valuecode="8f2ccdec6cd2a1eaa88ff048af5ad730">для дому</param>
+<param paramcode="9479" name="Кількість швидкостей" valuecode="7e72a6999f1c723f18faaa3d5a7433e0">плавне регулювання</param>
 </offer>
 <offer id="HT35964" available="false">
 <price>10966.00</price>
@@ -134598,6 +134841,7 @@
 <param paramcode="weight" name="Вага"><![CDATA[4102]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="5740" name="Тип дисплея" valuecode="6e631110e5620429bc0275dbe5d2a180">немає</param>
 </offer>
 <offer id="HT6462" available="false">
 <price>2558.00</price>
@@ -136821,6 +137065,7 @@
 <param paramcode="weight" name="Вага"><![CDATA[781]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="1098" name="Об&apos;єм">450</param>
 </offer>
 <offer id="HT33307" available="false">
 <price>2276.00</price>
@@ -137126,6 +137371,7 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="12063" name="Ширина" valuecode="f057f07986e7782179fd2650c5a67b81">60</param>
 <param paramcode="584" name="Освітлення" valuecode="f45724c860020f990af12575a7116431">LED-лампа</param>
+<param paramcode="243" name="Рівень шуму">61</param>
 </offer>
 <offer id="HT22568" available="false">
 <price>681.00</price>
@@ -137531,6 +137777,7 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="2845" name="Колір" valuecode="4522f37e0cef4c399508533910e85df8">білий</param>
+<param paramcode="112" name="Глибина">60</param>
 </offer>
 <offer id="DB00009646" available="false">
 <price>642.00</price>
@@ -137624,10 +137871,11 @@
 <param paramcode="weight" name="Вага"><![CDATA[258]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="9926" name="Тип" valuecode="ba1af6c4a413dac6c6a423cb271670df">ручні</param>
 </offer>
-<offer id="ZB4851" available="true">
+<offer id="ZB4851" available="false">
 <price>825.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="492">Будинки та лежаки для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/cf5d0406ce5d60f5.jpg</picture>
 <name lang="ua">Будка ЗооБаза Геросс 36х32х32 см</name>
@@ -138066,6 +138314,8 @@
 <param paramcode="4283" name="Вид бойлера" valuecode="4bfcd80ea65a31c3b21c78c043169131">водонагрівач під кухонну мийку</param>
 <param paramcode="4360" name="Діапазон потужностей" valuecode="fb7881147b1a9d1d0f2ddd61d7720482">1500 – 1999</param>
 <param paramcode="6077" name="Потужність">1600</param>
+<param paramcode="104" name="Об&apos;єм">5</param>
+<param paramcode="112" name="Глибина">22.7</param>
 </offer>
 <offer id="TX32573" available="false">
 <price>300.00</price>
@@ -138206,6 +138456,7 @@
 <param paramcode="4283" name="Вид бойлера" valuecode="94839280cf8c7dcf7939bd00beae4793">компактний та ємний</param>
 <param paramcode="4360" name="Діапазон потужностей" valuecode="fb7881147b1a9d1d0f2ddd61d7720482">1500 – 1999</param>
 <param paramcode="6077" name="Потужність">1500</param>
+<param paramcode="2565" name="Форма" valuecode="eee8a39d94cfb36c0c1e4a5f47bfb622">циліндрична (кругла)</param>
 </offer>
 <offer id="HT24440" available="false">
 <price>351.00</price>
@@ -138406,6 +138657,7 @@
 <param paramcode="774" name="Продуктивність">1000</param>
 <param paramcode="9751" name="Продуктивність" valuecode="0bfbc3d2afa86605a3e7f591b8ed726a">751-1000</param>
 <param paramcode="9755" name="Режим роботи" valuecode="43456ba5a029e643927df82e1cbcffd7">відведення/рециркуляція</param>
+<param paramcode="5134" name="Стиль" valuecode="2716f6e200be1b53631409764dbd7735">класика</param>
 </offer>
 <offer id="HT36217" available="false">
 <price>4531.00</price>
@@ -138581,6 +138833,8 @@
 <param paramcode="4987" name="Сфера застосування" valuecode="8f2ccdec6cd2a1eaa88ff048af5ad730">для дому</param>
 <param paramcode="9477" name="Тип" valuecode="d8df94e76b1db596ace7520f3c649356">заглибний</param>
 <param paramcode="9478" name="Потужність" valuecode="ulbcjavj">300-499 Вт</param>
+<param paramcode="3169" name="Призначення" valuecode="j58hhmsbl5elwuoi,ocnca7ywrkqpn7dp,dbpzgti0vniuihf9">для смузі,для соусів,для дитячого харчування</param>
+<param paramcode="9484" name="Насадки" valuecode="699bcf083f4a4e7c1eaa76b9d87fce10,b89565106df747e4fc8842c83bfacc17">для соусів,для пюре</param>
 </offer>
 <offer id="HT29247" available="false">
 <price>1857.00</price>
@@ -138899,6 +139153,7 @@
 <param paramcode="9850" name="Матеріал колби" valuecode="f5dd6095760998af23589e2d3019eb67">пластик</param>
 <param paramcode="9635" name="Тип" valuecode="50629d7cc416a95e1c34708725888d6e">дорожній</param>
 <param paramcode="9639" name="Оснащення" valuecode="0e7cf091d443fe562208c53f99353bde">індикатор включення/вимикання</param>
+<param paramcode="11199" name="Безпека" valuecode="8173c755341051331342b266252f3d07,35d93acca1e1325f5fb39a77a025b1ce">автоматичне відключення,захист від перегріву</param>
 </offer>
 <offer id="TX30633" available="false">
 <price>1685.00</price>
@@ -139199,9 +139454,9 @@
 <param paramcode="657" name="Завантаження білизни (max)">6</param>
 <param paramcode="78" name="Колір виробника" valuecode="676">білий із синім</param>
 </offer>
-<offer id="HT30466" available="true">
+<offer id="HT30466" available="false">
 <price>255.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="93">Аксесуари до техніки для догляду за домом</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000011902_20338_.jpg</picture>
 <name lang="ua">Мішок д/пилососа б/р СЛОН P-03 C-I c до Philips</name>
