@@ -45817,6 +45817,7 @@
 <param paramcode="10072" name="Вікова категорія" valuecode="332a76167905e63acd1376bff246153e">для всіх</param>
 <param paramcode="10060" name="Тип іграшки" valuecode="dca6a8a7401e17d8918a6646de40245d">жувальні</param>
 <param paramcode="10067" name="Вид іграшки" valuecode="20bfb2dda869c18eb60c1d92f73c8f69">палички</param>
+<param paramcode="10095" name="Чищення зубів" valuecode="210462919890037e2cde67718bd3b0a0">так</param>
 <param paramcode="10111" name="Ароматизована" valuecode="1135beafeed586e58a53215a119ef29a">ні</param>
 <param paramcode="10135" name="Світиться у темряві" valuecode="4347745784d80f8b8f0d11e05ee9d8c0">ні</param>
 <param paramcode="10137" name="Пищалка" valuecode="c9e0bce1627ad62a7bef9dfa2195426c">ні</param>
@@ -105713,6 +105714,7 @@
 <param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
 <param paramcode="108" name="Кількість температурних режимів">2</param>
 <param paramcode="14244" name="Захист від перегріву" valuecode="yes">так</param>
+<param paramcode="14505" name="Кількість режимів роботи">2</param>
 <param paramcode="16750" name="Покриття робочої поверхні" valuecode="6a62a2334b5b80fd993cada5ec3a5a0d">керамічне</param>
 <param paramcode="4932" name="Матеріал робочої поверхні" valuecode="a96f662fa3441c7e3499f0183ead03ab">кераміка</param>
 <param paramcode="5401" name="Тип керування" valuecode="0270377d984b07d2df88df88d0a0aafd">кнопки / регулятори</param>
@@ -105959,6 +105961,7 @@
 <param paramcode="762" name="Вага">1.4</param>
 <param paramcode="103" name="Потужність">700</param>
 <param paramcode="106" name="Матеріал корпусу" valuecode="51de0b7a01b4f53bcd0800f03b950061,cae20eb7b306775054bdd4ac9a507644">нержавіюча сталь,пластик</param>
+<param paramcode="11134" name="Потужність" valuecode="0471bfc8683c1cb4e7d08a5cd802d5c9">501–750 Вт</param>
 <param paramcode="12097" name="Базовий колір" valuecode="3ec160321d45b95cf3a540ad3a2bf896,cda97fb08eda186db32c35530a77c169">чорний,срібло</param>
 <param paramcode="163" name="Кількість форм для вафель">2</param>
 <param paramcode="9848" name="Особливості" valuecode="097ac563b2614e3a969aabdb5bdd36bd,7df673454a1a0370d989b5f7d5f77f6b,11796b9b4faa57d1971b062cc2610a00">зберігання у вертикальному положенні,антипригарне покриття,відділення для зберігання кабелю</param>
@@ -109264,6 +109267,7 @@
 <param paramcode="12993" name="Наявність кришки" valuecode="d35b044ee92185e1416c246062b0174b">ні</param>
 <param paramcode="13019" name="Підходить для газової плити" valuecode="a9c0a50f4a777594d4a1a9c5f82de4d6">так</param>
 <param paramcode="13053" name="Підходить для електричної плити" valuecode="0a6562d078979bf2ea43f6ac8afb4856">так</param>
+<param paramcode="13054" name="Підходить для склокерамічної плити" valuecode="1af4747bf346664451ab3ba5a08b2e02">так</param>
 <param paramcode="13055" name="Підходить для індукційної плити" valuecode="10628bc0a0a062742500b0fac65d3e14">так</param>
 <param paramcode="14225" name="Розмір" valuecode="ecc98ee8dde82c9ba90da9ecebbd1685">Ø 26</param>
 <param paramcode="8549" name="Діаметр" valuecode="ebf5fb7458e1801e22573cc247a912d7">26</param>
@@ -123102,6 +123106,7 @@
 <param paramcode="762" name="Вага">10.1</param>
 <param paramcode="111" name="Ширина">57</param>
 <param paramcode="104" name="Об&apos;єм">45</param>
+<param paramcode="168" name="Керування" valuecode="d59ec21ccf7df1b04f6aa5d3c67b3e2d">електромеханічне</param>
 <param paramcode="9759" name="Ширина (см)" valuecode="a1719367546a8e396a3ef9705e5360ee">55-64</param>
 <param paramcode="width" name="Ширина"><![CDATA[590]]></param>
 <param paramcode="height" name="Висота"><![CDATA[370]]></param>
@@ -128555,6 +128560,7 @@
 <param paramcode="weight" name="Вага"><![CDATA[8000]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="9753" name="Керування" valuecode="77f82647bbfaedacc3427a648e0d8beb,20b399b0bf40ee3d023559d07531318b">кнопкове,повзункове</param>
 </offer>
 <offer id="HT36052" available="false">
 <price>4517.00</price>
@@ -129766,6 +129772,7 @@
 <param paramcode="weight" name="Вага"><![CDATA[1760]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="11134" name="Потужність" valuecode="0471bfc8683c1cb4e7d08a5cd802d5c9">501–750 Вт</param>
 </offer>
 <offer id="HT33478" available="false">
 <price>5769.00</price>
