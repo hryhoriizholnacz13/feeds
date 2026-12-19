@@ -15872,6 +15872,9 @@
 <param paramcode="12479" name="Вага" valuecode="0147ec82e4875d42f6145d9dd656ce55">10 кг</param>
 <param paramcode="11357" name="Розмір" valuecode="58f875b9e149880d5fc48a426749888b">для усіх порід</param>
 <param paramcode="11361" name="Призначення корму" valuecode="3320885db62c73e42164a85eb865d233">для кішок, які живуть у приміщенні</param>
+<param paramcode="11323" name="Тип" valuecode="fa1442ff48f1626772e88ab8d5affb92">сухий корм</param>
+<param paramcode="11324" name="Вік" valuecode="002e4c36a8cffc6a8a3e2f35173d8a74">дорослі</param>
+<param paramcode="2305" name="Вид упаковки" valuecode="57e249844e0d08ecf2d0406737c57775">мішок</param>
 <param paramcode="width" name="Ширина"><![CDATA[600]]></param>
 <param paramcode="height" name="Висота"><![CDATA[285]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[350]]></param>
@@ -20596,6 +20599,7 @@
 <param paramcode="12097" name="Базовий колір" valuecode="3ec160321d45b95cf3a540ad3a2bf896,7474159555fd1f85a1773df29241afbb">чорний,синій</param>
 <param paramcode="5117" name="Сезон" valuecode="3f12f16d16a12b55d7d076fb6a685e33">зима</param>
 <param paramcode="51" name="Вид" valuecode="595bb1adaad02">черевики</param>
+<param paramcode="78" name="Колір виробника" valuecode="a3974c8c5fb2f5b9d525b4859de8d5a0">темно-синій</param>
 <param paramcode="width" name="Ширина"><![CDATA[55]]></param>
 <param paramcode="height" name="Висота"><![CDATA[110]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[70]]></param>
@@ -20694,6 +20698,7 @@
 <param paramcode="12097" name="Базовий колір" valuecode="3ec160321d45b95cf3a540ad3a2bf896,7474159555fd1f85a1773df29241afbb">чорний,синій</param>
 <param paramcode="5117" name="Сезон" valuecode="3f12f16d16a12b55d7d076fb6a685e33">зима</param>
 <param paramcode="51" name="Вид" valuecode="595bb1adaad02">черевики</param>
+<param paramcode="78" name="Колір виробника" valuecode="a3974c8c5fb2f5b9d525b4859de8d5a0">темно-синій</param>
 <param paramcode="width" name="Ширина"><![CDATA[60]]></param>
 <param paramcode="height" name="Висота"><![CDATA[110]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[75]]></param>
@@ -20717,6 +20722,7 @@
 <param paramcode="12097" name="Базовий колір" valuecode="3ec160321d45b95cf3a540ad3a2bf896,7474159555fd1f85a1773df29241afbb">чорний,синій</param>
 <param paramcode="5117" name="Сезон" valuecode="3f12f16d16a12b55d7d076fb6a685e33">зима</param>
 <param paramcode="51" name="Вид" valuecode="595bb1adaad02">черевики</param>
+<param paramcode="78" name="Колір виробника" valuecode="a3974c8c5fb2f5b9d525b4859de8d5a0">темно-синій</param>
 <param paramcode="width" name="Ширина"><![CDATA[70]]></param>
 <param paramcode="height" name="Висота"><![CDATA[130]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[90]]></param>
@@ -20740,6 +20746,7 @@
 <param paramcode="12097" name="Базовий колір" valuecode="3ec160321d45b95cf3a540ad3a2bf896,7474159555fd1f85a1773df29241afbb">чорний,синій</param>
 <param paramcode="5117" name="Сезон" valuecode="3f12f16d16a12b55d7d076fb6a685e33">зима</param>
 <param paramcode="51" name="Вид" valuecode="595bb1adaad02">черевики</param>
+<param paramcode="78" name="Колір виробника" valuecode="a3974c8c5fb2f5b9d525b4859de8d5a0">темно-синій</param>
 <param paramcode="width" name="Ширина"><![CDATA[80]]></param>
 <param paramcode="height" name="Висота"><![CDATA[150]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[105]]></param>
@@ -101925,6 +101932,7 @@
 <param paramcode="113" name="Гарантія">6</param>
 <param paramcode="11097" name="Призначення" valuecode="8fdfd5fed4cae4230e8d38ce716cec39">для пилососів</param>
 <param paramcode="4275" name="Тип" valuecode="5546594dfe0dddc5f4fb7b8ddda42875">фільтр</param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
 <param paramcode="width" name="Ширина"><![CDATA[131]]></param>
 <param paramcode="height" name="Висота"><![CDATA[198]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[112]]></param>
@@ -101997,6 +102005,8 @@
 <param paramcode="brand" name="Бренд" valuecode="l8ny6rihxvqjntme">СЛОН</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
+<param paramcode="11097" name="Призначення" valuecode="8fdfd5fed4cae4230e8d38ce716cec39">для пилососів</param>
+<param paramcode="4275" name="Тип" valuecode="f4060bddccfe9125dcc8acbee6b569b1">мішок</param>
 <param paramcode="width" name="Ширина"><![CDATA[131]]></param>
 <param paramcode="height" name="Висота"><![CDATA[198]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[112]]></param>
@@ -102040,6 +102050,8 @@
 <param paramcode="brand" name="Бренд" valuecode="l8ny6rihxvqjntme">СЛОН</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
+<param paramcode="11097" name="Призначення" valuecode="8fdfd5fed4cae4230e8d38ce716cec39">для пилососів</param>
+<param paramcode="4275" name="Тип" valuecode="54a006d118d527a8218ca3171efafefb">набір мішків</param>
 <param paramcode="width" name="Ширина"><![CDATA[131]]></param>
 <param paramcode="height" name="Висота"><![CDATA[198]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[112]]></param>
@@ -102111,6 +102123,8 @@
 <param paramcode="brand" name="Бренд" valuecode="l8ny6rihxvqjntme">СЛОН</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
+<param paramcode="11097" name="Призначення" valuecode="8fdfd5fed4cae4230e8d38ce716cec39">для пилососів</param>
+<param paramcode="4275" name="Тип" valuecode="54a006d118d527a8218ca3171efafefb">набір мішків</param>
 <param paramcode="width" name="Ширина"><![CDATA[131]]></param>
 <param paramcode="height" name="Висота"><![CDATA[198]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[112]]></param>
@@ -102179,6 +102193,8 @@
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
 <param paramcode="78" name="Колір виробника" valuecode="e3fyw7jf">бежевий</param>
 <param paramcode="762" name="Вага">0.1</param>
+<param paramcode="11097" name="Призначення" valuecode="8fdfd5fed4cae4230e8d38ce716cec39">для пилососів</param>
+<param paramcode="4275" name="Тип" valuecode="54a006d118d527a8218ca3171efafefb">набір мішків</param>
 <param paramcode="width" name="Ширина"><![CDATA[131]]></param>
 <param paramcode="height" name="Висота"><![CDATA[198]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[112]]></param>
@@ -102280,6 +102296,8 @@
 <attribute_set code="8085">Засоби по догляду за побутовою технікою</attribute_set>
 <param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
 <param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
+<param paramcode="4969" name="Чищення та догляд" valuecode="ea3949c5c2cb7c4883323efa627de52f">для видалення накипу</param>
+<param paramcode="9816" name="Тип" valuecode="e5e2bb37f072f79658806000cde1f35d">порошок</param>
 <param paramcode="width" name="Ширина"><![CDATA[85]]></param>
 <param paramcode="height" name="Висота"><![CDATA[240]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[97]]></param>
@@ -103417,7 +103435,6 @@
 <param paramcode="12097" name="Базовий колір" valuecode="7474159555fd1f85a1773df29241afbb">синій</param>
 <param paramcode="244" name="Споживана потужність">2000</param>
 <param paramcode="10974" name="Тип пилососа" valuecode="31d3f15940c399d3803d292808094f63">класичний</param>
-<param paramcode="10975" name="Регулювання потужності" valuecode="9fe7a1e5610e9119c915867471951578">на корпусі</param>
 <param paramcode="353" name="Насадки" valuecode="z08z0uzw">підлога-килим</param>
 <param paramcode="width" name="Ширина"><![CDATA[330]]></param>
 <param paramcode="height" name="Висота"><![CDATA[360]]></param>
@@ -103630,7 +103647,6 @@
 <param paramcode="3993" name="Живлення" valuecode="3831f14dd7fcdc13612c8380def1627f">акумулятор</param>
 <param paramcode="4684" name="Вага" valuecode="ac52b052037b652828ab8bfb952338c9">2,1 - 4 кг</param>
 <param paramcode="10974" name="Тип пилососа" valuecode="ad07c40c783e957e8b9782ed5493329e">ручний</param>
-<param paramcode="10975" name="Регулювання потужності" valuecode="9fe7a1e5610e9119c915867471951578,2ed3f57de3a9e0c214b7fe9a9569aa5f">на корпусі,на ручці</param>
 <param paramcode="234" name="Тип прибирання" valuecode="481af18005da68f285737bdfa9b021c6,f1339c64b728904ef1b0486074c4b2be,e45a071c8ed118d8b4e75058c2992c17">вологе (миючий),сухе,збирання води</param>
 <param paramcode="width" name="Ширина"><![CDATA[1120]]></param>
 <param paramcode="height" name="Висота"><![CDATA[240]]></param>
@@ -127809,6 +127825,8 @@
 <param paramcode="weight" name="Вага"><![CDATA[39050]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="619" name="Матеріал поверхні" valuecode="6090e7104e70040f247aa3f3631fae43">емаль</param>
+<param paramcode="78" name="Колір виробника" valuecode="660">нержавіюча сталь</param>
 </offer>
 <offer id="HT35395" available="false">
 <price>2393.00</price>
@@ -128285,6 +128303,8 @@
 <param paramcode="weight" name="Вага"><![CDATA[39050]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="619" name="Матеріал поверхні" valuecode="6090e7104e70040f247aa3f3631fae43">емаль</param>
+<param paramcode="9906" name="Решітки кухонної плити" valuecode="3186fb63eaec77c12025037eee8a8a2c">емальовані</param>
 </offer>
 <offer id="HT30542" available="false">
 <price>1348.00</price>
@@ -128310,6 +128330,9 @@
 <param paramcode="weight" name="Вага"><![CDATA[270]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_k_t">компл.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="4881" name="Кількість персон">6</param>
+<param paramcode="5344" name="Упаковка" valuecode="12cede9937be3ce4300f4848b50a9780">фірмова коробка</param>
+<param paramcode="78" name="Колір виробника" valuecode="673">сріблястий металік</param>
 </offer>
 <offer id="HT31320" available="false">
 <price>2304.00</price>
@@ -128339,6 +128362,7 @@
 <param paramcode="weight" name="Вага"><![CDATA[1265]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="7331" name="Кількість швидкостей" valuecode="7139c602c92095608ab014d182bf86e4">5</param>
 </offer>
 <offer id="HT32455" available="false">
 <price>440.00</price>
@@ -128523,6 +128547,7 @@
 <param paramcode="weight" name="Вага"><![CDATA[3000]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="9484" name="Насадки" valuecode="88935ccee7149d617ff07bdf59369d45">подрібнювач</param>
 </offer>
 <offer id="HT36207" available="false">
 <price>5088.00</price>
@@ -128624,6 +128649,8 @@
 <param paramcode="weight" name="Вага"><![CDATA[5610]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="243" name="Рівень шуму">64</param>
+<param paramcode="9753" name="Керування" valuecode="77f82647bbfaedacc3427a648e0d8beb">кнопкове</param>
 </offer>
 <offer id="HT5793" available="false">
 <price>5844.00</price>
@@ -129147,6 +129174,8 @@
 <param paramcode="weight" name="Вага"><![CDATA[46200]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="9904" name="Зони нагріву" valuecode="a82006c509fc61b9f629529ded5707da,86534dd0719d6e844f61c58bd731d482">газові,електричні</param>
+<param paramcode="9906" name="Решітки кухонної плити" valuecode="3186fb63eaec77c12025037eee8a8a2c">емальовані</param>
 </offer>
 <offer id="HT23352" available="false">
 <price>3397.00</price>
@@ -129452,6 +129481,9 @@
 <param paramcode="weight" name="Вага"><![CDATA[300]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="4772" name="Додаткові насадки" valuecode="b589a892243dfbf2adb0409a6740e83b">з насадками</param>
+<param paramcode="9920" name="Тип керування" valuecode="f910686e0316aeae990bcab415ba9cb0">кнопкове</param>
+<param paramcode="9923" name="Тип установки довжини" valuecode="63edbbc723e36f43641fa4d26cc33cf5">знімні насадки</param>
 </offer>
 <offer id="HT31974" available="false">
 <price>1087.00</price>
@@ -129611,6 +129643,7 @@
 <param paramcode="weight" name="Вага"><![CDATA[1210]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="12993" name="Наявність кришки" valuecode="d35b044ee92185e1416c246062b0174b">ні</param>
 </offer>
 <offer id="HT32700" available="false">
 <price>3232.00</price>
@@ -129724,6 +129757,10 @@
 <param paramcode="weight" name="Вага"><![CDATA[4180]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10973" name="Призначення пилососа" valuecode="10447e3b2f5001ff1b33e0cd8ad0bd20">для дому</param>
+<param paramcode="10974" name="Тип пилососа" valuecode="31d3f15940c399d3803d292808094f63">класичний</param>
+<param paramcode="10975" name="Регулювання потужності" valuecode="9fe7a1e5610e9119c915867471951578">на корпусі</param>
+<param paramcode="353" name="Насадки" valuecode="z08z0uzw,qsauncoxmqers2hk,kuamgtokbqfxq2ha,ltrstfyg">підлога-килим,щілинна,паркетна,для м&amp;#039;яких меблів</param>
 </offer>
 <offer id="HT33646" available="false">
 <price>2455.00</price>
@@ -129828,6 +129865,7 @@
 <param paramcode="weight" name="Вага"><![CDATA[27500]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="2554" name="Підводка труб" valuecode="0b00dc8387d2ca0ac456465696c49a9b">нижня</param>
 </offer>
 <offer id="HT34627" available="false">
 <price>2084.00</price>
@@ -129857,6 +129895,9 @@
 <param paramcode="weight" name="Вага"><![CDATA[2130]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="11133" name="Потужність" valuecode="49c79e95e502974d7e318de42d15b044">менш ніж 500 Вт</param>
+<param paramcode="12855" name="Призначення" valuecode="fc29f7f211f2ac359227c1dc0b6ea3ab">для дому</param>
+<param paramcode="9699" name="Основні насадки" valuecode="073ae0c8307f0d04901139dadffeb67c,97871eecf019b2731abb2dd7459a4e83">тертка,насадка для шаткування</param>
 </offer>
 <offer id="HT34703" available="false">
 <price>5335.00</price>
@@ -130129,6 +130170,7 @@
 <param paramcode="weight" name="Вага"><![CDATA[1900]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="16576" name="Тип живлення" valuecode="64fb3a448022b3889e9d16af257c4d71">від мережі</param>
 </offer>
 <offer id="HT35738" available="false">
 <price>9426.00</price>
@@ -130159,6 +130201,8 @@
 <param paramcode="weight" name="Вага"><![CDATA[3750]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="12855" name="Призначення" valuecode="fc29f7f211f2ac359227c1dc0b6ea3ab">для дому</param>
+<param paramcode="173" name="Об&apos;єм чаші">1.5</param>
 </offer>
 <offer id="HT35815" available="false">
 <price>15895.00</price>
@@ -130192,6 +130236,7 @@
 <param paramcode="weight" name="Вага"><![CDATA[14500]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="12645" name="Тип підсвічування" valuecode="50e858d6132a570aec241332352456ce">Direct LED</param>
 </offer>
 <offer id="HT36031" available="false">
 <price>3809.00</price>
@@ -130291,6 +130336,9 @@
 <param paramcode="weight" name="Вага"><![CDATA[10340]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="243" name="Рівень шуму">49</param>
+<param paramcode="5134" name="Стиль" valuecode="f338f268110fc41c6e91f858e91c21c1,ae1579b997193dee0204e434bc6b2b7a,3c4d0761ef7c777f1b3d36ad78a3d82a,5e0650993092d7d8fb38ac6674843995">модерн,хай-тек,лофт,формальний</param>
+<param paramcode="584" name="Освітлення" valuecode="f51174019543fd6d3386b036194b9bc1">1 x 5 Вт LED</param>
 </offer>
 <offer id="HT36083" available="false">
 <price>3342.00</price>
@@ -130316,6 +130364,11 @@
 <param paramcode="weight" name="Вага"><![CDATA[3730]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="110" name="Висота">1</param>
+<param paramcode="111" name="Ширина">160</param>
+<param paramcode="237" name="Живлення" valuecode="fc11d61490ca85c046d79cec66acc8b2">від мережі 230 В</param>
+<param paramcode="530" name="Тип" valuecode="6a1b4cda389d19fc182d3f649a942fc4">електропростирадло</param>
+<param paramcode="534" name="Призначення" valuecode="a5e68c4816a98aed186d9f6643d354cc,ef129121dcdcb428e37bbc48785ceaf9,4248deb509d3b33e591b6ccb3ab5ff88">для тіла,для дому,для дачі</param>
 </offer>
 <offer id="HT36206" available="false">
 <price>5445.00</price>
@@ -130379,6 +130432,7 @@
 <param paramcode="weight" name="Вага"><![CDATA[25300]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="602" name="Кількість програм">8</param>
 </offer>
 <offer id="HT36374" available="false">
 <price>27040.00</price>
@@ -131966,6 +132020,7 @@
 <param paramcode="weight" name="Вага"><![CDATA[46200]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="9904" name="Зони нагріву" valuecode="a82006c509fc61b9f629529ded5707da,86534dd0719d6e844f61c58bd731d482">газові,електричні</param>
 </offer>
 <offer id="HT25990" available="false">
 <price>4792.00</price>
@@ -132125,6 +132180,10 @@
 <param paramcode="weight" name="Вага"><![CDATA[6400]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="15420" name="LiDAR" valuecode="yes">так</param>
+<param paramcode="15432" name="Об&apos;єм пилозбірника">430</param>
+<param paramcode="15448" name="Максимальна площа прибирання">250</param>
+<param paramcode="513" name="Час автономної роботи">180</param>
 </offer>
 <offer id="HT29755" available="false">
 <price>17387.00</price>
@@ -132158,6 +132217,15 @@
 <param paramcode="weight" name="Вага"><![CDATA[39050]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="12686" name="Розмір" valuecode="c4f4267c1ce675cbd73e24bb69f4d434">60 x 60 см</param>
+<param paramcode="2129" name="Особливості" valuecode="38816f841afd83392ad7bbf011e788a7">з газ-контролем</param>
+<param paramcode="335" name="Гриль" valuecode="51f2b40ff38ab8e5832e5979141dcf0c">немає</param>
+<param paramcode="574" name="Електропідпал" valuecode="bc452429b4971479b92e22163b0e9ff8">плити</param>
+<param paramcode="595" name="Об&apos;єм духовки">70</param>
+<param paramcode="596" name="Клас енергоспоживання" valuecode="29a7558affaebc89f2182a20e9455f52">A</param>
+<param paramcode="619" name="Матеріал поверхні" valuecode="7bb0b1ec07f7c0f70f23655ae582dd55">нержавіюча сталь</param>
+<param paramcode="9904" name="Зони нагріву" valuecode="a82006c509fc61b9f629529ded5707da">газові</param>
+<param paramcode="9906" name="Решітки кухонної плити" valuecode="3186fb63eaec77c12025037eee8a8a2c">емальовані</param>
 </offer>
 <offer id="HT30777" available="false">
 <price>4469.00</price>
@@ -132225,6 +132293,9 @@
 <param paramcode="weight" name="Вага"><![CDATA[3300]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="15129" name="Дисплей" valuecode="49665ccb5f56434d940c5d36577a8559">LED</param>
+<param paramcode="17411" name="Спосіб завантаження" valuecode="c637e37b2006517cf7115f878ddb7e8f">висувна чаша</param>
+<param paramcode="17425" name="Знімна чаша" valuecode="yes">так</param>
 </offer>
 <offer id="HT31240" available="false">
 <price>4840.00</price>
@@ -132282,6 +132353,9 @@
 <param paramcode="weight" name="Вага"><![CDATA[7000]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10973" name="Призначення пилососа" valuecode="10447e3b2f5001ff1b33e0cd8ad0bd20">для дому</param>
+<param paramcode="10974" name="Тип пилососа" valuecode="31d3f15940c399d3803d292808094f63">класичний</param>
+<param paramcode="353" name="Насадки" valuecode="z08z0uzw">підлога-килим</param>
 </offer>
 <offer id="HT31983" available="false">
 <price>626.00</price>
@@ -132345,6 +132419,7 @@
 <param paramcode="weight" name="Вага"><![CDATA[440]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="1098" name="Об&apos;єм">500</param>
 </offer>
 <offer id="HT32922" available="false">
 <price>42735.00</price>
@@ -132387,6 +132462,8 @@
 <param paramcode="weight" name="Вага"><![CDATA[81620]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="13472" name="Тип ручок" valuecode="0fe371a6daab9e15519e5421d2fd02ed">зовнішні</param>
+<param paramcode="14844" name="Кількість камер" valuecode="c1914c967eb06064f200fb79bc84cd2b">однокамерний</param>
 </offer>
 <offer id="HT33000" available="false">
 <price>392.00</price>
@@ -132493,6 +132570,7 @@
 <param paramcode="weight" name="Вага"><![CDATA[550]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="15949" name="Захист від перегрівання" valuecode="yes">так</param>
 </offer>
 <offer id="HT33383" available="false">
 <price>1609.00</price>
@@ -132560,6 +132638,8 @@
 <param paramcode="weight" name="Вага"><![CDATA[48662]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="13472" name="Тип ручок" valuecode="3a88783b0546ed3ea11ec895e7ebf7f3">приховані</param>
+<param paramcode="14889" name="Дисплей" valuecode="d7cba2448ffa15f160896ce9cbc084d6">немає</param>
 </offer>
 <offer id="HT34653" available="false">
 <price>8904.00</price>
@@ -132616,6 +132696,7 @@
 <param paramcode="weight" name="Вага"><![CDATA[10650]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="104" name="Об&apos;єм">45</param>
 </offer>
 <offer id="HT34911" available="false">
 <price>25300.00</price>
@@ -132653,6 +132734,7 @@
 <param paramcode="weight" name="Вага"><![CDATA[14000]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="144" name="Тип капучинатора" valuecode="934ff4513a4a4d42db0b49c46db912f8">автокапучинатор</param>
 </offer>
 <offer id="HT35137" available="false">
 <price>475.00</price>
@@ -132842,6 +132924,8 @@
 <param paramcode="weight" name="Вага"><![CDATA[3750]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="173" name="Об&apos;єм чаші">1</param>
+<param paramcode="9700" name="Об&apos;єм чаші (л)" valuecode="14d8241c737af4ca787494ec89f48588">1-2</param>
 </offer>
 <offer id="HT35772" available="false">
 <price>8464.00</price>
@@ -132875,6 +132959,14 @@
 <param paramcode="weight" name="Вага"><![CDATA[10161]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="13471" name="Компресор" valuecode="240cc4f90f480ddde9add13fad2e6285">лінійний (звичайний)</param>
+<param paramcode="13472" name="Тип ручок" valuecode="0fe371a6daab9e15519e5421d2fd02ed">зовнішні</param>
+<param paramcode="14844" name="Кількість камер" valuecode="c1914c967eb06064f200fb79bc84cd2b">однокамерний</param>
+<param paramcode="14845" name="Тип розміщення" valuecode="a37158cf0fbc48f5924d291e31ed9962">окремо стоячий</param>
+<param paramcode="14851" name="Загальний об&apos;єм" valuecode="0d67d7cb0cb3cd709fc35db7c7125f4f">до 100 л</param>
+<param paramcode="14852" name="Корисний об&apos;єм холодильного відділення" valuecode="efb6f4e09f00bdc453edbe0b69ad7501">до 100 л</param>
+<param paramcode="14889" name="Дисплей" valuecode="d7cba2448ffa15f160896ce9cbc084d6">немає</param>
+<param paramcode="5401" name="Тип керування" valuecode="0270377d984b07d2df88df88d0a0aafd">кнопки / регулятори</param>
 </offer>
 <offer id="HT35831" available="false">
 <price>24957.00</price>
@@ -133032,6 +133124,7 @@
 <param paramcode="weight" name="Вага"><![CDATA[6513]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="kfuplbra6eu79caf">сірий із фіолетовим</param>
 </offer>
 <offer id="HT36035" available="false">
 <price>8381.00</price>
@@ -133069,6 +133162,9 @@
 <param paramcode="weight" name="Вага"><![CDATA[10340]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="243" name="Рівень шуму">49</param>
+<param paramcode="5134" name="Стиль" valuecode="ae1579b997193dee0204e434bc6b2b7a,5e0650993092d7d8fb38ac6674843995,f338f268110fc41c6e91f858e91c21c1,3c4d0761ef7c777f1b3d36ad78a3d82a">хай-тек,формальний,модерн,лофт</param>
+<param paramcode="9755" name="Режим роботи" valuecode="43456ba5a029e643927df82e1cbcffd7">відведення/рециркуляція</param>
 </offer>
 <offer id="HT36040" available="false">
 <price>3060.00</price>
@@ -133201,6 +133297,7 @@
 <param paramcode="weight" name="Вага"><![CDATA[6820]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="12645" name="Тип підсвічування" valuecode="50e858d6132a570aec241332352456ce">Direct LED</param>
 </offer>
 <offer id="HT36339" available="false">
 <price>1341.00</price>
@@ -133225,6 +133322,11 @@
 <param paramcode="weight" name="Вага"><![CDATA[385]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10886" name="Кількість головок для гоління/сіток" valuecode="85c1337e6d9b6a8a24462fd6cd3d7764">2</param>
+<param paramcode="535" name="Система для гоління" valuecode="b2f6e7bdabb42cd767c7037c11a91e38">сіткова (вібраційна)</param>
+<param paramcode="536" name="Спосіб гоління" valuecode="8082cbdd5984476bd6a673ae3ad8d780">сухий</param>
+<param paramcode="78" name="Колір виробника" valuecode="ff8cwdpi,zbjmtjbl">чорний,коричневий</param>
+<param paramcode="9924" name="Живлення" valuecode="42e7c4d61b1d36e509791eda65e439b3">від акумулятора</param>
 </offer>
 <offer id="HT36364" available="false">
 <price>7453.00</price>
@@ -133253,6 +133355,8 @@
 <param paramcode="weight" name="Вага"><![CDATA[1540]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="12342" name="Роздільна здатність матриці" valuecode="6264bcf087e5728012598d51feef82a7">1920 x 1080</param>
+<param paramcode="1807" name="Призначення проектора" valuecode="91de911e8ca88b61177a0dfa7645ef3d">для домашнього кінотеатру</param>
 </offer>
 <offer id="HT36378" available="false">
 <price>32313.00</price>
@@ -133291,6 +133395,7 @@
 <param paramcode="weight" name="Вага"><![CDATA[7380]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="15020" name="Призначення" valuecode="ec3d7cd819a4f971b22ac92a94ece480,ae3e96c5e72044d7fd9c59b8f6d658e3">для вітальні,для спальні</param>
 </offer>
 <offer id="HT36380" available="false">
 <price>36438.00</price>
@@ -133363,6 +133468,8 @@
 <param paramcode="weight" name="Вага"><![CDATA[7590]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="15020" name="Призначення" valuecode="ae3e96c5e72044d7fd9c59b8f6d658e3">для спальні</param>
+<param paramcode="15074" name="RCA" valuecode="yes">так</param>
 </offer>
 <offer id="HT4887" available="false">
 <price>1066.00</price>
@@ -134057,6 +134164,8 @@
 <param paramcode="weight" name="Вага"><![CDATA[2200]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="15129" name="Дисплей" valuecode="49665ccb5f56434d940c5d36577a8559">LED</param>
+<param paramcode="17425" name="Знімна чаша" valuecode="yes">так</param>
 </offer>
 <offer id="HT33399" available="false">
 <price>1540.00</price>
@@ -134200,6 +134309,9 @@
 <param paramcode="weight" name="Вага"><![CDATA[2860]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10937" name="Споживана потужність" valuecode="ad87da7ac758997264dd319f2670f678">менш ніж 1500</param>
+<param paramcode="10973" name="Призначення пилососа" valuecode="10447e3b2f5001ff1b33e0cd8ad0bd20">для дому</param>
+<param paramcode="244" name="Споживана потужність">120</param>
 </offer>
 <offer id="HT35098" available="false">
 <price>5384.00</price>
@@ -134303,6 +134415,9 @@
 <param paramcode="weight" name="Вага"><![CDATA[34715]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="12686" name="Розмір" valuecode="da38d9c1db2ab2507f1673a66b851bf0">50 x 60 см</param>
+<param paramcode="335" name="Гриль" valuecode="51f2b40ff38ab8e5832e5979141dcf0c">немає</param>
+<param paramcode="619" name="Матеріал поверхні" valuecode="6090e7104e70040f247aa3f3631fae43">емаль</param>
 </offer>
 <offer id="TX30085" available="false">
 <price>4091.00</price>
@@ -134781,6 +134896,8 @@
 <param paramcode="weight" name="Вага"><![CDATA[1732]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="12977" name="Тип" valuecode="bb86a81596b38fdafa91e4a4f7ea6d89">універсальний</param>
+<param paramcode="2905" name="Тип тканини" valuecode="eef78b8f3a6050056156394cf6ba0eeb">для всіх типів тканин</param>
 </offer>
 <offer id="HT36082" available="false">
 <price>3053.00</price>
@@ -136875,6 +136992,8 @@
 <param paramcode="weight" name="Вага"><![CDATA[1732]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="11963" name="Особливості" valuecode="ffc78e13b191517db9067eeaadbedbbe">концентрований</param>
+<param paramcode="2902" name="Вид прання" valuecode="2da272f5c2844080e461a4f2a0574586">для машинного та ручного прання</param>
 </offer>
 <offer id="HT35070" available="false">
 <price>922.00</price>
@@ -136897,6 +137016,7 @@
 <param paramcode="9494" name="Тип сушарки" valuecode="4305547c7bcc7eca0d743c6e2c836d2b">підлогова</param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="3361" name="Колір виробу" valuecode="68d17492997d264a0909a64f176c3c6b">сірий</param>
 </offer>
 <offer id="HT35643" available="false">
 <price>3555.00</price>
@@ -136932,6 +137052,13 @@
 <param paramcode="weight" name="Вага"><![CDATA[2510]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="14358" name="Тип живлення" valuecode="74761a570613e0d6456d295b0aea20ec">мережевий</param>
+<param paramcode="15955" name="Кількість насадок" valuecode="36b6eaed970d428552e0471a813c4d34">7</param>
+<param paramcode="16765" name="Регулювання температури" valuecode="9bd3821b5fcc787f78ed53f5ac279997">ступінчасте</param>
+<param paramcode="16776" name="Захист від перегрівання" valuecode="yes">так</param>
+<param paramcode="16852" name="Регулювання швидкості повітря" valuecode="yes">так</param>
+<param paramcode="16854" name="Холодний обдув" valuecode="yes">так</param>
+<param paramcode="5401" name="Тип керування" valuecode="0270377d984b07d2df88df88d0a0aafd">кнопки / регулятори</param>
 </offer>
 <offer id="TX28335" available="false">
 <price>2291.00</price>
@@ -137034,6 +137161,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="12063" name="Ширина" valuecode="f057f07986e7782179fd2650c5a67b81">60</param>
+<param paramcode="243" name="Рівень шуму">67</param>
+<param paramcode="5134" name="Стиль" valuecode="5e0650993092d7d8fb38ac6674843995,2716f6e200be1b53631409764dbd7735,ae1579b997193dee0204e434bc6b2b7a,3c4d0761ef7c777f1b3d36ad78a3d82a,f338f268110fc41c6e91f858e91c21c1">формальний,класика,хай-тек,лофт,модерн</param>
+<param paramcode="584" name="Освітлення" valuecode="c3834185cdd784465568a2463318b85a">1 LED-лампа по 5 Вт</param>
 </offer>
 <offer id="HT32746" available="false">
 <price>929.00</price>
@@ -137145,6 +137275,8 @@
 <param paramcode="17426" name="З розділювачем чаші" valuecode="no">ні</param>
 <param paramcode="17427" name="З вертикальними чашами" valuecode="no">ні</param>
 <param paramcode="17428" name="З прозорим вікном" valuecode="no">ні</param>
+<param paramcode="15129" name="Дисплей" valuecode="49665ccb5f56434d940c5d36577a8559">LED</param>
+<param paramcode="17407" name="Кнопки та/або регулятори" valuecode="yes">так</param>
 </offer>
 <offer id="HT34889" available="false">
 <price>385.00</price>
@@ -137207,6 +137339,8 @@
 <param paramcode="15224" name="Вбудована кавомолка" valuecode="no">ні</param>
 <param paramcode="15230" name="Протикрапельна система" valuecode="yes">так</param>
 <param paramcode="5119" name="Контейнер для молока" valuecode="no">ні</param>
+<param paramcode="15185" name="Призначення" valuecode="d1806a1739418afc365bf300101f98e7">для дому</param>
+<param paramcode="15220" name="Тип кави" valuecode="08b55691b6ab254b49528a6c360a559c">мелена</param>
 </offer>
 <offer id="HT36333" available="false">
 <price>11688.00</price>
@@ -137237,6 +137371,8 @@
 <param paramcode="1515" name="Діагональ екрана" valuecode="3be0c9742ebd19482a7f0e1bbdd949e3">40″</param>
 <param paramcode="15074" name="RCA" valuecode="no">ні</param>
 <param paramcode="15076" name="Ethernet (LAN)" valuecode="no">ні</param>
+<param paramcode="1208" name="Операційна система" valuecode="2b90c061cc7ed65dd7cf1e6b7224cd1c">Android TV</param>
+<param paramcode="7256" name="Підтримка Smart TV" valuecode="ca5af6e680394026b496189851c2e7ea">зі Smart TV</param>
 </offer>
 <offer id="HT36353" available="false">
 <price>26999.00</price>
@@ -137270,6 +137406,12 @@
 <param paramcode="weight" name="Вага"><![CDATA[67100]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10877" name="Завантаження білизни (max)" valuecode="ca5e45ee315b3d49a916a48cfe9aae92">9-10 кг</param>
+<param paramcode="10879" name="Швидкість віджимання (max)" valuecode="abb6534425c490f9a2d1b997883344e1">1300-1400 об./хв</param>
+<param paramcode="13486" name="Тип розміщення" valuecode="98b369fcfe13af601a10e6f0ad7103ef">окремо стоячий</param>
+<param paramcode="184" name="Кількість програм">19</param>
+<param paramcode="657" name="Завантаження білизни (max)">9</param>
+<param paramcode="662" name="Матеріал барабана" valuecode="8ea4ff04c0e18e698b0d3e3f5cf4b408">нержавіюча сталь</param>
 </offer>
 <offer id="TX31316" available="false">
 <price>739.00</price>
@@ -137486,6 +137628,8 @@
 <param paramcode="weight" name="Вага"><![CDATA[20900]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="184" name="Кількість програм">2</param>
+<param paramcode="662" name="Матеріал барабана" valuecode="24b5c60c8c41dfef783666118c347ec6">пластик</param>
 </offer>
 <offer id="HT35816" available="false">
 <price>14025.00</price>
@@ -137750,6 +137894,7 @@
 <param paramcode="15958" name="Дифузор" valuecode="no">ні</param>
 <param paramcode="15959" name="Гребінець" valuecode="no">ні</param>
 <param paramcode="15960" name="Щітка" valuecode="no">ні</param>
+<param paramcode="14358" name="Тип живлення" valuecode="74761a570613e0d6456d295b0aea20ec">мережевий</param>
 </offer>
 <offer id="HT34282" available="false">
 <price>23300.00</price>
@@ -138041,6 +138186,7 @@
 <param paramcode="649" name="Тип машини" valuecode="a304130792bfee62a8cb89b64e334c5d">пральна</param>
 <param paramcode="657" name="Завантаження білизни (max)">7</param>
 <param paramcode="78" name="Колір виробника" valuecode="676">білий із синім</param>
+<param paramcode="13486" name="Тип розміщення" valuecode="98b369fcfe13af601a10e6f0ad7103ef">окремо стоячий</param>
 </offer>
 <offer id="HT35138" available="false">
 <price>571.00</price>
@@ -138127,6 +138273,12 @@
 <param paramcode="17425" name="Знімна чаша" valuecode="no">ні</param>
 <param paramcode="17426" name="З розділювачем чаші" valuecode="no">ні</param>
 <param paramcode="17427" name="З вертикальними чашами" valuecode="no">ні</param>
+<param paramcode="103" name="Потужність">1800</param>
+<param paramcode="11136" name="Потужність" valuecode="a24b45ec389296a190e891aa54e1416b">більше 1700 Вт</param>
+<param paramcode="16743" name="Кількість нагрівальних елементів" valuecode="fd346241ca965176de6a4ef3afd53478">2</param>
+<param paramcode="17411" name="Спосіб завантаження" valuecode="c637e37b2006517cf7115f878ddb7e8f">висувна чаша</param>
+<param paramcode="8863" name="Максимальна температура">210</param>
+<param paramcode="8960" name="Мінімальна температура">100</param>
 </offer>
 <offer id="HT35982" available="false">
 <price>19134.00</price>
@@ -138521,6 +138673,8 @@
 <param paramcode="10879" name="Швидкість віджимання (max)" valuecode="3ef6f47d7a2e847dbb806635af7cc98e">900-1000 об./хв</param>
 <param paramcode="649" name="Тип машини" valuecode="a304130792bfee62a8cb89b64e334c5d">пральна</param>
 <param paramcode="657" name="Завантаження білизни (max)">6</param>
+<param paramcode="13486" name="Тип розміщення" valuecode="98b369fcfe13af601a10e6f0ad7103ef">окремо стоячий</param>
+<param paramcode="662" name="Матеріал барабана" valuecode="8ea4ff04c0e18e698b0d3e3f5cf4b408">нержавіюча сталь</param>
 </offer>
 <offer id="HT27598" available="false">
 <price>80.00</price>
@@ -138902,6 +139056,8 @@
 <param paramcode="12063" name="Ширина" valuecode="f057f07986e7782179fd2650c5a67b81">60</param>
 <param paramcode="9753" name="Керування" valuecode="d5d3587d1a98c9b47d4a6d8499c89887">сенсорне</param>
 <param paramcode="580" name="Тип витяжки" valuecode="2ae7b42c316be6fe921ac6a1305af6b2">під нахилом</param>
+<param paramcode="774" name="Продуктивність">912</param>
+<param paramcode="9751" name="Продуктивність" valuecode="0bfbc3d2afa86605a3e7f591b8ed726a">751-1000</param>
 </offer>
 <offer id="TX31367" available="false">
 <price>219.00</price>
@@ -139381,6 +139537,9 @@
 <param paramcode="4915" name="Матеріал кришки" valuecode="60dc399bdeb9243586b2a05fa653b8e4">скло</param>
 <param paramcode="5361" name="Форма" valuecode="56084c00dd271ec3e8dfcb4e243ca652">кругла</param>
 <param paramcode="78" name="Колір виробника" valuecode="jzc98nkm">прозорий</param>
+<param paramcode="2195" name="Діаметр">24</param>
+<param paramcode="4941" name="Матеріал ручки" valuecode="4803411c8b1e1b816f24aaaf43fa8fc5">бакеліт</param>
+<param paramcode="4962" name="Призначення кришки" valuecode="6a7e5fcfaf99a95bf6166070c1b82a2c">для каструлі/сковорідки</param>
 </offer>
 <offer id="HT22579" available="false">
 <price>2715.00</price>
@@ -139505,6 +139664,10 @@
 <param paramcode="6637" name="Клас енергоспоживання" valuecode="28f9a0788406f15454dd32e7f232e92b">A+</param>
 <param paramcode="6806" name="Тип холодоагенту" valuecode="bde249d73f87a5b581fe8ddc87b2bdd5">R600a</param>
 <param paramcode="9687" name="Висота" valuecode="4eab05d60b1722c033f8e9091cc3293f">від 171 до 185 см</param>
+<param paramcode="13470" name="Матеріал полиць" valuecode="159ed46a3b2ff5b084ba65067314f989">удароміцне скло</param>
+<param paramcode="13472" name="Тип ручок" valuecode="3a88783b0546ed3ea11ec895e7ebf7f3">приховані</param>
+<param paramcode="14889" name="Дисплей" valuecode="3f36c8039c7b775265ff0387165cb5b5">є</param>
+<param paramcode="5401" name="Тип керування" valuecode="f9945d9dad2b8f7b91d2f0c3b6c31111">сенсорне</param>
 </offer>
 <offer id="TX29754" available="false">
 <price>2551.00</price>
