@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-19 12:06">
+<yml_catalog date="2026-12-19 16:06">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -78711,7 +78711,7 @@
 <param name="Матеріал корпусу">Метал</param>
 </offer>
 <offer id="HT18377" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>1072.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4672828</categoryId>
@@ -81191,7 +81191,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT25251" available="true">
-<stock_quantity>12</stock_quantity>
+<stock_quantity>11</stock_quantity>
 <price>1867.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>112986</categoryId>
@@ -82574,7 +82574,7 @@
 <param name="Гарантія">14 днів</param>
 </offer>
 <offer id="HT28017" available="true">
-<stock_quantity>11</stock_quantity>
+<stock_quantity>9</stock_quantity>
 <price>717.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80250</categoryId>
@@ -83020,7 +83020,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT29299" available="true">
-<stock_quantity>29</stock_quantity>
+<stock_quantity>9</stock_quantity>
 <price>126.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4627031</categoryId>
@@ -83064,33 +83064,6 @@
 <param name="Максимальне навантаження, кг">30 кг</param>
 <param name="Стандарт VESA">75x75 мм, 200x200 мм</param>
 <param name="Гарантія">60 міс</param>
-</offer>
-<offer id="HT29343" available="true">
-<stock_quantity>1</stock_quantity>
-<price>1668.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80161</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000010776_DBL5003_1200_1200px.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000010776_3196528850_w640_h640_3196528850.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000010776_322604802.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000010776_3ic46J3lc97.jpg</picture>
-<vendor>VOX</vendor>
-<article>DBL5003</article>
-<name>Утюг VOX DBL5003 (DBL5003)</name>
-<name_ua>Праска VOX DBL5003 (DBL5003)</name_ua>
-<description><![CDATA[<p>Стильный и практичный паровой утюг VOX DBL 5003 подарит вам возможность быстро привести в идеальный порядок даже самую мятую одежду. Он откроет вам секрет безупречного скольжения, и вам больше не придется тратить много времени на эту процедуру. С этим функциональным утюгом от сербского производителя ваша одежда всегда будет выглядеть опрятной и аккуратной. Мощность 2400 Вт и подошва из керамики каждый раз гарантируют отличный результат работы. Идеальная форма носика SPECIAL TIP позволяет легко гладить труднодоступные места. Ручка имеет эргономичную форму, она не скользит во время работы, а сетевой шнур на шарнире длиной 2,5 метра обеспечивает вам полную свободу движений. Для разглаживания плотных складок или пересушенного белья можно использовать более мощный паровой удар. Объем резервуара для воды составляет 400 мл. Из дополнительных возможностей необходимо отметить систему защиты от накипи, самоочистку, функцию антикапля и автоотключение. VOX DBL 5003 отличается привлекательным дизайном, его конструкция дополнена удобной ручкой, покрытой противоскользящим материалом.</p>]]></description>
-<description_ua><![CDATA[<p>Стильна і практична парова праска VOX DBL 5003 подарує вам можливість швидко привести в ідеальний порядок навіть самий м'ятий одяг. Він відкриє вам секрет бездоганного ковзання і вам більше не доведеться витрачати багато часу на цю процедуру. З цією функціональною праскою від сербського виробника ваш одяг завжди буде виглядати охайним і акуратним. Потужність 2400 Вт та підошва з кераміки щоразу гарантують чудовий результат роботи. Ідеальна форма носика SPECIAL TIP дозволяє легко гладити важкодоступні місця. Ручка має ергономічну форму, вона не ковзає під час роботи, а мережевий шнур на шарнірі довжиною 2,5 метра забезпечує вам повну свободу рухів. Для розгладження щільних складок або пересушеної білизни можна використовувати потужніший паровий удар. Об'єм резервуару для води становить 400 мл. З додаткових можливостей необхідно відзначити систему захисту від накипу, самоочищення, функцію антикапля і автовідключення. VOX DBL 5003 відрізняється привабливим дизайном, його конструкція доповнена зручною ручкою, покритою антиковзним матеріалом.</p>]]></description_ua>
-<param name="Тип">Праска</param>
-<param name="Колір">Чорний</param>
-<param name="Споживана потужність">2400 Вт</param>
-<param name="Об&apos;єм резервуару для води">400 мл</param>
-<param name="Покриття підошви">Керамічне</param>
-<param name="Постійна подача пари">25 г/хв</param>
-<param name="Тип праски">З парою</param>
-<param name="Паровий удар">80 г/хв</param>
-<param name="Вага">1,04 кг</param>
-<param name="Розмір">28 x 11 x 15 см</param>
-<param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT29369" available="true">
 <stock_quantity>3</stock_quantity>
@@ -83501,7 +83474,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT29699" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>11994.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80122</categoryId>
@@ -86137,7 +86110,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT30820" available="true">
-<stock_quantity>7</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>1754.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4626676</categoryId>
@@ -89280,7 +89253,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT32148" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>960.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4674720</categoryId>
@@ -96203,7 +96176,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT34241" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>4262.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81089</categoryId>
@@ -98254,7 +98227,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT34856" available="true">
-<stock_quantity>8</stock_quantity>
+<stock_quantity>7</stock_quantity>
 <price>3236.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81667</categoryId>
@@ -98308,7 +98281,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT34866" available="true">
-<stock_quantity>30</stock_quantity>
+<stock_quantity>29</stock_quantity>
 <price>16163.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -100129,35 +100102,6 @@
 <param name="Колір">Чорний</param>
 <param name="Матеріал корпусу">Нейлон</param>
 </offer>
-<offer id="HT35166" available="true">
-<stock_quantity>1</stock_quantity>
-<price>22125.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>4631242</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000169111.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000169112.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000169113.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000169114.jpg</picture>
-<vendor>SHARK</vendor>
-<article>IZ400EU</article>
-<name>Пылесос SHARK Stratos Anti Hair Wrap Plus IZ400EU (IZ400EU)</name>
-<name_ua>Порохотяг SHARK Stratos Anti Hair Wrap Plus IZ400EU (IZ400EU)</name_ua>
-<description><![CDATA[<p>Пылесос стик аккумуляторный Shark Stratos Anti Hair Wrap Plus IZ400EUОткройте для себя инновационное решение для тщательной сухой уборки – пылесос Shark Stratos Anti Hair Wrap Plus IZ400EU. Удобное, но мощное беспроводное устройство легко удовлетворит все ваши потребности. Благодаря специальной технологии Anti Hair Wrap Plus, которая позволяет избежать застревания волос и шерсти в щетке, вы значительно сэкономите время. Более мощная батарея рассчитана на длительную работу без перерыва. Прибор поставляется с несколькими насадками для уборки на разных поверхностях.</p><ul><li>Кроме того, пылесос оснащен функцией Anti-Odour, благодаря которой ваш дом всегда будет наполнен свежим ароматом, а неприятные запахи мгновенно устранятся.</li><li>Автоматически убирает волосы и шерсть Забудьте о перерывах во время уборки.</li></ul><p>С технологией Anti Hair Wrap Plus от Shark ваша ежедневная рутина станет легче. Этот инновационный вариант щетки автоматически удаляет волосы и шерсть и избегает их застревания.</p><ul><li>Неважно, длинные это волосы или короткие и тонкие, вы можете быть уверены в безупречном результате уборки в любое время.</li><li>Долго держит заряд Уборка без ограничений — это то, что вы получите с Shark.</li></ul><p>Беспроводной пылесос Stratos имеет мощный аккумулятор, который обеспечит до часа непрерывной работы. Забудьте о перерывах из-за нехватки заряда, оставайтесь сосредоточенными на уборке, а не на том, сколько осталось энергии.</p><ul><li>Светодиодный дисплей сделает контроль за состоянием заряда быстрым и предсказуемым.</li><li>Портативный формат Измените свой подход к уборке с ручным режимом, который превращает пылесос в портативный инструмент.</li></ul><p>Очищайте даже труднодоступные места, такие как автомобильные кресла, мягкая мебель дома, шторы или лестницы, с легкостью и эффективностью.</p><ul><li>Тратьте минимум времени и усилий на уборку, получая максимальный результат.</li><li>Гибкий корпус С Shark процесс уборки не требует значительных физических усилий.</li></ul><p>Модель IZ400EU создана с заботой об эргономике, поэтому корпус сгибается в нескольких местах.</p><ul><li>В зоне крепления насадки для легкого перемещения по поверхности и посередине трубки, чтобы пылесосить под мебелью.</li><li>Светодиодная подсветка Достигайте однородного и эффективного результата уборки с LED-подсветкой на нашей основной насадке.</li></ul><p>Благодаря этой инновационной функции вы сможете легко убирать в темных или плохо освещенных местах, не тратя время на поиск мельчайших частиц пыли.</p><ul><li>Теперь ваша уборка станет еще удобнее и эффективнее.</li><li>Технология Anti-Odour Почувствуйте свежесть не только на полу, но и в воздухе с инновационной системой Anti-Odour.</li></ul><p>Забудьте о неприятных запахах от пыли, мусора или шерсти животных — наши специальные картриджи легко регулируют интенсивность фильтрации и создают свежий чистый воздух сразу после уборки.</p><ul><li>Наслаждайтесь чистотой и приятным ароматом при каждом использовании.</li><li>Технология Sense IQПолучите максимум от ежедневной рутины благодаря интеллектуальному определению степени загрязнения с помощью технологии Sense IQ.</li></ul><p>Вы сможете убирать быстрее, а ваш пылесос будет работать продуктивно и эффективно, сохраняя ресурсы на много лет. Экономьте энергию для других важных дел, пока Shark создает для вас уют.</p>]]></description>
-<description_ua><![CDATA[<p>Пилосос стік акумуляторний Shark Stratos Anti Hair Wrap Plus IZ400EUВідкрийте для себе інноваційне рішення для ретельного сухого збирання – пилосос Shark Stratos Anti Hair Wrap Plus IZ400EU. Зручний, але потужний бездротовий пристрій легко задовольнить усі ваші потреби. Завдяки спеціальній технології Anti Hair Wrap Plus, яка дозволяє уникнути застрягання волосся та вовни у щітці, ви значно заощадите час. Більш потужна батарея розрахована на тривалу роботу без перерви. Прилад постачатися з кількома насадками для збирання на різних поверхнях.</p><ul><li>Крім того, пилосос оснащений функцією Anti-Odour, завдяки якій ваш будинок завжди буде наповнений свіжим ароматом, а неприємні запахи миттєво усунуться.</li><li>Автоматично прибирає волосся та вовну Забудьте про перерви під час збирання.</li></ul><p>З технологією Anti Hair Wrap Plus від Shark ваша щоденна рутина полегшає. Цей інноваційний варіант щітки автоматично видаляє волосся і шерсть і уникає їх застрягання.</p><ul><li>Неважливо, це довге волосся або коротке і тонке, ви можете бути впевнені в бездоганному результаті прибирання в будь-який час.</li><li>Довго тримає заряд Прибирання без обмежень це те, що ви отримаєте з Shark.</li></ul><p>Бездротовий пилосос Stratos має потужний акумулятор, який забезпечить до години безперервної роботи. Забудьте про перерви через нестачу заряду, залишайтеся зосередженими на прибиранні, а не на тому, скільки залишилося енергії.</p><ul><li>Світлодіодний дисплей зробить контроль за станом заряду швидким та передбачуваним.</li><li>Портативний формат Змініть свій підхід до прибирання з ручним режимом, який перетворює пилосос на портативний інструмент.</li></ul><p>Очищайте навіть важкодоступні місця, такі як автомобільні крісла, м'які меблі вдома, штори або сходи, з легкістю та ефективністю.</p><ul><li>Витрачайте мінімум часу та зусиль на прибирання, отримуючи максимальний результат.</li><li>Гнучкий корпус З Shark процес прибирання не потребує значних фізичних зусиль.</li></ul><p>Модель IZ400EU створена із турботою про ергономіку, тому корпус гнеться у кількох місцях.</p><ul><li>У зоні кріплення насадки для легкого переміщення по поверхні та посередині трубки, щоб пилососити під меблями.</li><li>Світлодіодне підсвічування Досягайте однорідного та ефективного результату прибирання з LED-підсвічуванням на нашій основній насадці.</li></ul><p>Завдяки цій інноваційній функції ви зможете легко прибирати в темних або погано освітлених місцях, не витрачаючи час на пошук найдрібніших частинок пилу.</p><ul><li>Тепер ваше прибирання стане ще зручнішим та ефективнішим.</li><li>Технологія Anti-Odour Відчуйте свіжість не лише на підлозі, а й у повітрі з інноваційною системою Anti-Odour.</li></ul><p>Забудьте про неприємні запахи від пилу, сміття чи вовни тварин — наші спеціальні картриджі легко регулюють інтенсивність фільтрації та створюють свіже чисте повітря одразу після збирання.</p><ul><li>Насолоджуйтесь чистотою та приємним ароматом з кожним використанням.</li><li>Технологія Sense IQОтримайте максимум від щоденної рутини завдяки інтелектуальному визначенню ступеня забруднення за допомогою технології Sense IQ.</li></ul><p>Ви зможете прибирати швидше, а ваш пилосос працюватиме продуктивно та ефективно, зберігаючи ресурси на багато років. Заощаджуйте енергію для інших важливих справ, поки Shark створює для вас затишок.</p>]]></description_ua>
-<param name="Тип">Порохотяг</param>
-<param name="Колір">Чорний</param>
-<param name="Живлення">Акумулятор</param>
-<param name="Час зарядки">3,5 год</param>
-<param name="Керування">Механічне</param>
-<param name="Матеріал корпусу">Пластик + метал</param>
-<param name="Тип пилососа">Вертикальний</param>
-<param name="Вид прибирання">Сухе</param>
-<param name="Об`єм пилозбірника">0,7 л</param>
-<param name="Батарея">Li-Ion</param>
-<param name="Час роботи на одному заряді">120 хв</param>
-<param name="Потужність">300 Вт</param>
-<param name="Гарантія">24 місяці</param>
-</offer>
 <offer id="HT35173" available="true">
 <stock_quantity>5</stock_quantity>
 <price>16213.00</price>
@@ -100669,7 +100613,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35240" available="true">
-<stock_quantity>8</stock_quantity>
+<stock_quantity>7</stock_quantity>
 <price>7463.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -105449,7 +105393,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35666" available="true">
-<stock_quantity>9</stock_quantity>
+<stock_quantity>8</stock_quantity>
 <price>28925.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80125</categoryId>
@@ -106086,7 +106030,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35732" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>1542.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80161</categoryId>
@@ -107492,7 +107436,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35854" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>1231.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80145</categoryId>
@@ -110184,7 +110128,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT36133" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>636.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80145</categoryId>
@@ -116345,7 +116289,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT6890" available="true">
-<stock_quantity>13</stock_quantity>
+<stock_quantity>12</stock_quantity>
 <price>1939.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>112986</categoryId>
@@ -116379,7 +116323,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT6930" available="true">
-<stock_quantity>8</stock_quantity>
+<stock_quantity>7</stock_quantity>
 <price>3408.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>112986</categoryId>
