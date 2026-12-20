@@ -71055,9 +71055,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[748960938253]]></param>
 </offer>
-<offer id="TX41820" available="true">
+<offer id="TX41820" available="false">
 <price>2647.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="495">Посуд для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41820-1.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX41820-2.jpg</picture>
@@ -118058,9 +118058,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT35652" available="true">
+<offer id="HT35652" available="false">
 <price>1534.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="96">Кавомолки</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000177821.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000177823.jpg</picture>
@@ -130042,9 +130042,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[5600808381834]]></param>
 </offer>
-<offer id="TX49170" available="true">
+<offer id="TX49170" available="false">
 <price>1589.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX49170-2.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX49170-3.jpg</picture>
