@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-20 12:50">
+<yml_catalog date="2026-12-20 16:05">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -43,7 +43,6 @@
 <category id="4626766" rz_id="4626766">Посуд</category>
 <category id="4626836" rz_id="4626836">Посуд</category>
 <category id="4626898" rz_id="4626898">Посуд</category>
-<category id="4626933" rz_id="4626933">Посуд</category>
 <category id="4627031" rz_id="4627031">Посуд</category>
 <category id="4627129" rz_id="4627129">Посуд</category>
 <category id="4627136" rz_id="4627136">Посуд</category>
@@ -78752,7 +78751,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT18486" available="true">
-<stock_quantity>16</stock_quantity>
+<stock_quantity>15</stock_quantity>
 <price>596.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81229</categoryId>
@@ -79520,7 +79519,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT19906" available="true">
-<stock_quantity>16</stock_quantity>
+<stock_quantity>15</stock_quantity>
 <price>14938.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80225</categoryId>
@@ -81041,7 +81040,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT24903" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>1476.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81229</categoryId>
@@ -81679,7 +81678,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT26694" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>13532.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -82216,26 +82215,6 @@
 <param name="Призначення">Побутове</param>
 <param name="Матеріал корпусу">Скло</param>
 <param name="Діаметр">14,5 см</param>
-<param name="Гарантія">14 днів</param>
-</offer>
-<offer id="HT27281" available="true">
-<stock_quantity>1</stock_quantity>
-<price>2025.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>4626933</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000010394_img_0_22308_274_4.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000010394_img_0_22308_274_3.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000010394_18006038.jpg</picture>
-<vendor>LUMINARC</vendor>
-<article>N2185</article>
-<name>Сервиз LUMINARC CARINE белый 19 предметов (N2185)</name>
-<name_ua>Сервіз LUMINARC CARINE білий 19 предметів (N2185)</name_ua>
-<description><![CDATA[<p>Сервиз Luminarc CARINE White 19 предметов состоит из: 6 десертных тарелок; 6 суповых тарелок; 6 обеденных тарелок; 1 большого салатника; Изготовлен из экологически чистого материала - термостойкой ударопрочной стеклокерамики, можно использовать в микроволновой печи, мыть в посудомоечной машине. Порадует как на празднике, так и в обычный день.</p>]]></description>
-<description_ua><![CDATA[<p>Сервіз Luminarc CARINE White 19 предметів складається з: 6 десертних тарілок; 6 супових тарілок; 6 обідніх тарілок; 1 салатника великого; Виготовлений з екологічно чистого матеріалу - термостійкої ударостійкої склокераміки, можна використовувати в мікрохвильовій печі, мити в посудомийній машині. Порадує як і на свято так і в звичайний день.</p>]]></description_ua>
-<param name="Тип">Сервіз</param>
-<param name="Колір">Білий</param>
-<param name="Призначення">Побутове</param>
-<param name="Матеріал корпусу">Скло</param>
 <param name="Гарантія">14 днів</param>
 </offer>
 <offer id="HT27292" available="true">
@@ -85978,7 +85957,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT30790" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>292.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4626183</categoryId>
@@ -86731,7 +86710,6 @@
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000012636_406969744.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000012636_406969746.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/7_000012636_406969749.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/8_000012636_406969750.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/9_000012636_406969741.jpg</picture>
 <vendor>Zelmer</vendor>
 <article>ZVC 9130 M</article>
@@ -86743,6 +86721,36 @@
 <param name="Колір">Синій із сірим</param>
 <param name="Споживана потужність">2100 Вт</param>
 <param name="Тип управління">Електронне</param>
+<param name="Живлення">від мережі</param>
+<param name="Матеріал корпусу">Пластик</param>
+<param name="Об&apos;єм резервуару для води">5,2 л</param>
+<param name="Кількість насадок">5</param>
+<param name="Тип пилососа">Миючий пилосос</param>
+<param name="Вид прибирання">Вологе, Сухе, Збирання рідини</param>
+<param name="Об`єм пилозбірника">3,5 л</param>
+<param name="Вага">5,5 кг</param>
+<param name="Гарантія">24 місяці</param>
+</offer>
+<offer id="HT31200" available="true">
+<stock_quantity>1</stock_quantity>
+<price>13444.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>4631256</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000012637_LEON_ZCV9140D.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000012637_LEON_ZCV9140D_2.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000012637_LEON_ZCV9140D_4.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000012637_LEON_ZCV9140D_6.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/7_000012637_LEON_ZCV9140D_7.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/9_000012637_406987497.jpg</picture>
+<vendor>Zelmer</vendor>
+<article>ZVC 9140 D</article>
+<name>Пылесос Zelmer ZVC 9140 D моющий (ZVC 9140 D)</name>
+<name_ua>Порохотяг Zelmer ZVC 9140 D миючий (ZVC 9140 D)</name_ua>
+<description><![CDATA[<p>Представляем вам инновационный моющий пылесос ZSVC9140D W&amp;D Leon, который станет вашим незаменимым помощником в уборке дома. С мощностью 2100 Вт он обеспечит эффективную и быструю уборку, удаляя даже мельчайшие загрязнения. Объём бака для чистой воды 1,9 л и для грязной воды 5,2 л позволяет вам продолжать процесс мытья без перерывов. Регулировка мощности всасывания позволяет точно настроить устройство для различных типов поверхностей. Наличие щётки для паркета, щелевой насадки и насадки для обивки обеспечивает всестороннюю уборку независимо от типа поверхности. Тип фильтра HEPA обеспечивает высокую эффективность в удалении пыли и аллергенов, что делает вашу уборку безопасной для здоровья. Гибкий шланг и телескопическая трубка позволяют легко добраться до труднодоступных мест. Ретрактор шнура, рабочий диапазон 9 м и удобная ручка для переноски обеспечивают удобство и мобильность в использовании устройства. Хранение аксессуаров, прорезиненные колёса и дополнительные функции, такие как мытьё и сбор жидкостей, делают этот пылесос универсальным помощником в вашем доме. Дополнительные аксессуары, такие как насадка для мытья ковров, насадка для обивки и насадка для сбора воды, добавляют ещё больше функциональности и удобства в использовании.</p>]]></description>
+<description_ua><![CDATA[<p>Представляємо вам інноваційний миючий пилосос ZSVC9140D W&amp;D Leon, який стане вашим незамінним помічником у прибиранні будинку. З потужністю 2100 Вт він забезпечить ефективне та швидке прибирання, забираючи навіть найменші забруднення. Об'єм бака для чистої води 1,9 л та для брудної води 5,2 л дозволяє вам продовжувати процес миття без перерв. Регулювання потужності всмоктування дозволяє точно налаштувати пристрій для різних типів поверхонь. Наявність щітки для паркету, щілинної насадки та насадки для оббивки забезпечує всебічне прибирання, незалежно від типу поверхні. Тип фільтру HEPA забезпечує високу ефективність у видаленні пилу та алергенів, що робить ваше прибирання безпечним для здоров'я. Гнучкий шланг та телескопічна трубка дозволяють легко дістатися до найважкодоступніших місць. Ретрактор шнура, робочий діапазон 9 м та зручна ручка для перенесення забезпечують зручність та мобільність у використанні пристрою. Зберігання аксесуарів, прогумовані колеса та додаткові функції, такі як миття та збір рідин, роблять цей пилосос універсальним помічником у вашій оселі. Додаткові аксесуари, такі як насадка для миття килимів, насадка для оббивки та насадка для збору води, додають ще більше функціональності та зручності в користуванні.</p>]]></description_ua>
+<param name="Тип">Порохотяг</param>
+<param name="Колір">Синій із сірим</param>
+<param name="Споживана потужність">2100 Вт</param>
 <param name="Живлення">від мережі</param>
 <param name="Матеріал корпусу">Пластик</param>
 <param name="Об&apos;єм резервуару для води">5,2 л</param>
@@ -87018,6 +87026,7 @@
 <currencyId>UAH</currencyId>
 <categoryId>80142</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000012822_421057491.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000012822_421057498.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000012822_421057507.jpg</picture>
 <vendor>CASTLE</vendor>
 <article>CPE-45B</article>
@@ -88988,7 +88997,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT32116" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>7563.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80141</categoryId>
@@ -93496,7 +93505,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT33573" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>24644.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80125</categoryId>
@@ -93811,7 +93820,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT33649" available="true">
-<stock_quantity>31</stock_quantity>
+<stock_quantity>30</stock_quantity>
 <price>3216.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81089</categoryId>
@@ -98865,7 +98874,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT34996" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>18213.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80125</categoryId>
@@ -98912,7 +98921,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35011" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>5996.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4674720</categoryId>
@@ -104624,7 +104633,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35573" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>18582.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80125</categoryId>
@@ -105356,7 +105365,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35666" available="true">
-<stock_quantity>8</stock_quantity>
+<stock_quantity>7</stock_quantity>
 <price>28925.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80125</categoryId>
@@ -106834,7 +106843,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35809" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>35750.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80125</categoryId>
@@ -109131,7 +109140,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT36046" available="true">
-<stock_quantity>39</stock_quantity>
+<stock_quantity>38</stock_quantity>
 <price>1291.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4634449</categoryId>
@@ -110635,7 +110644,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT36189" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>3534.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80163</categoryId>
@@ -111535,7 +111544,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT36263" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>29638.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80125</categoryId>
@@ -112660,7 +112669,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT36349" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>4593.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80162</categoryId>
@@ -113567,7 +113576,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT36401" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>21338.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80125</categoryId>
@@ -116096,7 +116105,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT6466" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>3362.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80176</categoryId>
