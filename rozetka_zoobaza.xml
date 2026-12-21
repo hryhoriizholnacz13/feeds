@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-21 08:06">
+<yml_catalog date="2026-12-21 12:06">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -17,7 +17,6 @@
 <category id="196466" rz_id="196466">Чистий дім (собаки, коти, гризуни)</category>
 <category id="2183122" rz_id="2183122">Посуд</category>
 <category id="237815" rz_id="237815">Порохотяги</category>
-<category id="268764" rz_id="268764">Ваги</category>
 <category id="2986023" rz_id="2986023">Добавки</category>
 <category id="301871" rz_id="301871">Амуніція</category>
 <category id="3439219" rz_id="3439219">Аксесуари</category>
@@ -77836,7 +77835,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT12388" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>761.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80180</categoryId>
@@ -78139,7 +78138,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT13882" available="true">
-<stock_quantity>78</stock_quantity>
+<stock_quantity>77</stock_quantity>
 <price>596.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81229</categoryId>
@@ -78170,7 +78169,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT14152" available="true">
-<stock_quantity>17</stock_quantity>
+<stock_quantity>9</stock_quantity>
 <price>1972.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>112986</categoryId>
@@ -78201,7 +78200,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT14185" available="true">
-<stock_quantity>12</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>3435.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>112986</categoryId>
@@ -78254,60 +78253,6 @@
 <param name="Паровий удар">60 г/хв</param>
 <param name="Вага">0,72 кг</param>
 <param name="Розмір">10 x 20 x 8 см</param>
-<param name="Гарантія">24 місяці</param>
-</offer>
-<offer id="HT15653" available="true">
-<stock_quantity>3</stock_quantity>
-<price>669.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80161</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_ab92fe99-b82c-11e9-be11-8c89a59571bd.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_ab92fe99-b82c-11e9-be11-8c89a59571bd.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_ab92fe99-b82c-11e9-be11-8c89a59571bd.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_ab92fe99-b82c-11e9-be11-8c89a59571bd.jpg</picture>
-<vendor>Rotex</vendor>
-<article>RIC22-C Super Glide</article>
-<name>Утюг Rotex RIC22-C Super Glide (RIC22-C Super Glide)</name>
-<name_ua>Праска Rotex RIC22-C Super Glide (RIC22-C Super Glide)</name_ua>
-<description><![CDATA[<p>Утюг Rotex — идеально скользит по любой ткани, разглаживая даже самые сильные складки. Для отпаривания вы можете использовать простую водопроводную воду, благодаря системе самоочистки. Резервуар для воды этой модели вмещает 200 мл воды. А мощность самого утюга составляет 1600 Вт. Материал подошвы — керамика (металлокерамика), поэтому утюг бережно разглаживает вещи. Из её особенностей стоит выделить режим сухой/паровой глажки.</p>]]></description>
-<description_ua><![CDATA[<p>Праска Rotex — ідеально ковзає будь-якою тканиною, відпрасовуючи навіть найсильніші складки. Для відпарювання ви можете використовувати просту водопровідну воду, завдяки системі самоочищення. Резервуар для води цієї моделі вміщує 200 мл води. А потужність самої праски становить 1600 Вт. Матеріал підошви — кераміка (металокераміка), тому праска дбайливо випрасовує речі. З її особливостей варто виділити режим сухого/парового прасування.</p>]]></description_ua>
-<param name="Тип">Праска</param>
-<param name="Колір">Білий з фіолетовим</param>
-<param name="Споживана потужність">1600 Вт</param>
-<param name="Об&apos;єм резервуару для води">200 мл</param>
-<param name="Покриття підошви">Керамічне</param>
-<param name="Тип праски">З парою</param>
-<param name="Паровий удар">80 г/хв</param>
-<param name="Вага">0,93 кг</param>
-<param name="Розмір">14 x 25.5 x 11 см</param>
-<param name="Гарантія">12 місяців</param>
-</offer>
-<offer id="HT15659" available="true">
-<stock_quantity>4</stock_quantity>
-<price>1384.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80161</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000006376_rotex_ric65-c_ultra_glide_plus_1_.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000006376_RIC65-C-Ultra-Glide-Plus-2.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000006376_RIC65-C-Ultra-Glide-Plus-3.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000006376_RIC65-C-Ultra-Glide-Plus-4.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000006376_RIC65-C-Ultra-Glide-Plus-5.jpg</picture>
-<vendor>Rotex</vendor>
-<article>RIC65-C Ultra Glide Plus</article>
-<name>Утюг Rotex RIC65-C Ultra Glide Plus (RIC65-C Ultra Glide Plus)</name>
-<name_ua>Праска Rotex RIC65-C Ultra Glide Plus (RIC65-C Ultra Glide Plus)</name_ua>
-<description><![CDATA[<p>Утюг Rotex — идеально скользит по любой ткани, разглаживая даже самые сильные складки. Для отпаривания вы можете использовать обычную водопроводную воду. Резервуар для воды этой модели вмещает 380 мл воды. А мощность самого утюга составляет 2400 Вт. Из её особенностей стоит выделить материал подошвы: Nano-Ceramic. Дополнительные возможности: Паровой удар Возможность сухой глажки Вертикальный пар Система защиты от накипи Система самоочистки Система защиты от капель Автоматическое отключение.</p>]]></description>
-<description_ua><![CDATA[<p>Праска Rotex — ідеально ковзає будь-якою тканиною, розпрасовуючи навіть найсильніші складки. Для відпарювання ви можете використовувати просту водопровідну воду. Резервуар для води цієї моделі вміщує 380 мл води. А потужність самої праски становить 2400 Вт. З її особливостей варто виділити матеріал підошви: Nano-Ceramic. Додаткові можливості: Паровий удар Можливість сухого прасування Вертикальна пара Система захисту від накипу Система самоочищення Протикрапельна система Автоматичне вимкнення.</p>]]></description_ua>
-<param name="Тип">Праска</param>
-<param name="Колір">Чорний з зеленим</param>
-<param name="Споживана потужність">2400 Вт</param>
-<param name="Номінальна напруга">220-240 В</param>
-<param name="Об&apos;єм резервуару для води">380 мл</param>
-<param name="Покриття підошви">Nano-Ceramic</param>
-<param name="Тип праски">З парою</param>
-<param name="Паровий удар">140 г/хв</param>
-<param name="Вага">1,31 кг</param>
-<param name="Розмір">26 х 12.5 х 21.5 см</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT15747" available="true">
@@ -78384,30 +78329,6 @@
 <param name="Об&apos;єм чайника">1,8 л</param>
 <param name="Вага">0.92 кг</param>
 <param name="Розмір">22 х 18 х 22 см</param>
-<param name="Гарантія">12 місяців</param>
-</offer>
-<offer id="HT17125" available="true">
-<stock_quantity>6</stock_quantity>
-<price>801.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80160</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_da2f9cd1-2efa-11eb-89d5-dc4a3e701323.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_da2f9cd1-2efa-11eb-89d5-dc4a3e701323.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_da2f9cd1-2efa-11eb-89d5-dc4a3e701323.jpg</picture>
-<vendor>Rotex</vendor>
-<article>RKT83-GS</article>
-<name>Чайник Rotex RKT83-GS (RKT83-GS)</name>
-<name_ua>Чайник Rotex RKT83-GS (RKT83-GS)</name_ua>
-<description><![CDATA[<p>Rotex RKT83-GS является стильным чайником от компании Rotex, который способен удовлетворить потребности любого любителя горячих напитков. Этот чайник имеет объем 1.7 литра, что позволяет быстро нагревать воду. Чайник изготовлен из высококачественных материалов, его пластиковый корпус не содержит вредных компонентов. Эта модель гарантирует долгую службу благодаря использованию только надежных материалов. Двойной индикатор уровня воды упрощает измерение необходимого количества воды для наполнения чайника. Особенности чайника включают эффективную нежную подсветку, которая позволяет легко определить готовность воды к кипению. Дополнительно он оборудован индикатором уровня воды и шкалой на резервуаре, что позволяет точно определить объем используемой воды. Прозрачный резервуар позволяет вам визуально контролировать уровень воды. Чайник имеет скрытый нагревательный элемент из нержавеющей стали, расположенный на дне чайника, что обеспечивает безопасность и эффективность нагрева. Благодаря всем своим функциям Rotex RKT83-GS станет надежным помощником в приготовлении горячих напитков и незаменимым элементом вашего домашнего комфорта.</p>]]></description>
-<description_ua><![CDATA[<p>Rotex RKT83-GS є стильним чайником від компанії Rotex, який здатний задовольнити потреби будь-якого любителя гарячих напоїв. Цей чайник має об'єм 1.7 літри, що дозволяє швидко нагрівати воду. Чайник виготовлений з високоякісних матеріалів, його пластиковий корпус не містить шкідливих компонентів. Ця модель гарантує тривалу службу завдяки використанню тільки надійних матеріалів. Подвійний індикатор рівня води спрощує вимірювання необхідної кількості води для наповнення чайника. Особливості чайника включають ефективне ніжне підсвічування, яке дозволяє легко визначити готовність води до кипіння. Додатково, він обладнаний індикатором рівня води та шкалою на резервуарі, що дозволяє точно визначити обсяг води, що використовується. Прозорий резервуар дозволяє вам візуально контролювати рівень води. Чайник має прихований нагрівальний елемент з нержавіючої сталі, розташований на дні чайника, що забезпечує безпеку й ефективність нагріву. Завдяки всім своїм функціям, Rotex RKT83-GS стане надійним помічником у приготуванні гарячих напоїв і незамінним елементом вашого домашнього комфорту.</p>]]></description_ua>
-<param name="Тип">Чайник</param>
-<param name="Колір">Сріблястий з чорним</param>
-<param name="Споживана потужність">2200 Вт</param>
-<param name="Номінальна напруга">220-240 В</param>
-<param name="Матеріал корпусу">Скло</param>
-<param name="Нагрівальний елемент">Дисковий</param>
-<param name="Об&apos;єм чайника">1,7 л</param>
-<param name="Вага">1.07 кг</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT17322" available="true">
@@ -79050,34 +78971,6 @@
 <param name="Вага">1,18 кг</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
-<offer id="HT19178" available="true">
-<stock_quantity>3</stock_quantity>
-<price>1384.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80161</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000009955_index.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000009955_RIC63-C-Ultra-Glide-Plus-3.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000009955_RIC63-C-Ultra-Glide-Plus-4.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000009955_RIC63-C-Ultra-Glide-Plus-5.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000009955_RIC63-C-Ultra-Glide-Plus-6.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000009955_RIC63-C-Ultra-Glide-Plus-9.jpg</picture>
-<vendor>Rotex</vendor>
-<article>RIC63-C Ultra Glide Plus</article>
-<name>Утюг Rotex RIC63-C Ultra Glide Plus (RIC63-C Ultra Glide Plus)</name>
-<name_ua>Праска Rotex RIC63-C Ultra Glide Plus (RIC63-C Ultra Glide Plus)</name_ua>
-<description><![CDATA[<p>Утюг Rotex RIC63-C Ultra Glide Plus сочетает в себе высокую эффективность и простоту в использовании. Прибор оснащен устойчивой к царапинам антипригарной нано-керамической подошвой, которая обеспечивает идеальное скольжение и простоту в очистке. Мощность 2400 Вт обеспечивает быстрый нагрев утюга и безупречную глажку всех типов тканей, а наличие парового удара 140 г / мин поможет без усилий отгладить любые вещи.</p>]]></description>
-<description_ua><![CDATA[<p>Праска Rotex RIC63-C Ultra Glide Plus поєднує в собі високу ефективність і простоту у використанні. Прилад оснащений стійкою до подряпин антипригарною нано-керамічною підошвою, яка забезпечує ідеальне ковзання і простоту в очищенні. Потужність 2400 Вт забезпечує швидкий нагрів праски і бездоганне прасування усіх типів тканин, а наявність парового удару 140 г/хв допоможе без зусиль відпрасувати будь-які речі.</p>]]></description_ua>
-<param name="Тип">Праска</param>
-<param name="Колір">Блакитний</param>
-<param name="Споживана потужність">2400 Вт</param>
-<param name="Регулятор температури">Так</param>
-<param name="Об&apos;єм резервуару для води">380 мл</param>
-<param name="Покриття підошви">Nano-Ceramic</param>
-<param name="Тип праски">З парою</param>
-<param name="Паровий удар">140 г/хв</param>
-<param name="Вага">1,31 кг</param>
-<param name="Гарантія">24 місяці</param>
-</offer>
 <offer id="HT19195" available="true">
 <stock_quantity>2</stock_quantity>
 <price>735.00</price>
@@ -79681,29 +79574,6 @@
 <param name="Розмір">9.5 x 23,1 x 23,5 см</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
-<offer id="HT22569" available="true">
-<stock_quantity>2</stock_quantity>
-<price>1496.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80180</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000001337_RSM220-B-3.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000001337_RSM220-B-1.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000001337_RSM220-B-2.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000001337_RSM220-B-4.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000001337_RSM220-B-7.jpg</picture>
-<vendor>Rotex</vendor>
-<article>RSM220-B</article>
-<name>Бутербродница Rotex RSM220-B (RSM220-B)</name>
-<name_ua>Бутербродниця Rotex RSM220-B (RSM220-B)</name_ua>
-<description><![CDATA[<p>Бутербродница RSM220-B от компании Rotex мощностью 780 Вт имеет 4 отделения для выпекания сэндвичей, а также съемные алюминиевые пластины с антипригарным покрытием для выпекания гриля и вафель. Теплоизоляционный корпус модели оборудован индикатором работы и для удобства в приготовлении имеет замок на ручке, отсек для шнура и нескользящие прорезиненные ножки.</p>]]></description>
-<description_ua><![CDATA[<p>Бутербродниця RSM220-B від компанії Rotex потужністю 780 Вт, має 4 відділення для випікання сендвичів, а також знімні алюмінієві пластини з антипригарним покриттям для випікання гриля і вафель. Теплоізоляційний корпус моделі обладнаний індикатором роботи і для зручності у приготуванні має замок на ручці, відсік для шнура та нековзні прогумовані ніжки.</p>]]></description_ua>
-<param name="Тип">Бутербродниця</param>
-<param name="Колір">Чорний</param>
-<param name="Споживана потужність">780 Вт</param>
-<param name="Пластини для приготування">Гриля, Вафель, Сендвічів</param>
-<param name="Покриття пластин">Антипригарне</param>
-<param name="Матеріал корпусу">Пластик</param>
-</offer>
 <offer id="HT22571" available="true">
 <stock_quantity>6</stock_quantity>
 <price>1701.00</price>
@@ -79786,31 +79656,6 @@
 <param name="Максимальне навантаження, кг">5 кг</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
-<offer id="HT22662" available="true">
-<stock_quantity>4</stock_quantity>
-<price>589.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>81232</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000005074_60228579.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000005074_60228581.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000005074_RSB20-W-3.jpg</picture>
-<vendor>Rotex</vendor>
-<article>RSB20-W</article>
-<name>Весы напольные Rotex RSB20-W (RSB20-W)</name>
-<name_ua>Ваги напольні Rotex RSB20-W (RSB20-W)</name_ua>
-<description><![CDATA[<p>Весы напольные RSB20-W применяются в домашних условиях для взвешивания и отслеживания динамики изменения веса для всех членов семьи. Это точные электронные напольные весы со стеклянной платформой. Использование весов RSB20-W помогает быстро определить вес пользователя, масса которого не превышает 150 килограммов. Допустимая погрешность — до 100 граммов — позволяет четко отслеживать малейшие изменения в весе, что особенно важно при наблюдении за состоянием здоровья детей, спортсменов и людей, которые соблюдают специальные диеты.</p>]]></description>
-<description_ua><![CDATA[<p>Ваги підлогові RSB20-W застосовуються в домашніх умовах для зважування та відстеження динаміки зміни ваги для всіх членів сім'ї. Це точні електронні підлогові ваги зі скляною платформою. Використання ваг RSB20-W допомагає швидко визначити вагу користувача, маса якого не перевищує 150 кілограмів. Допустима похибка — до 100 грамів — дає змогу чітко простежувати найменші зміни у вазі, що особливо важливо під час спостереження за станом здоров'я дітей, спортсменів і людей, які дотримуються спеціальних дієт.</p>]]></description_ua>
-<param name="Тип">Ваги напольні</param>
-<param name="Колір">Білий</param>
-<param name="Призначення">Побутове</param>
-<param name="Стан">Новий</param>
-<param name="Тип ваг">Електронні</param>
-<param name="Матеріал корпусу">Скло</param>
-<param name="Максимальне навантаження, кг">150 кг</param>
-<param name="Вага">1.5 кг</param>
-<param name="Розмір">30 х 30 см</param>
-<param name="Гарантія">12 місяців</param>
-</offer>
 <offer id="HT22727" available="true">
 <stock_quantity>3</stock_quantity>
 <price>1450.00</price>
@@ -79842,7 +79687,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT22729" available="true">
-<stock_quantity>8</stock_quantity>
+<stock_quantity>6</stock_quantity>
 <price>768.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80180</categoryId>
@@ -80498,7 +80343,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT23888" available="true">
-<stock_quantity>12</stock_quantity>
+<stock_quantity>11</stock_quantity>
 <price>4216.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80142</categoryId>
@@ -80529,42 +80374,8 @@
 <param name="Розмір">490 x 385 x 278 мм</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
-<offer id="HT23890" available="true">
-<stock_quantity>5</stock_quantity>
-<price>5069.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80142</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000004090_ROT452-CB-1.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000004090_ROT452-CB-2.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000004090_ROT452-CB-3.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000004090_478312667.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/7_000004090_478312668.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/8_000004090_478312669.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/9_000004090_478312670.jpg</picture>
-<vendor>Rotex</vendor>
-<article>ROT452-CB</article>
-<name>Духовка Rotex ROT452-CB (ROT452-CB)</name>
-<name_ua>Духовка Rotex ROT452-CB (ROT452-CB)</name_ua>
-<description><![CDATA[<p>Хромированный корпус Электрическая печь Rotex ROT452-CB имеет объем 45 л. Она сделана в форм-факторе, который позволяет разместить представленную технику на столешнице, чтобы удобно готовить еду. Дизайн с хромированным основанием и черными акцентами достаточно универсален и хорошо сочетается с другими вариантами техники. Устойчивые ножки на нижней части позволят расположить печь, зафиксировав ее на одном месте. Откидная дверца с ручкой Конструкция предусматривает дверь, которая открывается по вертикальной траектории. Такой вариант достаточно удобен, потому что вы сможете вынимать из камеры и помещать внутрь еду без каких-либо сложностей. Дверца прозрачная, поэтому вы сможете видеть все, что происходит в печи, тем самым контролируя каждый шаг процесса готовки. Ручка достаточно удобная для хвата, не нагревается. Понятное управление С правой от пользователя стороны размещается набор поворотных переключателей, которыми можно настраивать функции, выбирать режим и время работы, регулировать температуру. Они имеют обозначения опций, поэтому вы быстро разберетесь, что к чему. Индикаторная лампа с надписью «Power» будет загораться красным цветом, давая понять, что техника уже готова к функционированию, потому что подключена к сети. Конвекционный вентилятор Внутри камеры установлен вентилятор, который перемещает воздух в принудительном порядке. Когда он уже прогрет, вам не нужно менять положение блюда - потоки распространяются равномерно во все уголки. Режим работы по таймеру Переключатель с отметками времени позволит выбрать цикл, который продлится ровно тот период, продолжительность которого будет запрограммирована вами. Автоматическое отключение завершит все без вашего участия. Аксессуары в комплекте Набор комплектуется стандартными аксессуарами: листом, держателем, решеткой. Книга с 50 рецептами даст готовые решения на каждый день.</p>]]></description>
-<description_ua><![CDATA[<p>Хромований корпус Електрична піч Rotex ROT452-CB має обсяг 45 л. Вона зроблена у форм-факторі, що дозволяє розмістити представлену техніку на стільниці, щоб зручно готувати їжу. Дизайн з хромованою основою і чорними акцентами досить універсальний і добре поєднується з іншими варіантами техніки. Стійкі ніжки на нижній частині дозволять розташувати піч, зафіксувавши її на одному місці. Відкидні дверцята з ручкою Конструкція передбачає двері, яка відкривається по вертикальній траєкторії. Такий варіант досить зручний, тому що ви зможете виймати з камери і поміщати всередину їжу без будь-яких складнощів. Дверцята прозорі, тому ви зможете бачити все, що відбувається в печі, тим самим контролюючи кожен крок процесу готування. Ручка досить ухватиста, не нагрівається. Зрозуміле управління З правого від користувача боку розміщується набір поворотних перемикачів, якими можна налаштовувати функції, вибирати режим і час роботи, регулювати температуру. Вони мають позначення опцій, тому ви швидко розберетеся що до чого. Індикаційна лампа з написом «Power» буде загорятися червоним кольором, даючи зрозуміти, що техніка вже готова до функціонування, тому що підключена до мережі. Конвекційний вентилятор Всередині камери встановлено вентилятор, який переміщує повітря в примусовому порядку. Коли вже він прогрітий, то вам не потрібно змінювати положення страви - потоки поширюються рівномірно в усі куточки. Режим роботи по таймеру Перемикач з відмітками часу дозволить вибрати цикл, який триватиме рівно той період, тривалість якого буде запрограмована вами. Автоматичне відключення завершить все без вашої участі. Аксесуари в комплекті Набір комплектується стандартними аксесуарами: листом, тримачем, решіткою. Книга з 50 рецептами дасть готові рішення на кожен день.</p>]]></description_ua>
-<param name="Тип">Духовка</param>
-<param name="Колір">Сріблястий з чорним</param>
-<param name="Призначення">Побутове</param>
-<param name="Споживана потужність">2200 Вт</param>
-<param name="Тип управління">Механічне</param>
-<param name="Номінальна напруга">220 В</param>
-<param name="Об&apos;єм духовки">45 л</param>
-<param name="Тип духової шафи">Електрична</param>
-<param name="Максимальна температура нагріву">до 250 °С</param>
-<param name="Матеріал корпусу">Метал</param>
-<param name="Кількість програм приготування">4</param>
-<param name="Конвекція">Так</param>
-<param name="Вага">10.3 кг</param>
-<param name="Розмір">41 х 58 х 36 см</param>
-<param name="Гарантія">12 місяців</param>
-</offer>
 <offer id="HT23894" available="true">
-<stock_quantity>8</stock_quantity>
+<stock_quantity>6</stock_quantity>
 <price>7425.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80142</categoryId>
@@ -81120,7 +80931,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT25251" available="true">
-<stock_quantity>11</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>1867.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>112986</categoryId>
@@ -81151,7 +80962,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT25294" available="true">
-<stock_quantity>11</stock_quantity>
+<stock_quantity>9</stock_quantity>
 <price>2409.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>112986</categoryId>
@@ -81181,36 +80992,6 @@
 <param name="Розмір">335 х 310 х 310 мм</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
-<offer id="HT25295" available="true">
-<stock_quantity>6</stock_quantity>
-<price>3369.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>112986</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_41df0236-6375-11e8-a892-8c89a59571bd.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000000965_REPC57-B-2.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000000965_REPC57-B-3.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000000965_REPC57-B-4.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000000965_REPC57-B-5.jpg</picture>
-<vendor>Rotex</vendor>
-<article>REPC57-B</article>
-<name>Мультиварка-скороварка Rotex REPC57-B (REPC57-B)</name>
-<name_ua>Мультиварка-скороварка Rotex REPC57-B (REPC57-B)</name_ua>
-<description><![CDATA[<p>Мультиварка-скороварка Rotex REPC57-B – это универсальный кухонный прибор, который сочетает в себе функциональность мультиварки и скорость скороварки. Благодаря мощности 900 Вт и объему чаши 5 литров эта модель станет идеальным помощником в приготовлении разнообразных блюд для всей семьи. Rotex REPC57-B оснащена 15 автоматическими программами, среди которых есть как классические варианты, так и новые специализированные режимы. Программы «Шеф-повар», «Томление», «Домашний сыр», а также «Глинтвейн», «Сувид», «Холодец» позволяют готовить блюда разного уровня сложности с минимумом усилий. Каждая программа автоматически настраивает время и температуру приготовления, что обеспечивает безупречный результат. Кроме того, есть возможность вручную регулировать параметры для достижения индивидуального вкуса. Особенностью модели является наличие функции Smart Cooking, которая позволяет настраивать приготовление в зависимости от ваших потребностей. С помощью трехрядного LED-дисплея вы удобно будете следить за всеми процессами. Встроенная блокировка от детей, возможность отключения звука и управления автоподогревом добавляют дополнительное удобство в использовании. Чаша мультиварки покрыта двойным антипригарным покрытием, которое обеспечивает легкую очистку и предотвращает прилипание еды. Съемная крышка позволяет быстро поддерживать прибор в чистоте. Паровой клапан, который легко открывается и закрывается одной кнопкой, гарантирует безопасность во время эксплуатации. Мультиварка-скороварка Rotex REPC57-B имеет элегантный корпус из нержавеющей стали и черный пластиковый цвет, который подходит к любому интерьеру кухни. В комплекте вы найдете пароварку, инструкцию, книгу рецептов, ложку, мерный стакан и половник. Эта модель станет отличным выбором для тех, кто ищет многофункциональный прибор для быстрого и удобного приготовления вкусных блюд в домашних условиях.</p>]]></description>
-<description_ua><![CDATA[<p>Мультиварка-скороварка Rotex REPC57-B – це універсальний кухонний прилад, який поєднує в собі функціональність мультиварки та швидкість скороварки. Завдяки потужності 900 Вт і об'єму чаші 5 літрів, ця модель стане ідеальним помічником у приготуванні різноманітних страв для всієї родини. Rotex REPC57-B оснащена 15 автоматичними програмами, серед яких є як класичні варіанти, так і нові спеціалізовані режими. Програми «Шеф-кухар», «Томління», «Домашній сир», а також «Глінтвейн», «Сувід», «Холодець» дозволяють готувати страви різного рівня складності з мінімумом зусиль. Кожна програма автоматично налаштовує час і температуру приготування, що забезпечує бездоганний результат. Крім того, є можливість вручну регулювати параметри для досягнення індивідуального смаку. Особливістю моделі є наявність функції Smart Cooking, яка дозволяє налаштовувати приготування в залежності від ваших потреб. За допомогою трьохрядного LED-дисплея ви зручно слідкуватимете за всіма процесами. Вбудоване блокування від дітей, можливість відключення звуку і управління автопідігрівом додають додаткову зручність у використанні. Чаша мультиварки покрита подвійним антипригарним покриттям, що забезпечує легке очищення та запобігає прилипанням їжі. Знімна кришка дозволяє швидко підтримувати прилад у чистоті. Паровий клапан, що легко відкривається та закривається однією кнопкою, гарантує безпеку під час експлуатації. Мультиварка-скороварка Rotex REPC57-B має елегантний корпус з нержавіючої сталі і чорний пластиковий колір, що підходить до будь-якого інтер'єру кухні. У комплекті ви знайдете пароварку, інструкцію, книгу рецептів, ложку, мірний стакан та ополоник. Ця модель стане відмінним вибором для тих, хто шукає багатофункціональний прилад для швидкого і зручного приготування смачних страв в домашніх умовах.</p>]]></description_ua>
-<param name="Тип">Мультиварка-скороварка</param>
-<param name="Колір">Чорний з сріблястим</param>
-<param name="Призначення">Побутове</param>
-<param name="Споживана потужність">900 Вт</param>
-<param name="Тип управління">Електронне</param>
-<param name="Покриття чаші">Подвійне антипригарне</param>
-<param name="Номінальна напруга">220-240 В</param>
-<param name="Матеріал корпусу">Нержавіюча сталь + пластик</param>
-<param name="Кількість програм приготування">15</param>
-<param name="Відстрочка старту">Так</param>
-<param name="Об&apos;єм чаші">5 л</param>
-<param name="Вага">4,58 кг</param>
-<param name="Гарантія">24 місяці</param>
-</offer>
 <offer id="HT25296" available="true">
 <stock_quantity>12</stock_quantity>
 <price>3508.00</price>
@@ -81223,6 +81004,7 @@
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/000001357_135.png</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/000001357_136.png</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/000001357_137.png</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/000001357_138.png</picture>
 <vendor>Rotex</vendor>
 <article>REPC75-B</article>
 <name>Мультиварка-скороварка Rotex REPC75-B (REPC75-B)</name>
@@ -81621,7 +81403,7 @@
 </offer>
 <offer id="HT26694" available="true">
 <stock_quantity>4</stock_quantity>
-<price>13532.00</price>
+<price>14119.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000009235_U0448501_big.jpg</picture>
@@ -81655,7 +81437,7 @@
 </offer>
 <offer id="HT26698" available="true">
 <stock_quantity>23</stock_quantity>
-<price>15088.00</price>
+<price>14657.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_dd68bc84-0cd7-11ec-89e4-dc4a3e701323.jpg</picture>
@@ -82090,32 +81872,6 @@
 <param name="Розмір">16 x 27 x 11 см</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
-<offer id="HT27110" available="true">
-<stock_quantity>4</stock_quantity>
-<price>1417.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80161</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_4530aeb0-b82c-11e9-be11-8c89a59571bd.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_4530aeb0-b82c-11e9-be11-8c89a59571bd.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_4530aeb0-b82c-11e9-be11-8c89a59571bd.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_4530aeb0-b82c-11e9-be11-8c89a59571bd.jpg</picture>
-<vendor>Rotex</vendor>
-<article>RIC70-C Ultra Glide Plus</article>
-<name>Утюг Rotex RIC70-C Ultra Glide Plus (RIC70-C Ultra Glide Plus)</name>
-<name_ua>Праска Rotex RIC70-C Ultra Glide Plus (RIC70-C Ultra Glide Plus)</name_ua>
-<description><![CDATA[<p>Утюг Rotex RIC-70-C сочетает в себе высокую эффективность и простоту в использовании. Прибор оснащен устойчивой к царапинам антипригарной нано-керамической подошвой, которая обеспечивает идеальное скольжение и простоту в очистке. Мощность 2600 Вт обеспечивает быстрый нагрев утюга и безупречную глажку всех типов тканей.</p>]]></description>
-<description_ua><![CDATA[<p>Праска Rotex RIC-70-C поєднує в собі високу ефективність і простоту у використанні. Прилад оснащений стійкою до подряпин антипригарною нано-керамічною підошвою, яка забезпечує ідеальне ковзання і простоту в очищенні. Потужність 2600 Вт забезпечує швидкий нагрів праски і бездоганне прасування усіх типів тканин.</p>]]></description_ua>
-<param name="Тип">Праска</param>
-<param name="Колір">Білий з синім</param>
-<param name="Споживана потужність">2600 Вт</param>
-<param name="Об&apos;єм резервуару для води">450 мл</param>
-<param name="Покриття підошви">Nano-Ceramic</param>
-<param name="Тип праски">З парою</param>
-<param name="Паровий удар">145 г/хв</param>
-<param name="Вага">1,62 кг</param>
-<param name="Розмір">18 x 32.5 x 12.5 см</param>
-<param name="Гарантія">12 місяців</param>
-</offer>
 <offer id="HT27254" available="true">
 <stock_quantity>6</stock_quantity>
 <price>239.00</price>
@@ -82325,7 +82081,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT27573" available="true">
-<stock_quantity>31</stock_quantity>
+<stock_quantity>25</stock_quantity>
 <price>126.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4627031</categoryId>
@@ -82444,7 +82200,7 @@
 <param name="Гарантія">14 днів</param>
 </offer>
 <offer id="HT27587" available="true">
-<stock_quantity>26</stock_quantity>
+<stock_quantity>25</stock_quantity>
 <price>159.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4627031</categoryId>
@@ -82559,7 +82315,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT28086" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>1072.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80145</categoryId>
@@ -82637,33 +82393,6 @@
 <param name="Вага">1.39 кг</param>
 <param name="Розмір">36 x 36 x 37 см</param>
 <param name="Гарантія">24 місяці</param>
-</offer>
-<offer id="HT28235" available="true">
-<stock_quantity>4</stock_quantity>
-<price>603.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>81227</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000006033_1967547.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000006033_1967548.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000006033_1967549.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000006033_rotex_rff157-v_specialcare_compact_4_.jpg</picture>
-<vendor>Rotex</vendor>
-<article>RFF157-V Special Care Com</article>
-<name>Фен Rotex RFF157-V SpecialCare Compact (RFF157-V Special Care Com)</name>
-<name_ua>Фен Rotex RFF157-V SpecialCare Compact (RFF157-V Special Care Com)</name_ua>
-<description><![CDATA[<p>Фен Rotex SpecialCare Compact идеально подходит для активных путешественников, которые ценят компактность без потери функциональности. Его сложенная конструкция легко помещается в любой чемодан или сумку, что делает его неотъемлемым элементом вашего походного арсенала. Отсутствие фена во время поездки теперь не проблема, поскольку это компактное устройство гарантирует быструю и эффективную сушку волос, поддерживая безупречный внешний вид вашей прически. Корпус фена изготовлен из высококачественных материалов, что обеспечивает долгую службу. Технические характеристики фена включают мощность 1500 Вт, что обеспечивает быструю сушку волос, а также один ползунковый переключатель для управления температурой и скоростью воздушного потока. Это упрощает его использование и делает процесс сушки максимально эффективным. Насадка-концентратор позволяет точно укладывать волосы во время сушки, а петля для подвешивания кабеля обеспечивает удобное хранение и транспортировку фена.</p>]]></description>
-<description_ua><![CDATA[<p>Фен Rotex SpecialCare Compact ідеально підходить для активних подорожуючих, які цінують компактність без втрати функціональності. Його згорнута конструкція легко поміщається в будь-які валізу або сумку, що робить його невід'ємним елементом у вашому мандрівному арсеналі. Відсутність фена під час поїздки тепер не проблема, оскільки цей компактний пристрій гарантує швидке й ефективне сушіння волосся, підтримуючи бездоганний зовнішній вигляд вашої зачіски. Корпус фена виготовлений з високоякісних матеріалів, що забезпечує тривалу службу. Технічні характеристики фена включають потужність 1500 Вт, що забезпечує швидке сушіння волосся, а також один повзунковий перемикач для управління температурою та швидкістю повітряного потоку. Це спрощує його використання і робить процес сушіння максимально ефективним. Насадка концентратора дозволяє точно укладати волосся під час сушіння, а петля для підвішування кабелю забезпечує зручне зберігання і транспортування фена.</p>]]></description_ua>
-<param name="Тип">Фен</param>
-<param name="Колір">Фіолетовий</param>
-<param name="Призначення">Дорожній</param>
-<param name="Споживана потужність">1500 Вт</param>
-<param name="Кількість швидкостей">3</param>
-<param name="Матеріал корпусу">Пластик</param>
-<param name="Кількість температурних режимів">3</param>
-<param name="Кількість насадок">1</param>
-<param name="Вага">0,39 кг</param>
-<param name="Розмір">6.5 х 18 х 8 см</param>
-<param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT28323" available="true">
 <stock_quantity>30</stock_quantity>
@@ -82871,37 +82600,6 @@
 <param name="Розмір">20 х 15.5 х 21 см</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
-<offer id="HT29092" available="true">
-<stock_quantity>6</stock_quantity>
-<price>795.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80160</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_200c9cb1-b1e6-11e9-ba49-8c89a59571bd.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_200c9cb1-b1e6-11e9-ba49-8c89a59571bd.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_200c9cb1-b1e6-11e9-ba49-8c89a59571bd.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000002132_RKT82-G-4.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000002132_RKT82-G-5.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000002132_RKT82-G-6.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/7_000002132_RKT82-G-7.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/9_000002132_RKT82-G-8.jpg</picture>
-<vendor>Rotex</vendor>
-<article>RKT82-G</article>
-<name>Чайник Rotex RKT82-G (RKT82-G)</name>
-<name_ua>Чайник Rotex RKT82-G (RKT82-G)</name_ua>
-<description><![CDATA[<p>Электрочайник Rotex RKT82-G позволит вскипятить воду за считанные секунды! Этот мощный электрочайник (2200 Вт) емкостью 1.7 л имеет скрытый нагревательный элемент из нержавеющей стали, а также встроенный съемный фильтр, который легко снимается и моется. Вы всегда получите кристально чистую воду без частиц накипи. Корпус изготовлен из высокопрочного стекла, которое является экологически чистым материалом. Благодаря градуировке, нанесенной на поверхность чайника, Вы сможете вскипятить необходимый объем воды. Электрочайник Rotex RKT82-G (RKT82-G) гарантирует полную безопасность при его эксплуатации. Ведь в нем предусмотрена многоуровневая система защиты: автоматическое отключение при закипании воды, а также защита от перегрева. Кроме того, чайник соединен с базой центральным контактом и легко вращается на 360 градусов, что обеспечивает полную свободу перемещения.</p>]]></description>
-<description_ua><![CDATA[<p>Електрочайник Rotex RKT82-G дозволить закип'ятити воду за лічені секунди! Цей потужний електрочайник (2200 Вт) ємністю 1.7 л має прихований нагрівальний елемент з нержавіючої сталі, а також вбудований знімний фільтр, який легко знімається і миється. Ви завжди отримаєте кришталево чисту воду без частинок накипу. Корпус виготовлений з високоміцного скла, яке є екологічно чистим матеріалом. Завдяки градуюванні, яке нанесена на поверхні чайника, Ви зможете закип'ятити необхідний обсяг води. Електрочайник Rotex RKT82-G (RKT82-G) гарантує повну безпеку при його експлуатації. Адже, в ньому передбачена багаторівнева система захисту: автоматичне відключення при закипанні води, а також захист від перегріву. Крім того, чайник з'єднаний з базою центральним контактом і легко обертається на 360 градусів, що забезпечує повну свободу переміщення.</p>]]></description_ua>
-<param name="Тип">Чайник</param>
-<param name="Колір">Чорний з сріблястим</param>
-<param name="Призначення">Побутове</param>
-<param name="Споживана потужність">2200 Вт</param>
-<param name="Номінальна напруга">220-240 В</param>
-<param name="Матеріал корпусу">Скло</param>
-<param name="Нагрівальний елемент">Дисковий</param>
-<param name="Об&apos;єм чайника">1,7 л</param>
-<param name="Вага">1.63 кг</param>
-<param name="Розмір">24 х 22 х 18.5 см</param>
-<param name="Гарантія">12 місяців</param>
-</offer>
 <offer id="HT29241" available="true">
 <stock_quantity>3</stock_quantity>
 <price>1384.00</price>
@@ -82974,6 +82672,37 @@
 <param name="Стандарт VESA">75x75 мм, 200x200 мм</param>
 <param name="Гарантія">60 міс</param>
 </offer>
+<offer id="HT29331" available="true">
+<stock_quantity>20</stock_quantity>
+<price>18163.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>80124</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000010763_21993181800x1800w.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000010763_h2ade24g7v11800x1800w.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000010763_h2ade2kg8p11800x1800w.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000010763_h2ade3jl7011800x1800w.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000010763_4527283985_w640_h640_4527283985.jpg</picture>
+<vendor>Samsung</vendor>
+<article>WW60A3120WE/LE</article>
+<name>Стиральная машина Samsung WW60A3120WE/LE (WW60A3120WE/LE)</name>
+<name_ua>Пральна машина Samsung WW60A3120WE/LE (WW60A3120WE/LE)</name_ua>
+<description><![CDATA[<p>Гигиенический пар Обеспечьте тщательную гигиеническую чистку одежды паром. Это удаляет глубоко въевшуюся грязь, а также 99,9% бактерий и неактивные аллергены клещей домашней пыли в одежде и постельном белье. Цикл Hygienic Steam сводит к минимуму присутствие клещей, домашней пыли, кошачьей и собачьей шерсти, пыльцы трав и грибков. Очистка барабана Следите за гигиенической чистотой барабана стиральной машины. Программа Drum Clean удаляет до 99,9% бактерий, вызывающих запах, без использования моющих средств. Стиральная машина сама сигнализирует о том, что внутренняя часть стиральной машины нуждается в чистке. Супер быстрая программа (15 минут) Стирайте слабозагрязненное белье быстро и качественно. Программа быстрой стирки позволяет постирать небольшую загрузку всего за 15 минут. Итак, когда вы спешите и хотите постирать свою любимую одежду или хотите избежать накопления большого количества вещей, вы всегда можете наслаждаться отличными результатами и экономить время. Отложенный старт Эта функция позволяет установить стирку в любое время с отсрочкой до 24 часов. Например, вы можете заложить белье утром перед тем, как идти на работу, и установить время, чтобы стирка закончилась, когда вы вернетесь домой. В результате вы можете быть уверены, что после окончания цикла белье не останется в барабане слишком долго, а значит, свежо пахнет.</p>]]></description>
+<description_ua><![CDATA[<p>Гігієнічна пара Забезпечте ретельне гігієнічне чищення одягу парою. Це видаляє бруд, що глибоко в'ївся, а також 99,9% бактерій і неактивні алергени кліщів домашнього пилу в одязі та постільній білизні. Цикл Hygienic Steam зводить до мінімуму присутність кліщів, домашнього пилу, котячої та собачої вовни, пилку трав та грибків. Очищення барабана Слідкуйте за гігієнічною чистотою барабана пральної машини. Програма Drum Clean видаляє до 99,9% бактерій, що викликають запах без використання миючих засобів. Пральна машина сама сигналізує про те, що внутрішня частина пральної машини потребує чищення. Супер швидка програма (15 хвилин) Періть слабозабруднену білизну швидко та якісно. Програма швидкого прання дозволяє випрати невелике завантаження лише за 15 хвилин. Отже, коли ви поспішаєте і хочете випрати свій улюблений одяг або хочете уникнути складування великої кількості речей, ви завжди можете насолоджуватися відмінними результатами та економити час. Відкладений старт Ця функція дозволяє встановити прання в будь-який час з відстрочкою до 24 годин. Наприклад, ви можете закласти білизну вранці перед тим, як йти на роботу, і встановити час, щоб прання закінчилося, коли ви повернетеся додому. В результаті ви можете бути впевнені, що після закінчення циклу білизна не залишиться в барабані занадто довго, а значить, свіжо пахне.</p>]]></description_ua>
+<param name="Тип">Пральна машина</param>
+<param name="Колір">Білий</param>
+<param name="Тип управління">Електронне з поворотним перемикачем</param>
+<param name="Ширина">59.5 см</param>
+<param name="Клас енергоспоживання">C</param>
+<param name="Споживання води">43 л</param>
+<param name="Макс. швидкість віджиму">1200 об/хв</param>
+<param name="Максимальне завантаження">6 кг</param>
+<param name="Тип двигуна">Інверторний</param>
+<param name="Тип пральної машини">Автомат</param>
+<param name="Вага">55 кг</param>
+<param name="Висота">85 см</param>
+<param name="Глибина">40 см</param>
+<param name="Гарантія">12 місяців</param>
+</offer>
 <offer id="HT29369" available="true">
 <stock_quantity>3</stock_quantity>
 <price>56188.00</price>
@@ -83001,6 +82730,28 @@
 <param name="Вага">13 кг/36,5 кг</param>
 <param name="Розмір">30 х 97 х 22.5 см/70 х 95.5 х 39.6 см</param>
 <param name="Гарантія">24 місяці</param>
+</offer>
+<offer id="HT29403" available="true">
+<stock_quantity>1</stock_quantity>
+<price>1959.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>80143</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_3013741f-fbe0-11ed-8a51-dc4a3e701323.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000010835_mlynek-i-rozdrabniacz-mmk-06m.jpg</picture>
+<vendor>MPM</vendor>
+<article>MMK-06M</article>
+<name>Кофемолка MPM MMK-06M (MMK-06M)</name>
+<name_ua>Кавомолка MPM MMK-06M (MMK-06M)</name_ua>
+<description><![CDATA[<p>Кофемолка и измельчитель ММК-06М Измельчитель 2 в 1 - это устройство, которое облегчит приготовление утреннего кофе, но не только. Изделие оснащено двумя емкостями - одна для помола кофейных зерен, другая для помола трав, злаков и орехов. Свежемолотые кофейные зерна, крупы и специи Измельчитель ММК-06М оснащен двумя емкостями из нержавеющей стали. Емкость с двумя лезвиями идеально подходит для помола кофейных зерен. Вторая, оснащенная четырьмя лезвиями, идеально подходит для измельчения зерен, орехов или трав. Наслаждайтесь вкусом и ароматом пищевых продуктов. Измельчайте и мелите до получения натурального, полноценного продукта. Устройство также пригодится тем, кто придерживается безглютеновой диеты и готовит муку самостоятельно, например, из спельты. Функциональный и безопасный Прибор имеет двигатель мощностью 200 Вт, емкость каждой емкости 70 грамм. Измельчитель ММК-06М имеет функцию безопасности - не начнет работать без верхней крышки. Место для сматывания шнура питания и возможность пульсирующего измельчения делают пользование еще удобнее, а само устройство практичным. Особенности корпус из нержавеющей стали способность к пульсирующему (ударному) измельчению прозрачная крышка место для сматывания сетевого кабеля защищено от запуска без крышки резиновые нескользящие ножки.</p>]]></description>
+<description_ua><![CDATA[<p>Кавомолка і подрібнювач ММК-06М Подрібнювач 2 в 1 - це пристрій, який полегшить приготування ранкової кави, але не тільки. Виріб оснащений двома ємностями - одна для помелу кавових зерен, інша для помелу трав, злаків і горіхів. Свіжозмелені кавові зерна, крупи та спеції Подрібнювач ММК-06М оснащений двома ємностями з нержавіючої сталі. Ємність з двома лезами ідеально підходить для помелу кавових зерен. Другий, оснащений чотирма лезами, ідеально підходить для подрібнення зерен, горіхів або трав. Насолоджуйтесь смаком і ароматом харчових продуктів. Подрібнюйте і меліть до отримання натурального, повноцінного продукту. Пристрій також стане в нагоді тим, хто дотримується безглютенової дієти і готує борошно самостійно, наприклад, зі спельти. Функціональний і безпечний Прилад має двигун потужністю 200 Вт, ємність кожної ємності 70 грам. Подрібнювач ММК-06М має функцію безпеки - не почне працювати без верхньої кришки. Місце для змотування шнура живлення та можливість пульсуючого подрібнення робить користування ще зручнішим, а сам пристрій практичним. Особливості корпус з нержавіючої сталі здатність до пульсуючого (ударного) подрібнення прозора кришка місце для змотування мережевого кабелю захищено від запуску без кришки гумові нековзкі ніжки.</p>]]></description_ua>
+<param name="Тип">Кавомолка</param>
+<param name="Колір">Сріблястий</param>
+<param name="Споживана потужність">200 Вт</param>
+<param name="Тип управління">Механічне</param>
+<param name="Матеріал корпусу">Нержавіюча сталь</param>
+<param name="Місткість контейнера для зерен">70 г</param>
+<param name="Вага">1.08 кг</param>
+<param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT29408" available="true">
 <stock_quantity>2</stock_quantity>
@@ -83380,37 +83131,6 @@
 <param name="Час роботи на одному заряді">24 дні</param>
 <param name="Вага">100 г</param>
 <param name="Розмір">15 х 3 х 3 см</param>
-<param name="Гарантія">24 місяці</param>
-</offer>
-<offer id="HT29699" available="true">
-<stock_quantity>2</stock_quantity>
-<price>11994.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80122</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000011132_7116285_5.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000011132_7116285_6%281%29.jpg</picture>
-<vendor>CASTLE</vendor>
-<article>CG-50B</article>
-<name>Плита газовая CASTLE CG-50B (CG-50B)</name>
-<name_ua>Плита газова CASTLE CG-50B (CG-50B)</name_ua>
-<description><![CDATA[<p>Плита газовая Castle CG-50B - это компактная и эффективная кухонная плита, которая предназначена для приготовления пищи с помощью газового источника. Она производится компанией Castle, которая известна своим качеством и надежностью бытовой техники. Газовые конфорки: Плита оснащена газовыми конфорками, которые позволяют готовить на разных уровнях температуры. Конфорки имеют регуляторы мощности, которые позволяют вам точно настроить огонь под каждой конфоркой, чтобы достичь оптимальных результатов приготовления. Газовая духовка: Плита имеет встроенную газовую духовку, которая позволяет приготовить разнообразные блюда. Духовка оснащена регулятором температуры, который помогает контролировать тепловой режим приготовления. Также духовка имеет двойное стекло в дверце, которое позволяет видеть процесс готовки без необходимости открывать ее и терять тепло. Эргономичный дизайн: Плита Castle CG-50B имеет стильный и компактный дизайн, который легко впишется в любую кухню. Она изготовлена из высококачественных материалов, таких как нержавеющая сталь, что обеспечивает долговечность и устойчивость плиты, а также простоту очистки. Удобство в эксплуатации: Плита имеет простую и удобную систему зажигания, которая позволяет легко и быстро зажечь газовые конфорки. Кроме того, она имеет регуляторы для контроля нужной температуры. Безопасность: Плита Castle CG-50B оборудована системой безопасности, включая защиту от перелива и автоматическое выключение газа в случае угасания пламени. Это обеспечивает безопасность во время пользования плитой. В целом плита газовая Castle CG-50B является надежным и функциональным прибором, который обеспечивает удобство, эффективность и безопасность во время приготовления пищи на газовом источнике.</p>]]></description>
-<description_ua><![CDATA[<p>Плита газова Castle CG-50B - це компактна та ефективна кухонна плита, яка призначена для приготування їжі за допомогою газового джерела. Вона виробляється компанією Castle, яка відома своєю якістю та надійністю побутової техніки. Газові конфорки: Плита оснащена газовими конфорками, що дозволяють готувати на різних рівнях температури. Конфорки мають регулятори потужності, які дозволяють вам точно налаштувати вогонь під кожною конфоркою, щоб досягти оптимальних результатів приготування. Газова духовка: Плита має вбудовану газову духовку, яка дозволяє приготувати різноманітні страви. Духовка оснащена регулятором температури, який допомагає контролювати тепловий режим приготування. Також, духовка має подвійне скло у дверцятах, що дозволяє бачити процес готування без необхідності відчиняти їх і втрачати тепло. Ергономічний дизайн: Плита Castle CG-50B має стильний та компактний дизайн, який легко впишеться в будь-яку кухню. Вона виготовлена з високоякісних матеріалів, таких як нержавіюча сталь, що забезпечує довговічність та стійкість плити, а також простоту очищення. Зручність в експлуатації: Плита має просту і зручну систему запалювання, що дозволяє легко і швидко запалити газові конфорки. Крім того, вона має регулятори для контролю потрібної температури. Безпека: Плита Castle CG-50B обладнана системою безпеки, включаючи захист від переливання і автоматичне вимикання газу в разі згасання полум'я. Це забезпечує безпеку під час користування плитою. Загалом, плита газова Castle CG-50B є надійним і функціональним приладом, який забезпечує зручність, ефективність та безпеку під час приготування їжі на газовому джерелі.</p>]]></description_ua>
-<param name="Тип">Плита газова</param>
-<param name="Колір">Сірий</param>
-<param name="Об`єм">54 л</param>
-<param name="Тип управління">Механічне</param>
-<param name="Ширина">50 см</param>
-<param name="Тип духової шафи">Газова</param>
-<param name="Клас енергоспоживання">А</param>
-<param name="Тип варильної панелі">Газова</param>
-<param name="Газ-контроль конфорок">Так</param>
-<param name="Електропідпал">В ручці</param>
-<param name="Гриль">Ні</param>
-<param name="Кількість конфорок">4</param>
-<param name="Матеріал решіток">Емальована сталь</param>
-<param name="Вага">30,9 кг</param>
-<param name="Висота">86.5 см</param>
-<param name="Глибина">60 см</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT29706" available="true">
@@ -83878,7 +83598,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT29985" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>1714.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80180</categoryId>
@@ -84230,7 +83950,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT30209" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>14182.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80122</categoryId>
@@ -84603,7 +84323,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT30427" available="true">
-<stock_quantity>8</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>795.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -84818,7 +84538,7 @@
 <param name="Призначення">Для пилососа</param>
 </offer>
 <offer id="HT30474" available="true">
-<stock_quantity>50</stock_quantity>
+<stock_quantity>49</stock_quantity>
 <price>312.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4626138</categoryId>
@@ -84860,7 +84580,7 @@
 <param name="Матеріал корпусу">Папір</param>
 </offer>
 <offer id="HT30477" available="true">
-<stock_quantity>20</stock_quantity>
+<stock_quantity>18</stock_quantity>
 <price>312.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4626138</categoryId>
@@ -85615,7 +85335,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT30652" available="true">
-<stock_quantity>9</stock_quantity>
+<stock_quantity>8</stock_quantity>
 <price>682.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -86236,37 +85956,8 @@
 <param name="Об&apos;єм чайника">1,8 л</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
-<offer id="HT30913" available="true">
-<stock_quantity>4</stock_quantity>
-<price>781.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80145</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000012349__toster-rotex-rtm121-b.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000012349_RTM121-B-2.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000012349_RTM121-B-3.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000012349_RTM121-B-4.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000012349_RTM121-B-5.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000012349_RTM121-B-6.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/7_000012349_RTM121-B-7.jpg</picture>
-<vendor>Rotex</vendor>
-<article>RTM121-B</article>
-<name>Тостер Rotex RTM121-B (RTM121-B)</name>
-<name_ua>Тостер Rotex RTM121-B (RTM121-B)</name_ua>
-<description><![CDATA[<p>Благодаря тостеру Rotex RTM121-B приготовление вкусных тостов становится чистым удовольствием. С его двумя отделениями вы можете быстро и легко подготовить два тоста и выбрать один из семи уровней обжаривания. С мощностью 750 Вт тостер становится вашим надежным помощником в приготовлении завтраков. Семиступенчатая регулировка обжаривания позволяет вам выбрать желаемую степень золотистости ваших тостов, от слегка поджаренных до глубоко обжаренных. При необходимости вы можете прервать процесс приготовления, а съемный поддон для сбора крошек обеспечит легкую очистку тостера. Элегантный черный дизайн тостера, изготовленного из качественного пластика, добавит стиля вашей кухне. Удобное и практичное решение для тех, кто ценит вкусный и быстрый завтрак.</p>]]></description>
-<description_ua><![CDATA[<p>Завдяки тостеру Rotex RTM121-B приготування смачних тостів стає чистим задоволенням. З його двома відділеннями ви можете швидко та легко підготувати два тости та вибрати один із семи рівнів обсмажування. З потужністю 750 Вт тостер стає вашим надійним помічником у приготуванні сніданків. Семиступінчасте регулювання обсмажування дозволяє вам вибрати бажаний ступінь золотистості ваших тостів, від легко засмажених до глибоко обсмажених. При необхідності ви можете перервати процес приготування, а знімний піддон для збору крихт забезпечить легке очищення тостера. Елегантний чорний дизайн тостера, виготовленого з якісного пластику, додасть стилю вашій кухні. Зручне та практичне рішення для тих, хто цінує смачний та швидкий сніданок.</p>]]></description_ua>
-<param name="Тип">Тостер</param>
-<param name="Колір">Чорний</param>
-<param name="Призначення">Побутове</param>
-<param name="Споживана потужність">750 Вт</param>
-<param name="Тип управління">Механічне</param>
-<param name="Номінальна напруга">220-240 В</param>
-<param name="Матеріал корпусу">Пластик</param>
-<param name="Кількість порцій за одне завантаження">2</param>
-<param name="Кількість температурних режимів">7</param>
-<param name="Гарантія">12 місяців</param>
-</offer>
 <offer id="HT30914" available="true">
-<stock_quantity>8</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>702.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -86517,7 +86208,7 @@
 <param name="Джерело живлення">Батарейки</param>
 </offer>
 <offer id="HT31158" available="true">
-<stock_quantity>16</stock_quantity>
+<stock_quantity>15</stock_quantity>
 <price>22375.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -87340,7 +87031,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT31659" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>1251.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80161</categoryId>
@@ -87400,7 +87091,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT31688" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>53100.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80125</categoryId>
@@ -87548,7 +87239,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT31803" available="true">
-<stock_quantity>24</stock_quantity>
+<stock_quantity>23</stock_quantity>
 <price>437.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -87769,65 +87460,6 @@
 <param name="Тип управління">Електронне</param>
 <param name="Номінальна напруга">220-240 В</param>
 <param name="Матеріал корпусу">Нержавіюча сталь</param>
-<param name="Нагрівальний елемент">Дисковий</param>
-<param name="Об&apos;єм чайника">1,7 л</param>
-<param name="Гарантія">12 місяців</param>
-</offer>
-<offer id="HT31927" available="true">
-<stock_quantity>5</stock_quantity>
-<price>1106.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80160</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000013365_RKT85-GS%20Smart.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000013365_RKT85-GS-Smart-3.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000013365_RKT85-GS-Smart-4.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000013365_RKT85-GS-Smart-5.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000013365_RKT85-GS-Smart-6.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/7_000013365_RKT85-GS-Smart-7.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/8_000013365_RKT85-GS-Smart-9.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/9_000013365_RKT85-GS-Smart-10.jpg</picture>
-<vendor>Rotex</vendor>
-<article>RKT85-GS Smart</article>
-<name>Чайник Rotex RKT85-GS Smart (RKT85-GS Smart)</name>
-<name_ua>Чайник Rotex RKT85-GS Smart (RKT85-GS Smart)</name_ua>
-<description><![CDATA[<p>Чайник Rotex RKT85-GS Smart отличается современным дизайном со стеклянным корпусом и подсветкой, что создает эстетичный вид. Он работает от сети с напряжением 220-240В и частотой 50Гц, с мощностью 2200Вт, что обеспечивает быстрый нагрев воды. Вместимость чайника составляет 1,7 литра, что идеально подходит для приготовления больших объемов напитка. Этот чайник оснащен электронным управлением и работает с помощью двух кнопок, что обеспечивает простое и точное управление. Он имеет возможность регулировки температуры воды на уровнях 40, 70, 80 и 90 градусов, что позволяет вам выбрать оптимальную температуру для вашего напитка. Цветные индикаторы температуры воды на чайнике обеспечивают визуальный контроль процесса нагрева. Функция поддержания температуры воды позволяет долгое время сохранять готовую воду при заданной температуре. Чайник оборудован закрытым нагревательным элементом из нержавеющей стали, что обеспечивает безопасность использования. Он автоматически выключается при закипании воды, что позволяет избежать перегрева и экономит электроэнергию. Поворотная база на 360° обеспечивает удобное размещение чайника на подставке. В чайнике предусмотрен съемный фильтр для задержки осадка и защита от протекания. Шкала уровня воды позволяет точно измерить количество воды в чайнике. LED подсветка индикаторов состояния добавляет современный акцент его внешнему виду. Корпус чайника выполнен из термостойкого стекла, а пластиковые элементы имеют черный цвет, что делает его стильным и универсальным в использовании.</p>]]></description>
-<description_ua><![CDATA[<p>Чайник Rotex RKT85-GS Smart відзначається сучасним дизайном зі скляним корпусом та підсвіткою, що створює естетичний вигляд. Він працює від мережі з напругою 220-240В та частотою 50Гц, з потужністю 2200Вт, що забезпечує швидке нагрівання води. Вміст чайника становить 1,7 літра, що ідеально підходить для готування великих обсягів напою. Цей чайник оснащений електронним управлінням і працює за допомогою двох кнопок, що забезпечує просте та точне керування. Він має можливість регулювання температури води на рівнях 40, 70, 80 і 90 градусів, що дозволяє вам вибрати оптимальну температуру для вашого напою. Кольорові індикатори температури води на чайнику забезпечують візуальний контроль інформації про процес нагрівання. Функція підтримки температури води дозволяє тривалий час зберігати готову воду при заданій температурі. Чайник обладнаний закритим нагрівальним елементом з нержавіючої сталі, що забезпечує безпеку використання. Він автоматично вимикається при закипанні води, що дозволяє уникнути перегріву та економить електроенергію. Поворотна база на 360° забезпечує зручне розміщення чайника на підставці. В чайнику передбачений знімний фільтр для утримання осаду та захист від протікання. Шкала рівня води дозволяє точно виміряти кількість води у чайнику. LED підсвітка індикаторів стану додає сучасний акцент до його зовнішнього вигляду. Корпус чайника виконаний з термостійкого скла, а пластикові елементи мають чорний колір, що робить його стильним і універсальним в використанні.</p>]]></description_ua>
-<param name="Тип">Чайник</param>
-<param name="Колір">Чорний з сріблястим</param>
-<param name="Призначення">Побутове</param>
-<param name="Споживана потужність">2200 Вт</param>
-<param name="Тип управління">Електронне</param>
-<param name="Номінальна напруга">220-240 В</param>
-<param name="Матеріал корпусу">Скло</param>
-<param name="Нагрівальний елемент">Дисковий</param>
-<param name="Об&apos;єм чайника">1,7 л</param>
-<param name="Гарантія">12 місяців</param>
-</offer>
-<offer id="HT31928" available="true">
-<stock_quantity>8</stock_quantity>
-<price>1258.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80160</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000013363_RKT86-GB-Smart-2.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000013363_RKT86-GB-Smart-3.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000013363_RKT86-GB-Smart-4.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000013363_RKT86-GB-Smart-5.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000013363_RKT86-GB-Smart-7.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/7_000013363_RKT86-GB-Smart-8.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/8_000013363_RKT86-GB-Smart-9.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/9_000013363_RKT86-GB-Smart-10.jpg</picture>
-<vendor>Rotex</vendor>
-<article>RKT86-GB Smart</article>
-<name>Чайник Rotex RKT86-GB Smart (RKT86-GB Smart)</name>
-<name_ua>Чайник Rotex RKT86-GB Smart (RKT86-GB Smart)</name_ua>
-<description><![CDATA[<p>Электрочайник Rotex RKT86-GB Smart — это современное устройство, которое сочетает в себе элегантный дизайн и высокую функциональность. Он работает при напряжении 220-240 В и имеет мощность 2200 Вт, что обеспечивает быстрое и эффективное кипячение воды. С емкостью 1,7 л этот электрочайник подходит для приготовления чая или кофе для нескольких человек одновременно. Одной из ключевых особенностей Rotex RKT86-GB является сенсорное управление, которое обеспечивает удобство в использовании. LCD дисплей дает визуальную информацию о выбранной температуре и состоянии работы устройства. Чайник предлагает 13 уровней регулировки температуры воды от 40 до 100 градусов, что позволяет точно подобрать необходимый температурный режим для разных напитков. Устройство поддерживает функцию поддержания температуры воды, которая позволяет сохранять воду теплой в течение определенного времени. Кроме того, закрытый нагревательный элемент из нержавеющей стали обеспечивает надежность и долговечность эксплуатации, а также легкость в уходе. Rotex RKT86-GB оснащен рядом систем безопасности, включая автоматическое отключение при закипании и при отсутствии воды, а также защиту от перегрева. Это делает его надежным помощником на кухне. Поворотная база на 360° позволяет с легкостью устанавливать чайник в любом положении, а съемный фильтр от накипи обеспечивает чистоту воды. Корпус чайника выполнен из термостойкого стекла, покрытого пищевым пластиком (Cool-Touch), что не только выглядит стильно, но и гарантирует безопасность во время использования. Черный цвет добавляет элегантности и современного вида. Благодаря своим функциональным возможностям, элегантному дизайну и высокой безопасности электрочайник Rotex RKT86-GB Smart станет незаменимым помощником на вашей кухне.</p>]]></description>
-<description_ua><![CDATA[<p>Електрочайник Rotex RKT86-GB Smart — це сучасний пристрій, який поєднує в собі елегантний дизайн і високу функціональність. Він працює при напрузі 220-240 В та має потужність 2200 Вт, що забезпечує швидке і ефективне кип’ятіння води. З ємністю 1,7 л, цей електрочайник підходить для приготування чаю або кави для кількох осіб одночасно. Однією з ключових особливостей Rotex RKT86-GB є сенсорне управління, що забезпечує зручність у використанні. LCD дисплей надає візуальну інформацію про обрану температуру та стан роботи пристрою. Чайник пропонує 13 рівнів регулювання температури води від 40 до 100 градусів, що дозволяє точно підібрати необхідний температурний режим для різних напоїв. Пристрій підтримує функцію підтримування температури води, що дозволяє зберігати воду теплою протягом певного часу. Крім того, закритий нагрівальний елемент з нержавіючої сталі забезпечує надійність і довговічність експлуатації, а також легкість у догляді. Rotex RKT86-GB оснащений рядом систем безпеки, включаючи автоматичне відключення при закипанні та при відсутності води, а також захист від перегріву. Це робить його надійним помічником на кухні. Поворотна база на 360° дозволяє з легкістю встановлювати чайник в будь-якому положенні, а знімний фільтр від накипу забезпечує чистоту води. Корпус чайника виконаний з термостійкого скла, покритого харчовим пластиком (Cool-Touch), що не лише виглядає стильно, але й гарантує безпеку під час використання. Чорний колір додає елегантності та сучасного вигляду. Завдяки своїм функціональним можливостям, елегантному дизайну та високій безпеці, електрочайник Rotex RKT86-GB Smart стане незамінним помічником на вашій кухні.</p>]]></description_ua>
-<param name="Тип">Чайник</param>
-<param name="Колір">Чорний</param>
-<param name="Споживана потужність">2200 Вт</param>
-<param name="Тип управління">Сенсорне</param>
-<param name="Номінальна напруга">220-240 В</param>
-<param name="Матеріал корпусу">Скло + пластик</param>
 <param name="Нагрівальний елемент">Дисковий</param>
 <param name="Об&apos;єм чайника">1,7 л</param>
 <param name="Гарантія">12 місяців</param>
@@ -88882,7 +88514,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT32132" available="true">
-<stock_quantity>10</stock_quantity>
+<stock_quantity>9</stock_quantity>
 <price>530.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81232</categoryId>
@@ -88906,37 +88538,8 @@
 <param name="Розмір">4 х 27 х 24 см</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
-<offer id="HT32134" available="true">
-<stock_quantity>1</stock_quantity>
-<price>1734.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80180</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000013571_FA-5305-3.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000013571_FA-5305-3.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000013571_FA-5305-3.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000013571_FA-5305-3.jpg</picture>
-<vendor>FIRST</vendor>
-<article>FA-5305-3</article>
-<name>Вафельница FIRST Austria FA-5305-3 (FA-5305-3)</name>
-<name_ua>Вафельниця FIRST Austria FA-5305-3 (FA-5305-3)</name_ua>
-<description><![CDATA[<p>Вафельница First FA-5305-3 станет незаменимым помощником на вашей кухне, помогая легко и быстро приготовить вкусные и ароматные вафли. Благодаря мощности 1100 Вт эта вафельница обеспечивает равномерное распределение тепла, что гарантирует отличный результат каждый раз. Вы сможете наслаждаться вкусными вафлями с разнообразными начинками на завтрак, а также использовать их как отличный перекус для детей или как основу для создания изысканных десертов. Модель FA-5305-3 отличается стильным и лаконичным дизайном, который подойдёт к любому интерьеру кухни. Её компактные размеры позволяют легко разместить вафельницу на рабочей поверхности, а также хранить в вертикальном положении, что экономит пространство на вашей кухне. Вафельница оснащена антипригарным покрытием на металлических пластинах, которое предотвращает прилипание и упрощает процесс очистки после использования. Дополнительные удобства включают термостат, который позволяет точно регулировать температуру выпекания, а также индикаторы нагрева и готовности, которые упростят приготовление вафель и помогут избежать подгорания. Ручка вафельницы не нагревается, что обеспечивает безопасность при использовании и снижает риск ожогов. First FA-5305-3 — это не только эффективный, но и эстетически привлекательный прибор, который добавит комфорта и радости в вашу кухонную рутину.</p>]]></description>
-<description_ua><![CDATA[<p>Вафельниця First FA-5305-3 стане незамінним помічником на вашій кухні, допомагаючи легко та швидко приготувати смачні та ароматні вафлі. Завдяки потужності 1100 Вт, ця вафельниця забезпечує рівномірний розподіл тепла, що гарантує відмінний результат кожного разу. Ви зможете насолоджуватися смачними вафлями з різноманітними начинками для сніданку, а також використовувати їх як чудовий перекус для дітей або як основу для створення витончених десертів. Модель FA-5305-3 відрізняється стильним і лаконічним дизайном, що підійде до будь-якого інтер'єру кухні. Її компактні розміри дозволяють легко розмістити вафельницю на робочій поверхні, а також зберігати в вертикальному положенні, що економить простір у вашій кухні. Вафельниця оснащена антипригарним покриттям на металевих пластинах, що запобігає прилипанням і спрощує процес очищення після використання. Додаткові зручності включають термостат, який дозволяє точно регулювати температуру випікання, а також індикатори нагріву та готовності, що спростять приготування вафель і допоможуть уникнути підгоряння. Ручка вафельниці не нагрівається, що забезпечує безпеку при використанні та знижує ризик опіків. First FA-5305-3 — це не лише ефективний, але й естетично привабливий прилад, який додасть комфорту та радості у вашу кухонну рутину.</p>]]></description_ua>
-<param name="Тип">Вафельниця</param>
-<param name="Колір">Сріблястий</param>
-<param name="Призначення">Побутове</param>
-<param name="Споживана потужність">1100 Вт</param>
-<param name="Пластини для приготування">Товстих вафель</param>
-<param name="Покриття пластин">Антипригарне</param>
-<param name="Тип пристрою">Вафельниця</param>
-<param name="Кількість відділень">4</param>
-<param name="Керування">Поворотний перемикач</param>
-<param name="Матеріал корпусу">Пластик + метал</param>
-<param name="Вага">1,8 кг</param>
-<param name="Розмір">11 х 33 х 23 см</param>
-<param name="Гарантія">12 місяців</param>
-</offer>
 <offer id="HT32135" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>1066.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80180</categoryId>
@@ -92648,7 +92251,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT33386" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>1781.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81089</categoryId>
@@ -93035,7 +92638,7 @@
 <param name="Висота">12 см</param>
 </offer>
 <offer id="HT33508" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>603.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4626670</categoryId>
@@ -93930,7 +93533,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT33737" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>861.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -94796,7 +94399,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT34035" available="true">
-<stock_quantity>18</stock_quantity>
+<stock_quantity>17</stock_quantity>
 <price>576.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4672863</categoryId>
@@ -95239,33 +94842,6 @@
 <description_ua><![CDATA[<p>Вакуумний пакувальник Mesko MS 4492 легко захистить вашу їжу та подовже термін її зберігання. Вакуумний пакувальник Mesko MS 4492 має дві функції - забезпечує вакуумне пакування, завдяки видаленню повітря з поліетиленового пакета і дозволяє зварювати краї пакета і герметично закривати його. Ви можете використовувати обидві ці функції одну за одною або просто щільно закрити пакет. Рекомендовано використовувати пакети шириною не більше 28 см.</p>]]></description_ua>
 <param name="Тип">Вакууматор</param>
 <param name="Потужність">100 Вт</param>
-<param name="Гарантія">24 місяці</param>
-</offer>
-<offer id="HT34105" available="true">
-<stock_quantity>1</stock_quantity>
-<price>11469.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80122</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000155582.jpg</picture>
-<vendor>CASTLE</vendor>
-<article>CG-50W</article>
-<name>Плита газовая CASTLE CG-50W (CG-50W)</name>
-<name_ua>Плита газова CASTLE CG-50W (CG-50W)</name_ua>
-<description><![CDATA[<p>Castle CPG-50W - это газовая плита с электрической духовкой от производителя Castle. Плита оснащена четырьмя газовыми конфорками, каждая из которых имеет отдельный регулятор мощности, а также пилотный запал. Духовка имеет объем 58 литров и работает от сети переменного тока 220 В. Плита выполнена в белом цвете из нержавеющей стали. Плита оснащена системой защиты от утечки газа, что обеспечивает безопасность во время эксплуатации. Castle CPG-50W имеет габариты 85 х 50 х 60 см (Вх Шх Г) и весит около 30 кг. Эта плита станет отличным выбором для кухонь небольших квартир и домов, где важно сэкономить место и не переплачивать за лишние функции.</p>]]></description>
-<description_ua><![CDATA[<p>Castle CPG-50W - це газова плита з електричною духовкою від виробника Castle. Плита оснащена чотирма газовими конфорками, кожна з яких має окремий регулятор потужності, а також пілотний запал. Духовка має об'єм 58 літрів і працює від мережі змінного струму 220 В. Плита виконана у білому кольорі з нержавіючої сталі. Плита оснащена системою захисту від витоку газу, що забезпечує безпеку під час експлуатації. Castle CPG-50W має габарити 85 х 50 х 60 см (Вх Шх Г) і важить близько 30 кг. Ця плита стане чудовим вибором для кухонь невеликих квартир та будинків, де важливо зекономити місце та не переплачувати за зайві функції.</p>]]></description_ua>
-<param name="Тип">Плита газова</param>
-<param name="Колір">Білий</param>
-<param name="Призначення">Побутове</param>
-<param name="Тип управління">Механічне</param>
-<param name="Ширина">50 см</param>
-<param name="Об&apos;єм духовки">54 л</param>
-<param name="Тип духової шафи">Газова</param>
-<param name="Тип варильної панелі">Газова</param>
-<param name="Електропідпал">Так</param>
-<param name="Кількість конфорок">4</param>
-<param name="Вага">31 кг</param>
-<param name="Висота">86.5 см</param>
-<param name="Глибина">60 см</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT34107" available="true">
@@ -95881,7 +95457,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT34239" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>3680.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81089</categoryId>
@@ -96444,7 +96020,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT34340" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>3944.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>112986</categoryId>
@@ -96473,26 +96049,6 @@
 <param name="Потужність">900 Вт</param>
 <param name="Розмір">31 х 29 х 29 см</param>
 <param name="Гарантія">24 місяці</param>
-</offer>
-<offer id="HT34341" available="true">
-<stock_quantity>8</stock_quantity>
-<price>728.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80160</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000158133.jpg</picture>
-<vendor>Rotex</vendor>
-<article>RKT94-S Prima Glass</article>
-<name>Чайник Rotex RKT94-S Prima Glass (RKT94-S Prima Glass)</name>
-<name_ua>Чайник Rotex RKT94-S Prima Glass (RKT94-S Prima Glass)</name_ua>
-<description><![CDATA[<p>Мощность 1500Вт, Емкость 1,8 л. Закрытый нагревательный элемент из нержавеющей стали, защита от перегрева, автоотключение при отсутствии воды, автоотключение при закипании, поворотная база 360°, шкала уровня воды внутри, фильтр от накипи, корпус стекло, покрытое нержавеющей сталью. LED подсветка. Гарантия - 1 год.</p>]]></description>
-<description_ua><![CDATA[<p>Потужність 1500Вт, Ємність 1,8 л. Закритий нагрівальний елемент з нержавіючої сталі, захист від перегріву, автовідключення при відсутності води, автовідключення при закипанні, поворотна база 360°, шкала рівня води всередині, фільтр від накипу, корпус скло, покрите нержавіючою сталлю. LED підсвітка. Гарантія - 1 рік.</p>]]></description_ua>
-<param name="Тип">Чайник</param>
-<param name="Колір">Нержавіюча сталь</param>
-<param name="Об`єм">1,8 л</param>
-<param name="Матеріал корпусу">Скло + метал</param>
-<param name="Особливості">Підсвітка</param>
-<param name="Потужність">1500 Вт</param>
-<param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT34343" available="true">
 <stock_quantity>2</stock_quantity>
@@ -97157,7 +96713,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT34606" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>15988.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80122</categoryId>
@@ -97487,7 +97043,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT34694" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>2178.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81667</categoryId>
@@ -97593,30 +97149,6 @@
 <param name="Особливості">Спінювач молока</param>
 <param name="Потужність">1500 Вт</param>
 <param name="Гарантія">24 місяці</param>
-</offer>
-<offer id="HT34737" available="true">
-<stock_quantity>1</stock_quantity>
-<price>7075.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80140</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000162341.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000162342.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000162343.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000162344.jpg</picture>
-<vendor>Whirlpool</vendor>
-<article>AKR750GK</article>
-<name>Вытяжка Whirlpool AKR750GK (AKR750GK)</name>
-<name_ua>Витяжка Whirlpool AKR750GK (AKR750GK)</name_ua>
-<description><![CDATA[<p>Вытяжка Whirlpool AKR750GK — это стильное и эффективное решение для современной кухни, которое сочетает высокую производительность с элегантным дизайном.</p><ul><li>Благодаря стеклянной панели черного цвета вытяжка отлично дополнит интерьер и обеспечит чистый воздух во время приготовления пищи.</li><li>Модель Whirlpool AKR750GK оснащена мощным двигателем, который эффективно удаляет пар, запахи и жир, поддерживая приятную атмосферу на кухне.</li></ul><ul><li>Предусмотрено несколько скоростных режимов, которые позволяют регулировать интенсивность работы в соответствии с вашими потребностями.</li><li>Благодаря светодиодному освещению рабочая зона под вытяжкой хорошо освещена, а металлические фильтры легко снимаются и моются, обеспечивая простое обслуживание.</li></ul><ul><li>Возможно использование как в режиме отвода воздуха, так и в режиме рециркуляции (с угольным фильтром).</li><li>Основные преимущества: Современный дизайн со стеклянной панелью; Высокая производительность и несколько скоростей; Тихая работа; LED-подсветка; Простая очистка фильтров; Возможность рециркуляции воздуха.</li><li>Whirlpool AKR750GK — надежная вытяжка, которая сочетает функциональность, эстетику и комфорт в пользовании.</li></ul>]]></description>
-<description_ua><![CDATA[<p>Витяжка Whirlpool AKR750GK — це стильне та ефективне рішення для сучасної кухні, яке поєднує високу продуктивність із елегантним дизайном.</p><ul><li>Завдяки скляній панелі чорного кольору витяжка чудово доповнить інтер’єр і забезпечить чисте повітря під час приготування їжі.</li><li>Модель Whirlpool AKR750GK оснащена потужним двигуном, який ефективно видаляє пару, запахи та жир, підтримуючи приємну атмосферу на кухні.</li></ul><ul><li>Передбачено декілька швидкісних режимів, що дозволяє регулювати інтенсивність роботи відповідно до ваших потреб.</li><li>Завдяки світлодіодному освітленню робоча зона під витяжкою добре освітлена, а металеві фільтри легко знімаються та миються, забезпечуючи просте обслуговування.</li></ul><ul><li>Можливе використання як у режимі відведення повітря, так і в режимі рециркуляції (з вугільним фільтром).</li><li>Основні переваги: Сучасний дизайн зі скляною панеллю; Висока продуктивність та кілька швидкостей; Тиха робота; LED-підсвічування; Просте очищення фільтрів; Можливість рециркуляції повітря.</li><li>Whirlpool AKR750GK — надійна витяжка, що поєднує функціональність, естетику та комфорт у користуванні.</li></ul>]]></description_ua>
-<param name="Тип">Витяжка</param>
-<param name="Призначення">Побутове</param>
-<param name="Ширина">60 см</param>
-<param name="Керування">Кнопкове</param>
-<param name="Вага">6 кг</param>
-<param name="Висота">18 см</param>
-<param name="Глибина">32 см</param>
-<param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT34738" available="true">
 <stock_quantity>9</stock_quantity>
@@ -97965,7 +97497,7 @@
 <param name="Призначення">Для пральних машин</param>
 </offer>
 <offer id="HT34841" available="true">
-<stock_quantity>1</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>7057.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80142</categoryId>
@@ -98562,7 +98094,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT34979" available="true">
-<stock_quantity>50</stock_quantity>
+<stock_quantity>49</stock_quantity>
 <price>20688.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -98616,7 +98148,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT34990" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>4090.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80155</categoryId>
@@ -99211,7 +98743,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT35059" available="true">
-<stock_quantity>18</stock_quantity>
+<stock_quantity>17</stock_quantity>
 <price>32550.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80222</categoryId>
@@ -100353,7 +99885,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35240" available="true">
-<stock_quantity>7</stock_quantity>
+<stock_quantity>8</stock_quantity>
 <price>7463.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -100545,7 +100077,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35253" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>12994.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80122</categoryId>
@@ -100575,7 +100107,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35254" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>2310.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81667</categoryId>
@@ -100733,7 +100265,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35275" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>4335.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81089</categoryId>
@@ -100988,7 +100520,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35293" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>4083.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80142</categoryId>
@@ -101363,7 +100895,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35334" available="true">
-<stock_quantity>7</stock_quantity>
+<stock_quantity>6</stock_quantity>
 <price>4335.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81089</categoryId>
@@ -101946,7 +101478,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT35369" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>1714.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80176</categoryId>
@@ -102416,7 +101948,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35397" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>3150.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -102534,7 +102066,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35405" available="true">
-<stock_quantity>9</stock_quantity>
+<stock_quantity>10</stock_quantity>
 <price>894.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80161</categoryId>
@@ -102565,7 +102097,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35406" available="true">
-<stock_quantity>16</stock_quantity>
+<stock_quantity>17</stock_quantity>
 <price>576.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80161</categoryId>
@@ -102678,30 +102210,6 @@
 <param name="Вага">2 кг</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
-<offer id="HT35411" available="true">
-<stock_quantity>1</stock_quantity>
-<price>570.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80153</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000173941.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000173942.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000173943.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000173944.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000173945.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000173946.jpg</picture>
-<vendor>Saturn</vendor>
-<article>ST-FP0079</article>
-<name>Соковыжималка Saturn ST-FP0079 цитрус (ST-FP0079)</name>
-<name_ua>Соковитискач Saturn ST-FP0079 цитрус (ST-FP0079)</name_ua>
-<description><![CDATA[<p>Соковыжималка Saturn St-Fp0079: идеальный выбор для цитрусовых Соковыжималка SATURN ST-FP0079 - это современное устройство, предназначенное для извлечения сока из цитрусовых фруктов.</p><ul><li>Благодаря электрическому питанию и мощному функционалу эта модель обеспечивает максимальную эффективность и удобство в использовании.</li><li>Электрическая соковыжималка SATURN ST-FP0079 оснащена системой "капля-стоп", которая предотвращает протекание сока после процесса отжима.</li></ul><p>Это инновационное решение позволяет сохранить рабочую поверхность чистой и аккуратной.</p><ul><li>Функция реверса способствует более полному отжиму сока, обеспечивая максимальную эффективность при минимальных усилиях.</li><li>Технические характеристики и преимущества С мощностью 40 Вт, соковыжималка SATURN ST-FP0079 демонстрирует отличную производительность, позволяя быстро и легко получить свежий сок.</li></ul><p>Компактные размеры упаковки (220 х 160 х 160 мм) делают её удобной для хранения и транспортировки.</p><ul><li>Эта модель производится в Китае, что гарантирует высокое качество сборки и долговечность устройства.</li><li>Соковыжималка предназначена исключительно для обработки цитрусовых фруктов.</li></ul><p>Это позволяет оптимизировать процесс и достичь лучшего результата.</p><ul><li>Благодаря простоте использования и лёгкости в обслуживании SATURN ST-FP0079 станет незаменимым помощником на вашей кухне.</li><li>Надёжность и гарантия Производитель предоставляет гарантию на 24 месяца, что подтверждает высокое качество и надёжность соковыжималки SATURN ST-FP0079.</li></ul><ul><li>Это позволяет пользователям быть уверенными в долгосрочной эксплуатации устройства без необходимости замены или ремонта.</li><li>Соковыжималка SATURN ST-FP0079 - это сочетание современных технологий, надёжности и простоты использования.</li></ul><p>Она станет отличным выбором для тех, кто ценит свежесть и пользу натуральных соков в повседневной жизни.</p>]]></description>
-<description_ua><![CDATA[<p>Соковитискач Saturn St-Fp0079: ідеальний вибір для цитрусових Соковитискач SATURN ST-FP0079 - це сучасний пристрій, призначений для вилучення соку з цитрусових фруктів.</p><ul><li>Завдяки електричному живленню та потужному функціоналу, ця модель забезпечує максимальну ефективність та зручність у використанні.</li><li>Електричний соковитискач SATURN ST-FP0079 оснащений системою "крапля-стоп", яка запобігає протіканню соку після процесу віджиму.</li></ul><p>Це інноваційне рішення дозволяє зберегти робочу поверхню чистою та акуратною.</p><ul><li>Функція реверсу сприяє більш повному вилученню соку, забезпечуючи максимальну ефективність за мінімальних зусиль.</li><li>Технічні характеристики та переваги З потужністю 40 Вт, соковитискач SATURN ST-FP0079 демонструє відмінну продуктивність, дозволяючи швидко та легко отримати свіжий сік.</li></ul><p>Компактні розміри упаковки (220 х 160 х 160 мм) роблять її зручною для зберігання та транспортування.</p><ul><li>Ця модель виробляється в Китаї, що гарантує високу якість складання та довговічність пристрою.</li><li>Соковитискач призначений виключно для обробки цитрусових фруктів.</li></ul><p>Це дозволяє оптимізувати процес та досягти кращого результату.</p><ul><li>Завдяки простоті використання та легкості в обслуговуванні SATURN ST-FP0079 стане незамінним помічником на вашій кухні.</li><li>Надійність та гарантія Виробник надає гарантію на 24 місяці, що підтверджує високу якість та надійність соковижималки SATURN ST-FP0079.</li></ul><ul><li>Це дозволяє користувачам бути впевненими у довгостроковій експлуатації пристрою без необхідності заміни чи ремонту.</li><li>Соковитискач SATURN ST-FP0079 - це поєднання сучасних технологій, надійності та простоти використання.</li></ul><p>Вона стане чудовим вибором для тих, хто цінує свіжість та користь натуральних соків у повсякденному житті.</p>]]></description_ua>
-<param name="Тип">Соковитискач</param>
-<param name="Колір">Чорний</param>
-<param name="Керування">Механічне</param>
-<param name="Матеріал корпусу">Пластик</param>
-<param name="Потужність">40 Вт</param>
-<param name="Гарантія">24 місяці</param>
-</offer>
 <offer id="HT35412" available="true">
 <stock_quantity>6</stock_quantity>
 <price>2641.00</price>
@@ -102731,7 +102239,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35413" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>1919.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80153</categoryId>
@@ -103564,7 +103072,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35478" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>1377.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81227</categoryId>
@@ -103588,7 +103096,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35479" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>1370.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81227</categoryId>
@@ -103707,7 +103215,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35495" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>596.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81226</categoryId>
@@ -103928,7 +103436,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35540" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>20625.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80122</categoryId>
@@ -106537,7 +106045,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35790" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>4657.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80125</categoryId>
@@ -107258,7 +106766,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35861" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>8188.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80141</categoryId>
@@ -109002,7 +108510,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT36053" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>2654.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80180</categoryId>
@@ -109422,34 +108930,6 @@
 <param name="Тип водонагрівача">Накопичувальний</param>
 <param name="Висота">61 см</param>
 <param name="Глибина">47 см</param>
-<param name="Гарантія">36 місяців</param>
-</offer>
-<offer id="HT36087" available="true">
-<stock_quantity>1</stock_quantity>
-<price>5363.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80131</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185991.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185992.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185993.jpg</picture>
-<vendor>Artel</vendor>
-<article>ARTTT-WH-2.0-80 WHITE</article>
-<name>Водонагреватель Artel ARTTT-WH-2.0-80 WHITE (ARTTT-WH-2.0-80 WHITE)</name>
-<name_ua>Водонагрівач Artel ARTTT-WH-2.0-80 WHITE (ARTTT-WH-2.0-80 WHITE)</name_ua>
-<description><![CDATA[<p>Artel Art Wh-2.0-80 White: надежный бойлер для вашего дома Бойлер ARTEL ART WH-2.0-80 White (РН017295) - это идеальное решение для обеспечения горячей водой вашего дома.</p><ul><li>Благодаря большому объему бака в 80 литров этот бойлер подходит для использования в больших семьях или в помещениях с повышенным потреблением горячей воды.</li><li>Оборудованный мокрым ТЭНом мощностью 2000 Вт, бойлер обеспечивает быстрый нагрев воды до температуры 70 °C.</li></ul><p>Материал бака - сталь с эмалевым покрытием, что гарантирует долговечность и устойчивость к коррозии.</p><ul><li>Установка бойлера осуществляется вертикально, что позволяет экономить место в помещении.</li><li>Характеристики и преимущества Бойлер ARTEL ART WH-2.0-80 White оснащен одним нагревательным элементом и стандартным магниевым анодом, который защищает бак от накипи и продлевает его срок службы.</li></ul><ul><li>Диаметры входного и выходного отверстий составляют 1/2" (13 мм), что обеспечивает удобство подключения к системе водоснабжения.</li><li>Габариты бойлера составляют 83.8 х 43 х 45 см, а вес без воды - 24 кг, что делает его компактным и легким для монтажа.</li></ul><ul><li>Гарантия на устройство составляет 36 месяцев, что подтверждает высокое качество и надежность изделия.</li><li>Эффективность и безопасность Бойлер ARTEL ART WH-2.0-80 White разработан с учетом всех требований безопасности.</li></ul><p>Он обеспечивает стабильную и эффективную работу, благодаря чему у вас всегда будет доступ к горячей воде.</p><ul><li>Стальной бак с эмалевым покрытием не только защищает от коррозии, но и обеспечивает сохранение тепла, что позволяет экономить электроэнергию.</li><li>Магниевый анод дополнительно защищает бойлер от накипи и продлевает его срок службы.</li></ul><ul><li>Благодаря высокой мощности ТЭНа вода нагревается быстро, что является важным фактором для обеспечения комфортного использования.</li><li>Таким образом, бойлер ARTEL ART WH-2.0-80 White - это надежное и эффективное устройство, которое обеспечит ваш дом горячей водой на долгие годы.</li></ul>]]></description>
-<description_ua><![CDATA[<p>Artel Art Wh-2.0-80 White: надійний бойлер для вашого дому Бойлер ARTEL ART WH-2.0-80 White (РН017295) - це ідеальне рішення для забезпечення гарячою водою вашого дому.</p><ul><li>Завдяки великому об'єму баку в 80 літрів, цей бойлер підходить для використання у великих родинах або в приміщеннях з підвищеним споживанням гарячої води.</li><li>Обладнаний мокрим ТЕНом потужністю 2000 Вт, бойлер забезпечує швидке нагрівання води до температури 70 °C.</li></ul><p>Матеріал баку - сталь з емалевим покриттям, що гарантує довговічність та стійкість до корозії.</p><ul><li>Встановлення бойлера здійснюється вертикально, що дозволяє економити місце в приміщенні.</li><li>Характеристики та переваги Бойлер ARTEL ART WH-2.0-80 White оснащений одним нагрівальним елементом та стандартним магнієвим анодом, який захищає бак від накипу та продовжує його термін служби.</li></ul><ul><li>Діаметри вхідного та вихідного отворів становлять 1/2" (13 мм), що забезпечує зручність підключення до системи водопостачання.</li><li>Габарити бойлера складають 83.8 х 43 х 45 см, а вага без води - 24 кг, що робить його компактним та легким для монтажу.</li></ul><ul><li>Гарантія на пристрій становить 36 місяців, що підтверджує високу якість та надійність виробу.</li><li>Ефективність та безпека Бойлер ARTEL ART WH-2.0-80 White розроблений з урахуванням усіх вимог безпеки.</li></ul><p>Він забезпечує стабільну та ефективну роботу, завдяки чому ви завжди матимете доступ до гарячої води.</p><ul><li>Сталевий бак з емалевим покриттям не тільки захищає від корозії, але й забезпечує збереження тепла, що дозволяє економити електроенергію.</li><li>Магнієвий анод додатково захищає бойлер від накипу та подовжує його термін служби.</li></ul><ul><li>Завдяки високій потужності ТЕНу, вода нагрівається швидко, що є важливим фактором для забезпечення комфортного використання.</li><li>Таким чином, бойлер ARTEL ART WH-2.0-80 White - це надійний та ефективний пристрій, який забезпечить ваш дім гарячою водою на довгі роки.</li></ul>]]></description_ua>
-<param name="Тип">Водонагрівач</param>
-<param name="Колір">Білий</param>
-<param name="Ширина">45 см</param>
-<param name="Керування">Механічне</param>
-<param name="Встановлення">Настінний</param>
-<param name="Матеріал корпусу">Метал</param>
-<param name="Кількість ТЕНів">1</param>
-<param name="Об&apos;єм баку">80 л</param>
-<param name="Тип нагрівального елемента">Мокрий ТЕН</param>
-<param name="Тип водонагрівача">Накопичувальний</param>
-<param name="Висота">83.8 см</param>
-<param name="Глибина">43 см</param>
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT36088" available="true">
@@ -110615,6 +110095,32 @@
 <param name="Потужність">2200 Вт</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
+<offer id="HT36207" available="true">
+<stock_quantity>1</stock_quantity>
+<price>4625.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>80225</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/00001888612.jpg</picture>
+<vendor>KUMTEL</vendor>
+<article>C6-40BF BLACK</article>
+<name>Варочная поверхность KUMTEL C6-40BF BLACK (C6-40BF BLACK)</name>
+<name_ua>Варильна поверхня KUMTEL C6-40BF BLACK (C6-40BF BLACK)</name_ua>
+<description><![CDATA[<p>Газовая варочная поверхность Luxell C6-40BF BLACK сочетает классический дизайн и современную практичность, гармонично дополняя интерьер кухни. Рабочая поверхность выполнена из закаленного стекла, которое отличается повышенной прочностью, стойкостью к высоким температурам и легкостью в очистке.</p><ul><li>Благодаря удобным поворотным переключателям можно плавно и точно регулировать интенсивность пламени, обеспечивая комфортное приготовление разнообразных блюд — от быстрого обжаривания до медленного тушения.</li><li>Модель оснащена системой газ-контроля, которая автоматически прекращает подачу газа в случае угасания пламени, повышая безопасность использования.</li></ul><p>Встроенный электроподжиг позволяет быстро зажигать конфорки без дополнительных аксессуаров, делая ежедневное пользование удобнее. Поверхность отличается практичностью, надежностью и простотой ухода, что делает ее оптимальным решением для ежедневного домашнего использования и комфортного приготовления пищи.</p>]]></description>
+<description_ua><![CDATA[<p>Газова варильна поверхня Luxell C6-40BF BLACK поєднує класичний дизайн і сучасну практичність, гармонійно доповнюючи інтер’єр кухні. Робоча поверхня виконана із загартованого скла, яке відрізняється підвищеною міцністю, стійкістю до високих температур і легкістю в очищенні.</p><ul><li>Завдяки зручним поворотним перемикачам можна плавно та точно регулювати інтенсивність полум’я, забезпечуючи комфортне приготування різноманітних страв — від швидкого обсмажування до повільного тушкування.</li><li>Модель оснащена системою газ-контролю, що автоматично припиняє подачу газу у випадку згасання полум’я, підвищуючи безпеку використання.</li></ul><p>Вбудоване електропідпалювання дозволяє швидко запалювати конфорки без додаткових аксесуарів, роблячи щоденне користування зручнішим. Поверхня відзначається практичністю, надійністю та простотою догляду, що робить її оптимальним рішенням для щоденного домашнього використання та комфортного приготування їжі.</p>]]></description_ua>
+<param name="Тип">Варильна поверхня</param>
+<param name="Колір">Чорний</param>
+<param name="Ширина">50 см</param>
+<param name="Керування">Механічне</param>
+<param name="Кількість конфорок / зон нагріву">4</param>
+<param name="Матеріал основи панелі">Загартоване скло</param>
+<param name="Тип варильної панелі">Газова</param>
+<param name="Газ-контроль конфорок">Так</param>
+<param name="Електропідпал">Так</param>
+<param name="Матеріал решіток">Чавун</param>
+<param name="Вага">11,2 кг</param>
+<param name="Глибина">10 см</param>
+<param name="Гарантія">12 місяців</param>
+</offer>
 <offer id="HT36209" available="true">
 <stock_quantity>5</stock_quantity>
 <price>8057.00</price>
@@ -110977,40 +110483,6 @@
 <param name="Глибина">52 см</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
-<offer id="HT36238" available="true">
-<stock_quantity>1</stock_quantity>
-<price>4322.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80162</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000189201.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000189202.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000189203.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000189204.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000189205.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000189206.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000189207.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000189208.jpg</picture>
-<vendor>Gorenje</vendor>
-<article>MO20CE1W5</article>
-<name>Микроволновая печь Gorenje MO20CE1W5 inverter (MO20CE1W5)</name>
-<name_ua>Мікрохвильова піч Gorenje MO20CE1W5 inverter (MO20CE1W5)</name_ua>
-<description><![CDATA[<p>Микроволновая печь Gorenje MO20CE1W5 — практичная отдельностоящая модель для быстрого разогрева, приготовления и размораживания продуктов в повседневном использовании. Объём 20 литров обеспечивает достаточно места для большинства видов посуды, а классический белый корпус гармонично дополняет интерьер кухни.</p><ul><li>Простое механическое управление делает пользование прибором интуитивно понятным и удобным.</li><li>Модель работает с мощностью 700 Вт и поддерживает пять уровней регулировки мощности, что позволяет выбирать оптимальный режим для разных блюд.</li></ul><p>Стандартная технология HVT обеспечивает эффективное распределение микроволн, а функция размораживания по времени помогает быстро подготовить замороженные продукты к дальнейшему приготовлению.</p><ul><li>Таймер с диапазоном до 35 минут позволяет точно устанавливать продолжительность работы, а поворотный стол диаметром 24.5 см способствует равномерному нагреву еды.</li><li>Внутренняя камера с эмалированным покрытием легко очищается, а функция AquaClean с очисткой паром помогает быстро удалять загрязнения без использования агрессивных моющих средств.</li></ul><p>Дверца открывается с помощью кнопки, что обеспечивает комфортное пользование, а система блокировки работы прибора при открытой дверце повышает безопасность эксплуатации.</p><ul><li>Металлический корпус отличается прочностью и долговечностью, а компактные размеры позволяют легко разместить печь даже на небольшой кухне.</li><li>Gorenje MO20CE1W5 станет удачным выбором для дома, квартиры или офиса.</li></ul><p>Она сочетает простое механическое управление, оптимальный набор функций, лёгкий уход и компактные габариты, обеспечивая комфортное ежедневное использование и быстрый разогрев, приготовление или размораживание блюд.</p>]]></description>
-<description_ua><![CDATA[<p>Мікрохвильова піч Gorenje MO20CE1W5 — практична окремостояча модель для швидкого розігрівання, приготування та розморожування продуктів у повсякденному використанні. Об’єм 20 літрів забезпечує достатньо місця для більшості видів посуду, а класичний білий корпус гармонійно доповнює інтер’єр кухні.</p><ul><li>Просте механічне керування робить користування приладом інтуїтивно зрозумілим і зручним.</li><li>Модель працює з потужністю 700 Вт і підтримує п’ять рівнів регулювання потужності, що дозволяє обирати оптимальний режим для різних страв.</li></ul><p>Стандартна технологія HVT забезпечує ефективний розподіл мікрохвиль, а функція розморожування за часом допомагає швидко підготувати заморожені продукти до подальшого приготування.</p><ul><li>Таймер із діапазоном до 35 хвилин дозволяє точно встановлювати тривалість роботи, а поворотний стіл діаметром 24.5 см сприяє рівномірному нагріванню їжі.</li><li>Внутрішня камера з емальованим покриттям легко очищується, а функція AquaClean з очищенням парою допомагає швидко видаляти забруднення без використання агресивних мийних засобів.</li></ul><p>Дверцята відкриваються за допомогою кнопки, що забезпечує комфортне користування, а система блокування роботи приладу при відкритих дверцятах підвищує безпеку експлуатації.</p><ul><li>Металевий корпус відзначається міцністю та довговічністю, а компактні розміри дозволяють легко розмістити піч навіть на невеликій кухні.</li><li>Gorenje MO20CE1W5 стане вдалим вибором для дому, квартири чи офісу.</li></ul><p>Вона поєднує просте механічне керування, оптимальний набір функцій, легкий догляд і компактні габарити, забезпечуючи комфортне щоденне використання та швидке розігрівання, приготування або розморожування страв.</p>]]></description_ua>
-<param name="Тип">Мікрохвильова піч</param>
-<param name="Колір">Білий</param>
-<param name="Об`єм">20 л</param>
-<param name="Ширина">44,6 см</param>
-<param name="Керування">Механічне</param>
-<param name="Кількість рівнів">5</param>
-<param name="Тип НВЧ">Соло (Звичайний)</param>
-<param name="Внутрішнє покриття">Емаль</param>
-<param name="Потужність">700 Вт</param>
-<param name="Діаметр поворотного столу">245 мм</param>
-<param name="Вага">10,1 кг</param>
-<param name="Висота">24.2 см</param>
-<param name="Глибина">35,2 см</param>
-<param name="Гарантія">24 місяці</param>
-</offer>
 <offer id="HT36240" available="true">
 <stock_quantity>3</stock_quantity>
 <price>2111.00</price>
@@ -111187,7 +110659,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT36257" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>9000.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80037</categoryId>
@@ -111643,30 +111115,6 @@
 <param name="Потужність">800 Вт</param>
 <param name="Вага">0.8 кг</param>
 <param name="Гарантія">24 місяці</param>
-</offer>
-<offer id="HT36311" available="true">
-<stock_quantity>5</stock_quantity>
-<price>358.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80148</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000190781.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000190782.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000190784.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000190785.jpg</picture>
-<vendor>Rotex</vendor>
-<article>RSK16-C Milk</article>
-<name>Весы кухонные Rotex RSK16-C Milk (RSK16-C Milk)</name>
-<name_ua>Ваги кухонні Rotex RSK16-C Milk (RSK16-C Milk)</name_ua>
-<description><![CDATA[<p>Кухонные весы ROTEX RSK16-C Milk — это сочетание лаконичного дизайна, удобства и точности, которые делают процесс приготовления блюд ещё комфортнее.</p><ul><li>Благодаря элегантному белому корпусу из закалённого стекла устройство гармонично впишется в любой современный интерьер кухни.</li><li>Весы имеют максимальную нагрузку до 5 кг и обеспечивают высокую точность взвешивания (до 1 грамма), что особенно важно для кулинаров, ценящих точность в рецептуре.</li></ul><ul><li>Сенсорное управление упрощает использование, а интуитивно понятный дисплей с подсветкой гарантирует удобство даже при плохом освещении.</li><li>ROTEX RSK16-C Milk оснащены всеми необходимыми функциями: автоматическое отключение, обнуление тары, индикация перегрузки и слабого заряда батареи, а также возможность выбора единиц измерения — граммы, килограммы, унции и фунты.</li></ul><ul><li>Компактные размеры и вес всего 306 г делают устройство мобильным и удобным в хранении.</li><li>ROTEX RSK16-C Milk — это практичное решение для вашей кухни, которое сочетает в себе стиль, функциональность и точность.</li></ul>]]></description>
-<description_ua><![CDATA[<p>Кухонні ваги ROTEX RSK16-C Milk — це поєднання лаконічного дизайну, зручності та точності, які роблять процес приготування страв ще комфортнішим.</p><ul><li>Завдяки елегантному білому корпусу із загартованого скла пристрій гармонійно впишеться в будь-який сучасний інтер’єр кухні.</li><li>Ваги мають максимальне навантаження до 5 кг і забезпечують високу точність зважування (до 1 грама), що особливо важливо для кулінарів, які цінують точність у рецептурі.</li></ul><ul><li>Сенсорне керування спрощує використання, а інтуїтивно зрозумілий дисплей із підсвіткою гарантує зручність навіть у поганому освітленні.</li><li>ROTEX RSK16-C Milk оснащені усіма необхідними функціями: автоматичне вимкнення, обнулення тари, індикація перевантаження та слабкого заряду батареї, а також можливість вибору одиниць вимірювання — грами, кілограми, унції та фунти.</li></ul><ul><li>Компактні розміри та вага лише 306 г роблять пристрій мобільним і зручним у зберіганні.</li><li>ROTEX RSK16-C Milk — це практичне рішення для вашої кухні, яке поєднує в собі стиль, функціональність і точність.</li></ul>]]></description_ua>
-<param name="Тип">Ваги кухонні</param>
-<param name="Колір">Білий</param>
-<param name="Живлення">Від батарейок</param>
-<param name="Матеріал платформи">Скло</param>
-<param name="Тип ваг">Кухонні</param>
-<param name="Керування">Електронне</param>
-<param name="Максимальний вага, кг">5 кг</param>
-<param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT36312" available="true">
 <stock_quantity>6</stock_quantity>
@@ -114041,38 +113489,6 @@
 <param name="Діаметр">24 см</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
-<offer id="HT36436" available="true">
-<stock_quantity>1</stock_quantity>
-<price>36875.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80124</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000192101.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000192102.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000192103.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000192104.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000192105.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000192107.jpg</picture>
-<vendor>Samsung</vendor>
-<article>WD90DG5G34BBLE</article>
-<name>Стирально-сушильная машина Samsung WD90DG5G34BBLE (WD90DG5G34BBLE)</name>
-<name_ua>Прально-сушильна машина Samsung WD90DG5G34BBLE (WD90DG5G34BBLE)</name_ua>
-<description><![CDATA[<p>Интеллектуальный подход к стирке и чистоте SAMSUNG WD90DG5G34BBLEЕкономит бюджет Класс энергоэффективности А -10%Экономьте на стирке, как бы часто ни запускали программы, с новой серией стиральных машин от Samsung. Сочетая лучшие инновации в стирке, они значительно сократили энергопотребление, обеспечив до 10% большую эффективность по сравнению с наивысшим А-классом*.</p><ul><li>Стирайте без лишних затрат и с экономией времени с помощью лучших коротких циклов для любого типа белья.</li><li>Больше заботы и экономии AI Ecobubble Откройте для себя новую эффективность стирки с технологией AI Ecobubble*, экспертно удаляющей грязь.</li></ul><p>Превращая моющее средство в активную пену, глубоко проникающую в самое сердце волокон, она улучшила до 24% качество стирки даже в холодной воде**, снизила до 70% расход электроэнергии*** и обеспечила до 45,5% более бережный уход за одеждой**** (по сравнению с обычной стиркой без технологии AI). И всё это с неизменно высоким качеством стирки, точно адаптированным для любых типов тканей от нежнейшего шёлка до натурального хлопка и твида.</p><ul><li>Автоматически регулируя количество пены, продолжительность стирки, температуру и скорость отжима, она обеспечит идеальную чистоту и сохранит безупречный вид вашей одежды.</li><li>Минимум воды для потрясающей чистоты Технология Bubble Shot Благодаря технологии Bubble Shot удалось значительно сократить расход воды, электроэнергии и продолжительность стирки.</li></ul><p>Подавая воду через верхнее отверстие в барабане, она обеспечила ещё более тщательное и равномерное насыщение тканей, одновременно сократив количество воды на 20% для большей концентрации моющего состава.</p><ul><li>В результате удалось значительно повысить качество стирки при рекордно низком расходе энергии за счёт сокращения до 25%* времени цикла.</li><li>Максимальная загрузка с экономией места Технология SpaceMax Экономьте пространство и стирайте больше белья каждый раз благодаря технологии SpaceMax.</li></ul><p>Новая конструкция стиральной машины освободила достаточно места для барабана с загрузкой до 9 кг, не изменяя внешних размеров модели.</p><ul><li>А это лучший выбор для тех, кто ищет компактную стиральную машину для ванной комнаты без снижения объёма загрузки.</li><li>Стирка за 39 минут Сверхбыстрота Нет времени ждать, пока вещи постираются?</li></ul><p>Благодаря функции QickDrive качество стирки останется неизменно высоким даже на короткой программе.</p><ul><li>Просто активируйте её на панели, и режим Суперскорость выстирает вещи всего за 39 минут*, удалив самые сложные загрязнения с помощью активной моющей пены Ecobubble и сократив полоскание с технологией Speed Spay.</li><li>Снижает загрязнение экологии Режим «Меньше микрофибры»Стирка на пиковых оборотах может стать причиной разрыхления и попадания в воду волокон синтетики, увеличивающих количество микропластика.</li></ul><ul><li>Цикл «Меньше микрофибры» отрегулирует интенсивность стирки и оборотов, чтобы снизить до 54% объём остаточной микрофибры в воде, защитив тем самым окружающую среду от засорения.</li><li>Легко справляется с пятнами Функция Bubble Soak Стирка даже сильно загрязнённых вещей больше не будет проблемой благодаря функции Bubble Soak в новых стиральных машинах Samsung.</li></ul><ul><li>Ещё более качественно насыщая вещи активной моющей пеной, она разрушит все загрязнения изнутри, чтобы легко удалить даже самые сложные пятна от крови, чая, вина, травы и макияжа.</li><li>Идеально свежие вещи Технология Air Wash Одежда сохранит непревзойдённую свежесть благодаря технологии Air Wash, удаляющей большинство неприятных запахов с помощью горячего воздуха.</li></ul><p>И больше не придётся перестирывать постельное бельё, которое достаёте из шкафа, или вещи, которые надевали лишь один раз.</p><ul><li>Освежайте без воды, замачивания, предварительной обработки и агрессивных моющих средств.</li><li>Больше настроек в смартфоне WiFi управление SmartThings* сделает стирку ещё более интуитивной и качественной, точно проанализировав ваши привычки и подобрав лучшие циклы для любого сценария**.</li></ul><p>Легко планируйте стирку с функцией Laundry Planner***.</p><ul><li>Получайте лучшие рекомендации по выбору циклов с Laundry Recipe и забудьте о сложной настройке с функцией Auto Cycle Lynk****, которая подбирает идеальный цикл сушки автоматически для программы стирки, которую вы запускаете.</li><li>Экономия каждый день SmartThings Energy Контролируйте энергопотребление всех устройств Умного дома в SmartThings Energy* и экономьте с Samsung.</li></ul><ul><li>Точно проанализировав работу всей подключённой техники**, она предложит умные рекомендации по оптимизации ваших расходов и позволит отслеживать расход энергии в режиме реального времени, чтобы сравнить с предыдущим периодом и стремиться к лучшей энергоэффективности день за днём.</li><li>Ваш ассистент по обслуживанию и настройке SmartThings Home Care Больше не нужно беспокоиться о неисправностях.</li></ul><p>Функция SmartThings Home Care* вовремя предупредит об очистке фильтра, замене деталей и поможет с любыми ошибками.</p><ul><li>Легко загружайте все обновления служб и устройств, наслаждаясь ещё более эффективной работой экосистемы Умного дома.</li><li>Наивысшая эффективность и экономия Двигатель Digital InverterSamsung воплощает новую эффективность с технологией Digital Inverter, которая значительно продлевает долговечность, снижает шум и сокращает расход энергии.</li></ul><p>Сильные магниты вместо обычных щёток обеспечили непревзойдённую мощность, полное отсутствие трения и рекордную энергоэффективность по сравнению с обычными двигателями.</p><ul><li>Дополнительную уверенность обеспечит 10-летняя гарантия от производителя.</li><li>Экономьте лёгким нажатием SmartThings AI Enegry Активируйте режим AI Enegry*, чтобы снизить расход энергии до минимального для программы, которую вы выбираете**.</li></ul><ul><li>Контролируйте свои расходы с Samsung и позвольте вашей стиральной машине сэкономить до 70% энергии*** с режимом AI Enegry и технологией Ecobubble.</li><li>Уничтожает бактерии Обработка с помощью пара Освежайте вещи с помощью горячего пара и будьте уверены в здоровье всех, кто вам дорог.</li></ul><p>Проникая глубоко внутрь тканей, он разрушит самые стойкие загрязнения, уберёт запахи и уничтожит до 99,9% известных бактерий*, а также домашнюю пыль, бытовых клещей и аллергены*, оставляя одежду мягкой, безопасной для кожи и гигиенически чистой.</p><ul><li>Забудьте об аллергии!</li><li>Режим глубокой промывки Drum Clean+Как бы часто вы ни стирали на низкотемпературных режимах, эта стиральная машина не будет образовывать запахи и накапливать микробы внутри.</li></ul><p>Просто запускайте режим Drum Clean+, который эффективно промоет барабан от грязи и удалит 99,9% бактерий* за счёт цикла замачивания, промывки в режиме пульсации и интенсивного отжима.</p><ul><li>А это секрет исключительной гигиеничности для чистоты и свежести всех ваших вещей.</li><li>Собирает минимум порошка StayClean Drawer Продуманный дизайн лотка StayClean Drawer и особая система подачи воды обеспечат практически полное вымывание моющих средств для лучшей эффективности стирки и чистоты на 360 °.</li></ul><p>Забудьте о постоянной очистке лотка и испорченном порошке, который может собираться внутри, вызывая образование бактерий и запахов.</p>]]></description>
-<description_ua><![CDATA[<p>Інтелектуальний підхід до прання та чистоти SAMSUNG WD90DG5G34BBLEЕкономить бюджет Клас енергоефективності А -10%Заощаджуйте на пранні, як би часто не запускали програми, з новою серією пральних машин від Samsung. Поєднуючи найкращі інновації у пранні, вони значно скоротили енерговитрати, забезпечивши до 10% більшу ефективність у порівнянні з найвищим А-класом*.</p><ul><li>Стирайте без зайвих витрат та з економією часу за допомогою найкращих коротких циклів для будь-якого типу білизни.</li><li>Більше турботи та економії AI Ecobubble Відкрийте для себе нову ефективність прання з технологією AI Ecobubble*, що експертно видаляє бруд.</li></ul><p>Перетворюючи миючий засіб на активну піну, що глибоко проникає в саме серце волокон, вона покращила до 24% якість прання навіть у холодній воді**, знизила до 70% витрати електроенергії*** та забезпечила до 45,5% дбайливіший догляд за одягом**** (у порівнянні зі звичайним пранням без технології AI). І все це з незмінно високою якістю прання, точно адаптованим для будь-яких типів тканин від найніжнішого шовку до натуральної бавовни і твіду.</p><ul><li>Автоматично регулюючи кількість піни, тривалість прання, температуру та швидкість віджиму, вона забезпечить ідеальну чистоту та збереже бездоганний вигляд вашого одягу.</li><li>Мінімум води для приголомшливої чистоти Технологія Bubble Shot Завдяки технології Bubble Shot вдалося значно скоротити витрати води, електроенергії та тривалість прання.</li></ul><p>Подаючи воду через верхній отвір в барабані, вона забезпечила ще більш ретельне і рівномірне насичення тканин, одночасно скоротивши кількість води на 20% для більшої концентрації миючого складу.</p><ul><li>В результаті вдалося значно підвищити якість прання при рекордно низькій витраті енергії за рахунок скорочення до 25%* часу циклу.</li><li>Максимальне завантаження з економією місця Технологія SpaceMax Заощаджуйте простір та стирайте більше білизни щоразу завдяки технології SpaceMax.</li></ul><p>Нова конструкція пральної машини вивільнила достатньо місця для барабана із завантаженням до 9 кг, не змінюючи зовнішніх розмірів моделі.</p><ul><li>А це найкращий вибір для тих, хто шукає компактну пральну машину для ванної кімнати без зниження обсягу завантаження.</li><li>Прання за 39 хвилин Супершвидкість Немає часу чекати, доки попраються речі?</li></ul><p>Завдяки функції QickDrive якість прання залишиться незмінно високою навіть на короткій програмі.</p><ul><li>Просто активуйте її на панелі та режим Супершвидкість випрає речі всього за 39 хвилин*, видаливши найскладніші забруднення за допомогою активної миючої піни Ecobubble та скоротивши полоскання з технологією Speed Spay.</li><li>Знижує забруднення екології Режим «Менше мікрофібри»Прання на пікових оборотах може стати причиною розпушування та попадання у воду волокон синтетики, що збільшують кількість мікропластику.</li></ul><ul><li>Цикл «Менше мікрофібри» відрегулює інтенсивність прання та оборотів, щоб знизити до 54% обсяг залишкової мікрофібри у воді, захистивши тим самим довкілля від засмічення.</li><li>Легко справляється із плямами Функція Bubble Soak Прання навіть сильно забруднених речей більше не турбуватиметься завдяки функції Bubble Soak в нових пральних машинах Samsung.</li></ul><ul><li>Ще більш якісно насичуючи речі активною миючою піною, вона зруйнує всі забруднення зсередини, щоб легко видалити навіть найскладніші плями від крові, чаю, вина, трави та макіяжу.</li><li>Ідеально свіжі речі Технологія Air Wash Одяг збереже неперевершену свіжість завдяки технології Air Wash, що видаляє більшість неприємних запахів за допомогою гарячого повітря.</li></ul><p>І більше не доведеться перепрати постільну білизну, яку дістаєте з шафи, або речі, які одягали лише один раз.</p><ul><li>Освіжайте без води, замочування, попередньої обробки та агресивних миючих засобів.</li><li>Більше налаштувань у смартфоні WiFi управління SmartThings* зробить прання ще більш інтуїтивним та якісним, точно проаналізувавши ваші звички та підібравши найкращі цикли для будь-якого сценарію**.</li></ul><p>Легко плануйте прання із функцією Laundry Planner***.</p><ul><li>Отримуйте найкращі рекомендації щодо вибору циклів з Laundry Recipe і забудьте про складне налаштування з функцією Auto Cycle Lynk****, що підбирає ідеальний цикл сушіння автоматично для програми прання, яку ви запускаєте.</li><li>Економія щодня SmartThings Energy Контролюйте енергоспоживання всіх пристроїв Розумного будинку в SmartThings Energy* та заощаджуйте з Samsung.</li></ul><ul><li>Точно проаналізувавши роботу всієї підключеної техніки**, вона запропонує розумні рекомендації щодо оптимізації ваших витрат і дозволить відстежувати витрати енергії в режимі реального часу, щоб порівняти з попереднім періодом та прагнути кращої енергоефективності днем за днем.</li><li>Ваш асистент з обслуговування та налаштування SmartThings Home Care Більше не потрібно турбуватися про несправності.</li></ul><p>Функція SmartThings Home Care* вчасно попереджатиме про очищення фільтра, заміну деталей та допоможе з будь-якими помилками.</p><ul><li>Легко завантажуйте всі оновлення служб та пристроїв, насолоджуючись ще більш ефективною роботою екосистеми Розумного дому.</li><li>Найвища ефективність та економія Двигун Digital InverterSamsung втілює нову ефективність з технологією Digital Inverter, що значно продовжує довговічність, знижує шум і скорочує витрати енергії.</li></ul><p>Сильні магніти замість звичайних щіток до цього забезпечили неперевершену потужність, повну відсутність тертя та рекордну енергоефективність порівняно із звичайними двигунами.</p><ul><li>Додаткову впевненість забезпечить 10-річна гарантія від виробника.</li><li>Заощаджуйте легким натисканням SmartThings AI Enegry Активуйте режим AI Enegry*, щоб знизити витрати енергії до мінімальної для програми, яку ви обираєте**.</li></ul><ul><li>Контролюйте свої витрати з Samsung і дозвольте вашій пральній машині заощадити до 70% енергії*** з режимом AI Enegry та технологією Ecobubble.</li><li>Знищує бактерії Обробка за допомогою пари Освіжайте речі за допомогою гарячої пари і будьте впевнені у здоров'ї всіх, хто вам дорогий.</li></ul><p>Проникаючи глибоко всередину тканин, він зруйнує найстійкіші забруднення, прибере запахи і знищить до 99,9% відомих бактерій*, а також домашній пил, побутових кліщів та алергени*, залишаючи одяг м'яким, безпечним для шкіри та гігієнічно чистим.</p><ul><li>Забудьте про алергію!</li><li>Режим глибокого промивання Drum Clean+Як би часто ви не стирали на низькотемпературних режимах, ця пральна машина не утворюватиме запахи і накопичуватиме мікроби всередині.</li></ul><p>Просто запускайте режим Drum Clean+, який ефективно промиватиме барабан від бруду і видалятиме 99,9% бактерій* за рахунок циклу замочування, промивання в режимі пульсації та інтенсивного віджимання.</p><ul><li>А це секрет виняткової гігієнічності для чистоти та свіжості всіх ваших речей.</li><li>Збирає мінімум порошку StayClean Drawer Продуманий дизайн лотка StayClean Drawer та особлива система подачі води забезпечать практично повне вимивання миючих засобів для кращої ефективності прання та чистоти на 360 °.</li></ul><p>Забудьте про постійне очищення лотка та зіпсований порошок, який може збиратися всередині, викликаючи утворення бактерій та запахів.</p>]]></description_ua>
-<param name="Тип">Прально-сушильна машина</param>
-<param name="Колір">Чорний</param>
-<param name="Ширина">60 см</param>
-<param name="Керування">Електронно-механічне</param>
-<param name="Клас енергоспоживання">А</param>
-<param name="Макс. швидкість віджиму">1400 об/хв</param>
-<param name="Максимальне завантаження">9 кг</param>
-<param name="Тип пральної машини">Прально - сушильна</param>
-<param name="Двигун">Інверторний</param>
-<param name="Макс. завантаження білизни для сушки">5 кг</param>
-<param name="Вага">67 кг</param>
-<param name="Висота">85 см</param>
-<param name="Глибина">48 см</param>
-<param name="Гарантія">36 місяців</param>
-</offer>
 <offer id="HT36438" available="true">
 <stock_quantity>3</stock_quantity>
 <price>1853.00</price>
@@ -114863,7 +114279,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT36478" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>2032.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80155</categoryId>
@@ -115427,32 +114843,145 @@
 <param name="Розмір">420 x 720 x 80 мм</param>
 <param name="Гарантія">36 місяців</param>
 </offer>
-<offer id="HT4815" available="true">
-<stock_quantity>2</stock_quantity>
-<price>722.00</price>
+<offer id="HT36505" available="true">
+<stock_quantity>16</stock_quantity>
+<price>649.00</price>
 <currencyId>UAH</currencyId>
-<categoryId>80180</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000001364_1602610.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000001364_1602611.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000001364_RSM110-W-3.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000001364_1602612.jpg</picture>
+<categoryId>80250</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000190791.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000190792.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000190793.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000190794.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000190795.jpg</picture>
 <vendor>Rotex</vendor>
-<article>RSM110-W</article>
-<name>Бутербродница Rotex RSM110-W (RSM110-W)</name>
-<name_ua>Бутербродниця Rotex RSM110-W (RSM110-W)</name_ua>
-<description><![CDATA[<p>Сэндвичница Rotex RSM110-W Вы любите вкусно позавтракать, но на подготовку, как всегда, не хватает времени? Бутербродница Rotex RSM110-W - хороший выход. Этот кухонный прибор легко и быстро за считанные минуты приготовит для вас горячие хрустящие бутерброды с разнообразными начинками. Так что очень вкусный завтрак каждый день вам теперь обеспечен! Как же здорово начинать утро с чашечки чая или кофе с ароматными хрустящими сэндвичами, которые, к тому же, можно приготовить на обед, ужин и взять с собой в дорогу или на работу. Простота и надежность. Конструкция прибора довольно проста. Она представляет собой две нагревательные панели, соединенные между собой. И каждая панель, что важно, имеет антипригарное покрытие. Это позволяет легко очистить прибор после применения. Корпус теплоизолирован, во время работы к нему можно прикасаться без опасения обжечься. Управление также простое и абсолютно понятное. Работа регулируется двумя световыми индикаторами. Мощность бутербродницы составляет 780 Вт. Она рассчитана на приготовление 2 сэндвичей. Пластины для гриля поставляются в комплекте с устройством.</p>]]></description>
-<description_ua><![CDATA[<p>Сендвічниця Rotex RSM110-W Ви любите смачно поснідати, але на підготовку, як завжди, не вистачає часу? Бутербродниця Rotex RSM110-W - хороший вихід. Цей кухонний прилад легко і швидко за лічені хвилини приготує для вас гарячі хрусткі бутерброди з різноманітними начинками. Так що дуже смачний сніданок кожен день вам тепер забезпечений! Як же здорово починати ранок з чашечки чаю або кави з ароматними хрусткими сендвічами, які, до того ж, можна приготувати на обід, вечерю і взяти з собою в дорогу або на роботу. Простота і надійність. Конструкція приладу доволі проста. Вона являє собою дві нагрівальні панелі, з'єднані між собою. І кожна панель, що важливо, має антипригарне покриття. Це дозволяє легко очистити прилад після застосування. Корпус теплоізольований, під час роботи до нього можна доторкатися без побоювання обпектися. Управління також просте і абсолютно зрозуміле. Робота регулюється двома світловими індикаторами. Потужність бутербродниці становить 780 Вт. Вона розрахована на приготування 2 сендвічів. Пластини для гриля поставляються в комплекті з пристроєм.</p>]]></description_ua>
-<param name="Тип">Бутербродниця</param>
+<article>RAS04-W</article>
+<name>Тепловентилятор Rotex RAS04-W (RAS04-W)</name>
+<name_ua>Тепловентилятор Rotex RAS04-W (RAS04-W)</name_ua>
+<description><![CDATA[<p>Тепловентилятор Rotex RAS04-W – надёжный бытовой обогреватель, который поможет быстро создать комфорт даже в прохладные дни. Его можно устанавливать на пол или на стол, а благодаря мощности 2000 Вт он эффективно обогревает помещение площадью до 20 м².</p><ul><li>Два режима работы позволяют регулировать интенсивность тепла в соответствии с потребностями.</li><li>Прибор имеет механическое управление и регулируемый термостат, что помогает поддерживать выбранную температуру.</li></ul><ul><li>Спиральный нагревательный элемент обеспечивает быстрый старт обогрева, а режим вентиляции без нагрева делает прибор полезным в течение всего года.</li><li>Защита от перегрева отвечает за безопасную эксплуатацию, а индикатор работы сообщает об активности устройства.</li></ul><p>Благодаря компактным габаритам и ручке для переноски Rotex RAS04-W удобно использовать в любом помещении.</p>]]></description>
+<description_ua><![CDATA[<p>Тепловентилятор Rotex RAS04-W – надійний побутовий обігрівач, який допоможе швидко створити комфорт навіть у прохолодні дні. Його можна встановлювати на підлогу або на стіл, а завдяки потужності 2000 Вт він ефективно обігріває приміщення площею до 20 м².</p><ul><li>Два режими роботи дозволяють регулювати інтенсивність тепла відповідно до потреб.</li><li>Пристрій має механічне керування та регульований термостат, що допомагає підтримувати обрану температуру.</li></ul><ul><li>Спіральний нагрівальний елемент забезпечує швидкий старт обігріву, а режим вентиляції без нагріву робить прилад корисним протягом усього року.</li><li>Захист від перегріву відповідає за безпечну експлуатацію, а індикатор роботи повідомляє про активність пристрою.</li></ul><p>Завдяки компактним габаритам і ручці для перенесення Rotex RAS04-W зручно використовувати в будь-якому приміщенні.</p>]]></description_ua>
+<param name="Тип">Тепловентилятор</param>
 <param name="Колір">Білий</param>
-<param name="Призначення">Побутове</param>
-<param name="Споживана потужність">780 Вт</param>
-<param name="Пластини для приготування">Гриля</param>
-<param name="Покриття пластин">Антипригарне</param>
-<param name="Тип пристрою">Бутербродниця</param>
-<param name="Кількість відділень">2</param>
+<param name="Кількість швидкостей">2</param>
+<param name="Керування">Механічне</param>
+<param name="Встановлення">Підлогове</param>
 <param name="Матеріал корпусу">Пластик</param>
-<param name="Розмір">23 х 23 х 8 см</param>
+<param name="Площа обігріву">До 20 м²</param>
+<param name="Потужність">2000 Вт</param>
 <param name="Гарантія">12 місяців</param>
+</offer>
+<offer id="HT36506" available="true">
+<stock_quantity>2</stock_quantity>
+<price>2085.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>81667</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000193051.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000193052.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000193053.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000193054.jpg</picture>
+<vendor>MPM</vendor>
+<article>Smile-KN-03/1K</article>
+<name>Плитка газовая MPM Smile-KN-03/1K (Smile-KN-03/1K)</name>
+<name_ua>Плитка газова MPM Smile-KN-03/1K (Smile-KN-03/1K)</name_ua>
+<description><![CDATA[<p>Плита газовая туристическая SMILE-KN-03/1KГазовая плита SMILE-KN-03/1K предназначена для приготовления блюд различными способами. Благодаря небольшим размерам может использоваться как портативное устройство или найти свое постоянное место на кухне. Классический вид SMILE-KN-03/1K - практичная газовая плита, выполненная в чёрном цвете.</p><ul><li>Эмалированный корпус обеспечит идеальный вид на протяжении многих лет.</li><li>Газовые конфорки Конфорки с регулировкой огня позволят подобрать нужную мощность для приготовления выбранных блюд.</li></ul><p>Каждая конфорка имеет отдельную плавную регулировку. Газовая плита SMILE-KN-03/1K имеет крышку, благодаря которой вы можете транспортировать прибор, не опасаясь его поломки или чрезмерного загрязнения.</p>]]></description>
+<description_ua><![CDATA[<p>Плита газова туристична SMILE-KN-03/1KГазова плита SMILE-KN-03/1K призначена для приготування страв різними способами. Завдяки невеликим розмірам може бути використана як портативний пристрій або знайти своє постійне місце на кухні. Класичний вигляд SMILE-KN-03/1K - практична газова плита, виконана в чорному кольорі.</p><ul><li>Емальований корпус забезпечить ідеальний вигляд протягом багатьох років.</li><li>Газові конфорки Конфорки з регулюванням вогню дозволять підібрати потрібну потужність для приготування вибраних страв.</li></ul><p>Кожна конфорка має окреме плавне регулювання. Газова плита SMILE-KN-03/1K має кришку, завдяки якій ви можете транспортувати прилад, не побоюючись його руйнування або надмірного забруднення.</p>]]></description_ua>
+<param name="Тип">Плитка газова</param>
+<param name="Колір">Білий</param>
+<param name="Ширина">59 см</param>
+<param name="Керування">Механічне</param>
+<param name="Тип варильної панелі">Газова</param>
+<param name="Матеріал корпусу">Емальована сталь</param>
+<param name="Кількість конфорок">3</param>
+<param name="Матеріал решіток">Емальована сталь</param>
+<param name="Вага">4.8 кг</param>
+<param name="Глибина">35.5 см</param>
+<param name="Гарантія">12 місяців</param>
+</offer>
+<offer id="HT36507" available="true">
+<stock_quantity>2</stock_quantity>
+<price>2886.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>80163</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000192971.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000192972.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000192973.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000192974.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000192975.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000192976.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000192977.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000192978.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000192979.jpg</picture>
+<vendor>Adler</vendor>
+<article>AD-4098</article>
+<name>Измельчитель Adler AD-4098 (AD-4098)</name>
+<name_ua>Подрібнювач Adler AD-4098 (AD-4098)</name_ua>
+<description><![CDATA[<p>Электрический измельчитель Adler AD 4098 (2,5 л, 800 Вт, стеклянная чаша, 6-уровневые ножи с титановым покрытием, 5 программ)Мощный электрический измельчитель (чоппер) Adler AD 4098 на 800 Вт со стеклянной чашей объемом 2,5 л — это универсальный кухонный помощник для быстрого приготовления фарша, нарезки овощей и фруктов, измельчения орехов, взбивания соусов, смузи и дробления льда.</p><ul><li>Инновационная 6-уровневая система ножей с титановым покрытием охватывает продукты одновременно по всей высоте чаши, обеспечивая равномерную консистенцию без непроработанных кусочков.</li><li>Удобное сенсорное управление с дисплеем и понятными пиктограммами предлагает 5 автоматических программ One Touch (мясо, лед, напитки/смузи, соусы, овощи) и 2 скоростных режима для ручного контроля степени измельчения.</li></ul><ul><li>Прочный моторный блок из нержавеющей стали SUS в сочетании с тяжёлой стеклянной чашей и нескользящей основой гарантирует стабильную, надёжную и долговечную работу прибора на вашей кухне.</li><li>Особенности и преимущества электрического измельчителя Adler AD 4098:Высокая мощность 800 Вт и 2 скорости: легко справляется как с мягкими ингредиентами (зелень, ягоды, соусы), так и с твёрдыми продуктами — сырым мясом, орехами, твёрдыми овощами или кубиками льда.6-уровневая система ножей с титановым покрытием: лезвия расположены на шести уровнях высоты, что ускоряет процесс обработки и обеспечивает однородное измельчение всего объёма чаши; титановое напыление повышает износостойкость и остроту режущей кромки.5 автоматических программ One Touch и дисплей с пиктограммами: интуитивный выбор оптимального алгоритма одним касанием для мяса, измельчения льда, приготовления коктейлей/напитков, соусов и овощей.</li><li>Большая стеклянная чаша на 2,5 л: вместительная емкость из толстого стекла не впитывает запахи и красители продуктов, легко моется и позволяет готовить большие порции для всей семьи за один цикл.</li><li>Надёжный корпус из нержавеющей стали и нескользящая основа: металлическая отделка моторного блока (нержавеющая сталь SUS) и резиновое кольцо-подставка обеспечивают устойчивость прибора на столешнице во время работы.</li><li>Технические характеристики: Производитель: Adler Модель/Артикул: AD 4098Тип: электрический измельчитель (чопер / мультиизмельчитель)Мощность: 800 Вт Объём чаши: 2,5 л Материал чаши: стекло Материал корпуса моторного блока: нержавеющая сталь SUSСистема ножей: 6-уровнева Покрытие лезвий: титановое Тип управления: электронное (дисплей с пиктограммами, технология One Touch)Количество автоматических программ: 5 (мясо, лёд, напитки, соусы, овощи)Количество скоростей: 2Особенности: нескользящая основа Длина кабеля питания: 108 см Питание: сеть 220–240 В ~ 50/60 Гц Габариты устройства: 24,8 × 19,5 × 29,5 см</li></ul>]]></description>
+<description_ua><![CDATA[<p>Електричний подрібнювач Adler AD 4098 (2,5 л, 800 Вт, скляна чаша, 6-рівневі ножі з титановим покриттям, 5 програм)Потужний електричний подрібнювач (чопер) Adler AD 4098 на 800 Вт зі скляною чашею об'ємом 2,5 л — це універсальний кухонний помічник для швидкого приготування фаршу, нарізання овочів і фруктів, подрібнення горіхів, збивання соусів, смузі та колення льоду.</p><ul><li>Інноваційна 6-рівнева система лез із титановим покриттям охоплює продукти одночасно по всій висоті чаші, забезпечуючи рівномірну консистенцію без непророблених шматків.</li><li>Зручне сенсорне керування з дисплеєм та зрозумілими піктограмами пропонує 5 автоматичних програм One Touch (м'ясо, лід, напої/смузі, соуси, овочі) та 2 швидкісні режими для ручного контролю ступеня подрібнення.</li></ul><ul><li>Міцний моторний блок із нержавіючої сталі SUS у поєднанні з важкою скляною чашею та нековзною основою гарантує стабільну, надійну та довговічну роботу приладу на вашій кухні.</li><li>Особливості та переваги електричного подрібнювача Adler AD 4098:Висока потужність 800 Вт та 2 швидкості: легко справляється як із м'якими інгредієнтами (зелень, ягоди, соуси), так і з твердими продуктами — сирим м'ясом, горіхами, твердими овочами чи кубиками льоду.6-рівнева система ножів із титановим покриттям: леза розташовані на шести рівнях висоти, що прискорює процес обробки та забезпечує однорідне подрібнення всього об'єму чаші; титанове напилення підвищує зносостійкість і гостроту ріжучої кромки.5 автоматичних програм One Touch та дисплей із піктограмами: інтуїтивний вибір оптимального алгоритму одним дотиком для м'яса, подрібнення льоду, приготування коктейлів/напоїв, соусів та овочів.</li><li>Велика скляна чаша на 2,5 л: містка ємність із товстого скла не вбирає запахи та барвники продуктів, легко миється й дає змогу готувати великі порції для всієї родини за один цикл.</li><li>Надійний корпус із нержавіючої сталі та нековзна основа: металеве оздоблення моторного блоку (нержавіюча сталь SUS) і прогумоване кільце-підставка забезпечують стійкість приладу на стільниці під час роботи.</li><li>Технічні характеристики: Виробник: Adler Модель/Артикул: AD 4098Тип: електричний подрібнювач (чопер / мультиподрібнювач)Потужність: 800 Вт Об'єм чаші: 2,5 л Матеріал чаші: скло Матеріал корпусу моторного блоку: нержавіюча сталь SUSСистема ножів: 6-рівнева Покриття лез: титанове Тип керування: електронне (дисплей із піктограмами, технологія One Touch)Кількість автоматичних програм: 5 (м'ясо, лід, напої, соуси, овочі)Кількість швидкостей: 2Особливості: нековзна основа Довжина кабелю живлення: 108 см Живлення: мережа 220–240 В ~ 50/60 Гц Габарити пристрою: 24,8 × 19,5 × 29,5 см</li></ul>]]></description_ua>
+<param name="Тип">Подрібнювач</param>
+<param name="Колір">Білий із золотистим</param>
+<param name="Кількість швидкостей">2</param>
+<param name="Ємність подрібнювача">2.5 л</param>
+<param name="Керування">Електронне</param>
+<param name="Матеріал корпусу">Скло</param>
+<param name="Потужність">800 Вт</param>
+<param name="Вага">3.2 кг</param>
+<param name="Гарантія">12 місяців</param>
+</offer>
+<offer id="HT36509" available="true">
+<stock_quantity>2</stock_quantity>
+<price>3419.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>80124</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000193021.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000193022.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000193023.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000193024.jpg</picture>
+<vendor>CASTLE</vendor>
+<article>CWMM-01W</article>
+<name>Стиральная машина CASTLE CWMM-01W (CWMM-01W)</name>
+<name_ua>Пральна машина CASTLE CWMM-01W (CWMM-01W)</name_ua>
+<description><![CDATA[<p>Стиральная машина полуавтомат Castle CWMM-01W — компактное и практичное решение для дома, дачи и арендованного жилья Однобаковая стиральная машина Castle CWMM-01W создана для тех, кто ценит мобильность, простоту управления и независимость от центрального водоснабжения.</p><ul><li>Благодаря небольшим габаритам (55,5 × 36,5 × 37 см) и весу всего 5,8 кг устройство легко разместить даже в самой маленькой ванной комнате, взять с собой на дачу или быстро перенести в другое место.</li><li>Основные преимущества модели:• Оптимальная загрузка и съёмный отжим.</li></ul><p>Бак вмещает до 4 кг сухого белья за один цикл, чего вполне достаточно для повседневных вещей. В комплект входит съемная корзина-центрифуга на 1,5 кг, которая помогает быстро отжать вещи после стирки.• Экономия ресурсов. Мощность двигателя составляет всего 240 Вт, что минимизирует затраты электроэнергии, а отсутствие жёсткой привязки к водопроводу позволяет самостоятельно контролировать расход и температуру воды.• Простое механическое управление. Удобные поворотные переключатели не боятся перепадов напряжения и позволяют легко выбрать режим стирки, активировать слив воды или установить таймер до 15 минут.• Тихая и надёжная работа. Уровень шума не превышает 48 дБ, поэтому машинка работает почти незаметно. Ударопрочный пластиковый корпус не подвергается коррозии даже в условиях повышенной влажности.</p>]]></description>
+<description_ua><![CDATA[<p>Пральна машина напівавтомат Castle CWMM-01W — компактне та практичне рішення для дому, дачі й орендованого житла Однобакова пральна машина Castle CWMM-01W створена для тих, хто цінує мобільність, простоту керування та незалежність від центрального водопостачання.</p><ul><li>Завдяки невеликим габаритам (55,5 × 36,5 × 37 см) та вазі лише 5,8 кг пристрій легко розмістити навіть у найменшій ванній кімнаті, взяти із собою на дачу або швидко перенести в інше місце.</li><li>Основні переваги моделі:• Оптимальне завантаження та знімний віджим.</li></ul><p>Бак вміщує до 4 кг сухої білизни за один цикл, чого цілком достатньо для повсякденних речей. До комплекту входить знімний кошик-центрифуга на 1,5 кг, який допомагає швидко віджати речі після прання.• Економія ресурсів. Потужність двигуна становить лише 240 Вт, що мінімізує витрати електроенергії, а відсутність жорсткої прив'язки до водопроводу дає змогу самостійно контролювати витрату та температуру води.• Просте механічне керування. Зручні поворотні перемикачі не бояться перепадів напруги й дозволяють легко обрати режим прання, активувати злив води або встановити таймер до 15 хвилин.• Тиха та надійна робота. Рівень шуму не перевищує 48 дБ, тому машинка працює майже непомітно. Ударостійкий пластиковий корпус не піддається корозії навіть в умовах підвищеної вологості.</p>]]></description_ua>
+<param name="Тип">Пральна машина</param>
+<param name="Колір">Блакитний</param>
+<param name="Ширина">45 см</param>
+<param name="Керування">Механічне</param>
+<param name="Клас енергоспоживання">D</param>
+<param name="Максимальне завантаження">4 кг</param>
+<param name="Вага">5,8 кг</param>
+<param name="Висота">70 см</param>
+<param name="Глибина">37 см</param>
+<param name="Гарантія">24 місяці</param>
+</offer>
+<offer id="HT36511" available="true">
+<stock_quantity>2</stock_quantity>
+<price>14519.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>80122</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000193211.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000193212.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000193213.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000193214.jpg</picture>
+<vendor>Beko</vendor>
+<article>FSG52020FW</article>
+<name>Плита газовая Beko FSG52020FW (FSG52020FW)</name>
+<name_ua>Плита газова Beko FSG52020FW (FSG52020FW)</name_ua>
+<description><![CDATA[<p>Газовая плита BEKO FSG52020FW: надёжность и функциональность Газовая плита BEKO FSG52020FW является идеальным сочетанием надёжности и функциональности, что делает её отличным выбором для современных кухонь. Эта модель оснащена газовой варочной поверхностью и духовкой, что обеспечивает удобство и эффективность в приготовлении разнообразных блюд.</p><ul><li>Газовая плита BEKO FSG52020FW выполнена в белом цвете и имеет эмалированное покрытие варочной поверхности, что упрощает уход и поддержание чистоты.</li><li>Варочная поверхность включает четыре газовые конфорки разной мощности: первая конфорка имеет мощность 2900 Вт, вторая - 1000 Вт, а третья и четвертая - по 2000 Вт.</li></ul><p>Такая конфигурация позволяет выбрать оптимальный режим приготовления для каждого блюда.</p><ul><li>Эмалированные стальные решетки обеспечивают устойчивость посуды и долговечность использования.</li><li>Духовка и дополнительные возможности Газовая духовка объемом 60 литров предоставляет пространство для кулинарных экспериментов и позволяет готовить даже большие блюда.</li></ul><p>Двойное стекло дверцы обеспечивает безопасность, уменьшая нагрев наружной поверхности.</p><ul><li>Духовка оснащена подсветкой, что позволяет контролировать процесс приготовления без необходимости открывать дверцы.</li><li>Плита оснащена функцией электроподжига конфорок, что делает использование более комфортным.</li></ul><p>Для удобства пользователей предусмотрена возможность подключения к баллонному газу, что расширяет варианты использования.</p><ul><li>В комплект также входит шнур питания с вилкой, что позволяет сразу начать эксплуатацию устройства.</li><li>Комплектация и безопасность В комплект поставки входят противень и решетка, что позволяет сразу приступить к приготовлению различных блюд.</li></ul><p>Для обеспечения безопасности плита оснащена системой газ-контроля конфорок, которая автоматически прекращает подачу газа в случае погасания пламени.</p><ul><li>Это значительно снижает риск аварийных ситуаций и делает использование устройства безопаснее.</li><li>Плита BEKO FSG52020FW имеет компактные размеры: ширина 50 см, глубина 60 см и высота 85 см, что позволяет легко интегрировать её в кухонное пространство.</li></ul><ul><li>Откидная крышка и ящик для принадлежностей добавляют удобства в хранении кухонных принадлежностей и посуды.</li><li>Срок гарантии на плиту составляет 36 месяцев, что подтверждает высокое качество и надёжность этой модели.</li></ul><p>Газовая плита BEKO FSG52020FW станет отличным выбором для тех, кто ценит комфорт, безопасность и функциональность в бытовой технике.</p>]]></description>
+<description_ua><![CDATA[<p>Плита газова BEKO FSG52020FW: надійність та функціональність Плита газова BEKO FSG52020FW є ідеальним поєднанням надійності та функціональності, що робить її відмінним вибором для сучасних кухонь. Ця модель оснащена газовою варильною поверхнею та духовкою, що забезпечує зручність та ефективність у приготуванні різноманітних страв.</p><ul><li>Газова плита BEKO FSG52020FW виконана в білому кольорі та має емальоване покриття варильної поверхні, що спрощує догляд та підтримання чистоти.</li><li>Варильна поверхня включає чотири газові конфорки різної потужності: перша конфорка має потужність 2900 Вт, друга - 1000 Вт, а третя та четверта - по 2000 Вт.</li></ul><p>Така конфігурація дозволяє вибрати оптимальний режим приготування для кожної страви.</p><ul><li>Емальовані сталеві ґрати забезпечують стійкість посуду та довговічність використання.</li><li>Духовка та додаткові можливості Газова духовка об'ємом 60 літрів надає простір для кулінарних експериментів та дозволяє готувати навіть великі страви.</li></ul><p>Подвійне скло дверцят забезпечує безпеку, зменшуючи нагрівання зовнішньої поверхні.</p><ul><li>Духовка обладнана підсвічуванням, що дозволяє контролювати процес приготування без необхідності відчиняти дверцята.</li><li>Плита оснащена функцією електрозапалювання конфорок, що робить використання більш комфортним.</li></ul><p>Для зручності користувачів передбачено можливість підключення до балонного газу, що розширює варіанти використання.</p><ul><li>У комплект також входить шнур живлення з вилкою, що дозволяє відразу розпочати експлуатацію пристрою.</li><li>Комплектація та безпека У комплект поставки входять лист і грати, що дозволяє відразу приступити до приготування різних страв.</li></ul><p>Для забезпечення безпеки плита оснащена системою газ-контролю конфорок, яка автоматично припиняє подачу газу у разі загасання полум'я.</p><ul><li>Це значно знижує ризик аварійних ситуацій та робить використання пристрою безпечнішим.</li><li>Плита BEKO FSG52020FW має компактні розміри: ширина 50 см, глибина 60 см та висота 85 см, що дозволяє легко інтегрувати її в кухонний простір.</li></ul><ul><li>Відкидна кришка та ящик для приладдя додають зручності у зберіганні кухонного приладдя та посуду.</li><li>Термін гарантії на плиту складає 36 місяців, що підтверджує високу якість та надійність цієї моделі.</li></ul><p>Плита газова BEKO FSG52020FW стане чудовим вибором для тих, хто цінує комфорт, безпеку та функціональність у побутовій техніці.</p>]]></description_ua>
+<param name="Тип">Плита газова</param>
+<param name="Колір">Білий</param>
+<param name="Ширина">50 см</param>
+<param name="Керування">Механічне</param>
+<param name="Об&apos;єм духовки">60 л</param>
+<param name="Тип духової шафи">Газова</param>
+<param name="Тип варильної панелі">Газова</param>
+<param name="Газ-контроль конфорок">Так</param>
+<param name="Електропідпал">Так</param>
+<param name="Кількість конфорок">4</param>
+<param name="Матеріал решіток">Емальована сталь</param>
+<param name="Вага">41,5 кг</param>
+<param name="Висота">85 см</param>
+<param name="Глибина">60 см</param>
+<param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT4817" available="true">
 <stock_quantity>2</stock_quantity>
@@ -115543,32 +115072,6 @@
 <param name="Вага">1,17 кг</param>
 <param name="Розмір">11 х 24 х 24.6 см</param>
 <param name="Гарантія">24 місяці</param>
-</offer>
-<offer id="HT4832" available="true">
-<stock_quantity>1</stock_quantity>
-<price>1158.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>268764</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000002037_754830.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000002037_7845934-1653386007.jpg</picture>
-<vendor>Rotex</vendor>
-<article>RSB35-P</article>
-<name>Весы детские электронные Rotex RSB35-P (RSB35-P)</name>
-<name_ua>Ваги дитячі електронні Rotex RSB35-P (RSB35-P)</name_ua>
-<description><![CDATA[<p>Наблюдайте, как растет ваш малыш Ежедневное увеличение массы у маленьких детей необходимо фиксировать, чтобы иметь представление о развитии ребенка. Детские весы Rotex RSB35-P приспособлены для этой цели как нельзя лучше. Простые в эксплуатации, оснащенные дополнительными функциями, имеющие лаконичный классический дизайн, они станут достойным пополнением в доме, где появился младенец. Удобный для взвешивания корпус В работе с детьми важно не напугать малыша. Холодные весы вполне могут стать раздражающим фактором. Но только не детские весы Rotex RSB35-P! Их пластиковый идеально гладкий корпус не раздражает кожу низкой температурой, приятен телу. Овальная вытянутая форма позволяет расположить малыша в удобной позиции. Корпус прочный и надежный. Автоматические функции Модель имеет несколько дополнений для автоматического взаимодействия. Вам не нужно отключать весы - они это сделают самостоятельно. Точно так же происходит автоматическое обнуление результатов, подготавливая прибор к новой сессии взвешивания. Индикаторы перегрузки и разряда Максимально допустимый вес для представленной модели составляет 20 кг. Этого показателя вполне достаточно для измерения массы в первые несколько лет. Перегрузка техники лишним весом грозит снижением чувствительности датчика, что может привести к неточным измерениям. Именно поэтому весы имеют индикатор, сигнализирующий о перегрузке. Также эти весы снабжены индикатором контроля заряда, который срабатывает, когда изделие имеет слишком низкий уровень энергии. Это дает своевременную возможность его восполнить. Приспособьте весы под любые нужды Точность измерений находится на высоте (шаг составляет всего 10 г). Поэтому, если есть желание, прибор можно использовать не только для контроля массы новорожденных. А функция обнуления тары позволяет взвешивать любые предметы (сыпучие и жидкие продукты, любую еду и вещества в разнообразной форме) без необходимости вычитания веса тарелки.</p>]]></description>
-<description_ua><![CDATA[<p>Спостерігайте як росте ваш малюк Щоденне збільшення маси у маленьких дітей необхідно фіксувати, щоб мати уявлення про розвиток дитини. Дитячі ваги Rotex RSB35-P пристосовані для цієї мети як не можна краще. Прості в експлуатації, забезпечені додатковими функціями, які мають лаконічний класичний дизайн, вони стануть гідним поповненням в будинку, де з'явилось немовля. Зручний для зважування корпус У роботі з дітьми важливо не налякати малюка. Холодні ваги цілком можуть стати дратівливим чинником. Але тільки не дитячі ваги Rotex RSB35-P! Їх пластиковий ідеально гладкий корпус не подразнює шкіру низькою температурою, приємний тілу. Овальна витягнута форма дозволяє розташувати малюка в зручній позиції. Корпус міцний і надійний. Автоматичні функції Модель має декілька доповнень для автоматичної взаємодії. Вам не потрібно відключати ваги - вони це зроблять самостійно. Точно також відбувається автоматичне занулення результатів, готуючи прилад до нової сесії зважування. Індикатори перевантаження і розряду Максимально допустима вага для представленої моделі становить 20 кг. Цього показника цілком достатньо для вимірювання маси в перші кілька років. Перевантажені техніки зайвою вагою загрожує зниженням чутливості датчика, що може привести до неточних вимірах. Саме тому ваги мають індикатор, що сигналізує про перевантаження. Також ці ваги забезпечені індикатором контролю заряду, який спрацьовує, коли виріб має занадто низький рівень енергії. Це дає своєчасну можливість її заповнювати. Пристосуйте ваги під будь-які потреби Точність вимірювань знаходиться на висоті (крок становить всього 10 г). Тому, якщо є охота, прилад можна використовувати не тільки для контролю маси новонароджених. А функція занулення тари дозволяє зважувати будь-які предмети (сипучі та рідкі продукти, будь-яку їжу і речовини в різноманітній формі) без необхідності вирахування ваги тарілки.</p>]]></description_ua>
-<param name="Тип">Ваги дитячі електронні</param>
-<param name="Колір">Білий</param>
-<param name="Призначення">Побутове</param>
-<param name="Стан">Новий</param>
-<param name="Конструкція">Пласка платформа</param>
-<param name="Матеріал платформи">Пластик</param>
-<param name="Тип ваг">Електронні</param>
-<param name="Матеріал корпусу">Пластик</param>
-<param name="Максимальне навантаження, кг">20 кг</param>
-<param name="Вага">1.8 кг</param>
-<param name="Розмір">3 x 32 x 54.7 см</param>
-<param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT4846" available="true">
 <stock_quantity>2</stock_quantity>
@@ -115734,7 +115237,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT6403" available="true">
-<stock_quantity>10</stock_quantity>
+<stock_quantity>9</stock_quantity>
 <price>221.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>85432</categoryId>
@@ -115755,7 +115258,7 @@
 <param name="Гарантія">6 місяців</param>
 </offer>
 <offer id="HT6464" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>2489.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80176</categoryId>
@@ -115817,41 +115320,6 @@
 <param name="Розмір">36 х 18 x 36 см</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
-<offer id="HT6466" available="true">
-<stock_quantity>2</stock_quantity>
-<price>3362.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80176</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000002292_17558483.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000002292_233443682.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000002292_17558500.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000002292_RMG202-G-Vega-2.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000002292_RMG202-G-Vega-5.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000002292_RMG202-G-Vega-6.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/7_000002292_17558673.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/9_000002292_17558691.jpg</picture>
-<vendor>Rotex</vendor>
-<article>RMG202-G Vega</article>
-<name>Мясорубка Rotex RMG202-G Vega шинковка томатопресс (RMG202-G Vega)</name>
-<name_ua>М`ясорубка Rotex RMG202-G Vega шинковка томатопрес (RMG202-G Vega)</name_ua>
-<description><![CDATA[<p>Мощный двигатель Для качественной работы мясорубки Rotex RMG202-G Vega производитель отдал предпочтение использованию двигателя мощностью 1800 Вт. Представленный вариант способен обеспечить производительность на уровне 1.1 кг/мин, чтобы вы могли заготовить достаточное количество фарша для бытовых нужд. Соблюдая советы производителя по работе с техникой, вы гарантированно получаете полное раскрытие потенциала изделия без риска вывести его из строя. Опция реверса Одна из востребованных опций техники – обратное движение. Реверсивный ход необходим, когда в камере застряли кусочки еды, которые мешают нормальной проходимости. Благодаря обратному ходу они покидают рабочее пространство без необходимости использования толкателя. При этом запустить движение очень просто: нужно активировать специальную кнопку, обозначенную буквой "R". Функционал овощерезки Очень удобно, что Rotex RMG202-G Vega можно использовать не только для работы с мясом и его производными. В комплектации поставляется три барабана для терки и шинковки, которые позволят применить потенциал устройства для создания здоровых и вкусных блюд на основе овощей и фруктов. Накрошить огурец, нарезать морковь, натереть яблоко - вам нет никаких препятствий в создании кулинарных шедевров. Дополнительные аксессуары Помимо овощерезки, комплект дополняет ряд инструментов, которые позволяют качественно обработать мясо в том виде, которого требуют те или иные блюда. Например, диски с перфорациями делают фарш более нежным или наоборот с кусочками. А насадки на кеббе и колбасок формируют массу уже в том формате, который остается лишь обжарить.</p>]]></description>
-<description_ua><![CDATA[<p>Потужний двигун Для якісної роботи м'ясорубки Rotex RMG202-G Vega виробник віддав перевагу використанню двигуна потужністю 1800 Вт. Представлений варіант здатний забезпечити продуктивність на рівні 1.1 кг/хв, щоб ви могли заготовити достатню кількість фаршу для побутових потреб. Дотримуючись порад виробника щодо роботи з технікою, ви гарантовано отримуєте повне розкриття потенціалу виробу без ризику вивести його з ладу. Опція реверсу Одна із затребуваних опцій техніки – зворотний рух. Реверсивний хід необхідний, коли в камері застрягли шматочки їжі, які заважають нормальній прохідності. Завдяки зворотному ходу вони залишають робочий простір без необхідності використання штовхача. При цьому запустити рух дуже просто: потрібно активувати спеціальну кнопку, позначену літерою "R". Функціонал овочерізки Дуже зручно, що Rotex RMG202-G Vega можна використовувати не тільки для роботи з м'ясом та його похідними. У комплектації поставляється три барабани для терки та шатківниці, які дозволять застосувати потенціал пристрою для створення здорових та смачних страв на основі овочів та фруктів. Накришити огірок, нарізати моркву, натерти яблуко - вам немає жодних перешкод у створенні кулінарних шедеврів. Додаткові аксесуари Крім овочерізки, комплект доповнює ряд інструментів, що дозволяють якісно опрацювати м'ясо у тому вигляді, якого вимагають ті чи інші страви. Наприклад, диски з перфораціями роблять фарш ніжнішим або навпаки зі шматочками. А насадки на кеббе та ковбасок формують масу вже в тому форматі, який залишається лише обсмажити.</p>]]></description_ua>
-<param name="Тип">М`ясорубка</param>
-<param name="Колір">Зелений</param>
-<param name="Призначення">Побутове</param>
-<param name="Споживана потужність">2000 Вт</param>
-<param name="Продуктивність">1,5 кг/хв</param>
-<param name="Матеріал корпусу">Пластик</param>
-<param name="Кількість насадок">3</param>
-<param name="Насадка для ковбас">Так</param>
-<param name="Реверс">Так</param>
-<param name="Насадка для кеббе">Так</param>
-<param name="Тип ножа">Хрестоподібний</param>
-<param name="Насадка для шинковки/тертки">Так</param>
-<param name="Вага">3.5 кг</param>
-<param name="Розмір">360 х 295 х 180 мм</param>
-<param name="Гарантія">12 місяців</param>
-</offer>
 <offer id="HT6645" available="true">
 <stock_quantity>4</stock_quantity>
 <price>1211.00</price>
@@ -115883,7 +115351,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT6885" available="true">
-<stock_quantity>11</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>2548.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>112986</categoryId>
@@ -115948,7 +115416,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT6890" available="true">
-<stock_quantity>12</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>1939.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>112986</categoryId>
@@ -115982,7 +115450,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT6930" available="true">
-<stock_quantity>7</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>3408.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>112986</categoryId>
@@ -116012,7 +115480,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT6932" available="true">
-<stock_quantity>7</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>3475.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>112986</categoryId>
@@ -116187,33 +115655,6 @@
 <param name="Відстрочка старту">Так</param>
 <param name="Максимальна вага випічки">1250 г</param>
 <param name="Вага">5,6 кг</param>
-<param name="Гарантія">12 місяців</param>
-</offer>
-<offer id="HT9976" available="true">
-<stock_quantity>3</stock_quantity>
-<price>563.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80160</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000002125_16433014.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000002125_16433025.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000002125_16433035.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000002125_16433044.jpg</picture>
-<vendor>Rotex</vendor>
-<article>RKT07-G Travel</article>
-<name>Чайник Rotex RKT07-G Travel (RKT07-G Travel)</name>
-<name_ua>Чайник Rotex RKT07-G Travel (RKT07-G Travel)</name_ua>
-<description><![CDATA[<p>Электрочайник Rotex RKT07-G Travel - это очень удачная модель устройства, призванного обеспечить вам комфорт в дорожных условиях. Он отлично подходит для выездов и командировок, потому что имеет малый вес (780 г) и компактные габариты, которые позволяют взять технику с собой. При том, что чайник практически по размерам и массе равен кипятильнику, он гораздо удобнее в быту. Корпус объемом 0.6 л сделан из пластика голубого цвета. Матовая прозрачная структура позволит контролировать уровень воды в соответствии со шкалой. Устройство оснащено световым индикатором, который служит сигналом, помогающим определить, находится ли чайник в состоянии выработки тепла. Как только он закипит, индикатор сразу же отключится, тем самым давая вам знак, что кипяток уже можно использовать.</p>]]></description>
-<description_ua><![CDATA[<p>Електрочайник Rotex RKT07-G Travel - це дуже вдала модель пристрою, покликаного забезпечити вам комфорт в дорожніх умовах. Він відмінно підходить для виїздів і відряджень, тому що має малу вагу (780 г) і компактні габарити, що дозволяють взяти техніку з собою. При тому, що чайник практично за розмірами і масою дорівнює кип'ятильнику, він набагато зручніше в побуті. Корпус обсягом 0.6 л зроблений з пластика блакитного кольору. Матова прозора структура дозволить контролювати рівень води у відповідності зі шкалою. Пристрій оснащений світловим індикатором, який служить сигналом, що допомагає визначити, чи знаходиться чайник в стані вироблення тепла. Як тільки він закипить, індикатор відразу ж відключиться, тим самим даючи вам знак, що окріп вже можна застосовувати.</p>]]></description_ua>
-<param name="Тип">Чайник</param>
-<param name="Колір">Білий з салатовим</param>
-<param name="Призначення">Побутове</param>
-<param name="Споживана потужність">650 Вт</param>
-<param name="Стан">Новий</param>
-<param name="Матеріал корпусу">Пластик</param>
-<param name="Нагрівальний елемент">Дисковий</param>
-<param name="Об&apos;єм чайника">0,6 л</param>
-<param name="Вага">0.78 кг</param>
-<param name="Розмір">18 x 16 x 17 см</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT9988" available="true">
@@ -120087,7 +119528,7 @@
 <param name="EAN">7898574024378</param>
 </offer>
 <offer id="DB00007180" available="true">
-<stock_quantity>62</stock_quantity>
+<stock_quantity>61</stock_quantity>
 <price>5040.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -120616,7 +120057,7 @@
 <param name="EAN">7898574026471</param>
 </offer>
 <offer id="DB00007219" available="true">
-<stock_quantity>41</stock_quantity>
+<stock_quantity>40</stock_quantity>
 <price>766.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -121103,7 +120544,7 @@
 <param name="EAN">8031398128078</param>
 </offer>
 <offer id="DB00007282" available="true">
-<stock_quantity>24</stock_quantity>
+<stock_quantity>22</stock_quantity>
 <price>617.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -121254,7 +120695,7 @@
 <param name="EAN">8031398128924</param>
 </offer>
 <offer id="DB00007294" available="true">
-<stock_quantity>10</stock_quantity>
+<stock_quantity>9</stock_quantity>
 <price>311.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -121526,7 +120967,7 @@
 <param name="EAN">8031398252087</param>
 </offer>
 <offer id="DB00007321" available="true">
-<stock_quantity>46</stock_quantity>
+<stock_quantity>44</stock_quantity>
 <price>573.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4632096</categoryId>
@@ -121558,7 +120999,7 @@
 <param name="EAN">8031398252117</param>
 </offer>
 <offer id="DB00007324" available="true">
-<stock_quantity>11</stock_quantity>
+<stock_quantity>7</stock_quantity>
 <price>573.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4632096</categoryId>
@@ -121913,7 +121354,7 @@
 <param name="EAN">8031398253817</param>
 </offer>
 <offer id="DB00007373" available="true">
-<stock_quantity>16</stock_quantity>
+<stock_quantity>15</stock_quantity>
 <price>718.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -122297,7 +121738,7 @@
 <param name="EAN">4820266800697</param>
 </offer>
 <offer id="DB00007629" available="true">
-<stock_quantity>100</stock_quantity>
+<stock_quantity>99</stock_quantity>
 <price>313.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675022</categoryId>
@@ -122680,7 +122121,7 @@
 <param name="EAN">4820266800314</param>
 </offer>
 <offer id="DB00007664" available="true">
-<stock_quantity>35</stock_quantity>
+<stock_quantity>34</stock_quantity>
 <price>221.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675022</categoryId>
@@ -122909,7 +122350,7 @@
 <param name="EAN">4255636830828</param>
 </offer>
 <offer id="DB00007703" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>2330.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
@@ -123086,7 +122527,7 @@
 <param name="EAN">4255636801064</param>
 </offer>
 <offer id="DB00007714" available="true">
-<stock_quantity>11</stock_quantity>
+<stock_quantity>10</stock_quantity>
 <price>1564.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4626659</categoryId>
@@ -123511,7 +122952,7 @@
 <param name="EAN">4255636828160</param>
 </offer>
 <offer id="DB00007745" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>2991.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
@@ -124495,7 +123936,7 @@
 <param name="EAN">4894512025073</param>
 </offer>
 <offer id="DB00008501" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>730.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3985679</categoryId>
@@ -125242,7 +124683,7 @@
 <param name="EAN">7898574025375</param>
 </offer>
 <offer id="DB00009529" available="true">
-<stock_quantity>12</stock_quantity>
+<stock_quantity>11</stock_quantity>
 <price>500.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -125503,7 +124944,7 @@
 <param name="Фасовка">200 мл</param>
 </offer>
 <offer id="DB00010123" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>582.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
