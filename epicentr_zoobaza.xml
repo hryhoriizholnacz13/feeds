@@ -105315,9 +105315,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT31998" available="true">
+<offer id="HT31998" available="false">
 <price>468.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="1768">Термоси</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/b2d8f16e08fbe435.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/4f72aedba92386e4.jpg</picture>
@@ -105951,9 +105951,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT32116" available="true">
+<offer id="HT32116" available="false">
 <price>8319.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="82">Духові шафи</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000013553_5828491028_5828491028.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000013553_5828491031_5828491031.jpg</picture>
@@ -110469,9 +110469,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT33304" available="true">
+<offer id="HT33304" available="false">
 <price>4531.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="111">Електричні печі</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/7_000014741_290670569.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000014741_290670575.jpg</picture>
@@ -122844,9 +122844,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT36445" available="true">
+<offer id="HT36445" available="false">
 <price>3129.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="4914">Масляні обігрівачі</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000190512.jpg</picture>
 <name lang="ua">Радіатор масляний KUMTEL KUM-1225S Black</name>
