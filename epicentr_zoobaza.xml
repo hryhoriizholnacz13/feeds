@@ -96352,9 +96352,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT15653" available="true">
+<offer id="HT15653" available="false">
 <price>626.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="89">Праски</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_ab92fe99-b82c-11e9-be11-8c89a59571bd.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/4_ab92fe99-b82c-11e9-be11-8c89a59571bd.jpg</picture>
@@ -96383,9 +96383,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT15659" available="true">
+<offer id="HT15659" available="false">
 <price>1369.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="89">Праски</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000006376_rotex_ric65-c_ultra_glide_plus_1_.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000006376_RIC65-C-Ultra-Glide-Plus-2.jpg</picture>
@@ -96511,9 +96511,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT17125" available="true">
+<offer id="HT17125" available="false">
 <price>764.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="98">Електрочайники</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/2efdd8bc497e4a12.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/3b5f3f5844d51ad6.jpg</picture>
@@ -97055,9 +97055,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT19178" available="true">
+<offer id="HT19178" available="false">
 <price>1369.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="89">Праски</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000009955_index.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000009955_RIC63-C-Ultra-Glide-Plus-3.jpg</picture>
@@ -97499,9 +97499,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT22569" available="true">
+<offer id="HT22569" available="false">
 <price>1485.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="2559">Бутербродниці</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000001337_RSM220-B-3.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000001337_RSM220-B-1.jpg</picture>
@@ -97620,9 +97620,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT22662" available="true">
+<offer id="HT22662" available="false">
 <price>544.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="131">Ваги підлогові</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000005074_60228579.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000005074_60228581.jpg</picture>
@@ -98430,9 +98430,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT23890" available="true">
+<offer id="HT23890" available="false">
 <price>5198.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="111">Електричні печі</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000004090_478312667.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/9_000004090_478312670.jpg</picture>
@@ -98973,9 +98973,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT25295" available="true">
+<offer id="HT25295" available="false">
 <price>3431.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="101">Мультиварки</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_41df0236-6375-11e8-a892-8c89a59571bd.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000000965_REPC57-B-2.jpg</picture>
@@ -99434,9 +99434,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT27110" available="true">
+<offer id="HT27110" available="false">
 <price>1403.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="89">Праски</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_4530aeb0-b82c-11e9-be11-8c89a59571bd.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_4530aeb0-b82c-11e9-be11-8c89a59571bd.jpg</picture>
@@ -100140,9 +100140,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT28235" available="true">
+<offer id="HT28235" available="false">
 <price>557.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="2788">Фени</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000006033_rotex_rff157-v_specialcare_compact_4_.jpg</picture>
 <name lang="ua">Фен Rotex RFF157-V SpecialCare Compact</name>
@@ -100270,9 +100270,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT29092" available="true">
+<offer id="HT29092" available="false">
 <price>757.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="98">Електрочайники</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_200c9cb1-b1e6-11e9-ba49-8c89a59571bd.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_200c9cb1-b1e6-11e9-ba49-8c89a59571bd.jpg</picture>
@@ -100741,9 +100741,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT29699" available="true">
+<offer id="HT29699" available="false">
 <price>13194.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="81">Кухонні плити</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000011132_7116285_5.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000011132_7116285_6%281%29.jpg</picture>
@@ -102991,9 +102991,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT30913" available="true">
+<offer id="HT30913" available="false">
 <price>743.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="107">Тостери</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000012349__toster-rotex-rtm121-b.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000012349_RTM121-B-2.jpg</picture>
@@ -104452,9 +104452,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT31927" available="true">
+<offer id="HT31927" available="false">
 <price>1080.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="98">Електрочайники</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000013365_RKT85-GS%20Smart.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000013365_RKT85-GS-Smart-3.jpg</picture>
@@ -104488,9 +104488,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT31928" available="true">
+<offer id="HT31928" available="false">
 <price>1238.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="98">Електрочайники</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000013363_RKT86-GB-Smart-2.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000013363_RKT86-GB-Smart-3.jpg</picture>
@@ -106016,9 +106016,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT32134" available="true">
+<offer id="HT32134" available="false">
 <price>1733.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="2558">Вафельниці</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000013571_FA-5305-3.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000013571_FA-5305-3.jpg</picture>
@@ -121713,9 +121713,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT36311" available="true">
+<offer id="HT36311" available="false">
 <price>303.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="108">Ваги кухонні</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000190782.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000190784.jpg</picture>
@@ -123673,9 +123673,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT4815" available="true">
+<offer id="HT4815" available="false">
 <price>681.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="2559">Бутербродниці</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000001364_1602611.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000001364_RSM110-W-3.jpg</picture>
@@ -123858,9 +123858,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT4832" available="true">
+<offer id="HT4832" available="false">
 <price>1272.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="131">Ваги підлогові</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000002037_754830.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000002037_7845934-1653386007.jpg</picture>
@@ -124124,9 +124124,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT6466" available="true">
+<offer id="HT6466" available="false">
 <price>3424.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="116">М&apos;ясорубки</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000002292_233443682.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000002292_17558500.jpg</picture>
@@ -124515,9 +124515,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT9976" available="true">
+<offer id="HT9976" available="false">
 <price>516.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="98">Електрочайники</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000002125_16433014.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000002125_16433025.jpg</picture>
@@ -129522,9 +129522,9 @@
 <param paramcode="9484" name="Насадки" valuecode="88935ccee7149d617ff07bdf59369d45">подрібнювач</param>
 <param paramcode="9479" name="Кількість швидкостей" valuecode="f90587fc9e3d2350b010f70f207c18d5">більш ніж 6</param>
 </offer>
-<offer id="HT36207" available="false">
+<offer id="HT36207" available="true">
 <price>5088.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="83">Варильні поверхні</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/00001888612.jpg</picture>
 <name lang="ua">Варильна поверхня KUMTEL C6-40BF BLACK</name>
