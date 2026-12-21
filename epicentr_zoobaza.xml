@@ -100898,9 +100898,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT29753" available="true">
+<offer id="HT29753" available="false">
 <price>17264.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="81">Кухонні плити</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/afb29fd83dbc2c05.jpg</picture>
 <name lang="ua">Плита комбінована CASTLE CPG-60H</name>
@@ -106639,9 +106639,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT32253" available="true">
+<offer id="HT32253" available="false">
 <price>1781.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="120">Міксери</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000013690_RHM500-S-MasterCream-1.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000013690_RHM500-S-MasterCream-2.jpg</picture>
@@ -111633,9 +111633,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT33804" available="true">
+<offer id="HT33804" available="false">
 <price>19842.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="141">Кондиціонери</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000152421.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000152423.jpg</picture>
@@ -118526,9 +118526,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT35690" available="true">
+<offer id="HT35690" available="false">
 <price>4304.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="84">Витяжки</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000178585.jpg</picture>
 <name lang="ua">Витяжка Minola HTL 5614 WH 1000 LED</name>
@@ -120683,9 +120683,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT36034" available="true">
+<offer id="HT36034" available="false">
 <price>4634.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="84">Витяжки</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000184671.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000184672.jpg</picture>
@@ -121259,9 +121259,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT36069" available="true">
+<offer id="HT36069" available="false">
 <price>3534.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="116">М&apos;ясорубки</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185201.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185203.jpg</picture>
@@ -121523,9 +121523,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT36219" available="true">
+<offer id="HT36219" available="false">
 <price>8986.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="82">Духові шафи</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000188871.jpg</picture>
 <name lang="ua">Духова шафа KUMTEL EKO B66-SF2 GREY</name>
@@ -122083,9 +122083,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT36352" available="true">
+<offer id="HT36352" available="false">
 <price>1162.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="109">Настільні плити</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000191192.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000191193.jpg</picture>
@@ -129522,9 +129522,9 @@
 <param paramcode="9484" name="Насадки" valuecode="88935ccee7149d617ff07bdf59369d45">подрібнювач</param>
 <param paramcode="9479" name="Кількість швидкостей" valuecode="f90587fc9e3d2350b010f70f207c18d5">більш ніж 6</param>
 </offer>
-<offer id="HT36207" available="true">
+<offer id="HT36207" available="false">
 <price>5088.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="83">Варильні поверхні</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/00001888612.jpg</picture>
 <name lang="ua">Варильна поверхня KUMTEL C6-40BF BLACK</name>
