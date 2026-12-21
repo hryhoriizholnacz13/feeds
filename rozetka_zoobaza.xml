@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-21 18:52">
+<yml_catalog date="2026-12-21 19:36">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -70008,8 +70008,8 @@
 <param name="Клас корму">Суперпреміум</param>
 <param name="EAN">9003579007136</param>
 </offer>
-<offer id="RC109600100" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="RC109600100" available="false">
+<stock_quantity>0</stock_quantity>
 <price>66.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -70106,8 +70106,8 @@
 <param name="Призначення">Ветеринарна дієта</param>
 <param name="EAN">3182550906241</param>
 </offer>
-<offer id="RC12290020" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="RC12290020" available="false">
+<stock_quantity>0</stock_quantity>
 <price>160.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -70492,8 +70492,8 @@
 <param name="Клас корму">Суперпреміум</param>
 <param name="EAN">9003579018996</param>
 </offer>
-<offer id="RC15440010" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="RC15440010" available="false">
+<stock_quantity>0</stock_quantity>
 <price>792.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -70649,8 +70649,8 @@
 <param name="Клас корму">Суперпреміум</param>
 <param name="EAN">9003579001219</param>
 </offer>
-<offer id="RC20320010" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="RC20320010" available="false">
+<stock_quantity>0</stock_quantity>
 <price>68.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -70671,8 +70671,8 @@
 <param name="Клас корму">Суперпреміум</param>
 <param name="EAN">9003579001257</param>
 </offer>
-<offer id="RC20400010" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="RC20400010" available="false">
+<stock_quantity>0</stock_quantity>
 <price>70.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -71007,8 +71007,8 @@
 <param name="Тип упаковки">Мішок</param>
 <param name="EAN">3182550725507</param>
 </offer>
-<offer id="RC249112019" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC249112019" available="true">
+<stock_quantity>2</stock_quantity>
 <price>4485.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -71949,8 +71949,8 @@
 <param name="Клас корму">Суперпреміум</param>
 <param name="EAN">3182559300774</param>
 </offer>
-<offer id="RC2550100" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC2550100" available="true">
+<stock_quantity>2</stock_quantity>
 <price>5875.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -72337,8 +72337,8 @@
 <param name="Клас корму">Суперпреміум</param>
 <param name="EAN">3182550816526</param>
 </offer>
-<offer id="RC2566020" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC2566020" available="true">
+<stock_quantity>2</stock_quantity>
 <price>1280.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -72815,8 +72815,8 @@
 <param name="Тип упаковки">Мішок</param>
 <param name="EAN">3182551055696</param>
 </offer>
-<offer id="RC30010400" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC30010400" available="true">
+<stock_quantity>2</stock_quantity>
 <price>1710.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -73456,8 +73456,8 @@
 <param name="Призначення">Ветеринарна дієта</param>
 <param name="EAN">3182550938983</param>
 </offer>
-<offer id="RC3318015" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC3318015" available="true">
+<stock_quantity>2</stock_quantity>
 <price>850.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -73481,8 +73481,8 @@
 <param name="Призначення">Ветеринарна дієта</param>
 <param name="EAN">3182550938839</param>
 </offer>
-<offer id="RC37120080" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="RC37120080" available="false">
+<stock_quantity>0</stock_quantity>
 <price>360.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -73704,8 +73704,8 @@
 <param name="Призначення">Ветеринарна дієта</param>
 <param name="EAN">3182550711012</param>
 </offer>
-<offer id="RC39010041" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="RC39010041" available="false">
+<stock_quantity>0</stock_quantity>
 <price>310.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -73991,8 +73991,8 @@
 <param name="Призначення">Ветеринарна дієта</param>
 <param name="EAN">3182550939638</param>
 </offer>
-<offer id="RC39100201" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC39100201" available="true">
+<stock_quantity>2</stock_quantity>
 <price>1125.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -74015,8 +74015,8 @@
 <param name="Призначення">Ветеринарна дієта</param>
 <param name="EAN">3182550940849</param>
 </offer>
-<offer id="RC39101401" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="RC39101401" available="false">
+<stock_quantity>0</stock_quantity>
 <price>6300.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -74063,8 +74063,8 @@
 <param name="Призначення">Ветеринарна дієта</param>
 <param name="EAN">3182550771054</param>
 </offer>
-<offer id="RC3911150" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="RC3911150" available="false">
+<stock_quantity>0</stock_quantity>
 <price>5800.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -74183,8 +74183,8 @@
 <param name="Призначення">Ветеринарна дієта</param>
 <param name="EAN">3182550842556</param>
 </offer>
-<offer id="RC39220150" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="RC39220150" available="false">
+<stock_quantity>0</stock_quantity>
 <price>850.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -74327,8 +74327,8 @@
 <param name="Призначення">Ветеринарна дієта</param>
 <param name="EAN">3182550771153</param>
 </offer>
-<offer id="RC39321201" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="RC39321201" available="false">
+<stock_quantity>0</stock_quantity>
 <price>5200.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -74466,8 +74466,8 @@
 <param name="Призначення">Ветеринарна дієта</param>
 <param name="EAN">3182550731355</param>
 </offer>
-<offer id="RC3949004" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC3949004" available="true">
+<stock_quantity>2</stock_quantity>
 <price>340.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -74556,8 +74556,8 @@
 <param name="Призначення">Ветеринарна дієта</param>
 <param name="EAN">3182550765350</param>
 </offer>
-<offer id="RC3957010" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="RC3957010" available="false">
+<stock_quantity>0</stock_quantity>
 <price>540.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -75054,8 +75054,8 @@
 <param name="Призначення">Ветеринарна дієта</param>
 <param name="EAN">3182550787963</param>
 </offer>
-<offer id="RC4013110" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC4013110" available="true">
+<stock_quantity>2</stock_quantity>
 <price>5000.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -75102,8 +75102,8 @@
 <param name="Призначення">Ветеринарна дієта</param>
 <param name="EAN">3182550940580</param>
 </offer>
-<offer id="RC40140801" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="RC40140801" available="false">
+<stock_quantity>0</stock_quantity>
 <price>5000.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -75269,8 +75269,8 @@
 <param name="Призначення">Ветеринарна дієта</param>
 <param name="EAN">9003579024515</param>
 </offer>
-<offer id="RC403000100" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="RC403000100" available="false">
+<stock_quantity>0</stock_quantity>
 <price>69.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -75315,8 +75315,8 @@
 <param name="Призначення">Ветеринарна дієта</param>
 <param name="EAN">9003579027547</param>
 </offer>
-<offer id="RC40320010" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="RC40320010" available="false">
+<stock_quantity>0</stock_quantity>
 <price>69.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -75359,8 +75359,8 @@
 <param name="Призначення">Ветеринарна дієта</param>
 <param name="EAN">9003579025420</param>
 </offer>
-<offer id="RC40380041" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC40380041" available="true">
+<stock_quantity>2</stock_quantity>
 <price>190.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -75426,8 +75426,8 @@
 <param name="Призначення">Ветеринарна дієта</param>
 <param name="EAN">9003579307717</param>
 </offer>
-<offer id="RC4058001" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="RC4058001" available="false">
+<stock_quantity>0</stock_quantity>
 <price>66.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -75557,8 +75557,8 @@
 <param name="Клас корму">Суперпреміум</param>
 <param name="EAN">9003579309537</param>
 </offer>
-<offer id="RC4077002" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="RC4077002" available="false">
+<stock_quantity>0</stock_quantity>
 <price>140.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -75672,8 +75672,8 @@
 <param name="Призначення">Ветеринарна дієта</param>
 <param name="EAN">9003579027813</param>
 </offer>
-<offer id="RC40880019" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC40880019" available="true">
+<stock_quantity>2</stock_quantity>
 <price>67.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -75695,8 +75695,8 @@
 <param name="Призначення">Ветеринарна дієта</param>
 <param name="EAN">9003579027608</param>
 </offer>
-<offer id="RC40890019" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC40890019" available="true">
+<stock_quantity>2</stock_quantity>
 <price>67.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -75717,8 +75717,8 @@
 <param name="Призначення">Ветеринарна дієта</param>
 <param name="EAN">9003579027615</param>
 </offer>
-<offer id="RC40900019" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC40900019" available="true">
+<stock_quantity>2</stock_quantity>
 <price>65.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -75764,8 +75764,8 @@
 <param name="Призначення">Ветеринарна дієта</param>
 <param name="EAN">9003579011539</param>
 </offer>
-<offer id="RC40950010" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="RC40950010" available="false">
+<stock_quantity>0</stock_quantity>
 <price>66.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -75784,8 +75784,8 @@
 <param name="Клас корму">Суперпреміум</param>
 <param name="EAN">9003579311301</param>
 </offer>
-<offer id="RC4098002" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="RC4098002" available="false">
+<stock_quantity>0</stock_quantity>
 <price>150.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -75896,8 +75896,8 @@
 <param name="Клас корму">Суперпреміум</param>
 <param name="EAN">9003579003923</param>
 </offer>
-<offer id="RC4150001" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC4150001" available="true">
+<stock_quantity>2</stock_quantity>
 <price>66.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -75941,8 +75941,8 @@
 <param name="Клас корму">Суперпреміум</param>
 <param name="EAN">9003579311721</param>
 </offer>
-<offer id="RC41560010" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="RC41560010" available="false">
+<stock_quantity>0</stock_quantity>
 <price>66.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -75961,8 +75961,8 @@
 <param name="Клас корму">Суперпреміум</param>
 <param name="EAN">9003579311776</param>
 </offer>
-<offer id="RC41570019" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC41570019" available="true">
+<stock_quantity>2</stock_quantity>
 <price>68.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -76005,8 +76005,8 @@
 <param name="Клас корму">Суперпреміум</param>
 <param name="EAN">9003579000410</param>
 </offer>
-<offer id="RC41600049" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="RC41600049" available="false">
+<stock_quantity>0</stock_quantity>
 <price>340.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -76028,8 +76028,8 @@
 <param name="Призначення">Ветеринарна дієта</param>
 <param name="EAN">3182550917360</param>
 </offer>
-<offer id="RC41600209" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RC41600209" available="true">
+<stock_quantity>2</stock_quantity>
 <price>1500.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -76238,8 +76238,8 @@
 <param name="Тип упаковки">Паучі</param>
 <param name="EAN">9003579001653</param>
 </offer>
-<offer id="RCR355476" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RCR355476" available="true">
+<stock_quantity>2</stock_quantity>
 <price>4485.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -76333,8 +76333,8 @@
 <param name="Призначення">Ветеринарна дієта</param>
 <param name="EAN">9003579027820</param>
 </offer>
-<offer id="RCR373385" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="RCR373385" available="false">
+<stock_quantity>0</stock_quantity>
 <price>3847.50</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -76425,8 +76425,8 @@
 <param name="Призначення">Ветеринарна дієта</param>
 <param name="EAN">9003579027714</param>
 </offer>
-<offer id="RCR386703" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RCR386703" available="true">
+<stock_quantity>2</stock_quantity>
 <price>55.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -76563,8 +76563,8 @@
 <param name="Призначення">Ветеринарна дієта</param>
 <param name="EAN">3182550919579</param>
 </offer>
-<offer id="RCR447831" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="RCR447831" available="false">
+<stock_quantity>0</stock_quantity>
 <price>2400.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -76791,8 +76791,8 @@
 <param name="Вік собаки">Цуценята</param>
 <param name="EAN">3182550768641</param>
 </offer>
-<offer id="RCR448048" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RCR448048" available="true">
+<stock_quantity>2</stock_quantity>
 <price>3735.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -76883,8 +76883,8 @@
 <param name="Вага 1 шт">4 кг</param>
 <param name="EAN">3182550725064</param>
 </offer>
-<offer id="RCR448193" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="RCR448193" available="false">
+<stock_quantity>0</stock_quantity>
 <price>1875.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -77015,8 +77015,8 @@
 <param name="Вік собаки">Цуценята</param>
 <param name="EAN">3182550765190</param>
 </offer>
-<offer id="RCR448522" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RCR448522" available="true">
+<stock_quantity>2</stock_quantity>
 <price>295.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461202</categoryId>
@@ -77108,8 +77108,8 @@
 <param name="Тип упаковки">Мішок</param>
 <param name="EAN">3182550893916</param>
 </offer>
-<offer id="RCR448614" available="false">
-<stock_quantity>0</stock_quantity>
+<offer id="RCR448614" available="true">
+<stock_quantity>2</stock_quantity>
 <price>295.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
@@ -84322,7 +84322,7 @@
 <param name="Матеріал корпусу">Папір</param>
 </offer>
 <offer id="HT30477" available="true">
-<stock_quantity>18</stock_quantity>
+<stock_quantity>17</stock_quantity>
 <price>312.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4626138</categoryId>
