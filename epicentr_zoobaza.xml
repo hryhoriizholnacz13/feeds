@@ -52934,9 +52934,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[748960064945]]></param>
 </offer>
-<offer id="TX30784" available="true">
+<offer id="TX30784" available="false">
 <price>2878.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7376">Шлейки для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30784-1.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30784-2.jpg</picture>
@@ -81409,9 +81409,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[748960892944]]></param>
 </offer>
-<offer id="TX47204" available="true">
+<offer id="TX47204" available="false">
 <price>3417.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7376">Шлейки для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX47204-5.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX47204-6.jpg</picture>
@@ -81511,9 +81511,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[748960257415]]></param>
 </offer>
-<offer id="TX47214" available="true">
+<offer id="TX47214" available="false">
 <price>1685.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7373">Повідці для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX47214-1.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX47214-2.jpg</picture>
@@ -99112,9 +99112,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT26002" available="true">
+<offer id="HT26002" available="false">
 <price>6532.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="87">Пилососи</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000003657_342954167.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000003657_342954168.jpg</picture>
@@ -111504,9 +111504,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT33650" available="true">
+<offer id="HT33650" available="false">
 <price>3823.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="8750">Мультипечі</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/bac03334c889bf6d.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/95a288c00c8515e2.jpg</picture>
@@ -116436,9 +116436,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT35275" available="true">
+<offer id="HT35275" available="false">
 <price>4435.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="8750">Мультипечі</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171881.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171882.jpg</picture>
@@ -124436,9 +124436,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT9339" available="true">
+<offer id="HT9339" available="false">
 <price>1369.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="2788">Фени</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000007448_2238028.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000007448_239905072.jpg</picture>
