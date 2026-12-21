@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-21 12:06">
+<yml_catalog date="2026-12-21 12:53">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -77930,37 +77930,6 @@
 <param name="Розмір">20 х 59.5 х 29.7-46.5 см</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
-<offer id="HT13133" available="true">
-<stock_quantity>1</stock_quantity>
-<price>7900.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80131</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000002250_3353798195-750x750.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000002250_4330c8d071af45c93a862c49cb6df0f8-1000x1000.jpeg</picture>
-<vendor>Artel</vendor>
-<article>ARTDDRY WH 1.5 50 WHITE</article>
-<name>Водонагреватель Artel ARTDDRY WH 1.5 50 WHITE (ARTDDRY WH 1.5 50 WHITE)</name>
-<name_ua>Водонагрівач Artel ARTDDRY WH 1.5 50 WHITE (ARTDDRY WH 1.5 50 WHITE)</name_ua>
-<description><![CDATA[<p>Обеспечьте себя горячей водой Не знаете, как обеспечить свой дом горячей водой? Тогда вам стоит обратить внимание на современный бойлер Artel Artdry WH 1.5 50. Аппарат отличается высокой надежностью и простым механическим управлением. А современный стрелочный термометр точно отобразит температуру воды. Эффективная работа нового Artel Artdry WH 1.5 50 Объем водонагревателя равен 50 литрам. При этом мощность бойлера равна 1500 Вт. Бойлер не потребляет огромное количество электроэнергии, поэтому вы можете быть спокойны за свой кошелек. Надежность Водонагреватель Artel Artdry WH 1.5 50 обладает надежной защитой от перегрева, а также защитным отключением, благодаря чему значительно менее подвержен поломкам. Также стоит обратить внимание на эмалевое покрытие бака, которое включает элементы стали. Теперь он значительно менее подвержен коррозии и разрушениям. Внешние характеристики Внешний вид бойлера отличается лаконичностью и простотой. Аппарат отлично вписывается в домашний интерьер и при этом легко устанавливается. Стальной корпус отличается высокой надежностью, а небольшие размеры не займут много места.</p>]]></description>
-<description_ua><![CDATA[<p>Забезпечте себе гарячою водою Не знаєте як забезпечити свій будинок гарячою водою? Тоді вам варто звернути увагу на сучасний бойлер Artel Artdry WH 1.5 50. Апарат відрізняється високою надійністю і простим механічним керуванням. А сучасний стрілочний термометр точно відобразить температуру води. Ефективна робота нового Artel Artdry WH 1.5 50 Обсяг водонагрівача дорівнює 50 літрам. При цьому потужність бойлера рівна 1500 Вт. Бойлер не споживає величезну кількість електроенергії, тому ви можете бути спокійні за свій гаманець. Надійність Водонагрівач Artel Artdry WH 1.5 50 володіє надійним захистом від перегріву, а також захисним відключенням, завдяки чому значно менше схильний до поломок. Також варто звернути увагу на емалеве покриття бака, яке включає елементи сталі. Тепер він значно менше схильний до корозії і руйнувань. Зовнішні характеристики Зовнішній вигляд бойлера відрізняється лаконічністю і простотою. Апарат відмінно вписується в домашній інтер'єр і при цьому легко встановлюється. Сталевий корпус відрізняється високою надійністю, а невеликі розміри не займуть багато місця.</p>]]></description_ua>
-<param name="Тип">Водонагрівач</param>
-<param name="Колір">Білий</param>
-<param name="Споживана потужність">1500 Вт</param>
-<param name="Тип управління">Механічне</param>
-<param name="Регулятор температури">Так</param>
-<param name="Ширина">45 см</param>
-<param name="Максимальна температура нагріву">до 70°C</param>
-<param name="Встановлення">Настінний</param>
-<param name="Час нагріву">90 хв</param>
-<param name="Кількість ТЕНів">2</param>
-<param name="Нагрівальний елемент">Закритий</param>
-<param name="Об&apos;єм баку">50 л</param>
-<param name="Тип нагрівального елемента">Сухий ТЕН</param>
-<param name="Вага">21,5 кг</param>
-<param name="Висота">63 см</param>
-<param name="Глибина">45 см</param>
-<param name="Гарантія">12 місяців</param>
-</offer>
 <offer id="HT13169" available="true">
 <stock_quantity>1</stock_quantity>
 <price>6113.00</price>
@@ -78110,33 +78079,6 @@
 <param name="Розмір">34,5 х 33,5 х 31,8 см</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
-<offer id="HT13837" available="true">
-<stock_quantity>6</stock_quantity>
-<price>1278.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>81229</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_4a1d1add-7183-11e9-bb3d-8c89a59571bd.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000001920_hc3505-15_01.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000001920_hc3505-15_02.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000001920_hc3505-15_03.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000001920_hc3505-15_04.jpg</picture>
-<vendor>Philips</vendor>
-<article>HC3505/15</article>
-<name>Машинка для стрижки Philips HC3505/15 (HC3505/15)</name>
-<name_ua>Машинка для стрижки Philips HC3505/15 (HC3505/15)</name_ua>
-<description><![CDATA[<p>Функциональная. Удобная. Надежная Машинка для стрижки Philips HC3505/15 быстро и легко подстрижет волосы под заданную длину. Удобный гребень специальной формы обеспечивает комфортную стрижку без перерывов на очистку. Острые самозатачивающиеся лезвия идеально состригают даже жесткие волосы. 12 настроек длины позволят придать вашим волосам желаемую форму. Длинный сетевой шнур 1,8 м не ограничивает движений во время стрижки. Гребень Trim-n-Flow Усовершенствованная форма гребня Trim-n-Flow предотвращает забивание машинки волосами во время стрижки. Вы можете стричь волосы от начала до конца без необходимости делать перерыв для очистки. Самозатачивающиеся лезвия Машинка Philips HC3505/15 оснащена острыми лезвиями из нержавеющей стали. Технология DualCut предусматривает наличие двустороннего режущего элемента, который выполняет стрижку в два раза быстрее односторонних лезвий. Лезвия самозатачиваются в процессе стрижки. Даже после 5 лет эксплуатации они не потеряют своих первоначальных рабочих характеристик. Выбор длины Выбирайте одну из 12 настроек длины в диапазоне от 1 до 23 мм с шагом 2 мм. Если вам нужно выбрать длину 0,5 мм, просто снимите гребень. Установить нужную длину легко с помощью специального регулятора на корпусе. Простое обслуживание После стрижки просто щелкните, чтобы снять головку для очистки. Лезвия можно легко промыть под проточной водой, чтобы они были готовы к работе. Они не требуют смазки, заточки и любого другого ухода.</p>]]></description>
-<description_ua><![CDATA[<p>Функціональна. Зручна. Надійна Машинка для стрижки Philips HC3505/15 швидко і легко підстриже волосся під задану довжину. Зручний гребінь спеціальної форми забезпечує комфортну стрижку без переривання на очистку. Гострі леза, що самозаточуються, ідеально зістригають навіть жорстке волосся. 12 налаштувань довжини дозволять надати вашому волоссю бажану форму. Довгий мережевий шнур 1,8 м не обмежує рухів під час стрижки. Гребінець Trim-n-Flow Удосконалена форма гребінця Trim-n-Flow запобігає забиванню машинки волоссям під час стрижки. Ви можете стригти волосся від початку до кінця без необхідності робити перерву для очищення. Леза, що самозаточуються Машинка Philips HC3505/15 оснащена гострими лезами з нержавіючої сталі. Технологія DualCut передбачає наявність двостороннього ріжучого елемента, який здійснює стрижку в два рази швидше односторонніх лез. Леза самозаточуються в процесі стрижки. Навіть після 5 років експлуатації вони не втратять своїх початкових робочих характеристик. Вибір довжини Вибирайте одну з 12 налаштувань довжини в діапазоні від 1 до 23 мм з кроком 2 мм. Якщо вам потрібно вибрати довжину 0,5 мм, просто зніміть гребінь. Встановити потрібну довжину легко за допомогою спеціального регулятора на корпусі. Просте обслуговування Після стрижки просто клацніть, щоб зняти голівку для очищення. Леза можна легко промити під проточною водою, щоб вони були готові до роботи. Вони не потребують змазки, заточування і будь-якого іншого догляду.</p>]]></description_ua>
-<param name="Тип">Машинка для стрижки</param>
-<param name="Колір">Темно-синій</param>
-<param name="Призначення">Побутове</param>
-<param name="Керування">Повзункове</param>
-<param name="Матеріал корпусу">Пластик</param>
-<param name="Джерело живлення">Мережа</param>
-<param name="Довжина стрижки">0,5 - 23 мм</param>
-<param name="Технологія чищення">Суха</param>
-<param name="Вага">0.23 кг</param>
-<param name="Гарантія">24 місяці</param>
-</offer>
 <offer id="HT13882" available="true">
 <stock_quantity>77</stock_quantity>
 <price>596.00</price>
@@ -78169,7 +78111,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT14152" available="true">
-<stock_quantity>9</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>1972.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>112986</categoryId>
@@ -78200,7 +78142,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT14185" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>3435.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>112986</categoryId>
@@ -80765,7 +80707,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT24854" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>1377.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81229</categoryId>
@@ -84123,7 +84065,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT30349" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>5559.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80155</categoryId>
@@ -86676,7 +86618,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT31388" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>3375.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4631249</categoryId>
@@ -87004,7 +86946,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT31549" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>1496.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80156</categoryId>
@@ -92845,7 +92787,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT33557" available="true">
-<stock_quantity>7</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>4209.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4631249</categoryId>
@@ -93098,7 +93040,7 @@
 <param name="Гарантія">5 років</param>
 </offer>
 <offer id="HT33618" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>1211.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81232</categoryId>
@@ -94447,7 +94389,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT34045" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>5407.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80142</categoryId>
@@ -95403,7 +95345,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT34233" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>26488.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80203</categoryId>
@@ -95546,7 +95488,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT34242" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>45919.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80125</categoryId>
@@ -95579,7 +95521,7 @@
 <param name="Гарантія">10 років</param>
 </offer>
 <offer id="HT34255" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>2177.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80071</categoryId>
@@ -96020,7 +95962,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT34340" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>3944.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>112986</categoryId>
@@ -96683,7 +96625,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT34580" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>11950.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80131</categoryId>
@@ -102655,7 +102597,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35439" available="true">
-<stock_quantity>7</stock_quantity>
+<stock_quantity>6</stock_quantity>
 <price>642.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -102749,7 +102691,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35447" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>4626.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81235</categoryId>
@@ -105813,7 +105755,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35773" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>583.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -108388,7 +108330,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT36046" available="true">
-<stock_quantity>38</stock_quantity>
+<stock_quantity>37</stock_quantity>
 <price>1291.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4634449</categoryId>
@@ -108905,7 +108847,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT36086" available="true">
-<stock_quantity>9</stock_quantity>
+<stock_quantity>8</stock_quantity>
 <price>4832.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80131</categoryId>
@@ -111708,7 +111650,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT36342" available="true">
-<stock_quantity>88</stock_quantity>
+<stock_quantity>87</stock_quantity>
 <price>9675.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80131</categoryId>
@@ -114453,7 +114395,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT36487" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>5169.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81229</categoryId>
@@ -114983,6 +114925,36 @@
 <param name="Глибина">60 см</param>
 <param name="Гарантія">36 місяців</param>
 </offer>
+<offer id="HT36512" available="true">
+<stock_quantity>7</stock_quantity>
+<price>5559.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>80162</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000193171.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000193172.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000193173.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000193176.jpg</picture>
+<vendor>Gorenje</vendor>
+<article>MO20A3T4</article>
+<name>Микроволновая печь Gorenje MO20A3T4 (MO20A3T4)</name>
+<name_ua>Мікрохвильова піч Gorenje MO20A3T4 (MO20A3T4)</name_ua>
+<description><![CDATA[<p>Микроволновая печь MO20A3T4 от бренда Gorenje выполнена из прочного металла, что гарантирует долговечность и устойчивость к внешним воздействиям. Эта модель имеет объем 20 литров и отлично подойдет для среднего или маленького кухонного пространства. Её компактные габариты: высота 26 см, ширина 44 см, глубина 34.6 см, позволяют удобно разместить печь на кухонном столе или в шкафу.</p><ul><li>В комплекте идут: микроволновая печь, стеклянная тарелка, инструкция и гарантийный талон.</li><li>MO20A3T4 оснащена кнопочным типом управления с поворотным переключателем, что обеспечивает удобство использования.</li></ul><p>Печь имеет тип открывания дверцы с помощью кнопки, что добавляет удобства при ежедневном использовании.</p><ul><li>Внутреннее покрытие эмалевое, легко очищается, а также есть функция AquaClean для очистки паром.</li><li>Эта модель поддерживает 5 уровней мощности и имеет мощность микроволн до 700 Вт.</li></ul><p>Кроме того, MO20A3T4 не имеет инвертора, но обеспечивает быстрый и эффективный разогрев благодаря своим техническим характеристикам.</p><ul><li>Поворотный стол диаметром 25.5 см обеспечивает равномерный прогрев продуктов.</li><li>Микроволновая печь также имеет 8 предустановленных программ в меню AUTO, что позволяет автоматически приготовить различные блюда, осуществить автоматический разогрев или быструю разморозку.</li></ul><p>Установка времени производится через часы, а таймер позволяет отложить старт работы.</p><ul><li>Кроме того, доступны функции размораживания по весу и по времени.</li><li>Благодаря своим функциональным возможностям и стильному дизайну в сером цвете MO20A3T4 станет полезным помощником на вашей кухне, обеспечивая высокий уровень комфорта и эффективности.</li></ul>]]></description>
+<description_ua><![CDATA[<p>Мікрохвильова піч MO20A3T4 від бренду Gorenje виконана з міцного металу, що гарантує довговічність і стійкість до зовнішніх впливів. Ця модель має об’єм 20 літрів і чудово підійде для середнього або маленького кухонного простору. Її компактні габарити: висота 26 см, ширина 44 см, глибина 34.6 см, дозволяють зручно розмістити піч на кухонному столі або в шафі.</p><ul><li>У комплекті йдуть: мікрохвильова піч, скляна тарілка, інструкція та гарантійний талон.</li><li>MO20A3T4 оснащена кнопковим типом керування з поворотним перемикачем, що забезпечує зручність використання.</li></ul><p>Піч має тип відкриття дверцят за допомогою кнопки, що додає комфорту при щоденному використанні.</p><ul><li>Внутрішнє покриття емальове, що легко очищується, а також є функція AquaClean для очищення парою.</li><li>Ця модель підтримує 5 рівнів потужності і має потужність мікрохвиль до 700 Вт.</li></ul><p>Крім того, MO20A3T4 не має інвертора, але забезпечує швидке і ефективне розігрівання завдяки своїм технічним характеристикам.</p><ul><li>Поворотний стіл діаметром 25.5 см гарантує рівномірне прогрівання продуктів.</li><li>Мікрохвильова піч також має 8 попередньо встановлених програм в AUTO меню, що дозволяє автоматично приготувати різні страви, здійснити автоматичне розігрівання або швидке розморожування.</li></ul><p>Встановлення часу здійснюється через годинник, а таймер дозволяє відтермінувати старт роботи.</p><ul><li>Крім того, доступні функції розморожування за вагою та часом.</li><li>Завдяки своїм функціональним можливостям та стильному дизайну в сірому кольорі, MO20A3T4 стане корисним помічником на вашій кухні, забезпечуючи високий рівень комфорту та ефективності.</li></ul>]]></description_ua>
+<param name="Тип">Мікрохвильова піч</param>
+<param name="Колір">Сірий</param>
+<param name="Об`єм">20 л</param>
+<param name="Ширина">44 см</param>
+<param name="Керування">Електронно-механічне</param>
+<param name="Кількість рівнів">5</param>
+<param name="Тип НВЧ">Соло (Звичайний)</param>
+<param name="Внутрішнє покриття">Емаль</param>
+<param name="Потужність">700 Вт</param>
+<param name="Діаметр поворотного столу">25,5 см</param>
+<param name="Вага">10,3 кг</param>
+<param name="Висота">26 см</param>
+<param name="Глибина">34,6 см</param>
+<param name="Гарантія">24 місяці</param>
+</offer>
 <offer id="HT4817" available="true">
 <stock_quantity>2</stock_quantity>
 <price>821.00</price>
@@ -115508,7 +115480,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT6934" available="true">
-<stock_quantity>12</stock_quantity>
+<stock_quantity>9</stock_quantity>
 <price>3733.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>112986</categoryId>
