@@ -96044,9 +96044,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT13133" available="true">
+<offer id="HT13133" available="false">
 <price>8690.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="1619">Бойлери</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000002250_3353798195-750x750.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000002250_4330c8d071af45c93a862c49cb6df0f8-1000x1000.jpeg</picture>
