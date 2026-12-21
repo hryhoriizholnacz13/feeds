@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-20 18:51">
+<yml_catalog date="2026-12-21 08:06">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -80530,7 +80530,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT23890" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>5069.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80142</categoryId>
@@ -80928,7 +80928,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT24845" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>1913.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81229</categoryId>
@@ -82117,7 +82117,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT27254" available="true">
-<stock_quantity>7</stock_quantity>
+<stock_quantity>6</stock_quantity>
 <price>239.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4627031</categoryId>
@@ -82293,7 +82293,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT27519" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>2707.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80697</categoryId>
@@ -85985,7 +85985,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT30820" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>1754.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4626676</categoryId>
@@ -87774,7 +87774,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT31927" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>1106.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -88373,29 +88373,6 @@
 <param name="Вага">0,5 кг</param>
 <param name="Розмір">32,3 х 8,5 см</param>
 </offer>
-<offer id="HT31998" available="true">
-<stock_quantity>1</stock_quantity>
-<price>517.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>4627638</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000013435_415389039.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000013435_415389044.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000013435_415389050.jpg</picture>
-<vendor>FLORINA</vendor>
-<article>5T5005_P GO</article>
-<name>Термос FLORINA 5T5005_P GO нержавеющая сталь 500мл розовый (5T5005_P GO)</name>
-<name_ua>Термос FLORINA 5T5005_P GO нержавіюча сталь 500мл рожевий (5T5005_P GO)</name_ua>
-<description><![CDATA[<p>Термос из нержавеющей стали Go вместимостью 500 мл является отличным выбором для любителей пеших прогулок и частых путешествий. Этот удобный термос подойдет для любого багажа, не занимая много места, и, что самое важное, он всегда обеспечит вас горячим напитком во время зимних походов или холодным напитком в жаркое лето. Термос изготовлен из высококачественной нержавеющей стали, которая прочная и устойчивая к механическим повреждениям. Термос с вакуумной изоляцией в течение нескольких часов поддерживает как высокую, так и низкую температуру. Подходящий диаметр горлышка позволяет добавлять кубики льда в напиток. Плотно закрытый стопор предотвращает утечку и случайное проливание жидкости. Вам стоит обратить внимание на практичную крышку, которая выполняет функцию чашки. А также есть дополнительная чашка. Термос очень удобный благодаря нескользкому материалу, который делает его надежным и устойчивым в ваших руках.</p>]]></description>
-<description_ua><![CDATA[<p>Термос із нержавіючої сталі Go місткістю 500 мл є чудовим вибором для любителів піших прогулянок і частих подорожей. Цей зручний термос підійде для будь-якого багажу, не займаючи багато місця, і, що найважливіше, він завжди забезпечить вас гарячим напоєм під час зимових походів або холодним напоєм у спекотне літо. Термос виготовлений з високоякісної нержавіючої сталі, яка міцна і стійка до механічних пошкоджень. Термос із вакуумною ізоляцією протягом кількох годин підтримує як високу, так і низьку температуру. Відповідний діаметр горлечка дає змогу додавати кубики льоду в напій. Щільно закритий стопор запобігає витоку та випадковому проливанню рідини. Вам слід звернути увагу на практичну кришку, яка виконує функцію чашки. А також є додаткова чашка. Термос дуже зручний завдяки неслизькому матеріалу, який робить його надійним і стійким у ваших руках.</p>]]></description_ua>
-<param name="Тип">Термос</param>
-<param name="Колір">Рожевий</param>
-<param name="Об`єм">0,5 л</param>
-<param name="Призначення">Універсальне</param>
-<param name="Матеріал корпусу">Нержавіюча сталь</param>
-<param name="Вага">0,4 кг</param>
-<param name="Розмір">26 х 9 х 9 см</param>
-<param name="Гарантія">12 місяців</param>
-</offer>
 <offer id="HT32009" available="true">
 <stock_quantity>1</stock_quantity>
 <price>6150.00</price>
@@ -88902,36 +88879,6 @@
 <param name="Кількість насадок">1</param>
 <param name="Вага">0,4 кг</param>
 <param name="Розмір">12 х 26 х 6</param>
-<param name="Гарантія">12 місяців</param>
-</offer>
-<offer id="HT32116" available="true">
-<stock_quantity>1</stock_quantity>
-<price>7563.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80141</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000013553_5828491028_5828491028.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000013553_5828491031_5828491031.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000013553_5828491032_5828491032.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000013553_5828491034_5828491034.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/7_000013553_5828491038_5828491038.jpg</picture>
-<vendor>KUMTEL</vendor>
-<article>EKO B66-SF3 MT BLACK</article>
-<name>Духовой шкаф KUMTEL EKO B66-SF3 BLACK (EKO B66-SF3 MT BLACK)</name>
-<name_ua>Духова шафа KUMTEL EKO B66-SF3 BLACK (EKO B66-SF3 MT BLACK)</name_ua>
-<description><![CDATA[<p>Электрический духовой шкаф B66-SF3 (MT) – хорошее решение и для повседневных блюд, и для смелых экспериментов. Максимальная температура – 240 градусов, однако вы можете готовить и при низком нагреве, который нужен, например, для безе или сушки овощей и фруктов. Следите за процессом, не открывая дверцу: яркая подсветка не даст пропустить, когда пирожки поднимутся и подрумянятся. Функция таймера позволит легко подать обед в самое подходящее время. Таймер даст вам знать, когда блюдо будет готово.</p>]]></description>
-<description_ua><![CDATA[<p>Електрична духова шафа B66-SF3 (MT) – гарне рішення і для повсякденних страв, і для сміливих експериментів. Максимальна температура – 240 градусів, проте ви можете готувати і при низькому нагріванні, яке потрібно, наприклад, для безе або сушіння овочів та фруктів. Слідкуйте за процесом, не відкриваючи дверцят: яскраве підсвічування не дасть пропустити, коли пиріжки піднімуться і зарум'яняться. Функція таймера дозволить легко подати обід у найкращий час. Таймер дасть вам знати, коли страва буде готова.</p>]]></description_ua>
-<param name="Тип">Духова шафа</param>
-<param name="Колір">Чорний</param>
-<param name="Тип управління">Механічне</param>
-<param name="Ширина">59.5 см</param>
-<param name="Об&apos;єм духовки">56 л</param>
-<param name="Тип духової шафи">Електрична</param>
-<param name="Максимальна температура нагріву">240 °C</param>
-<param name="Клас енергоспоживання">А+</param>
-<param name="Конвекція">Так</param>
-<param name="Технологія чищення">Емаль легкого очищення</param>
-<param name="Висота">59,5 см</param>
-<param name="Глибина">57,5 см</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT32132" available="true">
@@ -89536,7 +89483,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT32253" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>1781.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80156</categoryId>
@@ -89783,7 +89730,7 @@
 <param name="Підтримка відеовикликів">Так</param>
 </offer>
 <offer id="HT32385" available="true">
-<stock_quantity>16</stock_quantity>
+<stock_quantity>15</stock_quantity>
 <price>857.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80071</categoryId>
@@ -91753,7 +91700,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT33174" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>1099.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4626760</categoryId>
@@ -91982,7 +91929,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT33200" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>1271.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80161</categoryId>
@@ -92636,38 +92583,6 @@
 <param name="Кількість насадок">2</param>
 <param name="Вага">0,51 кг</param>
 <param name="Розмір">23.5 х 8.5 х 28.5 см</param>
-<param name="Гарантія">12 місяців</param>
-</offer>
-<offer id="HT33304" available="true">
-<stock_quantity>1</stock_quantity>
-<price>4427.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80142</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000014741_290670568.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000014741_290670573.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000014741_290670575.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000014741_290670577.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000014741_290670576.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000014741_290670570.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/7_000014741_290670569.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/9_000014741_290670578.jpg</picture>
-<vendor>FIRST</vendor>
-<article>FA-5043-1</article>
-<name>Духовка FIRST FA-5043-1 30л конвекция (FA-5043-1)</name>
-<name_ua>Духовка FIRST FA-5043-1 30л конвекція (FA-5043-1)</name_ua>
-<description><![CDATA[<p>Духовка FIRST FA-5043-1 – это мощная и компактная электрическая печь, которая станет отличным дополнением к вашей кухне, даче или офису. С мощностью 1600 Вт и объемом 30 л она предлагает широкий спектр возможностей для приготовления разнообразных блюд. Данная модель сочетает в себе лучшие функции стандартных печей, позволяя готовить курицу, картофель, пирожные и многие другие блюда, сохраняя их вкус и текстуру. Основные функции включают регулировку температуры в диапазоне от 100°C до 230°C, что дает возможность точно контролировать процесс приготовления. Печь оснащена термовентиляцией, которая обеспечивает равномерное распределение горячего воздуха по всей камере, что позволяет готовить блюда на нескольких уровнях одновременно. Это также позволяет снижать энергопотребление и сокращать время приготовления пищи. Духовка имеет несколько режимов работы, среди которых верхний и нижний нагрев, а также сочетание обоих нагревателей с термовентиляцией для запекания хлеба, выпечки и запеченных блюд. Таймер и индикатор работы позволяют удобно контролировать процесс приготовления. Практичные особенности включают двухслойную дверцу, которая обеспечивает безопасное охлаждение печи после использования, а также встроенную лампу, которая освещает камеру и позволяет точно оценить уровень подрумянивания блюд. Двойное термостойкое стекло обеспечивает лучшую теплоизоляцию, предотвращая нагрев внешней поверхности дверцы. Печь комплектуется эмалированным листом для выпекания, который не выделяет вредных веществ при нагреве и легко моется в посудомоечной машине. Также в комплект входит нержавеющая решетка с возможностью регулировки высоты на трех уровнях, что позволяет подстраивать печь под разные потребности приготовления. Внешние размеры духовки составляют 50,5 см в ширину, 38,5 см в глубину и 31 см в высоту, а внутренние размеры позволяют комфортно готовить большие блюда: ширина 34 см, глубина 28 см, высота 26 см. Объем печи – 30 л, что идеально подходит для большинства потребностей. FIRST FA-5043-1 – это универсальная и эффективная печь, которая обеспечит высококачественное приготовление пищи с минимальными затратами времени и энергии, помогая вам создавать вкусные блюда каждый день.</p>]]></description>
-<description_ua><![CDATA[<p>Духовка FIRST FA-5043-1 – це потужна та компактна електрична піч, яка стане чудовим доповненням до вашої кухні, дачі або офісу. З потужністю 1600 Вт і об'ємом 30 л вона пропонує широкий спектр можливостей для приготування різноманітних страв. Дана модель поєднує в собі найкращі функції стандартних печей, дозволяючи готувати курку, картоплю, тістечка та багато інших страв, зберігаючи їхній смак та текстуру. Основні функції включають регулювання температури в діапазоні від 100°C до 230°C, що дає можливість точно контролювати процес приготування. Піч оснащена термовентиляцією, яка забезпечує рівномірний розподіл гарячого повітря по всій камері, що дозволяє готувати страви на кількох рівнях одночасно. Це також дозволяє знижувати енергоспоживання та скорочувати час приготування їжі. Духовка має кілька режимів роботи, серед яких верхнє та нижнє обігрівання, а також поєднання обох обігрівачів із термовентиляцією для запікання хліба, випічки та запечених страв. Таймер і індикатор роботи дозволяють зручно контролювати процес приготування. Практичні особливості включають двошарові дверцята, які забезпечують безпечне охолодження печі після використання, а також вбудовану лампу, що освітлює камеру та дозволяє точно оцінити рівень підрум'янення страв. Подвійне термостійке скло забезпечує кращу теплоізоляцію, запобігаючи нагріванню зовнішньої поверхні дверцят. Піч комплектується емальованим листом для випікання, який не виділяє шкідливих речовин при нагріванні і легко миється в посудомийній машині. Також в комплект входить нержавіюча решітка з можливістю регулювання висоти на трьох рівнях, що дозволяє підлаштовувати піч під різні потреби приготування. Зовнішні розміри духовки складають 50,5 см у ширину, 38,5 см у глибину і 31 см у висоту, а внутрішні розміри дозволяють комфортно готувати великі страви: ширина 34 см, глибина 28 см, висота 26 см. Об'єм печі – 30 л, що ідеально підходить для більшості потреб. FIRST FA-5043-1 – це універсальна та ефективна піч, що забезпечить високоякісне приготування їжі з мінімальними витратами часу та енергії, допомагаючи вам створювати смачні страви кожного дня.</p>]]></description_ua>
-<param name="Тип">Духовка</param>
-<param name="Колір">Чорний</param>
-<param name="Споживана потужність">1600 Вт</param>
-<param name="Тип управління">Механічне</param>
-<param name="Об&apos;єм духовки">30 л</param>
-<param name="Тип духової шафи">Електрична</param>
-<param name="Максимальна температура нагріву">230 °C</param>
-<param name="Кількість програм приготування">6</param>
-<param name="Конвекція">Так</param>
-<param name="Вага">7.6 кг</param>
-<param name="Розмір">31 х 50.5 х 38.5 см</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT33305" available="true">
@@ -94936,6 +94851,7 @@
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000154931.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000154932.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000154933.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000154934.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000154935.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000154936.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000154937.jpg</picture>
@@ -98752,7 +98668,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35010" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>1081.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80130</categoryId>
@@ -99413,7 +99329,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35083" available="true">
-<stock_quantity>9</stock_quantity>
+<stock_quantity>8</stock_quantity>
 <price>497.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81667</categoryId>
@@ -102078,7 +101994,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35372" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>1781.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81233</categoryId>
@@ -102478,7 +102394,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35396" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>3150.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -102763,7 +102679,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35411" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>570.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80153</categoryId>
@@ -106595,7 +106511,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35789" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>4957.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80125</categoryId>
@@ -108136,34 +108052,6 @@
 <param name="Вага">34 кг</param>
 <param name="Висота">83.5 см</param>
 <param name="Глибина">60.8 см</param>
-<param name="Гарантія">24 місяці</param>
-</offer>
-<offer id="HT35960" available="true">
-<stock_quantity>1</stock_quantity>
-<price>3210.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>81667</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000182451.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000182452.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000182453.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000182454.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000182455.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000182456.jpg</picture>
-<vendor>Gorenje</vendor>
-<article>ICR2000SP</article>
-<name>Плитка Gorenje ICR2000SP (ICR2000SP)</name>
-<name_ua>Плитка Gorenje ICR2000SP (ICR2000SP)</name_ua>
-<description><![CDATA[<p>Индукционная плитка Gorenje ICR2000SP - стильная настольная модель из прочной стеклокерамики, которую можно использовать дома, на природе, в туристической поездке. Благодаря индукционному типу работы она безопасна и удобна в эксплуатации: мгновенно нагревается и автоматически отключается, если используется неподходящая посуда или если большая часть конфорки не закрыта дном (в том числе если посуда снимается с поверхности).</p>]]></description>
-<description_ua><![CDATA[<p>Індукційна плитка Gorenje ICR2000SP - стильна настільна модель із міцної склокераміки, яку можна використовувати вдома, на природі, в туристичній поїздці. Завдяки індукційному типу роботи, вона безпечна та зручна в експлуатації: миттєво нагрівається та автоматично відключається, якщо використовується невідповідний посуд або якщо більша частина конфорки не закрита дном (у тому числі якщо посуд знімається з поверхні).</p>]]></description_ua>
-<param name="Тип">Плитка</param>
-<param name="Колір">Чорний</param>
-<param name="Ширина">28 см</param>
-<param name="Керування">Сенсорне</param>
-<param name="Тип варильної панелі">Індукційна</param>
-<param name="Матеріал корпусу">Склокераміка</param>
-<param name="Кількість конфорок">1</param>
-<param name="Вага">3 кг</param>
-<param name="Глибина">36 см</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35966" available="true">
@@ -114234,33 +114122,6 @@
 <param name="Потужність">2000 Вт</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
-<offer id="HT36445" available="true">
-<stock_quantity>1</stock_quantity>
-<price>2872.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80248</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000190511.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000190512.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000190514.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000190515.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000190516.jpg</picture>
-<vendor>KUMTEL</vendor>
-<article>KUM-1225S Black</article>
-<name>Масляный радиатор KUMTEL KUM-1225S Black (KUM-1225S Black)</name>
-<name_ua>Радіатор масляний KUMTEL KUM-1225S Black (KUM-1225S Black)</name_ua>
-<description><![CDATA[<p>Масляный радиатор Kumtel KUM-1225S Black (2 кВт, 9 секций) — надёжное тепло и уют в вашем доме Масляный обогреватель Kumtel KUM-1225S Black — это мощный, стильный и экономичный прибор для эффективного обогрева жилых комнат, офисов или дачных домов площадью до 20–25 м².</p><ul><li>Благодаря 9 нагревательным секциям и закрытому нагревательному элементу радиатор быстро прогревает помещение, не пересушивает воздух и долго сохраняет тепло даже после отключения от сети.</li><li>Основные преимущества модели:• Гибкая настройка мощности: 3 режима работы (800 / 1200 / 2000 Вт) позволяют выбрать оптимальную интенсивность обогрева в зависимости от температуры за окном.• Точный контроль климата: регулируемый механический термостат автоматически поддерживает комфортную температуру в комнате и помогает экономить электроэнергию.• Максимальная безопасность: встроенная защита от перегрева, датчик автоматического отключения при случайном опрокидывании, а также функция «Антизамерзание» для безопасной работы в неотапливаемых помещениях.• Удобство и мобильность: манёвренные колёсики, эргономичная ручка и специальный отсек для хранения сетевого кабеля делают перемещение прибора максимально лёгким.• Современный дизайн: лаконичный чёрный корпус гармонично впишется в любой современный интерьер.</li></ul>]]></description>
-<description_ua><![CDATA[<p>Масляний радіатор Kumtel KUM-1225S Black (2 кВт, 9 секцій) — надійне тепло та затишок у вашому домі Масляний обігрівач Kumtel KUM-1225S Black — це потужний, стильний та економічний прилад для ефективного обігріву житлових кімнат, офісів чи дачних будинків площею до 20–25 м².</p><ul><li>Завдяки 9 нагрівальним секціям та закритому нагрівальному елементу, радіатор швидко прогріває приміщення, не пересушує повітря та довго зберігає тепло навіть після вимкнення з мережі.</li><li>Основні переваги моделі:• Гнучке налаштування потужності: 3 режими роботи (800 / 1200 / 2000 Вт) дозволяють обрати оптимальну інтенсивність обігріву залежно від температури за вікном.• Точний контроль клімату: регульований механічний термостат автоматично підтримує комфортну температуру в кімнаті та допомагає економити електроенергію.• Максимальна безпека: вбудований захист від перегріву, датчик автоматичного вимкнення при випадковому перекиданні, а також функція «Антизамерзання» для безпечної роботи в неопалюваних приміщеннях.• Зручність та мобільність: маневрені коліщатка, ергономічна ручка та спеціальний відсік для зберігання мережевого кабелю роблять переміщення приладу максимально легким.• Сучасний дизайн: лаконічний чорний корпус гармонійно впишеться в будь-який сучасний інтер'єр.</li></ul>]]></description_ua>
-<param name="Тип">Радіатор масляний</param>
-<param name="Колір">Чорний</param>
-<param name="Кількість швидкостей">3</param>
-<param name="Керування">Механічне</param>
-<param name="Встановлення">Підлогове</param>
-<param name="Матеріал корпусу">Метал</param>
-<param name="Площа обігріву">До 25 м²</param>
-<param name="Тип обігрівача">Масляний</param>
-<param name="Потужність">2000 Вт</param>
-<param name="Гарантія">12 місяців</param>
-</offer>
 <offer id="HT36447" available="true">
 <stock_quantity>3</stock_quantity>
 <price>3453.00</price>
@@ -114524,7 +114385,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT36457" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>2813.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81226</categoryId>
