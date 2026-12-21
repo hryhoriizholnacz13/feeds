@@ -86608,9 +86608,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[9003579007136]]></param>
 </offer>
-<offer id="RC109600100" available="true">
+<offer id="RC109600100" available="false">
 <price>73.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="4842">Корм для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC109600100-1.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC109600100-2.jpg</picture>
@@ -86732,9 +86732,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[3182550906241]]></param>
 </offer>
-<offer id="RC12290020" available="true">
+<offer id="RC12290020" available="false">
 <price>176.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="4842">Корм для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC12290020-1.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC12290020-2.jpg</picture>
@@ -87255,9 +87255,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[9003579018996]]></param>
 </offer>
-<offer id="RC15440010" available="true">
+<offer id="RC15440010" available="false">
 <price>872.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="4844">Корм для котів</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC15440010-1.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC15440010-2.jpg</picture>
@@ -87470,9 +87470,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[9003579001219]]></param>
 </offer>
-<offer id="RC20320010" available="true">
+<offer id="RC20320010" available="false">
 <price>75.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="4844">Корм для котів</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC20320010-1.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC20320010-2.jpg</picture>
@@ -87500,9 +87500,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[9003579001257]]></param>
 </offer>
-<offer id="RC20400010" available="true">
+<offer id="RC20400010" available="false">
 <price>77.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="4842">Корм для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC20400010-2.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC20400010-1.jpg</picture>
@@ -87930,9 +87930,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[3182550725507]]></param>
 </offer>
-<offer id="RC249112019" available="false">
+<offer id="RC249112019" available="true">
 <price>4934.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="4842">Корм для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC249112019-2.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC249112019-3.jpg</picture>
@@ -89183,9 +89183,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[3182550739382]]></param>
 </offer>
-<offer id="RC2550100" available="false">
+<offer id="RC2550100" available="true">
 <price>6463.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="4844">Корм для котів</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC2550100-2.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC2550100-3.jpg</picture>
@@ -89700,9 +89700,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[3182550816526]]></param>
 </offer>
-<offer id="RC2566020" available="false">
+<offer id="RC2566020" available="true">
 <price>1408.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="4844">Корм для котів</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC2566020-2.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC2566020-3.jpg</picture>
@@ -90284,9 +90284,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[3182551055696]]></param>
 </offer>
-<offer id="RC30010400" available="false">
+<offer id="RC30010400" available="true">
 <price>1881.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="4842">Корм для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC30010400-3.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC30010400-4.jpg</picture>
@@ -91059,9 +91059,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[3182550938983]]></param>
 </offer>
-<offer id="RC3318015" available="false">
+<offer id="RC3318015" available="true">
 <price>935.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="4842">Корм для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC3318015-2.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC3318015-3.jpg</picture>
@@ -91090,9 +91090,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[3182550938839]]></param>
 </offer>
-<offer id="RC37120080" available="true">
+<offer id="RC37120080" available="false">
 <price>396.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="4842">Корм для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC37120080-2.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC37120080-3.jpg</picture>
@@ -91368,9 +91368,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[3182550711012]]></param>
 </offer>
-<offer id="RC39010041" available="true">
+<offer id="RC39010041" available="false">
 <price>341.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="4844">Корм для котів</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC39010041-2.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC39010041-3.jpg</picture>
@@ -91760,9 +91760,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[3182550939638]]></param>
 </offer>
-<offer id="RC39100201" available="false">
+<offer id="RC39100201" available="true">
 <price>1238.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="4842">Корм для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC39100201-3.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC39100201-4.jpg</picture>
@@ -91822,9 +91822,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[3182550771054]]></param>
 </offer>
-<offer id="RC3911150" available="true">
+<offer id="RC3911150" available="false">
 <price>6380.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="4842">Корм для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC3911150-1.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC3911150-2.jpg</picture>
@@ -91975,9 +91975,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[3182550842556]]></param>
 </offer>
-<offer id="RC39220150" available="true">
+<offer id="RC39220150" available="false">
 <price>935.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="4842">Корм для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC39220150-3.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC39220150-5.jpg</picture>
@@ -92128,9 +92128,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[3182550771153]]></param>
 </offer>
-<offer id="RC39321201" available="true">
+<offer id="RC39321201" available="false">
 <price>5720.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="4842">Корм для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC39321201-1.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC39321201-2.jpg</picture>
@@ -92313,9 +92313,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[3182550731355]]></param>
 </offer>
-<offer id="RC3949004" available="false">
+<offer id="RC3949004" available="true">
 <price>374.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="4844">Корм для котів</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC3949004-1.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC3949004-3.jpg</picture>
@@ -92434,9 +92434,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[3182550765350]]></param>
 </offer>
-<offer id="RC3957010" available="true">
+<offer id="RC3957010" available="false">
 <price>594.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="4842">Корм для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC3957010-1.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC3957010-2.jpg</picture>
@@ -93110,9 +93110,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[3182550940580]]></param>
 </offer>
-<offer id="RC40140801" available="true">
+<offer id="RC40140801" available="false">
 <price>5500.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="4842">Корм для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC40140801-3.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC40140801-5.jpg</picture>
@@ -93320,9 +93320,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[9003579024515]]></param>
 </offer>
-<offer id="RC403000100" available="true">
+<offer id="RC403000100" available="false">
 <price>76.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="4844">Корм для котів</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC403000100-4.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC403000100-1.jpg</picture>
@@ -93382,9 +93382,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[9003579027547]]></param>
 </offer>
-<offer id="RC40320010" available="true">
+<offer id="RC40320010" available="false">
 <price>76.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="4844">Корм для котів</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC40320010-1.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC40320010-3.jpg</picture>
@@ -93504,9 +93504,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[9003579307717]]></param>
 </offer>
-<offer id="RC4058001" available="true">
+<offer id="RC4058001" available="false">
 <price>73.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="4844">Корм для котів</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC4058001-1.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC4058001-2.jpg</picture>
@@ -93688,9 +93688,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[9003579309537]]></param>
 </offer>
-<offer id="RC4077002" available="true">
+<offer id="RC4077002" available="false">
 <price>154.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="4842">Корм для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC4077002-1.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC4077002-2.jpg</picture>
@@ -93808,9 +93808,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[9003579027813]]></param>
 </offer>
-<offer id="RC40880019" available="false">
+<offer id="RC40880019" available="true">
 <price>74.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="4844">Корм для котів</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC40880019-1.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC40880019-2.jpg</picture>
@@ -93838,9 +93838,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[9003579027608]]></param>
 </offer>
-<offer id="RC40890019" available="false">
+<offer id="RC40890019" available="true">
 <price>74.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="4844">Корм для котів</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC40890019-1.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC40890019-2.jpg</picture>
@@ -93868,9 +93868,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[9003579027615]]></param>
 </offer>
-<offer id="RC40900019" available="false">
+<offer id="RC40900019" available="true">
 <price>72.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="4844">Корм для котів</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC40900019-1.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC40900019-2.jpg</picture>
@@ -93929,9 +93929,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[9003579011539]]></param>
 </offer>
-<offer id="RC40950010" available="true">
+<offer id="RC40950010" available="false">
 <price>73.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="4844">Корм для котів</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC40950010-1.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC40950010-3.jpg</picture>
@@ -93957,9 +93957,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[9003579311301]]></param>
 </offer>
-<offer id="RC4098002" available="true">
+<offer id="RC4098002" available="false">
 <price>165.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="4844">Корм для котів</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC4098002-1.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC4098002-2.jpg</picture>
@@ -94107,9 +94107,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[9003579003923]]></param>
 </offer>
-<offer id="RC4150001" available="false">
+<offer id="RC4150001" available="true">
 <price>73.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="4844">Корм для котів</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC4150001-1.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC4150001-2.jpg</picture>
@@ -94169,9 +94169,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[9003579311721]]></param>
 </offer>
-<offer id="RC41560010" available="true">
+<offer id="RC41560010" available="false">
 <price>73.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="4844">Корм для котів</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC41560010-3.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC41560010-1.jpg</picture>
@@ -94198,9 +94198,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[9003579311776]]></param>
 </offer>
-<offer id="RC41570019" available="false">
+<offer id="RC41570019" available="true">
 <price>75.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="4844">Корм для котів</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC41570019-4.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC41570019-1.jpg</picture>
@@ -94260,9 +94260,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[9003579000410]]></param>
 </offer>
-<offer id="RC41600049" available="true">
+<offer id="RC41600049" available="false">
 <price>374.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="4844">Корм для котів</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC41600209-3.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC41600209-1.jpg</picture>
@@ -94291,9 +94291,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[3182550917360]]></param>
 </offer>
-<offer id="RC41600209" available="false">
+<offer id="RC41600209" available="true">
 <price>1650.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="4844">Корм для котів</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC41600209-3.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC41600209-1.jpg</picture>
@@ -94565,9 +94565,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[9003579001653]]></param>
 </offer>
-<offer id="RCR355476" available="false">
+<offer id="RCR355476" available="true">
 <price>4934.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="4842">Корм для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RCR355476-2.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RCR355476-3.jpg</picture>
@@ -94871,9 +94871,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[3182550704533]]></param>
 </offer>
-<offer id="RCR447831" available="true">
+<offer id="RCR447831" available="false">
 <price>2640.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="4844">Корм для котів</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC3943004-3.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RC3943004-4.jpg</picture>
@@ -95117,9 +95117,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[3182550710862]]></param>
 </offer>
-<offer id="RCR448048" available="false">
+<offer id="RCR448048" available="true">
 <price>4109.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="4842">Корм для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RCR448048-1.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RCR448048-2.jpg</picture>
@@ -95299,9 +95299,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[3182550784511]]></param>
 </offer>
-<offer id="RCR448522" available="false">
+<offer id="RCR448522" available="true">
 <price>325.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="4842">Корм для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RCR448522-1.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RCR448522-2.jpg</picture>
@@ -95360,9 +95360,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[3182550893916]]></param>
 </offer>
-<offer id="RCR448614" available="false">
+<offer id="RCR448614" available="true">
 <price>325.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="4844">Корм для котів</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RCR448614-2.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/royal_canin/RCR448614-3.jpg</picture>
