@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-22 12:51">
+<yml_catalog date="2026-12-22 16:06">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -120,7 +120,7 @@
 <category id="80163" rz_id="80163">Кухонні комбайни</category>
 <category id="80164" rz_id="80164">Кавоварки</category>
 <category id="80176" rz_id="80176">М&apos;ясорубки</category>
-<category id="80180" rz_id="80180">Блінниці, вафельниці</category>
+<category id="80180" rz_id="80180">Грилі, бутербродниці</category>
 <category id="80186" rz_id="80186">Кліматична техніка</category>
 <category id="80203" rz_id="80203">Морозильні камери</category>
 <category id="80222" rz_id="80222">Сушильні машини</category>
@@ -77643,38 +77643,6 @@
 <param name="Розмір">31.2 х 25.6 х 18.6 см</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
-<offer id="HT12388" available="true">
-<stock_quantity>2</stock_quantity>
-<price>761.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80180</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000007102_237865989.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000007102_237865993.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000007102_237865995.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000007102_237865991.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000007102_237865996.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000007102_RSM122-B-4.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/7_000007102_RSM122-B-5.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/8_000007102_RSM122-B-6.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/9_000007102_RSM122-B-9.jpg</picture>
-<vendor>Rotex</vendor>
-<article>RSM122-B</article>
-<name>Вафельница Rotex RSM122-B (RSM122-B)</name>
-<name_ua>Вафельниця Rotex RSM122-B (RSM122-B)</name_ua>
-<description><![CDATA[<p>С чего начинается каждое утро любого человека? Чтобы побаловать себя здоровой и вкусной едой, которая даст заряд энергии на целый день. Вафельница Rotex RSM122-B сможет разнообразить утренний рацион вкусными вафлями. Вафельница Rotex RSM122-B – это небольшой, но очень удобный и практичный аппарат, который за считанные минуты легко и просто готовит ароматные вафли. Все, что нужно, — это замесить тесто, залить формочки, закрыть крышку. Уже через пару минут, без особых усилий, получаются две бельгийские вафли. Мощная и компактная, эта вафельница не лишена и внешней привлекательности. Все детали выполнены из высококачественного термостойкого пластика, который защитит от ожогов и других повреждений.</p>]]></description>
-<description_ua><![CDATA[<p>З чого починається кожен ранок будь-якої людини? Щоб потішити себе здоровою та смачною їжею, яка дасть заряд енергії на цілий день. Вафельниця Rotex RSM122-B зможе урізноманітнити ранковий раціон смачними вафлями. Вафельниця Rotex RSM122-B це невеликий, але дуже зручний та практичний апарат, який за лічені хвилини легко та просто готує ароматні вафлі. Все, що потрібно, це замісити тісто, залити формочки, закрити кришку. Вже через пару хвилин, без особливих зусиль, виходить дві бельгійські вафлі. Потужна та компактна, ця вафельниця не позбавлена і зовнішньої привабливості. Усі деталі виконані з високоякісного термостійкого пластику, який убереже від опіків та інших пошкоджень.</p>]]></description_ua>
-<param name="Тип">Вафельниця</param>
-<param name="Споживана потужність">750 Вт</param>
-<param name="Номінальна напруга">220-240 В</param>
-<param name="Пластини для приготування">Товстих вафель</param>
-<param name="Покриття пластин">Антипригарне</param>
-<param name="Тип пристрою">Вафельниця</param>
-<param name="Кількість відділень">2</param>
-<param name="Матеріал корпусу">Пластик</param>
-<param name="Вага">1 кг</param>
-<param name="Розмір">8 х 22.5 х 23 см</param>
-<param name="Гарантія">24 місяці</param>
-</offer>
 <offer id="HT12707" available="true">
 <stock_quantity>3</stock_quantity>
 <price>9969.00</price>
@@ -77948,6 +77916,42 @@
 <param name="Розмір">35,5 x 33 x 33 см</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
+<offer id="HT14561" available="true">
+<stock_quantity>2</stock_quantity>
+<price>15875.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>80122</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_ec449137-f7d3-11e8-bb91-8c89a59571bd.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000001603_31.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000001603_366663517.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_00001603_366663519.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/6_00001603_366663520.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/7_000001603_366663521.jpg</picture>
+<vendor>Artel</vendor>
+<article>MILAGRO 10-E GREY</article>
+<name>Плита комбинированная Artel MILAGRO 10-E GREY (MILAGRO 10-E GREY)</name>
+<name_ua>Плита комбінована Artel MILAGRO 10-E GREY (MILAGRO 10-E GREY)</name_ua>
+<description><![CDATA[<p>Лучший выбор для вашего дома Представленная ​​плита от производителя Artel позволяет расширить возможности при приготовлении любимых блюд. Данный агрегат комбинированного типа даёт возможность пользователю заниматься приготовлением пищи с помощью использования как газа, так и электроэнергии, что делает устройство универсальным. Для большего удобства использования в Artel Milagro 10 E присутствует электроподжиг варочной поверхности, что упрощает взаимодействие с ней. Отличная рабочая поверхность Несмотря на то, что цена Artel Milagro 10 E достаточно демократична, в ней есть все необходимые функции для удобного использования и приготовления вкусных блюд. Это касается и мощной варочной поверхности с 3 газовыми и одной чугунной конфоркой. Поверхность, а также решётки покрыты специальной эмалью для возможности более длительной их эксплуатации и более простого ухода. Для поверхности предусмотрена стеклянная крышка, с помощью которой можно защитить конфорки от загрязнения. Удобная духовка В Artel Milagro 10 E присутствует отличная электрическая духовка, объёмом 65 литров, что позволяет готовить блюда на всю семью. Удобная откидная дверца позволяет без проблем положить и достать продукты, не навредив себе. Для возможности контроля процесса приготовления пищи в духовке в дверце есть два стекла. Очистка камеры традиционная, благодаря чему с уходом за ней может справиться каждый пользователь. Стильный дизайн Комбинированная плита Artel Milagro 10 E помимо функциональности может также похвастаться современным дизайном. Корпус выполнен из качественных материалов, в интересном сером цвете, благодаря чему аппарат отлично впишется в любую кухню. Панель управления состоит из механических переключателей для контроля конфорок, а для мониторинга процессов в духовке рядом присутствуют индикаторы работы и разогрева.</p>]]></description>
+<description_ua><![CDATA[<p>Кращий вибір для вашого будинку Представлена ​​плита від виробника Artel дозволяє розширити можливості під час приготування улюблених страв. Даний агрегат комбінованого типу дає можливість користувачеві займатися приготуванням їжі за допомогою використання як газу, так і електроенергії, що робить пристрій універсальним. Для більшої зручності користування в Artel Milagro 10 E присутнє електрозапалювання варильної поверхні, що спрощує взаємодію з нею. Відмінна робоча поверхня Незважаючи на те, що ціна Artel Milagro 10 E досить демократична, в ній є всі необхідні функції для зручного користування та приготування смачних страв. Це стосується і потужної варильної поверхні з 3 газовими та однією чавунною конфоркою. Поверхня, а також решітки покриті спеціальною емаллю для можливості більш тривалої їх експлуатації і більш простого догляду. Для поверхні є скляна кришка, за допомогою якої можна захистити конфорки від забруднення. Зручна духовка У Artel Milagro 10 E присутня відмінна електрична духовка, об'ємом 65 літрів, що дозволяє готувати страви на всю сім'ю. Зручна відкидна дверця дозволяє без проблем покласти і витягнути продукти не зашкодивши собі. Для можливості контролю процесу приготування їжі в духовці в дверцятах є два скла. Очищення камери традиційне, завдяки чому з доглядом за нею може впоратися кожен користувач. Стильний дизайн Комбінована плита Artel Milagro 10 E крім функціональності може також похвалитися сучасним дизайном. Корпус виконаний з якісних матеріалів, в цікавому сірому кольорі, завдяки чому апарат відмінно впишеться в кожну кухню. Панель управління складається з механічних перемикачів для контролю конфорок, а для моніторингу процесів в духовці поруч присутні індикатори роботи і розігріву.</p>]]></description_ua>
+<param name="Тип">Плита комбінована</param>
+<param name="Колір">Сірий</param>
+<param name="Тип управління">Механічне</param>
+<param name="Номінальна напруга">220 В</param>
+<param name="Ширина">60 см</param>
+<param name="Об&apos;єм духовки">65 л</param>
+<param name="Тип духової шафи">Електрична</param>
+<param name="Клас енергоспоживання">А</param>
+<param name="Тип варильної панелі">Комбiнована</param>
+<param name="Газ-контроль конфорок">Так</param>
+<param name="Електропідпал">окрема кнопка</param>
+<param name="Кількість конфорок">3+1</param>
+<param name="Матеріал решіток">Емальована сталь</param>
+<param name="Технологія чищення">Традиційна</param>
+<param name="Вага">42 кг</param>
+<param name="Висота">85 см</param>
+<param name="Глибина">60 см</param>
+<param name="Гарантія">36 місяців</param>
+</offer>
 <offer id="HT15648" available="true">
 <stock_quantity>4</stock_quantity>
 <price>821.00</price>
@@ -78001,7 +78005,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT16369" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>252.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4660433</categoryId>
@@ -78026,7 +78030,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT17115" available="true">
-<stock_quantity>26</stock_quantity>
+<stock_quantity>25</stock_quantity>
 <price>444.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -78906,7 +78910,7 @@
 <param name="Розмір">273 x 35 x 53 мм</param>
 </offer>
 <offer id="HT19738" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>2409.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -79264,37 +79268,8 @@
 <param name="Розмір">9,5 х 22,8 х 22,7 см</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
-<offer id="HT22562" available="true">
-<stock_quantity>4</stock_quantity>
-<price>2303.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80180</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000007454_252771307.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000007454_252771324.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000007454_252771337.jpg</picture>
-<vendor>Gorenje</vendor>
-<article>SM703GCG</article>
-<name>Бутербродница Gorenje SM703GCG (SM703GCG)</name>
-<name_ua>Бутербродниця Gorenje SM703GCG (SM703GCG)</name_ua>
-<description><![CDATA[<p>Мультимейкер (Бутербродница-Вафельница-Гриль) Gorenje SM703GCG выпускается в лаконичном современном дизайне в корпусе из пластика и металла практичного серого цвета. Три комплекта алюминиевых пластин с односторонним антипригарным покрытием размером 20 х 10 см обеспечивают многофункциональность устройства. С его помощью готовятся сэндвичи, блюда-гриль и вафли. Модель оборудована стандартным резистивным нагревателем мощностью 700 Вт. Панели плотно прижимаются друг к другу и фиксируются защитной защелкой, обеспечивая быстрый и равномерный прогрев продуктов. Двухцветный индикатор на крышке прибора сигнализирует о его включенном и рабочем состоянии, а ручка, изготовленная из термостойкого материала, служит для переноски устройства. Мультимейкер (Бутербродница-Вафельница-Гриль) Gorenje SM703GCG для безопасного использования устанавливается на резиновых ножках, которые не скользят. Он подключается к сети кабелем длиной 0,7 метра, который после окончания работы сматывается в специальное отделение.</p>]]></description>
-<description_ua><![CDATA[<p>Мультимейкер (Бутербродниця-Вафельниця-Гриль) Gorenje SM703GCG випускається в лаконічному сучасному дизайні в корпусі із пластику та металу практичного сірого кольору. Три комплекти алюмінієвих пластин з одностороннім антипригарним покриттям розміром 20 х 10 см забезпечують багатофункціональність пристрою. З його допомогою готуються сендвічі, страви-гриль та вафлі. Модель обладнана стандартним резистивним нагрівачем потужністю 700 Вт. Панелі щільно притискаються один до одного і фіксуються захисною клямкою, забезпечуючи швидке та рівномірне прогрівання продуктів. Двоколірний індикатор на кришці приладу сигналізує про його включений та робочий стан, а ручка, виготовлена з термостійкого матеріалу, служить для перенесення пристрою. Мультимейкер (Бутербродниця-Вафельниця-Гриль) Gorenje SM703GCG для безпечного використання встановлюється на гумових ніжках, що не ковзають. Він підключається до мережі кабелем довжиною 0,7 метра, який після закінчення роботи змотується до спеціального відділення.</p>]]></description_ua>
-<param name="Тип">Бутербродниця</param>
-<param name="Колір">Сірий</param>
-<param name="Призначення">Побутове</param>
-<param name="Споживана потужність">700 Вт</param>
-<param name="Стан">Новий</param>
-<param name="Пластини для приготування">Гриля, Вафель, Сендвічів</param>
-<param name="Покриття пластин">Антипригарне</param>
-<param name="Тип пристрою">Мультимейкер</param>
-<param name="Кількість відділень">4</param>
-<param name="Тип гриля">Притискний (контактний)</param>
-<param name="Матеріал корпусу">Пластик + метал</param>
-<param name="Вага">2 кг</param>
-<param name="Розмір">9.5 x 23,1 x 23,5 см</param>
-<param name="Гарантія">24 місяці</param>
-</offer>
 <offer id="HT22571" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>1701.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80180</categoryId>
@@ -80062,7 +80037,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT23888" available="true">
-<stock_quantity>11</stock_quantity>
+<stock_quantity>7</stock_quantity>
 <price>4216.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80142</categoryId>
@@ -80094,7 +80069,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT23894" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>7425.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80142</categoryId>
@@ -80430,7 +80405,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT24842" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>1450.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81229</categoryId>
@@ -80458,7 +80433,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT24845" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>1913.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81229</categoryId>
@@ -80579,37 +80554,6 @@
 <param name="Тип компресора">Звичайний</param>
 <param name="Висота">84.5 см</param>
 <param name="Глибина">63 см</param>
-<param name="Гарантія">24 місяці</param>
-</offer>
-<offer id="HT25251" available="true">
-<stock_quantity>3</stock_quantity>
-<price>1867.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>112986</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000000898_129.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000000898_128.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000000898_127.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000000898_126.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000000898_125.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000000898_124.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/7_000000898_4402636.jpg</picture>
-<vendor>Rotex</vendor>
-<article>RMC503-B</article>
-<name>Мультиварка Rotex RMC503-B (RMC503-B)</name>
-<name_ua>Мультиварка Rotex RMC503-B (RMC503-B)</name_ua>
-<description><![CDATA[<p>Мультиварка Rotex RMC503-B — это идеальное решение для быстрого и простого приготовления повседневных и праздничных блюд. Благодаря компактным размерам она идеально вписывается в любой интерьер, даже на маленькой кухне. Корпус из нержавеющей стали с особым покрытием не только выглядит стильно, но и обеспечивает долговечность и устойчивость к нагрузкам. Яркий LED-дисплей понятно показывает выбранный режим и параметры работы. Таймер на отключение автоматически выключает мультиварку после окончания готовки, что позволяет избежать постоянного контроля процесса. Функция отсрочки старта позволяет запустить приготовление в удобное время. Крышка из безопасного пищевого пластика обеспечивает полную герметичность, что минимизирует риск ожогов. Набор включает половник и большую гарнирную ложку для удобного перемешивания и подачи блюд, а также мерный стакан со шкалой для точного измерения продуктов. Книга с коллекцией оригинальных рецептов помогает расширить кулинарные возможности. Мультиварка оснащена 14 встроенными циклами приготовления, включая суп, кашу, йогурт, приготовление на пару и другие. Дополнительный "свободный режим" позволяет настраивать параметры для индивидуальных рецептов. Это устройство — надёжный помощник на каждой кухне, который упрощает процесс приготовления и делает его увлекательным благодаря возможности экспериментировать с блюдами.</p>]]></description>
-<description_ua><![CDATA[<p>Мультиварка Rotex RMC503-B — це ідеальне рішення для швидкого і простого приготування щоденних і святкових страв. Завдяки компактним розмірам вона ідеально вписується в будь-який інтер'єр, навіть на маленькій кухні. Корпус з нержавіючої сталі з особливим покриттям не тільки виглядає стильно, але й забезпечує довговічність і стійкість до навантажень. Яскравий LED-дисплей зрозуміло показує обраний режим і параметри роботи. Таймер на відключення автоматично вимикає мультиварку після закінчення готування, що дозволяє уникнути постійного контролю процесу. Функція відстрочки старту дозволяє запустити приготування у зручний час. Кришка з безпечного харчового пластику забезпечує повну герметичність, що мінімізує ризик опіків. Набір включає ополоник і велику гарнірну ложку для зручного перемішування і подачі страв, а також мірний стакан із шкалою для точного вимірювання продуктів. Книга з колекцією оригінальних рецептів допомагає розширити кулінарні можливості. Мультиварка оснащена 14 встановленими циклами готування, включаючи суп, кашу, йогурт, варіння на пару і інші. Додатковий "вільний режим" дозволяє налаштовувати параметри для індивідуальних рецептів. Цей пристрій — надійний помічник у кожній кухні, який спрощує процес готування і робить його захопливим завдяки можливості експериментувати зі стравами.</p>]]></description_ua>
-<param name="Тип">Мультиварка</param>
-<param name="Колір">Нержавіюча сталь</param>
-<param name="Споживана потужність">900 Вт</param>
-<param name="Тип управління">Електронне</param>
-<param name="Покриття чаші">Антипригарне</param>
-<param name="Матеріал корпусу">Нержавіюча сталь + пластик</param>
-<param name="Кількість програм приготування">10</param>
-<param name="Відстрочка старту">Так</param>
-<param name="Об&apos;єм чаші">5 л</param>
-<param name="Вага">3 кг</param>
-<param name="Розмір">28 x 29,5 x 28 см</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT25294" available="true">
@@ -81026,7 +80970,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT26694" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>14119.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -81361,7 +81305,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT27064" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>2164.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80161</categoryId>
@@ -81469,7 +81413,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT27108" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>967.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80161</categoryId>
@@ -82269,7 +82213,7 @@
 <param name="Гарантія">60 міс</param>
 </offer>
 <offer id="HT29331" available="true">
-<stock_quantity>19</stock_quantity>
+<stock_quantity>16</stock_quantity>
 <price>18163.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -82460,7 +82404,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT29535" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>12813.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80122</categoryId>
@@ -82495,7 +82439,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT29536" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>12432.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80122</categoryId>
@@ -82527,7 +82471,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT29537" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>13844.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80122</categoryId>
@@ -82840,6 +82784,37 @@
 <param name="Вага">4,2 кг</param>
 <param name="Розмір">393 x 287 x 256 мм</param>
 <param name="Гарантія">12 місяців</param>
+</offer>
+<offer id="HT29754" available="true">
+<stock_quantity>2</stock_quantity>
+<price>13869.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>80122</categoryId>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/tehnikaua/15bcb69785a9a075.jpg</picture>
+<vendor>CASTLE</vendor>
+<article>CPG-60W</article>
+<name>Плита комбинированная CASTLE CPG-60W (CPG-60W)</name>
+<name_ua>Плита комбінована CASTLE CPG-60W (CPG-60W)</name_ua>
+<description><![CDATA[<p>Плита комбинированная Castle CPG-60W - это функциональный и стильный кухонный прибор, который предлагает широкий спектр удобных функций для приготовления. Благодаря своей компактной конструкции размером 60x60x86.5 см она идеально подходит для любой кухни. Эта плита оснащена поворотными переключателями, которые обеспечивают легкую и точную настройку параметров готовки. С помощью этих переключателей можно контролировать время и температуру приготовления разных блюд. Плита имеет четыре газовые конфорки, которые позволяют одновременно готовить на нескольких источниках. Каждая конфорка имеет интегрированный автоподжиг, который упрощает процесс зажигания. Решетка плиты изготовлена из металла, покрытого эмалью, что делает ее устойчивой к воздействию высоких температур и легкой в уходе. Эта решетка надежно удерживает посуду, предотвращая ее смещение во время готовки. Электрическая духовка с двойным стеклом является одним из ключевых элементов этой плиты. Она предлагает конвекционную выпечку, что позволяет равномерно распределить тепло внутри духовки и получить идеально приготовленные блюда. Дополнительно она имеет подсветку, которая позволяет наблюдать за процессом готовки. Плита также оснащена двумя ТЭНами, которые обеспечивают быстрый нагрев и оптимальную температуру приготовления. Это позволяет эффективно готовить разнообразные блюда с разными требованиями к температуре. Наконец, плита имеет металлическую крышку, которая может использоваться как рабочая поверхность, когда конфорки не используются. Эта крышка придает плите стильный вид и позволяет сэкономить место на кухне. В целом плита комбинированная Castle CPG-60W является надёжным и удобным кухонным прибором, который предлагает разнообразные функции для эффективного приготовления. Она сочетает в себе качество, стиль и функциональность, что делает ее отличным выбором для любой современной кухни.</p>]]></description>
+<description_ua><![CDATA[<p>Плита комбінована Castle CPG-60W - це функціональний і стильний кухонний прилад, який пропонує широкий спектр зручних функцій для готування. Завдяки своїй компактній конструкції розміром 60x60x86.5 см, вона ідеально підходить для будь-якої кухні. Ця плита оснащена поворотними перемикачами, які забезпечують легку і точну настройку параметрів готування. За допомогою цих перемикачів можна контролювати час і температуру приготування різних страв. Плита має чотири газові конфорки, що дозволяють одночасно готувати на кількох джерелах. Кожна конфорка має інтегрований автопідпал, що спрощує процес запалювання. Решітка плити виготовлена з металу, покритого емаллю, що робить її стійкою до впливу високих температур і легкою у догляді. Ця решітка надійно утримує посуд, запобігаючи його зсуву під час готування. Електрична духовка з подвійним склом є одним із ключових елементів цієї плити. Вона пропонує конвекційне випікання, що дозволяє рівномірно розподілити тепло всередині духовки і отримати ідеально приготовлені страви. Додатково, вона має підсвітку, яка дозволяє спостерігати за процесом готування. Плита також оснащена двома тенами, які забезпечують швидке нагрівання і оптимальну температуру приготування. Це дозволяє ефективно готувати різноманітні страви з різними вимогами до температури. Нарешті, плита має металеву кришку, яка може використовуватись як робоча поверхня під час не використання конфорок. Ця кришка додає стильного вигляду до плити і дозволяє заощадити місце на кухні. Загалом, плита комбінована Castle CPG-60W є надійним і зручним кухонним приладом, який пропонує різноманітні функції для ефективного готування. Вона поєднує в собі якість, стиль і функціональність, що робить її відмінним вибором для будь-якої сучасної кухні.</p>]]></description_ua>
+<param name="Тип">Плита комбінована</param>
+<param name="Колір">Білий</param>
+<param name="Об`єм">70 л</param>
+<param name="Призначення">Побутове</param>
+<param name="Тип управління">Механічне</param>
+<param name="Ширина">60 см</param>
+<param name="Тип духової шафи">Електрична</param>
+<param name="Клас енергоспоживання">А</param>
+<param name="Тип варильної панелі">Газова</param>
+<param name="Газ-контроль конфорок">Так</param>
+<param name="Електропідпал">В ручці</param>
+<param name="Гриль">Ні</param>
+<param name="Кількість конфорок">4</param>
+<param name="Матеріал решіток">Емальована сталь</param>
+<param name="Вага">35,5 кг</param>
+<param name="Висота">86.5 см</param>
+<param name="Глибина">60 см</param>
+<param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT29756" available="true">
 <stock_quantity>3</stock_quantity>
@@ -83206,7 +83181,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT29985" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>1714.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80180</categoryId>
@@ -83233,7 +83208,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT29986" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>4388.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80153</categoryId>
@@ -83591,6 +83566,38 @@
 <param name="Вага">16 кг</param>
 <param name="Розмір">38.8 х 59.5 х 32.4 см</param>
 <param name="Гарантія">24 місяці</param>
+</offer>
+<offer id="HT30228" available="true">
+<stock_quantity>6</stock_quantity>
+<price>19875.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>80164</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000011663_delonghi_ecam_29051_b_magnifica_evo_c.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000011663_delonghi_ecam_29051_b_magnifica_evo_a.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000011663_delonghi_ecam_29051_b_magnifica_evo_b.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000011663_delonghi_ecam_29051_b_magnifica_evo_d.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000011663_delonghi_ecam_29051_b_magnifica_evo_e.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/7_000011663_delonghi_ecam_29051_b_magnifica_evo_kvm.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/8_000011663_delonghi_ecam_29051_b_magnifica_evo_qor.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/9_000011663_delonghi_ecam_29051_b_magnifica_evo_yqp.jpg</picture>
+<vendor>DeLonghi</vendor>
+<article>ECAM 290.51 SB</article>
+<name>Кофемашина DeLonghi ECAM 290.51 SB MAGNIFICA EVO (ECAM 290.51 SB)</name>
+<name_ua>Кавомашина DeLonghi ECAM 290.51 SB MAGNIFICA EVO (ECAM 290.51 SB)</name_ua>
+<description><![CDATA[<ul><li>Magnifica Evo ECAM 290.51.</li><li>B воплощает в себе опыт, ноу-хау и технологии De'Longhi для достижения наилучших результатов в чашке.</li></ul><p>Эта кофемашина была специально разработана для пользователей начального уровня, которые относительно плохо знакомы с миром полностью автоматических кофемашин и ищут возможности быстрого приготовления в сочетании с современным дизайном. «Magnifica Evo» отвечает любому вкусу благодаря удобному интерфейсу и индивидуальному подбору напитков, которые подаются быстро и легко. Откройте для себя интуитивно понятный интерфейс и функции с выделенными черно-белыми значками для ваших любимых напитков. Эта модель позволяет приготовить эспрессо, обычный черный кофе, латте макиато и горячую воду для чая простым нажатием кнопки. Кроме того, вы можете персонализировать свои напитки: выбрать крепкий, средний или мягкий аромат; наслаждайтесь горячей, средней или низкой температурой. De’Longhi «Magnifica Evo» имеет встроенную кофемолку с 13 настройками, с помощью которых вы можете выбрать нужную степень помола для вашего любимого кофе. Кроме того, эта кофеварка также предлагает возможность использования молотого кофе: помимо контейнера для зерен вместимостью 250 г, она оснащена специальным отделением для молотого кофе. Наслаждайтесь смесью чистого удовольствия одним нажатием кнопки: сливочный латте макиато с густой молочной пенкой, всегда идеальной температуры, до последней капли! Программа автоматической очистки капучинатора без усилий удаляет все остатки молока. Устойчивый к царапинам поддон для капель со съемными решетками, которые можно мыть в посудомоечной машине, обеспечивает долговечность и гигиеничность, а съемный блок заваривания спереди гарантирует простоту обслуживания.</p>]]></description>
+<description_ua><![CDATA[<ul><li>Magnifica Evo ECAM 290.51.</li><li>B втілює в собі досвід, ноу-хау та технології De'Longhi для досягнення найкращих результатів у чашці.</li></ul><p>Ця кофемашина була спеціально розроблена для користувачів початкового рівня, які відносно погано знайомі зі світом повністю автоматичних кофемашин та шукають можливості швидкого приготування у поєднанні із сучасним дизайном. «Magnifica Evo» відповідає будь-якому смаку завдяки зручному інтерфейсу та індивідуальному підбору напоїв, які доставляються швидко та легко. Відкрийте для себе інтуїтивно зрозумілий інтерфейс та функції із виділеними чорно-білими значками для ваших улюблених напоїв. Ця модель дозволяє приготувати еспресо, звичайну чорну каву, латте макіато та гарячу воду для чаю простим натисканням кнопки. Крім того, ви можете персоналізувати свої напої: вибрати міцний, середній чи м'який аромат; насолоджуйтесь гарячою, середньою чи низькою температурою. De’Longhi «Magnifica Evo» має вбудовану кавомолку з 13 налаштуваннями, за допомогою яких ви можете вибрати потрібний ступінь помелу для вашої улюбленої кави. Крім того, ця кавоварка також пропонує можливість використання меленої кави: крім контейнера для зерен місткістю 250 г, вона оснащена спеціальним відділенням для меленої кави. Насолоджуйтесь сумішшю чистого задоволення одним натисканням кнопки: вершковий латте макіато із густою молочною пінкою, завжди ідеальної температури, до останньої краплі! Програма автоматичного очищення капучинатора без зусиль видаляє всі залишки молока. Стійкий до подряпин піддон для крапель зі знімними гратами, які можна мити в посудомийній машині, забезпечує довговічність і гігієнічність, а знімний блок заварювання попереду гарантує простоту обслуговування.</p>]]></description_ua>
+<param name="Тип">Кавомашина</param>
+<param name="Колір">Чорний з сріблястим</param>
+<param name="Споживана потужність">1450 Вт</param>
+<param name="Тип управління">Сенсорне</param>
+<param name="Об&apos;єм резервуару для води">1,8 л</param>
+<param name="Тип кави">Зерновий, Мелений</param>
+<param name="Тип кавоварки">Кавомашина</param>
+<param name="Тиск пару">15 бар</param>
+<param name="Місткість контейнера для зерен">250 г</param>
+<param name="Вага">9.6 кг</param>
+<param name="Розмір">36 x 24 x 44 см</param>
+<param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT30232" available="true">
 <stock_quantity>1</stock_quantity>
@@ -84828,7 +84835,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT30641" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>1867.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4631242</categoryId>
@@ -85452,7 +85459,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT30865" available="true">
-<stock_quantity>19</stock_quantity>
+<stock_quantity>18</stock_quantity>
 <price>576.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675058</categoryId>
@@ -86146,7 +86153,7 @@
 <param name="Гарантія">3 місяці</param>
 </offer>
 <offer id="HT31384" available="true">
-<stock_quantity>13</stock_quantity>
+<stock_quantity>12</stock_quantity>
 <price>2025.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80155</categoryId>
@@ -88041,7 +88048,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT32132" available="true">
-<stock_quantity>8</stock_quantity>
+<stock_quantity>7</stock_quantity>
 <price>530.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81232</categoryId>
@@ -88827,7 +88834,7 @@
 <param name="Підтримка відеовикликів">Так</param>
 </offer>
 <offer id="HT32385" available="true">
-<stock_quantity>34</stock_quantity>
+<stock_quantity>33</stock_quantity>
 <price>857.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80071</categoryId>
@@ -89885,7 +89892,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT32747" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>1933.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4626766</categoryId>
@@ -90546,7 +90553,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT32990" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>874.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80156</categoryId>
@@ -90701,35 +90708,6 @@
 <param name="Об&apos;єм чайника">1,7 л</param>
 <param name="Вага">0.89 кг</param>
 <param name="Гарантія">24 місяці</param>
-</offer>
-<offer id="HT33064" available="true">
-<stock_quantity>4</stock_quantity>
-<price>828.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>81227</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000014501_RFF186-V-FutureCare-1.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000014501_RFF186-V-FutureCare-2.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000014501_RFF186-V-FutureCare-3.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000014501_RFF186-V-FutureCare-4.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000014501_RFF186-V-FutureCare-5.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000014501_RFF186-V-FutureCare-6.jpg</picture>
-<vendor>Rotex</vendor>
-<article>RFF186-V FutureCare</article>
-<name>Фен Rotex RFF186-V FutureCare (RFF186-V FutureCare)</name>
-<name_ua>Фен Rotex RFF186-V FutureCare (RFF186-V FutureCare)</name_ua>
-<description><![CDATA[<p>Фен Rotex RFF186-V Future Care – это мощный и функциональный прибор для ухода за волосами. Благодаря мощности 1800 Вт он обеспечивает быструю сушку и укладку волос. Фен имеет три скорости и три температурных режима, что позволяет подобрать оптимальные параметры для любого типа волос и разных стилей укладки. Особенностью модели является функция холодного обдува, которая помогает зафиксировать укладку и придает волосам блеск. Компактный размер и складная ручка обеспечивают удобство хранения и транспортировки, что делает фен идеальным для использования дома или в путешествиях. К дополнительным удобствам относятся петля для подвешивания, которая позволяет хранить фен в доступном месте, а также наличие насадки-концентратора для точного направления воздушного потока. Шнур длиной 1,8 метра дает возможность удобно использовать прибор, не ограничивая движений. Стильный серый цвет добавляет элегантности и делает фен универсальным дополнением к любому интерьеру.</p>]]></description>
-<description_ua><![CDATA[<p>Фен Rotex RFF186-V Future Care – це потужний і функціональний прилад для догляду за волоссям. Завдяки потужності 1800 Вт він забезпечує швидке сушіння та укладку волосся. Фен має три швидкості й три температурних режими, що дозволяє підібрати оптимальні параметри для будь-якого типу волосся та різних стилів укладки. Особливістю моделі є функція холодного обдуву, що допомагає зафіксувати укладку та надає волоссю блиск. Компактний розмір і складана ручка забезпечують зручність зберігання та транспортування, що робить фен ідеальним для використання вдома або в подорожах. До додаткових зручностей відносяться петля для підвішування, що дозволяє зберігати фен в доступному місці, а також наявність концентраторної насадки для точного направлення повітряного потоку. Шнур довжиною 1,8 метра дає можливість зручно використовувати прилад, не обмежуючи рухів. Стильний сірий колір додає елегантності та робить фен універсальним доповненням до будь-якого інтер'єру.</p>]]></description_ua>
-<param name="Тип">Фен</param>
-<param name="Колір">Сірий</param>
-<param name="Призначення">Побутове</param>
-<param name="Споживана потужність">1800 Вт</param>
-<param name="Кількість швидкостей">3</param>
-<param name="Номінальна напруга">220-240 В</param>
-<param name="Кількість температурних режимів">3</param>
-<param name="Кількість насадок">1</param>
-<param name="Вага">0,44 кг</param>
-<param name="Розмір">20 х 13 х 9 см</param>
-<param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT33091" available="true">
 <stock_quantity>2</stock_quantity>
@@ -91356,6 +91334,35 @@
 <param name="Розмір">6.5 х 56.5 х 35 см</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
+<offer id="HT33252" available="true">
+<stock_quantity>1</stock_quantity>
+<price>1264.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>81667</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000014688_52259365.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000014688_289309928.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000014688_160412539.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000014688_160412543.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/7_000014688_160412544.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/8_000014688_160412545.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/9_000014688_160412546.jpg</picture>
+<vendor>FIRST</vendor>
+<article>FA-5096-1</article>
+<name>Плитка FIRST Austria FA-5096-1 (FA-5096-1)</name>
+<name_ua>Плитка FIRST Austria FA-5096-1 (FA-5096-1)</name_ua>
+<description><![CDATA[<p>Кухонная плита First Austria модель 5096-1 — это идеальное решение для тех, кто ценит скорость и эффективность в приготовлении пищи. Она сочетает в себе мощность, стильный дизайн и удобство в использовании, что позволяет значительно сэкономить время на кухне. Плита оснащена специально разработанными нагревательными элементами, расположенными под толстой керамической поверхностью, что обеспечивает мгновенный нагрев. За 30 секунд она достигает максимальной мощности, что позволяет приготовить блюда быстро и без лишних усилий. Мощность плиты составляет 1250 Вт, что позволяет достичь температуры 300°C всего за 30 секунд, а максимальная температура может составлять 400°C, что делает её универсальной для любых кулинарных потребностей. Дизайн плиты выдержан в чёрном матовом цвете с порошковым покрытием, что придаёт ей элегантный вид. Глянцевая керамическая поверхность не только выглядит стильно, но и легко чистится, что обеспечивает максимальный комфорт во время использования. Для удобства эксплуатации плита имеет резиновые ножки, которые предотвращают её скольжение и повреждение поверхности столешницы. Кроме того, наличие индикационной лампочки даёт понять, когда плита включена, а плавная регулировка температуры позволяет точно настроить необходимую мощность для каждого блюда. Эта плита совместима со всеми типами посуды, включая чугунные, стальные, алюминиевые кастрюли и сковородки. Благодаря высокой мощности и керамической поверхности она быстро нагревается и долго удерживает тепло, что позволяет экономить энергию и сохранять тепло приготовленных блюд. Из технических характеристик стоит отметить длину кабеля 0,9 м, термостат для точной регулировки температуры, диаметр плиты 194 мм и максимальную мощность 1250 Вт. Плита обеспечена защитой от перегрева, что гарантирует безопасность во время эксплуатации. First Austria 5096-1 — это надёжный, эффективный и стильный помощник на вашей кухне, который позволит вам готовить быстро и удобно, без лишних усилий.</p>]]></description>
+<description_ua><![CDATA[<p>Кухонна плита First Austria модель 5096-1 — це ідеальне рішення для тих, хто цінує швидкість та ефективність у приготуванні їжі. Вона поєднує в собі потужність, стильний дизайн та зручність у використанні, що дозволяє значно заощадити час на кухні. Плита оснащена спеціально розробленими нагрівальними елементами, розташованими під товстою керамічною поверхнею, що забезпечує миттєве нагрівання. За 30 секунд вона досягає максимальної потужності, що дозволяє приготувати страви швидко та без зайвих зусиль. Потужність плити становить 1250 Вт, що дозволяє досягти температури 300°C всього за 30 секунд, а максимальна температура може становити 400°C, що робить її універсальною для будь-яких кулінарних потреб. Дизайн плити витриманий в чорному матовому кольорі з порошковим покриттям, що надає їй елегантного вигляду. Глянцева керамічна поверхня не тільки виглядає стильно, але й легко чиститься, що забезпечує максимальний комфорт під час використання. Для зручності експлуатації плита має гумові ніжки, що запобігають її ковзанню та пошкодженню поверхні столешниці. Крім того, наявність індикаційної лампочки дає зрозуміти, коли плита увімкнена, а безступінчасте регулювання температури дозволяє точно налаштувати необхідну потужність для кожної страви. Ця плита сумісна з усіма типами посуду, включаючи чавунні, сталеві, алюмінієві каструлі та сковорідки. Завдяки високій потужності та керамічній поверхні вона швидко нагрівається і довго утримує тепло, що дозволяє економити енергію та зберігати тепло приготованих страв. З технічних характеристик варто зазначити довжину кабелю 0,9 м, термостат для точного регулювання температури, діаметр плити 194 мм і максимальну потужність 1250 Вт. Плита забезпечена захистом від перегріву, що гарантує безпеку під час експлуатації. First Austria 5096-1 — це надійний, ефективний та стильний помічник на вашій кухні, який дозволить вам готувати швидко та зручно, без зайвих зусиль.</p>]]></description_ua>
+<param name="Тип">Плитка</param>
+<param name="Колір">Чорний</param>
+<param name="Споживана потужність">1250 Вт</param>
+<param name="Тип управління">Механічне</param>
+<param name="Тип варильної панелі">Електрична</param>
+<param name="Матеріал корпусу">Склокераміка</param>
+<param name="Кількість конфорок">1</param>
+<param name="Вага">1,1 кг</param>
+<param name="Розмір">8 х 25 х 28 см</param>
+<param name="Гарантія">12 місяців</param>
+</offer>
 <offer id="HT33253" available="true">
 <stock_quantity>8</stock_quantity>
 <price>2449.00</price>
@@ -91659,7 +91666,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT33303" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>1370.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81227</categoryId>
@@ -92155,15 +92162,14 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT33516" available="true">
-<stock_quantity>1</stock_quantity>
-<price>28188.00</price>
+<stock_quantity>4</stock_quantity>
+<price>25244.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80122</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000014954_496896485.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000014954_496896516.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000014954_496896510.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/7_000014954_496896466.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/8_000014954_496896480.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/9_000014954_496896461.jpg</picture>
 <vendor>Gorenje</vendor>
 <article>GKS6C71XF</article>
@@ -92746,8 +92752,77 @@
 <param name="Глибина">44 см</param>
 <param name="Гарантія">36 місяців</param>
 </offer>
-<offer id="HT33717" available="true">
+<offer id="HT33669" available="true">
+<stock_quantity>1</stock_quantity>
+<price>24369.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>80122</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000015107_496896273.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000015107_496896277.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000015107_496896287.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/7_000015107_496896240.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/8_000015107_496896226.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/9_000015107_496896235.jpg</picture>
+<vendor>Gorenje</vendor>
+<article>GKS5C71XF</article>
+<name>Плита комбинированная Gorenje GKS5C71XF (GKS5C71XF)</name>
+<name_ua>Плита комбінована Gorenje GKS5C71XF (GKS5C71XF)</name_ua>
+<description><![CDATA[<p>GKS5C71XF – комбинированная плита от Gorenje (серия G600), объединяющая газовую варочную поверхность и электрическую духовку. Площадь для приготовления – 1260 см². Подключение к природному газу G20/20, вилка AC 230 В. Газовая варочная поверхность Четыре конфорки мощностью от 1 до 3 кВт. Чугунные решетки обеспечивают равномерный нагрев. Электроподжиг интегрирован в ручку. Электрическая духовка Объем 70 л. Функции: MultiAir (циркуляция воздуха), ExtraSteam (добавление пара), SoftClose (плавное закрытие), AquaClean (очистка паром). Программатор и режимы Электронный IconLed: быстрый нагрев до 200°C за 4.5 мин, режим FrozenBake. 11 режимов: от пиццы до замороженной выпечки. Дизайн и универсальность Корпус из нержавеющей стали, три стекла дверцы духовки, подключение к баллонному газу G30/30. Комплектация Два противня, решетка, каталитическая панель, вертел, телескопические направляющие. Вес – 46.6 кг.</p>]]></description>
+<description_ua><![CDATA[<p>GKS5C71XF – комбінована плита від Gorenje (серія G600), що об'єднує газову варильну поверхню та електричну духовку. Площа для приготування – 1260 см². Підключення до природного газу G20/20, вилка AC 230 В. Газова варильна поверхня Чотири конфорки з потужністю від 1 до 3 кВт. Чавунні решітки забезпечують рівномірний нагрів. Електрозапалювання інтегроване в ручку. Електрична духовка Об'єм 70 л. Функції: MultiAir (циркуляція повітря), ExtraSteam (додаток пари), SoftClose (плавне закриття), AquaClean (очищення парою). Програматор і режими Електронний IconLed: швидкий нагрів до 200°C за 4.5 хв, режим FrozenBake. 11 режимів: від піци до замороженої випічки. Дизайн і універсальність Корпус з нержавіючої сталі, три скла дверцят духовки, підключення до балонного газу G30/30. Комплектація Два дека, решітка, каталітична панель, рожен, телескопічні спрямовувачі. Вага – 46.6 кг.</p>]]></description_ua>
+<param name="Тип">Плита комбінована</param>
+<param name="Колір">Нержавіюча сталь</param>
+<param name="Споживана потужність">3.3 кВт</param>
+<param name="Номінальна напруга">220-230 В</param>
+<param name="Об&apos;єм духовки">70 л</param>
+<param name="Тип духової шафи">Електрична</param>
+<param name="Клас енергоспоживання">А</param>
+<param name="Тип варильної панелі">Газова</param>
+<param name="Газ-контроль конфорок">Так</param>
+<param name="Електропідпал">В ручці</param>
+<param name="Гриль">Електричний</param>
+<param name="Конвекція">Так</param>
+<param name="Кількість конфорок">4</param>
+<param name="Матеріал решіток">Чавун</param>
+<param name="Технологія чищення">каталітичне + очищення парою</param>
+<param name="Вага">46.6 кг</param>
+<param name="Розмір">85 x 50 x 59.4 см</param>
+<param name="Гарантія">24 місяці</param>
+</offer>
+<offer id="HT33670" available="true">
 <stock_quantity>5</stock_quantity>
+<price>23694.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>80122</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000015108_496896486.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000015108_496896469.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/8_000015108_496896457.jpg</picture>
+<vendor>Gorenje</vendor>
+<article>GKS6C71WF</article>
+<name>Плита комбинированная Gorenje GKS6C71WF (GKS6C71WF)</name>
+<name_ua>Плита комбінована Gorenje GKS6C71WF (GKS6C71WF)</name_ua>
+<description><![CDATA[<p>Комбинированная плита белого цвета с электромеханическим управлением, дисплеем и электронным таймером. Газовая варочная поверхность с эмалированным покрытием и чугунными решетками. Четыре конфорки: передняя левая – 1 кВт (5,4 см), передняя правая – 3 кВт (9,9 см), задняя левая – 1,9 кВт (7,4 см), усиленная конфорка. Автоматический электроподжиг, газ-контроль конфорок. Металлическая крышка. Электрический духовой шкаф объемом 71 л, с 10 программами, инфракрасным грилем, конвекцией, вентилятором охлаждения. Дверцы с двойным стеклом. Очистка традиционная, частично выдвижные телескопические направляющие на 1 уровне. Отсек для хранения посуды.</p>]]></description>
+<description_ua><![CDATA[<p>Комбінована плита білого кольору з електро-механічним управлінням, дисплеєм та електронним таймером. Газова варильна поверхня з емальованим покриттям і чавунними решітками. Чотири конфорки: передня ліва – 1 кВт (5,4 см), передня права – 3 кВт (9,9 см), задня ліва – 1,9 кВт (7,4 см), посилена конфорка. Автоматичний електропідпал, газ-контроль конфорок. Металева кришка. Електрична духова шафа об’ємом 71 л, з 10 програмами, інфрачервоним грилем, конвекцією, вентилятором охолодження. Дверцята з подвійним склом. Очищення традиційне, частково висувні телескопічні напрямні на 1 рівні. Відсік для зберігання посуду.</p>]]></description_ua>
+<param name="Тип">Плита комбінована</param>
+<param name="Колір">Білий</param>
+<param name="Споживана потужність">3.3 кВт</param>
+<param name="Номінальна напруга">220-230 В</param>
+<param name="Об&apos;єм духовки">70 л</param>
+<param name="Тип духової шафи">Електрична</param>
+<param name="Клас енергоспоживання">А</param>
+<param name="Тип варильної панелі">Газова</param>
+<param name="Газ-контроль конфорок">Так</param>
+<param name="Електропідпал">В ручці</param>
+<param name="Гриль">Електричний</param>
+<param name="Конвекція">Так</param>
+<param name="Кількість конфорок">4</param>
+<param name="Матеріал решіток">Чавун</param>
+<param name="Технологія чищення">Очищення парою</param>
+<param name="Вага">49 кг</param>
+<param name="Розмір">85 x 60 x 60 см</param>
+<param name="Гарантія">24 місяці</param>
+</offer>
+<offer id="HT33717" available="true">
+<stock_quantity>4</stock_quantity>
 <price>3541.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80163</categoryId>
@@ -92925,7 +93000,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT33735" available="true">
-<stock_quantity>17</stock_quantity>
+<stock_quantity>16</stock_quantity>
 <price>723.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80071</categoryId>
@@ -92994,6 +93069,39 @@
 <param name="Об&apos;єм чайника">1,7 л</param>
 <param name="Вага">1.3 кг</param>
 <param name="Гарантія">12 місяців</param>
+</offer>
+<offer id="HT33746" available="true">
+<stock_quantity>1</stock_quantity>
+<price>35688.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>80125</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000151831.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000151832.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000151833.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000151836.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000151837.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000151838.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000151839.jpg</picture>
+<vendor>Samsung</vendor>
+<article>RB38C676EEL/UA</article>
+<name>Холодильник Samsung RB38C676EEL/UA (RB38C676EEL/UA)</name>
+<name_ua>Холодильник Samsung RB38C676EEL/UA (RB38C676EEL/UA)</name_ua>
+<description><![CDATA[<p>Описание Холодильник Samsung RB38C676EEL/UA Разумно экономьте энергию Уменьшайте потребление электроэнергии до 10% с помощью режима AI Energy. Если ваш средний счёт за электричество превышает установленную норму, этот режим поможет вам сэкономить. Режим AI Energy оптимизирует скорость компрессора и цикл размораживания в зависимости от способа использования и окружающей среды. Больше пространства внутри Храните больше продуктов в большом холодильнике объёмом 385 литров. Уникальная технология SpaceMax использует специальную высокоуретановую изоляцию, которая позволяет сделать стенки намного тоньше, не ухудшая при этом энергоэффективность. Таким образом, внутри становится больше пространства. SmartThings дома Управляйте потреблением энергии, чтобы сократить выбросы углекислого газа в атмосферу и сэкономить деньги. SmartThings Energy дает советы по энергоэффективности. Он также отслеживает энергопотребление приборов в режиме реального времени и сравнивает его с предыдущим месяцем. Умное обслуживание. Лёгкий уход Организуйте, готовьте и покупайте еду эффективнее. SmartThings Food позволяет создавать список продуктов в вашем холодильнике и управлять сроками их годности, чтобы вы могли проверить, что у вас есть. Он также рекомендует персонализированные рецепты на основе ваших предпочтений. Постепенно охлаждает от угла до угла Гарантирует, что вся ваша еда надлежащим образом охлаждена. Система всестороннего охлаждения постепенно охлаждает каждое отделение от угла до угла. Она постоянно проверяет температуру и обеспечивает циркуляцию холодного воздуха через оптимально расположенные вентиляционные отверстия. Долговечная свежесть продуктов без образования льда Не тратьте время и энергию на размораживание холодильника. Технология No Frost улучшает циркуляцию воздуха для поддержания постоянной температуры, что предотвращает образование льда. Благодаря ей необходимая температура достигается намного быстрее и система охлаждения работает с меньшей нагрузкой. Идеальное хранение свежести мяса и рыбы Optimal Fresh + — это отдельный отсек для хранения, который идеально подходит для хранения мяса и рыбы. Температура там ниже, чем в холодильнике, чтобы они оставались свежими и сохраняли свой вкус. Оптимальная влажность для длительной свежести Сохраните оригинальную текстуру продуктов, вкус и запах в течение длительного периода. Ящик с контролем влажности включается простым поворотом ручки. Внутри создаются идеальные условия для хранения фруктов и овощей, так они остаются свежими и сочными. Быстрое охлаждение и заморозка по необходимости Наслаждайтесь быстрым охлаждением. Одним нажатием кнопки Power Cool интенсивно вдувает холодный воздух в холодильник, чтобы быстро охладить ваши продукты или любимые напитки. Power Freeze обеспечивает быструю подачу холодного воздуха в морозильную камеру. Чистота, надёжность и защита Очистить заднюю стенку холодильника намного проще. Защитный короб защищает кабели и легко очищается, поэтому можно не переживать за комплектующие холодильника. Открываются на 90°С даже у стены Разместите холодильник в удобном для вас месте, не обращая внимания на стены. Конструкция реверсивных дверей позволяет открывать их на 90°С, не задевая ни одну стену. Таким образом, вы можете разместить холодильник в удобном месте, а двери будут полностью открываться до уровня боковой стены.</p>]]></description>
+<description_ua><![CDATA[<p>Опис про Холодильник Samsung RB38C676EEL/UA Розумно заощаджуйте енергію Зменшуйте споживання електроенергії до 10% за допомогою режиму AI Energy. Якщо ваш середній рахунок за електрику перевищує встановлену норму, цей режим допоможе вам заощадити. Режим AI Energy оптимізує швидкість компресора та цикл розморожування залежно від способу використання та навколишнього середовища. Більше простору всередині Зберігайте більше продуктів у великому холодильнику об’ємом 385 літрів. Унікальна технологія SpaceMax використовує спеціальну високоуретанову ізоляцію, яка дозволяє зробити стінки набагато тоншими, не погіршуючи при цьому енергоефективність. Таким чином, усередині стає більше простору. SmartThings вдома Керуйте споживанням енергії, щоб скоротити викиди вуглекислого газу в атмосферу та заощадити гроші. SmartThings Energy дає поради щодо енергоефективності. Він також відстежує енергоспоживання приладів у режимі реального часу та порівнює його з попереднім місяцем. Розумне обслуговування. Легкий догляд Організуйте, готуйте та купуйте їжу ефективніше. SmartThings Food дозволяє створювати список продуктів у вашому холодильнику та керувати термінами їхньої придатності, щоб ви могли перевірити, що у вас є. Він також рекомендує персоналізовані рецепти на основі ваших уподобань. Поступово охолоджує від кута до кута Гарантує, що вся ваша їжа належним чином охолоджена. Система всебічного охолодження поступово охолоджує кожне відділення від кута до кута. Вона постійно перевіряє температуру та забезпечує циркуляцію холодного повітря через оптимально розташовані вентиляційні отвори. Довговічна свіжість продуктів без утворення льоду Не витрачайте час та енергію на розморожування холодильника. Технологія No Frost покращує циркуляцію повітря для підтримки постійної температури, що запобігає утворенню льоду. Завдяки їй необхідна температура досягається набагато швидше і система охолодження працює з меншим навантаженням. Ідеальне зберігання свіжості м’яса та риби Optimal Fresh + - це окремий відсік для зберігання, який ідеально підходить для зберігання м’яса та риби. Температура там нижча, ніж у холодильнику, щоб вони залишалися свіжими та зберігали свій смак. Оптимальна вологість для тривалої свіжості Збережіть оригінальну текстуру продуктів, смак та запах протягом тривалого періоду. Скринька з контролем вологості включається простим поворотом ручки. Усередині створюються ідеальні умови для зберігання фруктів та овочів, так вони залишаються свіжими та соковитими. Швидке охолодження та заморожування за потребою Насолоджуйтесь швидким охолодженням. Одним натисканням кнопки Power Cool інтенсивно вдує холодне повітря в холодильник, щоб швидко охолодити ваші продукти чи улюблені напої. Power Freeze забезпечує швидку подачу холодного повітря до морозильної камери. Чистота, надійність та захист Очистити задню стінку холодильника набагато простіше. Захисний короб захищає кабелі і легко очищається, тому можна не переживати за комплектуючі холодильника. Відкриваються на 90°С навіть біля стіни Розмістіть холодильник у зручному для вас місці, не звертаючи уваги на стіни. Конструкція реверсивних дверей дозволяє відкривати їх на 90°С, не зачіпаючи жодну стіну. Таким чином, ви можете розмістити холодильник у зручному місці, а двері повністю відчинятимуться до рівня бічної стіни.</p>]]></description_ua>
+<param name="Тип">Холодильник</param>
+<param name="Колір">Бежевий</param>
+<param name="Ширина">59.5 см</param>
+<param name="Керування">Сенсорне</param>
+<param name="Клас енергоспоживання">А+</param>
+<param name="Об&apos;єм морозильної камери">112 л</param>
+<param name="Система охолодження">NoFrost</param>
+<param name="Об&apos;єм холодильної камери">273 л</param>
+<param name="Автономне збереження холоду">18 год</param>
+<param name="Загальний об&apos;єм">400 л</param>
+<param name="Вага">72 кг</param>
+<param name="Висота">203 cм</param>
+<param name="Глибина">65.8 см</param>
+<param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT33780" available="true">
 <stock_quantity>1</stock_quantity>
@@ -94251,7 +94359,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT34107" available="true">
-<stock_quantity>43</stock_quantity>
+<stock_quantity>42</stock_quantity>
 <price>16163.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80125</categoryId>
@@ -94710,14 +94818,12 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT34223" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>8</stock_quantity>
 <price>24794.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80122</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000156860.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000156862.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000156863.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000156864.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000156865.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000156866.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000156867.jpg</picture>
@@ -94814,6 +94920,7 @@
 <currencyId>UAH</currencyId>
 <categoryId>80203</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000156972.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000156973.jpg</picture>
 <vendor>Gorenje</vendor>
 <article>FN617EEW5</article>
 <name>Морозильная камера Gorenje FN617EEW5 (FN617EEW5)</name>
@@ -94894,7 +95001,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT34240" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>3600.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81089</categoryId>
@@ -95561,7 +95668,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT34398" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>2045.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80155</categoryId>
@@ -96127,6 +96234,43 @@
 <param name="Вага">35 кг</param>
 <param name="Висота">85 см</param>
 <param name="Глибина">59.4 см</param>
+<param name="Гарантія">24 місяці</param>
+</offer>
+<offer id="HT34615" available="true">
+<stock_quantity>3</stock_quantity>
+<price>17244.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>80122</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000161081.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000161082.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000161083.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000161084.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000161085.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000161086.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000161087.jpg</picture>
+<vendor>Gorenje</vendor>
+<article>GK6A40WFFM</article>
+<name>Плита комбинированная Gorenje GK6A40WFFM (GK6A40WFFM)</name>
+<name_ua>Плита комбінована Gorenje GK6A40WFFM (GK6A40WFFM)</name_ua>
+<description><![CDATA[<p>Комбинированная плита Gorenje GK6A40WFFM — это стильное и функциональное решение для современной кухни, сочетающее газовую варочную поверхность с четырьмя конфорками и электрическую духовку объемом 71 литр. Чугунные решетки ProGrids обеспечивают устойчивость посуды, а технология BigSurface дает больше пространства для приготовления пищи. Духовка оснащена режимами гриля, конвекции, размораживания и функцией FastPreheat, что позволяет достичь 200 °C всего за 4,5 минуты. Форма камеры HomeMade и система MultiAir гарантируют равномерную выпечку, а очистка паром AquaClean упрощает уход. Белый корпус, удобное управление и энергоэффективность класса A делают эту модель практичным и эстетичным выбором.</p>]]></description>
+<description_ua><![CDATA[<p>Комбінована плита Gorenje GK6A40WFFM — це стильне і функціональне рішення для сучасної кухні, що поєднує газову варильну поверхню з чотирма конфорками і електричну духовку об'ємом 71 літр. Чавунні решітки ProGrids забезпечують стійкість посуду, а технологія BigSurface дає більше простору для приготування їжі. Духовка оснащена режимами гриля, конвекції, розморожування і функцією FastPreheat, що дозволяє досягти 200 °C всього за 4,5 хвилини. Форма камери HomeMade і система MultiAir гарантують рівномірне пропікання, а очищення парою AquaClean полегшує догляд. Білий корпус, зручне управління і енергоефективність класу A роблять цю модель практичним і естетичним вибором.</p>]]></description_ua>
+<param name="Тип">Плита комбінована</param>
+<param name="Колір">Білий</param>
+<param name="Призначення">Побутове</param>
+<param name="Ширина">60 см</param>
+<param name="Керування">Механічне</param>
+<param name="Об&apos;єм духовки">71 л</param>
+<param name="Тип духової шафи">Електрична</param>
+<param name="Тип варильної панелі">Газова</param>
+<param name="Газ-контроль конфорок">Так</param>
+<param name="Електропідпал">Так</param>
+<param name="Гриль">Так</param>
+<param name="Конвекція">Так</param>
+<param name="Кількість конфорок">4</param>
+<param name="Матеріал решіток">Чавун</param>
+<param name="Вага">47 кг</param>
+<param name="Висота">85 см</param>
+<param name="Глибина">60 см</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT34620" available="true">
@@ -96846,7 +96990,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT34780" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>4977.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81089</categoryId>
@@ -98753,7 +98897,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35178" available="true">
-<stock_quantity>10</stock_quantity>
+<stock_quantity>11</stock_quantity>
 <price>25225.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80222</categoryId>
@@ -98859,6 +99003,31 @@
 <param name="Висота">59,7 см</param>
 <param name="Глибина">56,4 см</param>
 <param name="Гарантія">36 місяців</param>
+</offer>
+<offer id="HT35198" available="true">
+<stock_quantity>1</stock_quantity>
+<price>37688.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>80124</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000169654.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000169655.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000169656.jpg</picture>
+<vendor>LG</vendor>
+<article>F2R5FG0W</article>
+<name>Стирально-сушильная машина LG F2R5FG0W (F2R5FG0W)</name>
+<name_ua>Прально-сушильна машина LG F2R5FG0W (F2R5FG0W)</name_ua>
+<description><![CDATA[<p>Стирально-сушильная машина LG ABWPKIV F2R5FG0W — это универсальное устройство «2 в 1», созданное для тех, кто хочет сэкономить место и получить полный цикл ухода за одеждой — от стирки до полного высушивания. Модель оснащена фронтальной загрузкой и вместимостью 9 кг для стирки и 5 кг для сушки, что делает её удобной для семей и активного ежедневного использования.</p><ul><li>Инверторный мотор обеспечивает тихую, стабильную и энергоэффективную работу с классом энергопотребления А, а максимальная скорость отжима 1200 об/мин помогает эффективно подготовить вещи к сушке.</li><li>Устройство поддерживает 12 программ, среди которых режимы для хлопка, смешанных тканей, быстрые циклы, деликатная стирка и полный цикл стирки с сушкой.</li></ul><p>Технологии AI DD интеллектуально анализируют тип ткани и вес белья, выбирая оптимальные движения барабана. Система TurboWash 360° использует 4 форсунки для быстрого и равномерного пропитывания тканей водой, значительно сокращая продолжительность стирки.</p><ul><li>Технология Steam помогает уменьшить количество аллергенов и разглаживает волокна, упрощая последующую глажку.</li><li>Для безопасности предусмотрены защита от детей, контроль пенообразования и защита от скачков напряжения.</li></ul><p>LED-дисплей и сочетание сенсорного и механического управления делают взаимодействие с машиной интуитивным и удобным.</p><ul><li>Потребление воды составляет всего 50 л на цикл, а электроэнергии — 0.43 кВт·ч, что является экономным показателем для модели с сушкой.</li><li>LG ABWPKIV F2R5FG0W — это продуманное решение для тех, кто стремится иметь полный уход за вещами в компактном формате.</li></ul><p>Она сочетает современные технологии, высокую эффективность и удобство использования, обеспечивая качественную стирку и сушку без компромиссов.</p>]]></description>
+<description_ua><![CDATA[<p>Прально-сушильна машина LG ABWPKIV F2R5FG0W — це універсальний пристрій «2 в 1», створений для тих, хто хоче заощадити місце та отримати повний цикл догляду за одягом — від прання до повного висушування. Модель оснащена фронтальним завантаженням і місткістю 9 кг для прання та 5 кг для сушіння, що робить її зручною для сімей та активного щоденного користування.</p><ul><li>Інверторний мотор забезпечує тиху, стабільну та енергоефективну роботу з класом енергоспоживання А, а максимальна швидкість віджимання 1200 об/хв допомагає ефективно підготувати речі до сушіння.</li><li>Пристрій підтримує 12 програм, серед яких режими для бавовни, змішаних тканин, швидкі цикли, делікатне прання та повний цикл прання із сушінням.</li></ul><p>Технології AI DD інтелектуально аналізують тип тканини та вагу білизни, обираючи оптимальні рухи барабана. Система TurboWash 360° використовує 4 форсунки для швидкого та рівномірного просочення тканин водою, значно скорочуючи тривалість прання.</p><ul><li>Технологія Steam допомагає зменшити кількість алергенів і розгладжує волокна, спрощуючи подальше прасування.</li><li>Для безпеки передбачені захист від дітей, контроль піноутворення та захист від стрибків напруги.</li></ul><p>LED-дисплей та поєднання сенсорного й механічного керування роблять взаємодію з машиною інтуїтивною та зручною.</p><ul><li>Споживання води становить лише 50 л на цикл, а електроенергії — 0.43 кВт·год, що є економним показником для моделі з сушкою.</li><li>LG ABWPKIV F2R5FG0W — це продумане рішення для тих, хто прагне мати повний догляд за речами у компактному форматі.</li></ul><p>Вона поєднує сучасні технології, високу ефективність та зручність використання, забезпечуючи якісне прання й сушіння без компромісів.</p>]]></description_ua>
+<param name="Тип">Прально-сушильна машина</param>
+<param name="Колір">Білий</param>
+<param name="Ширина">60 см</param>
+<param name="Керування">Електронне</param>
+<param name="Клас енергоспоживання">А</param>
+<param name="Макс. швидкість віджиму">1200 об/хв</param>
+<param name="Двигун">Інверторний</param>
+<param name="Вага">61 кг</param>
+<param name="Глибина">47,5 см</param>
+<param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35199" available="true">
 <stock_quantity>11</stock_quantity>
@@ -99158,35 +99327,6 @@
 <param name="Глибина">55 см</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
-<offer id="HT35235" available="true">
-<stock_quantity>1</stock_quantity>
-<price>9032.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80141</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000170851.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000170853.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000170855.jpg</picture>
-<vendor>LUXELL</vendor>
-<article>B66-LXSF3CMB</article>
-<name>Духовой шкаф LUXELL B66-LXSF3CMB (B66-LXSF3CMB)</name>
-<name_ua>Духова шафа LUXELL B66-LXSF3CMB (B66-LXSF3CMB)</name_ua>
-<description><![CDATA[<ul><li>Электрическая духовка Luxell B66-LXSF3CMB сочетает компактность и функциональность, обеспечивая комфортное приготовление блюд в любых условиях.</li><li>Модель имеет объем 55 литров, 8 режимов приготовления и позволяет готовить с использованием гриля и конвекции.</li></ul><ul><li>Механическое управление обеспечивает простоту использования, а внутренняя подсветка и таймер помогают контролировать процесс приготовления.</li><li>Устройство оборудовано панелью из черного стекла, скрытым нагревательным элементом и двойной стеклянной дверцей для дополнительной безопасности.</li></ul><ul><li>Мощность духовки составляет 1.9 кВт, что позволяет эффективно использовать энергию.</li><li>Комплектация включает два противня и решетку, обеспечивая все необходимое для приготовления.</li></ul><ul><li>Благодаря своим компактным размерам и весу 23.21 кг духовка легко монтируется на любой кухне.</li><li>Модель изготовлена в Турции и имеет 12 месяцев официальной гарантии от производителя.</li></ul>]]></description>
-<description_ua><![CDATA[<ul><li>Електрична духовка Luxell B66-LXSF3CMB поєднує компактність та функціональність, забезпечуючи комфортне приготування страв у будь-яких умовах.</li><li>Модель має об’єм 55 літрів, 8 режимів приготування та дозволяє готувати з використанням гриля та конвекції.</li></ul><ul><li>Механічне керування забезпечує простоту використання, а внутрішня підсвітка та таймер допомагають контролювати процес приготування.</li><li>Пристрій обладнаний панеллю з чорного скла, прихованим нагрівальним елементом і подвійними скляними дверцятами для додаткової безпеки.</li></ul><ul><li>Потужність духовки складає 1.9 кВт, що дозволяє ефективно використовувати енергію.</li><li>Комплектація включає два дека та решітку, забезпечуючи все необхідне для приготування.</li></ul><ul><li>Завдяки своїм компактним розмірам і вазі 23.21 кг, духовка легко монтується в будь-якій кухні.</li><li>Модель виготовлена в Туреччині та має 12 місяців офіційної гарантії від виробника.</li></ul>]]></description_ua>
-<param name="Тип">Духова шафа</param>
-<param name="Колір">Чорний</param>
-<param name="Ширина">60 см</param>
-<param name="Керування">Електронно-механічне</param>
-<param name="Об&apos;єм духовки">55 л</param>
-<param name="Тип духової шафи">Електрична</param>
-<param name="Максимальна температура нагріву">до 300 °C</param>
-<param name="Конвекція">Так</param>
-<param name="Внутрішнє покриття">Емаль</param>
-<param name="Кількість шибок в дверцятах">2</param>
-<param name="Вага">23 кг</param>
-<param name="Висота">63 см</param>
-<param name="Глибина">63 см</param>
-<param name="Гарантія">12 місяців</param>
-</offer>
 <offer id="HT35236" available="true">
 <stock_quantity>4</stock_quantity>
 <price>662.00</price>
@@ -99328,33 +99468,6 @@
 <description><![CDATA[<ul><li>Набор фильтров Слон для кофеварки 80 шт.</li><li>Фильтры для кофеварок "Слон" — это удобный набор из 80 высококачественных фильтров, который позволяет приготовить идеально чистый кофе с насыщенным вкусом.</li></ul><p>Изготовленные из прочной бумаги, они отлично удерживают кофейный осадок, пропуская лишь чистый аромат напитка.</p><ul><li>Подходят для большинства стандартных капельных кофеварок, обеспечивая лёгкость в использовании и надёжность фильтрации.</li><li>Особенности: Количество фильтров в наборе: 80 шт.</li><li>Материал: качественная фильтровальная бумага Универсальный размер — совместимы со многими моделями кофеварок Сохраняют чистоту вкуса кофе Простота в использовании и экологичность Набор фильтров "Слон" станет отличным дополнением для вашей кофеварки, обеспечивая ежедневное наслаждение ароматным кофе без осадка.</li></ul>]]></description>
 <description_ua><![CDATA[<ul><li>Набір фільтрів Слон для кавоварки 80 шт.</li><li>Фільтри для кавоварок "Слон" — це зручний набір із 80 високоякісних фільтрів, що дозволяє приготувати ідеально чисту каву з насиченим смаком.</li></ul><p>Виготовлені з міцного паперу, вони чудово утримують кавовий осад, пропускаючи лише чистий аромат напою.</p><ul><li>Підходять для більшості стандартних крапельних кавоварок, забезпечуючи легкість у використанні та надійність фільтрації.</li><li>Особливості: Кількість фільтрів у наборі: 80 шт.</li><li>Матеріал: якісний фільтрувальний папір Універсальний розмір — сумісні з багатьма моделями кавоварок Зберігають чистоту смаку кави Простота у використанні та екологічність Набір фільтрів "Слон" стане чудовим доповненням для вашої кавоварки, забезпечуючи щоденну насолоду ароматною кавою без осаду.</li></ul>]]></description_ua>
 <param name="Тип">Фільтр для кавоварки</param>
-</offer>
-<offer id="HT35247" available="true">
-<stock_quantity>4</stock_quantity>
-<price>1741.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80161</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171081.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171082.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171083.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171084.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171085.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171086.jpg</picture>
-<vendor>CASTLE</vendor>
-<article>CHS-04B</article>
-<name>Отпариватель ручной CASTLE CHS-04B (CHS-04B)</name>
-<name_ua>Відпарювач ручний CASTLE CHS-04B (CHS-04B)</name_ua>
-<description><![CDATA[<p>Утюг Castle CHS-04B — это компактный паровой прибор со складной конструкцией, предназначенный для удобного ухода за одеждой дома и в дороге. Подошва выполнена из литого алюминия с антипригарным покрытием, которое обеспечивает легкое скольжение по ткани и долговечность. Устройство имеет два уровня подачи пара: 28 г/мин и 36 г/мин, что позволяет выбирать оптимальную интенсивность в зависимости от типа материала. Температура подошвы составляет 90±10 °C, а время нагрева — всего 30 секунд, благодаря чему утюг быстро готов к работе. Модель можно использовать как в вертикальном, так и в горизонтальном положении. Для безопасности предусмотрено автовыключение через 8 минут бездействия, а также индикация нагрева и готовности к работе. Управление кнопочное, корпус изготовлен из прочного пластика ABS и PC, в комплект входит щетка для ткани.</p>]]></description>
-<description_ua><![CDATA[<p>Праска Castle CHS-04B — це компактний паровий прилад зі складаною конструкцією, призначений для зручного догляду за одягом удома та в дорозі. Підошва виконана з литого алюмінію з антипригарним покриттям, що забезпечує легке ковзання по тканині та довговічність. Пристрій має два рівні подачі пари: 28 г/хв і 36 г/хв, що дозволяє обирати оптимальну інтенсивність залежно від типу матеріалу. Температура підошви становить 90±10 °C, а час нагрівання — лише 30 секунд, завдяки чому праска швидко готова до роботи. Модель можна використовувати як у вертикальному, так і в горизонтальному положенні. Для безпеки передбачене автовимкнення через 8 хвилин бездіяльності, а також індикація нагрівання та готовності до роботи. Керування кнопкове, корпус виготовлений із міцного пластику ABS і PC, у комплект входить щітка для тканини.</p>]]></description_ua>
-<param name="Тип">Відпарювач ручний</param>
-<param name="Колір">Синій</param>
-<param name="Керування">Механічне</param>
-<param name="Матеріал корпусу">Пластик</param>
-<param name="Об&apos;єм резервуару для води">260 мл</param>
-<param name="Постійна подача пари">36 г/хв</param>
-<param name="Потужність">1800 Вт</param>
-<param name="Вага">0,95 кг</param>
-<param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35250" available="true">
 <stock_quantity>2</stock_quantity>
@@ -99878,7 +99991,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35301" available="true">
-<stock_quantity>11</stock_quantity>
+<stock_quantity>8</stock_quantity>
 <price>7488.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4631249</categoryId>
@@ -100879,27 +100992,6 @@
 <param name="Вага">1.7 кг</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
-<offer id="HT35373" available="true">
-<stock_quantity>7</stock_quantity>
-<price>265.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>3495687</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000173541.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000173542.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000173544.jpg</picture>
-<vendor>Saturn</vendor>
-<article>ST-CC1545</article>
-<name>Машинка для удаления катышков Saturn ST-CC1545 (ST-CC1545)</name>
-<name_ua>Машинка для видалення катишків Saturn ST-CC1545 (ST-CC1545)</name_ua>
-<description><![CDATA[<p>Машинка для удаления катышков Saturn ST-CC1545 — это компактное и удобное решение для ежедневного ухода за одеждой и домашним текстилем.</p><ul><li>Благодаря мощности 3 Вт прибор эффективно удаляет катышки, мелкий ворс и узелки, помогая быстро освежить внешний вид вещей без риска повреждения ткани.</li><li>Модель работает от встроенного литиевого аккумулятора емкостью 500 мАч, что обеспечивает комфортную автономную работу без привязки к розетке.</li></ul><ul><li>Зарядка занимает от 2 до 6 часов и осуществляется через современный вход USB-C (5 В), что делает процесс максимально удобным в любых условиях.</li><li>Для безопасного использования машинка оснащена металлической защитной сеткой, которая бережно контактирует с тканью, не травмируя ее.</li></ul><p>Съемная крышка и отсек для ворса значительно упрощают очистку прибора после использования. Благодаря своим компактным размерам и небольшому весу Saturn ST-CC1545 удобно держать в руке, легко хранить и брать с собой в поездки. Машинка выполнена в стильном сочетании белого и голубого цветов, что придает ей аккуратный и современный вид. В комплекте также есть инструкция по эксплуатации и гарантийный талон, так что вы сразу готовы к использованию прибора.</p>]]></description>
-<description_ua><![CDATA[<p>Машинка для видалення ковтунців Saturn ST-CC1545 — це компактне та зручне рішення для щоденного догляду за одягом і домашнім текстилем.</p><ul><li>Завдяки потужності 3 Вт прилад ефективно видаляє ковтунці, дрібний ворс і катишки, допомагаючи швидко освіжити зовнішній вигляд речей без ризику пошкодження тканини.</li><li>Модель працює від вбудованого літієвого акумулятора ємністю 500 мАг, що забезпечує комфортну автономну роботу без прив’язки до розетки.</li></ul><ul><li>Заряджання займає від 2 до 6 годин і здійснюється через сучасний вхід USB-C (5 В), що робить процес максимально зручним у будь-яких умовах.</li><li>Для безпечного використання машинка оснащена металевою захисною сіткою, яка дбайливо контактує з тканиною, не травмуючи її.</li></ul><p>Знімна кришка та відсік для ворсу значно спрощують очищення приладу після використання. Завдяки своїм компактним розмірам і невеликій вазі Saturn ST-CC1545 зручно тримати в руці, легко зберігати та брати із собою в поїздки. Машинка виконана у стильному поєднанні білого та блакитного кольорів, що додає їй акуратного та сучасного вигляду. У комплекті також є інструкція з експлуатації та гарантійний талон, тож ви одразу готові до використання приладу.</p>]]></description_ua>
-<param name="Тип">Машинка для видалення катишків</param>
-<param name="Колір">Білий з блакитним</param>
-<param name="Керування">Механічне</param>
-<param name="Матеріал корпусу">Пластик</param>
-<param name="Джерело живлення">Акумулятор</param>
-<param name="Гарантія">24 місяці</param>
-</offer>
 <offer id="HT35374" available="true">
 <stock_quantity>7</stock_quantity>
 <price>848.00</price>
@@ -101273,32 +101365,6 @@
 <param name="Клас енергоспоживання">А</param>
 <param name="Тип пральної машини">Вертикальна</param>
 <param name="Висота">63 см</param>
-<param name="Глибина">35 см</param>
-<param name="Гарантія">24 місяці</param>
-</offer>
-<offer id="HT35397" available="true">
-<stock_quantity>1</stock_quantity>
-<price>3150.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80124</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000172371.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000172372.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000172373.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000172374.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000172375.jpg</picture>
-<vendor>Saturn</vendor>
-<article>ST-WK1616</article>
-<name>Стиральная машина Saturn ST-WK1616 (ST-WK1616)</name>
-<name_ua>Пральна машина Saturn ST-WK1616 (ST-WK1616)</name_ua>
-<description><![CDATA[<ul><li>Стиральная машина полуавтомат Saturn ST-WK1616Стиральная машина Saturn ST-WK1616 - простая и комфортная в применении и обслуживании.</li><li>Стиральную машину можно устанавливать в любом месте, она имеет два режима - стирка и полоскание, удобную вертикальную загрузку белья и вмещает 2,5 килограмма за один цикл стирки.</li></ul><ul><li>Оснащена простым механическим управлением, доступным для любого пользователя - это делает ее максимально практичной и надежной в пользовании.</li><li>Характеристики: Тип стиральной машины: Полуавтомат Способ установки: Отдельностоящая (соло)Максимальная загрузка белья: 2.5Тип двигателя: Коллекторный Количество программ: 2Мощность: 200Механическое управление Программы стирки: Стирка, Полоскание Таймер стирки 15 минут Габариты (Вx Шx Г): 61х41х35Цвет корпуса: Белый Страна-производитель товара: Украина Страна регистрации бренда: Украина Гарантия: 24 месяца официальной гарантии от производителя</li></ul>]]></description>
-<description_ua><![CDATA[<ul><li>Пральна машина напівавтомат Saturn ST-WK1616Пральна машина Saturn ST-WK1616 - проста та комфортна у застосуванні та обслуговуванні.</li><li>Пральну машину можна встановлювати в будь-якому місці, вона має два режими - прання і полоскання, зручне вертикальне завантаження білизни і вміщує 2,5 кілограм за один цикл прання.</li></ul><ul><li>Оснащена простим механічним управлінням, доступним для будь-якого користувача - це робить її максимально практичною та надійною у користуванні.</li><li>Характеристики: Тип пральної машини: Напівавтомат Спосіб встановлення: Окрема (соло)Максимальне завантаження білизни: 2.5Тип двигуна: Колекторний Кількість програм: 2Потужність: 200Механічне керування Програми прання: Прання, Полоскання Таймер прання 15 хвилин Габарити (Вx Шx Г): 61х41х35Колір корпусу: Білий Країна-виробник товару: Україна Країна реєстрації бренду: Україна Гарантія: 24 місяці офіційної гарантії від виробника</li></ul>]]></description_ua>
-<param name="Тип">Пральна машина</param>
-<param name="Ширина">40 см</param>
-<param name="Керування">Механічне</param>
-<param name="Клас енергоспоживання">А</param>
-<param name="Тип двигуна">Колекторний</param>
-<param name="Тип пральної машини">Вертикальна</param>
-<param name="Висота">64 см</param>
 <param name="Глибина">35 см</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
@@ -101791,7 +101857,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35426" available="true">
-<stock_quantity>8</stock_quantity>
+<stock_quantity>7</stock_quantity>
 <price>1059.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81227</categoryId>
@@ -101840,31 +101906,6 @@
 <param name="Кількість температурних режимів">3</param>
 <param name="Кількість насадок">2</param>
 <param name="Потужність">1800 Вт</param>
-<param name="Гарантія">24 місяці</param>
-</offer>
-<offer id="HT35428" available="true">
-<stock_quantity>1</stock_quantity>
-<price>940.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>81227</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000174051.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000174052.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000174054.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000174055.jpg</picture>
-<vendor>Saturn</vendor>
-<article>ST-HC7337</article>
-<name>Фен Saturn ST-HC7337 (ST-HC7337)</name>
-<name_ua>Фен Saturn ST-HC7337 (ST-HC7337)</name_ua>
-<description><![CDATA[<ul><li>SATURN ST-HC7337 — это полноразмерный бытовой фен, который сочетает высокую мощность с базовым набором функций для ежедневного использования.</li><li>Основные характеристики Мощность: 2200 Вт, что обеспечивает быструю сушку даже густых и длинных волос.</li><li>Режимы работы: 3 температурных режима и 2 скорости воздушного потока с раздельной регулировкой.</li><li>Функции: Подача холодного воздуха (Cool Shot) для фиксации причёски.</li><li>Защита от перегрева с автоматическим отключением.</li><li>Комплектация: В комплект входят две насадки — узкий концентратор для точной укладки и диффузор для создания объёма.</li><li>Дизайн: Корпус выполнен в чёрном цвете, имеет петлю для подвешивания и прорезиненное покрытие для удобного удержания.</li></ul>]]></description>
-<description_ua><![CDATA[<ul><li>SATURN ST-HC7337 — це повнорозмірний побутовий фен, який поєднує високу потужність із базовим набором функцій для щоденного використання.</li><li>Основні характеристики Потужність: 2200 Вт, що забезпечує швидке сушіння навіть густого та довгого волосся.</li><li>Режими роботи: 3 температурних режими та 2 швидкості повітряного потоку з роздільним регулюванням.</li><li>Функції: Подача холодного повітря (Cool Shot) для фіксації зачіски.</li><li>Захист від перегріву з автоматичним вимкненням.</li><li>Комплектація: У комплект входять дві насадки — вузький концентратор для точного укладання та дифузор для створення об’єму.</li><li>Дизайн: Корпус виконаний у чорному кольорі, має петлю для підвішування та прогумоване покриття для зручного тримання.</li></ul>]]></description_ua>
-<param name="Тип">Фен</param>
-<param name="Колір">Чорний</param>
-<param name="Кількість швидкостей">2</param>
-<param name="Керування">Кнопкове</param>
-<param name="Матеріал корпусу">Пластик</param>
-<param name="Кількість температурних режимів">3</param>
-<param name="Кількість насадок">2</param>
-<param name="Потужність">2200 Вт</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35429" available="true">
@@ -102334,27 +102375,6 @@
 <param name="Потужність">300 Вт</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
-<offer id="HT35468" available="true">
-<stock_quantity>3</stock_quantity>
-<price>464.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80155</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000174913.jpg</picture>
-<vendor>Saturn</vendor>
-<article>ST-FP9096</article>
-<name>Блендер Saturn ST-FP9096 (ST-FP9096)</name>
-<name_ua>Блендер Saturn ST-FP9096 (ST-FP9096)</name_ua>
-<description><![CDATA[<p>Блендер SATURN ST-FP9096 – это компактное и мощное устройство, которое объединяет функции блендера и миксера.</p><ul><li>Благодаря мощности 300 Вт он легко справится с базовыми кулинарными задачами, такими как измельчение овощей, смешивание соусов или взбивание ингредиентов.</li><li>Модель работает на 1 скорости, что делает ее простой в использовании.</li></ul><p>Съемная пластиковая ножка позволяет легко чистить блендер, а лезвия из нержавеющей стали обеспечивают эффективное смешивание и измельчение продуктов.</p><ul><li>Эргономичный дизайн гарантирует удобство удержания и использования.</li><li>Этот блендер является хорошим выбором для тех, кто ищет доступный и функциональный инструмент для кухни с базовыми возможностями.</li></ul>]]></description>
-<description_ua><![CDATA[<p>Блендер SATURN ST-FP9096 – це компактний та потужний пристрій, що об'єднує функції блендера та міксера.</p><ul><li>Завдяки потужності 300 Вт він легко впорається з базовими кулінарними завданнями, такими як подрібнення овочів, змішування соусів або збивання інгредієнтів.</li><li>Модель працює на 1 швидкості, що робить його простим у використанні.</li></ul><p>Знімна пластикова ніжка дозволяє легко чистити блендер, а леза з нержавіючої сталі забезпечують ефективне змішування та подрібнення продуктів.</p><ul><li>Ергономічний дизайн гарантує зручність утримання та використання.</li><li>Цей блендер є хорошим вибором для тих, хто шукає доступний та функціональний інструмент для кухні з базовими можливостями.</li></ul>]]></description_ua>
-<param name="Тип">Блендер</param>
-<param name="Колір">Білий</param>
-<param name="Кількість швидкостей">1</param>
-<param name="Матеріал занурювальної частини">Метал</param>
-<param name="Тип блендера">Занурювальний</param>
-<param name="Керування">Механічне</param>
-<param name="Потужність">300 Вт</param>
-<param name="Гарантія">24 місяці</param>
-</offer>
 <offer id="HT35471" available="true">
 <stock_quantity>1</stock_quantity>
 <price>705.00</price>
@@ -102377,7 +102397,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35477" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>1999.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81227</categoryId>
@@ -102401,7 +102421,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35478" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>1377.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81227</categoryId>
@@ -102569,7 +102589,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35496" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>709.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81226</categoryId>
@@ -102708,34 +102728,6 @@
 <param name="Потужність">1400 Вт</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
-<offer id="HT35537" available="true">
-<stock_quantity>1</stock_quantity>
-<price>26113.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80203</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000175982.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000175983.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000175984.jpg</picture>
-<vendor>Gorenje</vendor>
-<article>FN617EES5</article>
-<name>Морозильная камера Gorenje FN617EES5 (FN617EES5)</name>
-<name_ua>Морозильна камера Gorenje FN617EES5 (FN617EES5)</name_ua>
-<description><![CDATA[<p>Больше никакого надоедливого размораживания NoFrost Интенсивная циркуляция холодного воздуха удаляет влагу из морозильной камеры. Благодаря этому на продуктах не образуется иней, а на внутренних стенках — лед, что также помогает снизить потребление электроэнергии. В результате полезный объем камеры используется максимально эффективно, а размораживание и очистка больше не нужны.</p><ul><li>Упаковки и куски замороженных продуктов не будут слипаться, поэтому внутри всегда будет чисто и аккуратно.</li><li>Идеальный микроклимат на каждой полке MultiFlow 360⁰Холодный воздух равномерно распределяется по всей морозильной камере, поддерживая постоянную температуру.</li></ul><ul><li>Благодаря этому продукты дольше сохраняют свою свежесть.</li><li>Быстрое замораживание FastFreeze Быстрое замораживание свежих продуктов при температуре -24°C сохраняет их качество, минералы и витамины.</li><li>Электронное управление Большой и четкий LED-дисплей, расположенный спереди морозильной камеры, обеспечивает удобный контроль настроек.</li></ul><p>Благодаря интуитивному интерфейсу вы можете легко отрегулировать и проверить температуру внутри камеры.</p><ul><li>Четкая маркировка и понятная панель управления обеспечивают удобство пользования морозильной камерой даже при слабом освещении.</li><li>Режим Eco В случае длительного отсутствия холодильник можно перевести в энергосберегающий режим.</li></ul><ul><li>В это время дверца остается закрытой, что позволяет поддерживать немного более высокую температуру и экономить электроэнергию без риска потери свежести продуктов.</li><li>Светодиодное освещение Система LedLight в морозильной камере GORENJE — это современное решение освещения, которое обеспечивает ряд преимуществ, в частности энергосбережение, долговечность, лучшую видимость и привлекательный вид.</li></ul><p>Это практичное и эффективное решение, которое повышает комфорт пользования устройством.</p>]]></description>
-<description_ua><![CDATA[<p>Більше жодного надокучливого розморожування NoFrost Інтенсивна циркуляція холодного повітря видаляє вологу з морозильної камери. Завдяки цьому на продуктах не утворюється іній, а на внутрішніх стінках — лід, що також допомагає знизити споживання електроенергії. У результаті корисний об’єм камери використовується максимально ефективно, а розморожування та очищення більше не потрібні.</p><ul><li>Упаковки та шматки заморожених продуктів не злипатимуться, тому всередині завжди буде чисто та акуратно.</li><li>Ідеальний мікроклімат на кожній полиці MultiFlow 360⁰Холодне повітря рівномірно розподіляється по всій морозильній камері, підтримуючи постійну температуру.</li></ul><ul><li>Завдяки цьому продукти довше зберігають свою свіжість.</li><li>Швидке заморожування FastFreeze Швидке заморожування свіжих продуктів при температурі -24°C зберігає їхню якість, мінерали та вітаміни.</li><li>Електронне управління Великий і чіткий LED-дисплей, розташований спереду морозильної камери, забезпечує зручний контроль налаштувань.</li></ul><p>Завдяки інтуїтивному інтерфейсу ви можете легко відрегулювати й перевірити температуру всередині камери.</p><ul><li>Чітке маркування та зрозуміла панель керування забезпечують зручність користування морозильною камерою навіть при слабкому освітленні.</li><li>Режим Eco У разі тривалої відсутності холодильник можна перевести в енергоощадний режим.</li></ul><ul><li>У цей час дверцята залишаються зачиненими, що дозволяє підтримувати трохи вищу температуру і заощаджувати електроенергію без ризику втрати свіжості продуктів.</li><li>Світлодіодне освітлення Система LedLight у морозильній камері GORENJE — це сучасне рішення освітлення, яке забезпечує низку переваг, зокрема енергоощадність, довговічність, кращу видимість і привабливий вигляд.</li></ul><p>Це практичне й ефективне рішення, що підвищує комфорт користування пристроєм.</p>]]></description_ua>
-<param name="Тип">Морозильна камера</param>
-<param name="Колір">Сріблястий</param>
-<param name="Кількість відділень">7</param>
-<param name="Ширина">59 см</param>
-<param name="Керування">Електронне</param>
-<param name="Клас енергоспоживання">А++</param>
-<param name="Тип камери">Камера</param>
-<param name="Система охолодження">NoFrost</param>
-<param name="Тип компресора">Звичайний</param>
-<param name="Автономне збереження холоду">10 год</param>
-<param name="Загальний об&apos;єм">240 л</param>
-<param name="Висота">172 см</param>
-<param name="Гарантія">24 місяці</param>
-</offer>
 <offer id="HT35540" available="true">
 <stock_quantity>4</stock_quantity>
 <price>20625.00</price>
@@ -102828,7 +102820,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT35546" available="true">
-<stock_quantity>12</stock_quantity>
+<stock_quantity>11</stock_quantity>
 <price>1039.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -103509,7 +103501,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35605" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>1853.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80155</categoryId>
@@ -104047,39 +104039,6 @@
 <param name="Турборежим">Так</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
-<offer id="HT35670" available="true">
-<stock_quantity>1</stock_quantity>
-<price>32500.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80125</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000178052.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000178053.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000178054.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000178055.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000178057.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000178058.jpg</picture>
-<vendor>LG</vendor>
-<article>GC-B459EMYM</article>
-<name>Холодильник LG GC-B459EMYM (GC-B459EMYM)</name>
-<name_ua>Холодильник LG GC-B459EMYM (GC-B459EMYM)</name_ua>
-<description><![CDATA[<ul><li>Идеально дополнит вашу кухню и обеспечит максимальную свежесть.</li><li>Создан, чтобы подходить к любой кухне.</li><li>Стильное и современное сочетание Новый холодильник с нижней морозильной камерой - это воплощение функциональности и стиля в элегантном корпусе.</li></ul><ul><li>Минималистичный дизайн подчеркивает элегантность и удобство.</li><li>Умное охлаждение для оптимизации потребленияэлектроэнергии с LG ThinQРежим энергосбережения Система в течение трех недель изучает, как вы пользуетесь холодильником, определяет периоды с наименьшим количеством открываний дверей и в эти часы уменьшает потребление электроэнергии, обеспечивая при этом надлежащее хранение свежести продуктов.</li><li>Оптимальное охлаждениепри частомоткрывании дверц Система уменьшает колебания температуры при частом открывании холодильника, анализируя данные об использовании.</li></ul><ul><li>На основе собранной статистики она заранее - примерно за два часа - активирует более интенсивное охлаждение, чтобы поддерживать стабильную температуру внутри.</li><li>Оповещение об открытой дверце Функция оповещения об открытой дверце¹ обеспечивает длительную свежесть ваших продуктов и минимизирует расходы электроэнергии, оповещая вас о неполном закрытии дверцы.</li><li>Максимальная свежесть Технология LinearCooling сохраняет продукты свежими дольше, уменьшая колебания температуры и сохраняя их вкус и внешний вид.</li><li>Быстрое и равномерноеохлаждение с DoorCooling+*Технология DoorCooling+ обеспечивает более быстрое и равномерное охлаждение по всему холодильнику и сохраняет ваши продукты свежими гораздо дольше.</li><li>Multi Air Flow*Total No Frost** помогает сохранять свежесть ваших продуктов благодаря технологии Multi Air Flow, которая распределяет холодный воздух равномерно по всему холодильнику.</li></ul><ul><li>Это освобождает вас от необходимости размораживания холодильной и морозильной камер.</li><li>Тихая работа Наслаждайтесь меньшим уровнем шума благодаря усовершенствованной работе инверторного компрессора Smart Inverter*.</li><li>Тихая и надежная работа, чтобы ничто не нарушало Вашего спокойствия дома.</li><li>Высокая энергоэффективность Компрессор LG Smart Inverter* регулирует мощность охлаждения в соответствии с потребностями, уменьшая потребление электроэнергии и работая тихо и надежно.</li></ul><p>Компания LG создает сверхнадежную технику и помимо полной гарантии на продукт сроком 12 месяцев обязуется бесплатно предоставлять определенный перечень деталей для дальнейшей замены.</p><ul><li>Для холодильников LG эти обязательства распространяются на отдельные детали инверторного и линейного компрессоров**.</li><li>Контроль перепада напряжения Компания LG заботится о комфорте и безопасности своих потребителей.</li></ul><p>Специально разработанная система защиты от перепадов напряжения позволяет всей технике LG работать без перебоев. С ним можно не волноваться, что техника сгорит от очередного отключения света или явных перепадов напряжения в диапазоне от 174 до 400 Вольт.</p>]]></description>
-<description_ua><![CDATA[<ul><li>Ідеально доповнить вашу кухню та забезпечитьмаксимальну свіжість.</li><li>Створений, щоб пасувати до будь-якої кухні.</li><li>Стильне та сучасне поєднання Новий холодильник з нижньою морозильною камерою - це втілення функціональності і стилю велегантному корпусі.</li></ul><ul><li>Мінімалістичний дизайн підкреслює елегантність і зручність.</li><li>Розумне охолодження для оптимізації споживанняелектроенергії з LG ThinQРежим енергозбереження Система упродовж трьох тижнів вивчає, як ви користуєтеся холодильником, визначає періоди з найменшою кількістю відкривань дверцят і в ці години зменшує споживання електроенергії, забезпечуючи водночас належне зберігання свіжості продуктів.</li><li>Оптимальне охолодженняпри частомувідкриванні дверцят Система зменшує коливання температури під час частого відкривання холодильника, аналізуючи дані про користування.</li></ul><ul><li>На основі зібраної статистики вона заздалегідь - приблизно за дві години - активує інтенсивніше охолодження, щоб підтримувати стабільну температуру всередині.</li><li>Оповіщення відчинених дверцят Функція сповіщення про відчинені дверцята¹ забезпечує довготривалу свіжість ваших продуктів і мінімізує витрати електроенергії, сповіщаючи вас про неповне закриття дверцят.</li><li>Максимальна свіжість Технологія LinearCooling зберігає продукти свіжими довше, зменшуючи коливання температури та зберігаючи їхній смак і зовнішній вигляд.</li><li>Швидке та рівномірнеохолодження з DoorCooling+*Технологія DoorCooling+ забезпечує більш швидке та рівномірне охолодження по всьому холодильнику і зберігає ваші продукти свіжими набагато довше.</li><li>Multi Air Flow*Total No Frost** допомагає зберігати свіжість ваших продуктів завдяки технології Multi Air Flow, яка розподіляє холодне повітря рівномірно по всьому холодильнику.</li></ul><ul><li>Це звільняє вас від необхідності розморожування холодильної і морозильної камер.</li><li>Тиха робота Насолоджуйтесь меншим рівнем шуму завдяки вдосконаленій роботі інверторного компресора Smart Inverter*.</li><li>Тиха і надійна робота, щоб нічого не порушувало Вашого спокою вдома.</li><li>Висока енергоефективність Компресор LG Smart Inverter* регулює потужність охолодження відповідно до потреб, зменшуючи споживання електроенергії та працюючи тихо й надійно.</li></ul><p>Компанія LG створює наднадійну техніку та окрім повної гарантії на продукт терміном 12 місяців зобов’язується безкоштовно надавати певний перелік деталей для подальшої заміни.</p><ul><li>Для холодильників LG ці зобов’язання поширюються на окремі деталі інверторного та лінійного компресорів**.</li><li>Контроль перепаду напруги Компанія LG дбає про комфорт та безпеку своїх споживачів.</li></ul><p>Спеціально розроблена система захисту від перепадів напруги дозволяє всій техніці LG працювати без перебоїв. З нею можна не хвилюватися, що техніка згорить від чергового відключення світла чи очевидних перепадів напруги у діапазоні від 174 до 400 Вольт.</p>]]></description_ua>
-<param name="Тип">Холодильник</param>
-<param name="Колір">Сріблястий</param>
-<param name="Ширина">59,7 см</param>
-<param name="Керування">Електронне</param>
-<param name="Клас енергоспоживання">Е</param>
-<param name="Об&apos;єм морозильної камери">114 л</param>
-<param name="Система охолодження">NoFrost</param>
-<param name="Тип компресора">Інверторний</param>
-<param name="Об&apos;єм холодильної камери">220 л</param>
-<param name="Автономне збереження холоду">11 год</param>
-<param name="Загальний об&apos;єм">334 л</param>
-<param name="Вага">69 кг</param>
-<param name="Висота">186 см</param>
-<param name="Глибина">64.7 см</param>
-<param name="Гарантія">12 місяців</param>
-</offer>
 <offer id="HT35673" available="true">
 <stock_quantity>6</stock_quantity>
 <price>756.00</price>
@@ -104370,28 +104329,6 @@
 <param name="Діагональ екрана">32&quot;</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
-<offer id="HT35715" available="true">
-<stock_quantity>4</stock_quantity>
-<price>239.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>4660433</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000178621.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000178622.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000178624.jpg</picture>
-<vendor>Rotex</vendor>
-<article>RHC12-S</article>
-<name>Триммер Rotex RHC12-S (RHC12-S)</name>
-<name_ua>Тример Rotex RHC12-S (RHC12-S)</name_ua>
-<description><![CDATA[<p>Триммер Rotex RHC12-S: удобство и точность Триммер ROTEX RHC12-S - это идеальное решение для тех, кто ценит аккуратность и стиль в своем внешнем виде.</p><ul><li>Этот компактный и легкий триммер разработан специально для ухода за носом и бровями, обеспечивая максимальную точность и комфорт в использовании.</li><li>С мощностью 1.5 Вт триммер ROTEX RHC12-S способен эффективно справляться с задачами удаления нежелательных волосков.</li></ul><p>Простой ползунковый механизм управления делает его использование интуитивно понятным, что позволяет быстро и легко достичь нужного результата. Триммер работает от одной батареи типа АА 1,5В, что обеспечивает до 60 минут автономной работы.</p><ul><li>Это делает его идеальным спутником в путешествиях и поездках, когда доступ к электричеству может быть ограничен.</li><li>Высокое качество и надежность Лезвия триммера изготовлены из высококачественной стали, что гарантирует долгий срок службы и надежную работу устройства.</li></ul><ul><li>Комплектация триммера включает щеточку для чистки и защитный колпачок, что позволяет поддерживать его в идеальном состоянии и защищать от повреждений в период хранения.</li><li>Элегантный черный цвет корпуса придает устройству стильный вид, который дополнит любой интерьер ванной комнаты или косметички.</li></ul><p>Компактные размеры и легкий вес делают триммер ROTEX RHC12-S удобным и практичным в использовании, а также легким в транспортировке.</p>]]></description>
-<description_ua><![CDATA[<p>Тример Rotex RHC12-S: зручність та точність Тример ROTEX RHC12-S - це ідеальне рішення для тих, хто цінує акуратність і стиль у своєму зовнішньому вигляді.</p><ul><li>Цей компактний та легкий триммер розроблений спеціально для догляду за носом та бровами, забезпечуючи максимальну точність та комфорт у використанні.</li><li>З потужністю 1.5 Вт, триммер ROTEX RHC12-S здатний ефективно справлятися із завданнями видалення небажаних волосків.</li></ul><p>Простий повзунковий механізм управління робить його використання інтуїтивно зрозумілим, що дозволяє швидко і легко досягти потрібного результату. Тример працює від однієї батареї типу АА 1,5В, що забезпечує до 60 хвилин автономної роботи.</p><ul><li>Це робить його ідеальним супутником у подорожах та поїздках, коли доступ до електрики може бути обмежений.</li><li>Висока якість та надійність Леза тримера виготовлені з високоякісної сталі, що гарантує тривалий термін служби та надійну роботу пристрою.</li></ul><ul><li>Комплектація тримера включає щіточку для чищення і захисний ковпачок, що дозволяє підтримувати його в ідеальному стані і захищати від пошкоджень в період зберігання.</li><li>Елегантний чорний колір корпусу надає пристрою стильного вигляду, який доповнить будь-який інтер'єр ванної кімнати або косметичної сумки.</li></ul><p>Компактні розміри та легка вага роблять триммер ROTEX RHC12-S зручним та практичним у використанні, а також легким у транспортуванні.</p>]]></description_ua>
-<param name="Тип">Тример</param>
-<param name="Колір">Чорний</param>
-<param name="Тип тримера">Для носа та вух</param>
-<param name="Керування">Механічне</param>
-<param name="Джерело живлення">Акумулятор</param>
-<param name="Час роботи на одному заряді">60 хв</param>
-<param name="Гарантія">12 місяців</param>
-</offer>
 <offer id="HT35716" available="true">
 <stock_quantity>2</stock_quantity>
 <price>550.00</price>
@@ -104416,7 +104353,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35719" available="true">
-<stock_quantity>13</stock_quantity>
+<stock_quantity>10</stock_quantity>
 <price>6063.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80037</categoryId>
@@ -104627,7 +104564,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35741" available="true">
-<stock_quantity>7</stock_quantity>
+<stock_quantity>6</stock_quantity>
 <price>1470.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81667</categoryId>
@@ -105547,6 +105484,37 @@
 <param name="DVB-S">Так</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
+<offer id="HT35815" available="true">
+<stock_quantity>2</stock_quantity>
+<price>14450.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>80037</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000180131.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000180132.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000180133.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000180136.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000180137.jpg</picture>
+<vendor>Hisense</vendor>
+<article>32A5S</article>
+<name>Телевизор Hisense 32A5S (32A5S)</name>
+<name_ua>Телевізор Hisense 32A5S (32A5S)</name_ua>
+<description><![CDATA[<p>Телевизор HISENSE 32A5SHi-QLED Colour Яркий цвет в сиянии квантовых точек Посмотрите, как сюжет оживает в невероятном цвете, создающем визуальное совершенство. Технология Hi-QLED Colour раскроет больше живых глубоких оттенков в сиянии квантовых точек, делая каждый кадр ярким, насыщенным и реалистичным как в жизни.</p><ul><li>Каждая сцена преобразится в удивительной красочности, приобретая больше пастельных и самых ярких оттенков, прорисованных с мастерской точностью.</li><li>Dolby Atmos Захватывает дух – с первой ноты Погружайтесь в события со звуком, который заполняет всё пространство в гостиной благодаря технологии Dolby Atmos в Hisense.</li></ul><ul><li>Создавая мощное многомерное аудио – глубокое, выразительное и захватывающе детализированное – она подарит настоящее погружение с ощущением, будто все события оживают вокруг.</li><li>Режим монитора От развлечений к работе – одним лёгким движением Наклоняйте, чтобы погружаться в работу, как за ПК, используя Hisense в качестве монитора.</li></ul><p>Подставка этого телевизора поддерживает наклон на 8°, чтобы вы могли легко переключаться между развлечениями и работой, когда это понадобится.</p><ul><li>Устойчивая конструкция обеспечит больше удобства и непревзойдённый обзор, когда работаете с объёмными данными или погружаетесь в яркий просмотр.</li><li>Разрешение FullHDЯркий и реалистичный Рассмотрите больше с разрешением FullHD, которое прорисовывает больше деталей, контуров и текстур.</li></ul><ul><li>Захватывающая чистота цвета и расширенный обзор сделают просмотр действительно впечатляющим, погружая в самое сердце событий.</li><li>Технология снижения шума Меньше шума.</li></ul><p>Больше детализации Изображение прорисовывается в точных деталях благодаря технологии, которая устраняет шум и убирает любые размытия.</p><ul><li>Точно проанализировав каждый кадр на экране, она повысит чёткость контуров и акцентов для реалистичного и живого изображения как в динамичных сценах, так и в засвеченных или тёмных.</li><li>Кинематографический контраст Гармония света и тени Почувствуйте, как каждая сцена оживает в суперконтрасте, приобретая особую глубину и выразительность цвета.</li></ul><ul><li>Захватывающе насыщенный чёрный и ослепительно яркие светлые тона на экране вместе создадут гармонию цвета, сохраняющую чёткость каждого блика, полутона и тени.</li><li>Game Mode Лучшая поддержка в игре Погружайтесь в игру со скоростью, которая не знает задержек, благодаря режиму Game Mode.</li></ul><ul><li>Ускоряя реакцию до 16 мс, он сохранит непревзойдённую плавность в каждом моменте геймплея для грандиозной победы эпизод за эпизодом.</li><li>HDR10потрясающий цвет Hisense дарит больше эмоций, что бы вы ни смотрели каждый день, благодаря комплексной поддержке технологии HDR, включая Dolby Vision и HDR10+.</li></ul><ul><li>Насладитесь кинематографическим качеством цвета, погружаясь в любимые фильмы, сериалы или большие спортивные трансляции, с изображением, которое впечатляет потрясающей детализацией, глубоким чёрным и насыщенным цветом.</li><li>Широкие возможности подключения Множество развлечений – в любую минуту Hisense подстроится под разные развлечения, чтобы вы могли легко транслировать видео и музыку со смартфона, подключать игровую консоль и ПК.</li></ul><ul><li>Поддержка лучших высокоскоростных интерфейсов, включая USB, HDMI 2.1 и Bluetooth, обеспечит широкую интеграцию с любыми современными устройствами для самых ярких развлечений от просмотра до вечеринок и погружения в игры.</li><li>OS VIDAAБольше контента.</li></ul><p>Минимум поиска Точно оптимизированная с AI операционная система VIDAA теперь знает все предпочтения и подбирает только лучший контент для просмотра без лишнего поиска. Откройте для себя безграничную коллекцию фильмов, сериалов, игр и телевизионных каналов, просматривая только то, что действительно нравится, благодаря интеллектуальной подборке.</p>]]></description>
+<description_ua><![CDATA[<p>Телевізор HISENSE 32A5SHi-QLED Colour Яскравий колір в сяйві квантових точок Погляньте як сюжет оживає в неймовірному кольорі, що створює візуальну довершеність. Технологія Hi-QLED Colour розкриє більше живих глибоких відтінків у сяйві квантових точок, роблячи кожний кадр яскравим, насиченим і реалістичним як у житті.</p><ul><li>Кожна сцена перетвориться в дивовижній барвистості, набуваючи більше пастельних і найяскравіших відтінків, промальованих з майстерною точністю.</li><li>Dolby Atmos Захоплює дух – з першої ноти Поринайте в події зі звуком, що заповнює весь простір в вітальні завдяки технології Dolby Atmos в Hisense.</li></ul><ul><li>Створюючи потужне багатовимірне аудіо – глибоке, виразне і захоплююче деталізоване – вона подарує справжнє занурення з відчуттям, ніби всі події оживають навколо.</li><li>Режим монітора Від розваг до роботи – одним легким рухом Нахиляйте, щоб поринати в роботу, як за ПК, використовуючи Hisense в якості монітора.</li></ul><p>Підставка цього телевізора підтримує нахил на 8°, щоб ви могли легко перемикатись між розвагами і роботою, коли це знадобиться.</p><ul><li>Стійка конструкція забезпечить більше зручності і неперевершений огляд, коли працюєте з об'ємними даними або поринаєте в яскравий перегляд.</li><li>Роздільна здатність FullHDЯскравий і реалістичний Розгляньте більше з роздільною здатністю FullHD, що промальовує більше деталей, контурів і текстур.</li></ul><ul><li>Захоплююча чистота кольору і розширений огляд зроблять перегляд дійсно вражаючим, занурюючи в саме серце подій.</li><li>Технологія зниження шуму Менше шуму.</li></ul><p>Більше деталізації Зображення промальовується в точних деталях завдяки технології, що усуває шум і прибирає будь-які розмиття.</p><ul><li>Точно проаналізувавши кожний кадр на екрані, вона підвищить чіткість контурів і акцентів для реалістичного і живого зображення як в динамічних сценах, так і в засвічених або темних.</li><li>Кінематографічний контраст Гармонія світла і тіні Відчуйте як кожна сцена оживає в суперконтрасті, набуваючи особливої глибини і виразності кольору.</li></ul><ul><li>Захоплююче насичений чорний і осліплююче яскраві світлі тони на екрані разом створять гармонію кольору, що зберігає чіткість кожного відблиску, напівтону і тіні.</li><li>Game Mode Краща підтримка у грі Поринайте в гру зі швидкістю, що не знає затримок завдяки режиму Game Mode.</li></ul><ul><li>Прискорюючи реакцію до 16 мс, він збереже неперевершену плавність в кожному моменті геймплею для грандіозної перемоги епізод за епізодом.</li><li>HDR10приголомшливий колір Hisense дарує більше емоцій, що б ви не переглядали щодня завдяки комплексній підтримці технології HDR, включаючи Dolby Vision та HDR10+.</li></ul><ul><li>Насолодіться кінематографічною якістю кольору, коли поринаєте в улюблені фільми, серіали або великі спортивні трансляції, з зображенням, що вражає приголомшливою деталізацією, глибоким чорним і насиченим кольором.</li><li>Широкі можливості підключення Безліч розваг – будь-якої хвилини Hisense підлаштується до різних розваг, щоб ви могли легко транслювати відео і музику зі смартфона, підключати ігрову консоль та ПК.</li></ul><ul><li>Підтримка кращих високошвидкісних інтерфейсів, включаючи USB, HDMI 2.1 і Bluetooth, забезпечить широку інтеграцію з будь-якими сучасними пристроями для найяскравіших розваг від перегляду до вечірок і занурення в ігри.</li><li>OS VIDAAБільше контенту.</li></ul><p>Мінімум пошуку Точно оптимізована з AI операційна система VIDAA тепер знає всі вподобання і підбирає лише кращий контент для перегляду без зайвого пошуку. Відкрийте для себе безмежну колекцію фільмів, серіалів, ігор і телевізійних каналів, переглядаючи лише те, що дійсно подобається, завдяки інтелектуальній добірці.</p>]]></description_ua>
+<param name="Тип">Телевізор</param>
+<param name="Колір">Чорний</param>
+<param name="Bluetooth">Так</param>
+<param name="Wi-Fi">Так</param>
+<param name="Операційна система">VIDAA U6.0</param>
+<param name="Роздільна здатність відео">FHD (1920 x 1080)</param>
+<param name="DVB-C">Так</param>
+<param name="DVB-S2">Так</param>
+<param name="DVB-T2">Так</param>
+<param name="SmartTV">Так</param>
+<param name="Потужність динаміків">16 Вт</param>
+<param name="Частота розгортки екрана">60 Гц</param>
+<param name="Діагональ екрана">32&quot;</param>
+<param name="Гарантія">24 місяці</param>
+</offer>
 <offer id="HT35817" available="true">
 <stock_quantity>2</stock_quantity>
 <price>11950.00</price>
@@ -105676,7 +105644,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35824" available="true">
-<stock_quantity>23</stock_quantity>
+<stock_quantity>21</stock_quantity>
 <price>17563.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -106315,7 +106283,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35885" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>13263.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80125</categoryId>
@@ -106532,6 +106500,34 @@
 <param name="Керування">Механічне</param>
 <param name="Матеріал корпусу">Пластик</param>
 <param name="Потужність">1000 Вт</param>
+<param name="Гарантія">24 місяці</param>
+</offer>
+<offer id="HT35924" available="true">
+<stock_quantity>4</stock_quantity>
+<price>20169.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>80037</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000181771.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000181776.jpg</picture>
+<vendor>Hisense</vendor>
+<article>43E7S</article>
+<name>Телевизор Hisense 43E7S Smart TV (43E7S)</name>
+<name_ua>Телевізор Hisense 43E7S Smart TV (43E7S)</name_ua>
+<description><![CDATA[<p>Ключевые функции Естественные цвета и кинематографическая глубина картинки погрузят вас в самую гущу событий. Плавное движение и четкие детали делают игры, фильмы и динамичные сцены выразительными независимо от темпа происходящего.</p><ul><li>Автоматическое улучшение изображения автоматически повышает качество контента, и каждый эпизод становится ещё реалистичнее и увлекательнее.</li><li>Цвета Hi-QLEDЯркие и реалистичные цвета Наслаждайтесь всей палитрой цветов с Hi-QLED Colour.</li></ul><ul><li>Экран передает широкий диапазон оттенков — от нежнейших до невероятно насыщенных, благодаря чему кадр выглядит живым и естественным, создавая по-настоящему реалистичное изображение.</li><li>Dolby Vision·Atmos Смотрите.</li></ul><p>Слушайте.</p><ul><li>Захватывайтесь Сочетание изображения Dolby Vision HDR и звука Dolby Atmos создает настоящий домашний кинотеатр.</li><li>AI Smooth Motion Четкость в каждом движении Технология AI Smooth Motion делает движение на экране плавным и четким.</li></ul><p>Прогнозирование кадров и устранение размытия избавляют изображение от смазанности и дрожания — будь то спортивный матч или динамичная игровая сцена.</p><ul><li>Каждое движение передается точно, без потери деталей.</li><li>ИИ-масштабирование Повышайте качество изображения до 4KСмотрите любимые фильмы и сериалы в качестве 4K.</li></ul><p>Передовые алгоритмы анализируют изображение, восстанавливают детали, повышают четкость и убирают шум — даже если исходное видео было загружено в сеть с более низким разрешением.</p><ul><li>Откройте бессмертную классику с современным качеством изображения.</li><li>Режим игры Plus Плавный геймплей без компромиссов Получайте больше эмоций в режиме Game Mode Plus.</li></ul><p>VRR и ALLM снижают задержку ввода, а панель 60 Гц обеспечивает плавное движение на экране.</p><ul><li>Каждая игра воспринимается живо и динамично — даже во время длительных сессий.</li><li>Кинорежим Смотрите фильм таким, каким его создавали Кинорежим позволит вам увидеть фильм именно таким, каким его задумал режиссер — оригинальные пропорции, цвета, движение и звук без искажений.</li></ul><ul><li>Почувствуйте себя в кинотеатре, не выходя из дома.</li><li>ИИ-датчик освещения Умное управление яркостью Автоматическая регулировка яркости в любом помещении и в любое время суток.</li></ul><p>ИИ-датчик в реальном времени регулирует изображение на экране в зависимости от освещения, обеспечивая оптимальное качество.</p><ul><li>Днём картинка остается четкой, ночью — комфортной для глаз, без необходимости настройки вручную.</li><li>Голосовой пульт Управляйте быстрее, чем когда-либо Голосовой пульт Hisense упрощает управление телевизором.</li></ul><ul><li>Одно нажатие кнопки — и вы можете использовать голосовые команды, чтобы искать программы, регулировать громкость или обращаться к виртуальным помощникам.</li><li>Режим защиты глаз Смотрите телевизор с комфортом Режим защиты глаз снижает излучение синего света и делает цвета теплее — так картинка становится мягче и комфортнее для зрения.</li></ul><ul><li>Смотрите дольше без усталости, не жертвуя естественностью изображения.</li><li>Система VIDAAЛучший местный и мировой контент на вашем экране Благодаря эксклюзивному партнерству DeviantArt и VIDAA на вашем телевизоре доступна настоящая художественная галерея.</li></ul><p>Получайте доступ к цифровым произведениям, иллюстрациям, фотографиям, комиксам и т. д.</p><ul><li>Войдите в свою учетную запись DeviantArt, присоединитесь к глобальному сообществу ценителей искусства и ежедневно получайте персонализированные обновления.</li><li>Много размеров Найдите идеальный размер для вашего помещения Hisense предлагает широкий выбор размеров экрана, и вы можете легко подобрать подходящий для своего дома и потребностей.</li></ul>]]></description>
+<description_ua><![CDATA[<p>Ключові функції Природні кольори та кінематографічна глибина картинки занурять вас у саму гущу подій. Плавний рух і чіткі деталі роблять ігри, фільми та динамічні сцени виразними незалежно від темпу того, що відбувається.</p><ul><li>Автоматичне покращення зображення автоматично підвищує якість контенту, і кожен епізод стає ще реалістичнішим та захопливішим.</li><li>Кольори Hi-QLEDЯскраві та реалістичні кольори Насолоджуйтесь усією палітрою кольорів з Hi-QLED Colour.</li></ul><ul><li>Екран передає широкий діапазон відтінків — від найніжніших до неймовірно насичених, завдяки чому кадр виглядає живим і природним, створюючи по-справжньому реалістичне зображення.</li><li>Dolby Vision·Atmos Дивіться.</li></ul><p>Слухайте.</p><ul><li>Захоплюйтеся Поєднання зображення Dolby Vision HDR та звуку Dolby Atmos створює справжній домашній кінотеатр.</li><li>AI Smooth Motion Чіткість у кожному русі Технологія AI Smooth Motion робить рух на екрані плавним і чітким.</li></ul><p>Прогнозування кадрів і усунення розмиття позбавляють зображення змазаності та дрижання — чи то спортивний матч, чи динамічна ігрова сцена.</p><ul><li>Кожен рух передається точно, без втрати деталей.</li><li>ШІ-масштабування Підвищуйте якість зображення до 4KДивіться улюблені фільми та серіали у якості 4K.</li></ul><p>Передові алгоритми аналізують зображення, відновлюють деталі, підвищують чіткість і прибирають шум — навіть якщо вихідне відео було завантажено в мережу з нижчою роздільною здатністю.</p><ul><li>Відкрийте безсмертну класику з сучасною якістю зображення.</li><li>Режим гри Plus Плавний геймплей без компромісів Отримуйте більше емоцій у режимі Game Mode Plus.</li></ul><p>VRR та ALLM знижують затримку введення, а панель 60 Гц забезпечує плавний рух на екрані.</p><ul><li>Кожна гра сприймається живо та динамічно — навіть під час тривалих сесій.</li><li>Кінорежим Дивіться фільм таким, яким його створили Кінорежим дозволить вам побачити фільм саме таким, яким його задумав режисер — оригінальні пропорції, кольори, рух і звук без викривлень.</li></ul><ul><li>Відчуйте себе в кінотеатрі, не виходячи з дому.</li><li>ШІ-датчик освітлення Розумне керування яскравістю Автоматичне регулювання яскравості у будь-якому приміщенні та в будь-який час доби.</li></ul><p>ШІ-датчик у реальному часі регулює зображення на екрані залежно від освітлення, забезпечуючи оптимальну якість.</p><ul><li>Вдень картинка залишається чіткою, вночі — комфортною для очей, без необхідності налаштування вручну.</li><li>Голосовий пульт Керуйте швидше, ніж будь-коли Голосовий пульт Hisense спрощує керування телевізором.</li></ul><ul><li>Одне натискання кнопки — і ви можете використовувати голосові команди, щоб шукати програми, регулювати гучність або звертатися до віртуальних помічників.</li><li>Режим захисту очей Дивіться телевізор із комфортом Режим захисту очей знижує випромінювання синього світла і робить кольори тепліше — так картинка стає м'якшою та комфортнішою для зору.</li></ul><ul><li>Дивіться довше без втоми, не жертвуючи природністю зображення.</li><li>Система VIDAAНайкращий місцнвий і світовий контент на вашому екрані Завдяки ексклюзивному партнерству DeviantArt і VIDAA на вашому телевізорі доступна справжня художня галерея.</li></ul><p>Отримуйте доступ до цифрових творів, ілюстрацій, фотографій, коміксів тощо.</p><ul><li>Увійдіть у свій обліковий запис DeviantArt, приєднайтеся до глобальної спільноти поціновувачів мистецтва й щоденно отримуйте персоналізовані оновлення.</li><li>Багато розмірів Знайдіть ідеальний розмір для вашого приміщення Hisense пропонує широкий вибір розмірів екрана, і ви можете легко підібрати відповідний для свого дому та потреб.</li></ul>]]></description_ua>
+<param name="Тип">Телевізор</param>
+<param name="Колір">Чорний</param>
+<param name="Bluetooth">Так</param>
+<param name="Wi-Fi">Так</param>
+<param name="Операційна система">VIDAA U6.0</param>
+<param name="Роздільна здатність відео">4K (3840 x 2160)</param>
+<param name="DVB-C">Так</param>
+<param name="DVB-S2">Так</param>
+<param name="DVB-T2">Так</param>
+<param name="SmartTV">Так</param>
+<param name="Тип тюнера">Цифровий</param>
+<param name="Частота розгортки екрана">60 Гц</param>
+<param name="Діагональ екрана">43&quot;</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35927" available="true">
@@ -106828,32 +106824,34 @@
 <param name="Потужність">120 Вт</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
-<offer id="HT35955" available="true">
-<stock_quantity>1</stock_quantity>
-<price>14463.00</price>
+<offer id="HT35954" available="true">
+<stock_quantity>4</stock_quantity>
+<price>10994.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80203</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000182631.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000182621.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000182622.jpg</picture>
 <vendor>Saturn</vendor>
-<article>ST-C300W</article>
-<name>Морозильный ларь Saturn ST-C300W (ST-C300W)</name>
-<name_ua>Морозильна скриня Saturn ST-C300W (ST-C300W)</name_ua>
-<description><![CDATA[<p>Морозильный ларь SATURN ST-C300W: инновационное решение для хранения Морозильный ларь SATURN ST-C300W является идеальным выбором для тех, кто ищет надежное и вместительное устройство для хранения продуктов.</p><ul><li>Эта отдельностоящая модель отличается общим объемом 291 литр, что позволяет хранить значительное количество продуктов, обеспечивая их свежесть на долгое время.</li><li>Благодаря своим компактным размерам — высота 83.5 см, ширина 112.5 см и глубина 60.8 см — морозильный ларь легко впишется в любой интерьер кухни или подсобного помещения.</li></ul><ul><li>Белый цвет корпуса добавляет элегантности и универсальности, гармонично сочетаясь с другими элементами бытовой техники.</li><li>Эффективность и удобство SATURN ST-C300WЭнергопотребление SATURN ST-C300W соответствует классу E, что свидетельствует об экономичности в использовании электроэнергии.</li></ul><ul><li>Устройство рассчитано на потребление 0.611 кВт/сутки и 223 кВт/год, что делает его экономически выгодным вариантом для каждого хозяйства.</li><li>Морозильный ларь оснащен ручным способом размораживания, что обеспечивает легкость в уходе и обслуживании.</li></ul><p>Электромеханическое управление позволяет удобно настраивать работу устройства в соответствии с вашими потребностями.</p><ul><li>Использование хладагента R600a делает SATURN ST-C300W экологически безопасным выбором.</li><li>Обычный компрессор гарантирует стабильную работу морозильного ларя, а уровень шума всего 40 дБ обеспечивает комфортное использование без лишних звуковых помех.</li></ul><ul><li>Устройство усовершенствовано металлической корзиной, что позволяет организовать хранение продуктов максимально удобно.</li><li>Особенности и преимущества SATURN ST-C300WМорозильный ларь SATURN ST-C300W имеет ряд особенностей, которые повышают его функциональность.</li></ul><p>Он оснащен колесами для транспортировки, что облегчает его перемещение в случае необходимости.</p><ul><li>Две регулируемые ножки вместе с двумя колесами обеспечивают стабильную установку на любой поверхности.</li><li>С уровнем заморозки в 4 звезды устройство способно замораживать до 22 кг продуктов в сутки, что является впечатляющим показателем для домашнего использования.</li></ul><ul><li>При отсутствии питания морозильный ларь способен сохранять продукты до 25 часов, обеспечивая их безопасность и качество.</li><li>Скрытые ручки добавляют эстетичности и удобства в использовании, а климатический класс N, SN, T, ST делает SATURN ST-C300W пригодным для работы в разных климатических условиях.</li></ul><ul><li>Габариты в упаковке составляют 115.5 x 63 x 86 см, а вес — 34 кг, что свидетельствует о легкости в транспортировке и установке.</li><li>Морозильный ларь SATURN ST-C300W — это сочетание функциональности, экономичности и эстетичности, что делает его незаменимым помощником в любом доме.</li></ul><p>С гарантией на 24 месяца вы можете быть уверены в надежности и долговечности этого устройства.</p>]]></description>
-<description_ua><![CDATA[<p>Морозильна скриня SATURN ST-C300W: інноваційне рішення для зберігання Морозильна скриня SATURN ST-C300W є ідеальним вибором для тих, хто шукає надійний та місткий пристрій для зберігання продуктів.</p><ul><li>Ця окремостояча модель вирізняється загальним об’ємом у 291 літрів, що дозволяє зберігати значну кількість продуктів, забезпечуючи їхню свіжість на довгий час.</li><li>Завдяки своїм компактним розмірам — висота 83.5 см, ширина 112.5 см, та глибина 60.8 см — морозильна скриня легко впишеться в будь-який інтер’єр кухні або підсобного приміщення.</li></ul><ul><li>Білий колір корпусу додає елегантності та універсальності, гармонійно поєднуючись з іншими елементами побутової техніки.</li><li>Ефективність та зручність SATURN ST-C300WЕнергоспоживання SATURN ST-C300W відповідає класу E, що свідчить про економічність у використанні електроенергії.</li></ul><ul><li>Пристрій розрахований на споживання 0.611 кВт/добу та 223 кВт/рік, що робить його економічно вигідним варіантом для кожного господарства.</li><li>Морозильна скриня оснащена ручним способом розморожування, що забезпечує легкість у догляді та обслуговуванні.</li></ul><p>Електромеханічне керування дозволяє зручно налаштовувати роботу пристрою відповідно до ваших потреб.</p><ul><li>Використання холодоагенту R600a робить SATURN ST-C300W екологічно безпечним вибором.</li><li>Звичайний компресор гарантує стабільну роботу морозильної скрині, а рівень шуму всього 40 дБ забезпечує комфортне використання без зайвих звукових перешкод.</li></ul><ul><li>Пристрій вдосконалено металевим кошиком, що дозволяє організувати зберігання продуктів максимально зручно.</li><li>Особливості та переваги SATURN ST-C300WМорозильна скриня SATURN ST-C300W має ряд особливостей, які підвищують її функціональність.</li></ul><p>Вона оснащена колесами для транспортування, що полегшує її переміщення у разі потреби.</p><ul><li>Дві регульовані ніжки разом з двома колесами забезпечують стабільну установку на будь-якій поверхні.</li><li>З рівнем заморозки у 4 зірки, пристрій здатний заморожувати до 22 кг продуктів на добу, що є вражаючим показником для домашнього використання.</li></ul><ul><li>За відсутності живлення морозильна скриня здатна зберігати продукти до 25 годин, забезпечуючи їхню безпеку та якість.</li><li>Приховані ручки додають естетичності та зручності у використанні, а кліматичний клас N, SN, T, ST робить SATURN ST-C300W придатною для роботи в різних кліматичних умовах.</li></ul><ul><li>Габарити в упаковці становлять 115.5 x 63 x 86 см, а вага — 34 кг, що свідчить про легкість у транспортуванні та встановленні.</li><li>Морозильна скриня SATURN ST-C300W — це поєднання функціональності, економічності та естетичності, що робить її незамінним помічником у будь-якому домі.</li></ul><p>З гарантією на 24 місяці, ви можете бути впевнені у надійності та довговічності цього пристрою.</p>]]></description_ua>
+<article>ST-C200W</article>
+<name>Морозильный ларь Saturn ST-C200W (ST-C200W)</name>
+<name_ua>Морозильна скриня Saturn ST-C200W (ST-C200W)</name_ua>
+<description><![CDATA[<p>Морозильный ларь Saturn ST-C200W: надежность и эффективность Морозильный ларь Saturn ST-C200W является идеальным решением для тех, кто ценит качество и надежность. Благодаря своему элегантному белому дизайну и компактным размерам он легко вписывается в интерьер любой кухни или подсобного помещения.</p><ul><li>Этот отдельно стоящий морозильный ларь имеет общий объём 194 литра, что позволяет хранить значительное количество продуктов, обеспечивая их свежесть и сохранность.</li><li>Высота прибора составляет 83.5 см, ширина – 81.8 см, а глубина – 55.8 см, что делает его достаточно компактным для размещения в ограниченном пространстве.</li></ul><p>Морозильный ларь Saturn ST-C200W отличается классом энергопотребления E, что свидетельствует о его экономичности в использовании.</p><ul><li>Потребление электроэнергии в сутки составляет всего 0.542 кВт, а в год — 198 кВт, что позволяет сократить расходы на электричество.</li><li>Удобство и производительность Морозильный ларь Saturn ST-C200W оснащен электромеханическим управлением, что делает его использование интуитивно понятным и простым.</li></ul><p>Способ размораживания – ручной, что позволяет контролировать процесс и избегает неожиданных отключений.</p><ul><li>Хладагент R600a и обычный компрессор гарантируют эффективную работу и долговечность устройства.</li><li>Внутреннее пространство морозильного ларя организовано с помощью одной металлической корзины, что обеспечивает удобство хранения и доступ к продуктам.</li></ul><p>Особенности конструкции включают наличие колёс для транспортировки, что облегчает движение устройства.</p><ul><li>Также предусмотрена возможность регулировки ножек: две регулируемые ножки и два колеса позволяют установить морозильный ларь на неровной поверхности.</li><li>Уровень заморозки соответствует 4 звездам, обеспечивая высокое качество заморозки до 16 кг продуктов в сутки.</li></ul><p>В случае отключения питания морозильный ларь способен сохранять холод до 23 часов, что является важным преимуществом в непредвиденных ситуациях.</p><ul><li>Уровень шума составляет всего 40 дБ, что делает его практически бесшумным в работе.</li><li>Надежность и климатическая адаптация Морозильный ларь Saturn ST-C200W разработан с учетом различных климатических условий.</li></ul><p>Он соответствует климатическим классам N, SN, T, ST, что позволяет использовать его в широком диапазоне температур.</p><ul><li>Габариты в упаковке составляют 84.8 x 57.8 x 86 см, а вес – 27 кг, что делает его достаточно легким и удобным для транспортировки и установки.</li><li>Дополнительным преимуществом является скрытый тип ручек, который придает устройству современный и эстетичный вид.</li></ul><p>Гарантия на морозильный ларь Saturn ST-C200W составляет 24 месяца, что свидетельствует о высоком уровне доверия производителя к своей продукции.</p>]]></description>
+<description_ua><![CDATA[<p>Морозильна скриня Saturn ST-C200W: надійність та ефективність Морозильна скриня Saturn ST-C200W є ідеальним рішенням для тих, хто цінує якість і надійність. Завдяки своєму елегантному білому дизайну та компактним розмірам він легко вписується в інтер'єр будь-якої кухні або підсобного приміщення.</p><ul><li>Ця морозильна скриня, що окремо стоїть, має загальний об'єм 194 літри, що дозволяє зберігати значну кількість продуктів, забезпечуючи їх свіжість і збереження.</li><li>Висота пристрою становить 83.5 см, ширина – 81.8 см, а глибина – 55.8 см, що робить його досить компактним для розміщення в обмеженому просторі.</li></ul><p>Морозильна скриня Saturn ST-C200W відрізняється класом енергоспоживання E, що свідчить про його економічність у використанні.</p><ul><li>Споживання електроенергії за добу становить лише 0.542 кВт, а на рік — 198 кВт, що дозволяє скоротити витрати на електрику.</li><li>Зручність та продуктивність Морозильна скриня Saturn ST-C200W оснащена електромеханічним керуванням, що робить його використання інтуїтивно зрозумілим і простим.</li></ul><p>Спосіб розморожування – ручний, що дозволяє контролювати процес та уникає несподіваних відключень.</p><ul><li>Хладагент R600a та звичайний компресор гарантують ефективну роботу та довговічність пристрою.</li><li>Внутрішній простір морозильного скриньки організовано за допомогою одного металевого кошика, що забезпечує зручність у зберіганні та доступ до продуктів.</li></ul><p>Особливості конструкції включають наявність коліс для транспортування, що полегшує рух пристрою.</p><ul><li>Також передбачена можливість регулювання ніжок: дві регульовані ніжки та два колеса дозволяють встановити морозильну скриньку на нерівній поверхні.</li><li>Рівень заморозки відповідає 4 зіркам, забезпечуючи високу якість заморозки до 16 кг продуктів на добу.</li></ul><p>У разі відключення живлення, морозильна скриня здатна зберігати холод до 23 годин, що є важливою перевагою при непередбачених ситуаціях.</p><ul><li>Рівень шуму складає всього 40 дБ, що робить його практично безшумним у роботі.</li><li>Надійність та кліматична адаптація Морозильна скриня Saturn ST-C200W розроблена з урахуванням різних кліматичних умов.</li></ul><p>Він відповідає кліматичним класам N, SN, T, ST, що дозволяє використовувати його у широкому діапазоні температур.</p><ul><li>Габарити в упаковці складають 84.8 x 57.8 x 86 см, а вага – 27 кг, що робить його досить легким та зручним для транспортування та встановлення.</li><li>Додатковою перевагою є прихований тип ручок, що надає пристрою сучасного та естетичного вигляду.</li></ul><p>Гарантія на морозильну скриньку Saturn ST-C200W становить 24 місяці, що свідчить про високий рівень довіри виробника до своєї продукції.</p>]]></description_ua>
 <param name="Тип">Морозильна скриня</param>
 <param name="Колір">Білий</param>
 <param name="Кількість відділень">1</param>
-<param name="Ширина">112 см</param>
+<param name="Ширина">81.7 см</param>
 <param name="Керування">Механічне</param>
 <param name="Клас енергоспоживання">Е</param>
 <param name="Тип камери">Скриня</param>
 <param name="Система охолодження">Статична</param>
 <param name="Тип компресора">Звичайний</param>
 <param name="Автономне збереження холоду">23 год</param>
-<param name="Загальний об&apos;єм">291 л</param>
-<param name="Вага">34 кг</param>
+<param name="Загальний об&apos;єм">194 л</param>
+<param name="Потужність заморожування">16 кг/добу</param>
+<param name="Вага">27 кг</param>
 <param name="Висота">83.5 см</param>
-<param name="Глибина">60.8 см</param>
+<param name="Глибина">55.8 см</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35966" available="true">
@@ -107295,7 +107293,7 @@
 <param name="Об`єм">200 г</param>
 </offer>
 <offer id="HT36020" available="true">
-<stock_quantity>28</stock_quantity>
+<stock_quantity>29</stock_quantity>
 <price>11738.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80125</categoryId>
@@ -107414,7 +107412,6 @@
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000184413.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000184414.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000184415.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000184416.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000184419.jpg</picture>
 <vendor>Hisense</vendor>
 <article>55E8S 4K MiniLED Smart TV</article>
@@ -108118,7 +108115,7 @@
 <param name="Глибина">59 см</param>
 </offer>
 <offer id="HT36084" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>28838.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80125</categoryId>
@@ -108508,7 +108505,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT36120" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>12650.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80122</categoryId>
@@ -108563,6 +108560,37 @@
 <param name="Глибина">41,5 см</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
+<offer id="HT36130" available="true">
+<stock_quantity>1</stock_quantity>
+<price>34157.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>80125</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000183722.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000183723.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000183724.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000183725.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000183726.jpg</picture>
+<vendor>Gorenje</vendor>
+<article>NRB620E61BX4WFE</article>
+<name>Холодильник Gorenje NRB620E61BX4WFE (NRB620E61BX4WFE)</name>
+<name_ua>Холодильник Gorenje NRB620E61BX4WFE (NRB620E61BX4WFE)</name_ua>
+<description><![CDATA[<p>Двухкамерный холодильник Gorenje NRB620E61BX4WFE серии G600 сочетает современный дизайн в черном цвете с продуманной эргономикой и надежной работой для ежедневного использования. Общий объем 413 литров обеспечивает достаточно пространства для хранения продуктов, а стандартная ширина 59,5 см позволяет удобно разместить модель даже в компактной кухне. Нижнее расположение морозильной камеры и скрытые горизонтальные ручки подчеркивают лаконичный внешний вид и удобство в использовании.</p><ul><li>Инверторный компрессор гарантирует стабильную и тихую работу с уровнем шума 34 дБ, а класс энергоэффективности E (A+) с годовым потреблением 283 кВт·ч обеспечивает умеренное энергопотребление.</li><li>Система полного No Frost в холодильном и морозильном отделениях поддерживает сухое охлаждение без образования инея и необходимости ручного размораживания.</li></ul><p>Полезный объем холодильной камеры составляет 253 литра и включает 4 стеклянные полки, удобные дверные корзины, ящик CrispZone для овощей и фруктов, а также контейнер ZeroZone для хранения мяса и рыбы при пониженной температуре.</p><ul><li>Технологии Multi Air Flow обеспечивают равномерное распределение холодного воздуха и стабильную температуру во всем внутреннем пространстве.</li><li>Морозильная камера объемом 130 литров оснащена тремя вместительными ящиками, поддерживает мощность замораживания до 13 кг в сутки и способна автономно сохранять холод до 10 часов в случае отключения электроэнергии.</li></ul><p>Электронное управление с внешним дисплеем и поддержка управления через Wi-Fi позволяют удобно контролировать работу холодильника и настраивать режимы дистанционно.</p><ul><li>Среди полезных функций предусмотрены зона свежести, нулевая камера, быстрое замораживание, режим «Отпуск», полка для бутылок и возможность перенавешивания дверей.</li><li>Фирменная технология AdaptTech адаптирует работу холодильника к привычкам пользователя, помогая быстро восстанавливать оптимальную температуру после открывания дверцы.</li></ul><ul><li>Благодаря климатическим классам SN-ST и N-T модель стабильно работает в широком температурном диапазоне от +10 до +43 °C.</li><li>Gorenje NRB620E61BX4WFE станет удачным выбором для тех, кто ищет стильный, тихий и функциональный двухкамерный холодильник с современными технологиями и возможностью умного управления.</li></ul>]]></description>
+<description_ua><![CDATA[<p>Двокамерний холодильник Gorenje NRB620E61BX4WFE серії G600 поєднує сучасний дизайн у чорному кольорі з продуманою ергономікою та надійною роботою для щоденного користування. Загальний об’єм 413 літрів забезпечує достатньо простору для зберігання продуктів, а стандартна ширина 59,5 см дозволяє зручно розмістити модель навіть у компактній кухні. Нижнє розташування морозильної камери та приховані горизонтальні ручки підкреслюють лаконічний зовнішній вигляд і зручність у використанні.</p><ul><li>Інверторний компресор гарантує стабільну й тиху роботу з рівнем шуму 34 дБ, а клас енергоефективності E (A+) із річним споживанням 283 кВт·год забезпечує помірне енергоспоживання.</li><li>Система повного No Frost у холодильному та морозильному відділеннях підтримує сухе охолодження без утворення інею та необхідності ручного розморожування.</li></ul><p>Корисний об’єм холодильної камери становить 253 літри й включає 4 скляні полиці, зручні дверні кошики, ящик CrispZone для овочів і фруктів, а також контейнер ZeroZone для зберігання м’яса та риби при зниженій температурі.</p><ul><li>Технології Multi Air Flow забезпечують рівномірний розподіл холодного повітря й стабільну температуру у всьому внутрішньому просторі.</li><li>Морозильна камера об’ємом 130 літрів оснащена трьома місткими шухлядами, підтримує потужність заморожування до 13 кг на добу та здатна автономно зберігати холод до 10 годин у разі відключення електроенергії.</li></ul><p>Електронне керування із зовнішнім дисплеєм і підтримка керування через Wi-Fi дозволяють зручно контролювати роботу холодильника та налаштовувати режими дистанційно.</p><ul><li>Серед корисних функцій передбачені зона свіжості, нульова камера, швидке замороження, режим «Відпустка», полиця для пляшок і можливість перевішування дверей.</li><li>Фірмова технологія AdaptTech адаптує роботу холодильника до звичок користувача, допомагаючи швидко відновлювати оптимальну температуру після відкривання дверцят.</li></ul><ul><li>Завдяки кліматичним класам SN-ST і N-T модель стабільно працює в широкому температурному діапазоні від +10 до +43 °C.</li><li>Gorenje NRB620E61BX4WFE стане вдалим вибором для тих, хто шукає стильний, тихий та функціональний двокамерний холодильник із сучасними технологіями й можливістю розумного керування.</li></ul>]]></description_ua>
+<param name="Тип">Холодильник</param>
+<param name="Колір">Сірий</param>
+<param name="Ширина">59.5 см</param>
+<param name="Керування">Сенсорне</param>
+<param name="Клас енергоспоживання">А+</param>
+<param name="Об&apos;єм морозильної камери">121 л</param>
+<param name="Система охолодження">NoFrost</param>
+<param name="Тип компресора">Інверторний</param>
+<param name="Об&apos;єм холодильної камери">257 л</param>
+<param name="Загальний об&apos;єм">378 л</param>
+<param name="Вага">70 кг</param>
+<param name="Висота">203 см</param>
+<param name="Глибина">65.8 см</param>
+<param name="Гарантія">24 місяці</param>
+</offer>
 <offer id="HT36133" available="true">
 <stock_quantity>5</stock_quantity>
 <price>636.00</price>
@@ -108592,7 +108620,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT36135" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>28063.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -109163,7 +109191,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT36195" available="true">
-<stock_quantity>1</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>4950.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80131</categoryId>
@@ -109875,45 +109903,13 @@
 <param name="Вага">2,3 кг</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
-<offer id="HT36257" available="true">
-<stock_quantity>1</stock_quantity>
-<price>9000.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80037</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000186692.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000186694.jpg</picture>
-<vendor>Kivi</vendor>
-<article>32H9000HB</article>
-<name>Телевизор Kivi 32H9000HB (32H9000HB)</name>
-<name_ua>Телевізор Kivi 32H9000HB (32H9000HB)</name_ua>
-<description><![CDATA[<p>ТВ KIVI 32H9000HB: инновации в вашем доме Телевизор KIVI 32H9000HB является гармоничным сочетанием передовых технологий и стильного дизайна, обеспечивая высокое качество изображения и широкий функционал.</p><ul><li>С диагональю 32 дюйма и разрешением 1366 x 768 (WXGA) этот телевизор идеально подходит для создания домашнего кинотеатра, обеспечивая чёткость и яркость изображения.</li><li>Благодаря операционной системе VIDAA телевизор предлагает пользователям удобный доступ к разнообразному контенту и программам, а поддержка Smart TV открывает новые возможности для развлечений.</li></ul><ul><li>Формат экрана 16:9 и частота развёртки 60 Гц гарантируют плавность и реалистичность изображения, а яркость 220 кд/м2 и контрастность 1700:1 добавляют глубину и насыщенность цветов.</li><li>Технологии для улучшения изображения ТВ KIVI 32H9000HB оснащён передовыми технологиями, которые улучшают качество изображения.</li></ul><p>Встроенный процессор Quad-Core обеспечивает быструю обработку данных, а такие технологии, как MPEG Noise reduction, Adaptive Luma Control и Flesh Tone, делают изображение более естественным и детализированным.</p><ul><li>Режимы DI Film Mode, Max Vivid и Super Contrast Control усиливают контрастность и яркость, в то время как Blue Stretch и Color tuner позволяют настроить цвета под ваши предпочтения.</li><li>Кроме того, поддержка HDR и технология дисплея QLED с подсветкой Direct LED обеспечивают исключительное качество изображения, делая его более ярким и насыщенным.</li></ul><ul><li>Это позволяет наслаждаться просмотром фильмов и сериалов в наилучшем качестве.</li><li>Расширенные возможности подключения и управления Телевизор KIVI 32H9000HB предлагает широкий набор разъёмов для подключения различных устройств: USB, LAN (Ethernet), оптический (цифровой), антенный вход (RF), аудиовыход для наушников и HDMI 1.4.</li></ul><ul><li>Поддержка беспроводных коммуникаций Bluetooth 5.1, DLNA и Wi-Fi обеспечивает лёгкость интеграции с другими устройствами и сетью интернет.</li><li>Управление телевизором возможно как с помощью пульта дистанционного управления, так и голосом, что делает взаимодействие с устройством простым и удобным.</li></ul><ul><li>Встроенные тюнеры DVB-T, DVB-C, DVB-T2 и аналоговый обеспечивают доступ к различным телевизионным каналам, а функции телетекста, игровой режим, автопоиск каналов и HbbTV расширяют возможности использования.</li><li>Аудиосистема 2.0 с суммарной мощностью динамиков 20 Вт и поддержкой звуковых эффектов Dolby Audio, Dolby Audio Processing и Sound Surround обеспечивает качественное звучание, создавая эффект присутствия.</li></ul><ul><li>Телевизор также поддерживает технологии Digital Noise Reduction и Low blue light, что делает просмотр комфортным и безопасным для глаз.</li><li>Энергоэффективность класса B и потребление энергии в обычном режиме 51 Вт делают этот телевизор экономичным в эксплуатации.</li></ul><ul><li>Компактные размеры и стандарт крепления VESA 200 x 200 позволяют легко интегрировать его в интерьер вашего дома.</li><li>Телевизор KIVI 32H9000HB - это надёжное решение для тех, кто ценит качество и функциональность.</li></ul><p>Гарантия 12 месяцев и год выпуска 2026 года подтверждают долговечность и актуальность данной модели на рынке современных телевизоров.</p>]]></description>
-<description_ua><![CDATA[<p>ТБ KIVI 32H9000HB: інновації у вашому будинку Телевізор KIVI 32H9000HB є гармонійним поєднанням передових технологій і стильного дизайну, забезпечуючи високу якість зображення і широкий функціонал.</p><ul><li>З діагоналлю 32 дюйми та роздільною здатністю 1366 x 768 (WXGA), цей телевізор ідеально підходить для створення домашнього кінотеатру, забезпечуючи чіткість та яскравість зображення.</li><li>Завдяки операційній системі VIDAA, телевізор пропонує користувачам зручний доступ до різноманітного контенту та програм, а підтримка Smart TV відкриває нові можливості для розваг.</li></ul><ul><li>Формат екрану 16:9 та частота розгортки 60 Гц гарантують плавність та реалістичність зображення, а яскравість 220 кд/м2 та контрастність 1700:1 додають глибину та насиченість кольорів.</li><li>Технології для покращення зображення ТБ KIVI 32H9000HB оснащений передовими технологіями, що покращують якість зображення.</li></ul><p>Вбудований процесор Quad-Core забезпечує швидку обробку даних, а такі технології, як MPEG Noise reduction, Adaptive Luma Control та Flesh Tone, роблять зображення більш природним та деталізованим.</p><ul><li>Режими DI Film Mode, Max Vivid та Super Contrast Control посилюють контрастність та яскравість, у той час як Blue Stretch та Color tuner дозволяють налаштувати кольори під ваші уподобання.</li><li>Крім того, підтримка HDR та технологія дисплея QLED з підсвічуванням Direct LED забезпечують виняткову якість зображення, роблячи його більш яскравим та насиченим.</li></ul><ul><li>Це дозволяє насолоджуватися переглядом фільмів та серіалів у найкращій якості.</li><li>Розширені можливості підключення та управління Телевізор KIVI 32H9000HB пропонує широкий набір роз'ємів для підключення різних пристроїв: USB, LAN (Ethernet), оптичний (цифровий), антенний вхід (RF), аудіовиход для навушників та HDMI 1.4.</li></ul><ul><li>Підтримка бездротових комунікацій Bluetooth 5.1, DLNA та Wi-Fi забезпечує легкість інтеграції з іншими пристроями та мережею інтернет.</li><li>Керування телевізором можливе як за допомогою пульта дистанційного керування, так і голосом, що робить взаємодію з пристроєм простим і зручним.</li></ul><ul><li>Вбудовані тюнери DVB-T, DVB-C, DVB-T2 та аналоговий забезпечують доступ до різних телевізійних каналів, а функції телетексту, ігровий режим, автопошук каналів та HbbTV розширюють можливості використання.</li><li>Аудіосистема 2.0 із сумарною потужністю динаміків 20 Вт та підтримкою звукових ефектів Dolby Audio, Dolby Audio Processing та Sound Surround забезпечує якісне звучання, створюючи ефект присутності.</li></ul><ul><li>Телевізор також підтримує технології Digital Noise Reduction та Low blue light, що робить перегляд комфортним та безпечним для очей.</li><li>Енергоефективність класу B та споживання енергії у звичайному режимі 51 Вт роблять цей телевізор економічним в експлуатації.</li></ul><ul><li>Компактні розміри та стандарт кріплення VESA 200 x 200 дозволяють легко інтегрувати його в інтер'єр вашого будинку.</li><li>Телевізор KIVI 32H9000HB - це надійне рішення для тих, хто цінує якість та функціональність.</li></ul><p>Гарантія 12 місяців і рік випуску 2026 року підтверджують довговічність і актуальність даної моделі на ринку сучасних телевізорів.</p>]]></description_ua>
-<param name="Тип">Телевізор</param>
-<param name="Колір">Чорний</param>
-<param name="Bluetooth">5.1</param>
-<param name="Wi-Fi">Так</param>
-<param name="Об&apos;єм оперативної пам&apos;яті">1 Гб</param>
-<param name="Операційна система">VIDAA U6.0</param>
-<param name="DVB-C">Так</param>
-<param name="DVB-T2">Так</param>
-<param name="SmartTV">Так</param>
-<param name="Потужність динаміків">20 Вт</param>
-<param name="Роздільна здатність дисплея">1366 х 768</param>
-<param name="DVB-T">Так</param>
-<param name="Частота розгортки екрана">60 Гц</param>
-<param name="Вбудована пам&apos;ять">8 Гб</param>
-<param name="Діагональ екрана">32&quot;</param>
-<param name="Вага">4,1 кг</param>
-<param name="Висота">42.4 см</param>
-<param name="Глибина">8,1 мм</param>
-<param name="Гарантія">12 місяців</param>
-</offer>
 <offer id="HT36258" available="true">
 <stock_quantity>1</stock_quantity>
 <price>14044.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80037</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000190072.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000190073.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000190074.jpg</picture>
 <vendor>Kivi</vendor>
 <article>40F9000HB</article>
@@ -109973,7 +109969,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT36263" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>6</stock_quantity>
 <price>29638.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80125</categoryId>
@@ -110571,7 +110567,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT36326" available="true">
-<stock_quantity>1</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>5718.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>112986</categoryId>
@@ -111609,6 +111605,43 @@
 <param name="Розмір">712 х 1226 х 68 мм</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
+<offer id="HT36380" available="true">
+<stock_quantity>3</stock_quantity>
+<price>33125.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>80037</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185881.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185883.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185885.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185886.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185887.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185888.jpg</picture>
+<vendor>Hisense</vendor>
+<article>55E7S PRO</article>
+<name>Телевизор Hisense 55E7S PRO Smart TV (55E7S PRO)</name>
+<name_ua>Телевізор Hisense 55E7S PRO Smart TV (55E7S PRO)</name_ua>
+<description><![CDATA[<p>Режим игры со стандартной частотой обновления 144 Гц, HSR240Плавность действий в каждой сцене Погрузитесь в мир игр без каких-либо перебоев с режимом игры со стандартной частотой обновления 144 Гц. Технологии VRR и обработка движения с низкой задержкой устраняют задержки и разрывы изображения, сохраняя чёткость и ясность деталей, а также устраняют размытость, обеспечивая управление с чрезвычайно быстрым откликом. Это плавность работы монитора высокого класса для ПК, увеличенная в соответствии с размерами гостиной Технология Hi-QLED Colour Яркие и естественные цвета Получите настоящее визуальное наслаждение с технологией Hi-QLED Colour. Каждый кадр — насыщенный, яркий и реалистичный.</p><ul><li>Каждый оттенок, от нежнейших пастельных до самых ярких, передаётся с потрясающей чёткостью..</li><li>Dolby Vision Atmos, игра в формате Dolby Абсолютно новый игровой мир Dolby меняет игровой процесс.</li></ul><p>Откройте для себя непревзойдённое изображение и погрузитесь в объёмный звук. Наслаждайтесь более качественным изображением и звуком и играйте, как никогда раньше.</p><ul><li>Играйте по-новому.</li><li>Изображение, улучшенное искусственным интеллектом Интеллектуальное автоматическое улучшение изображения Пусть телевизор думает за вас.</li></ul><p>От ретроситкомов до игр нового поколения — нейронный движок технологии изображения, улучшенного искусственным интеллектом, кадр за кадром совершенствует глубину, цвет и движение.</p><ul><li>Он автоматически настраивает яркость, контрастность, насыщенность и уровень шума в соответствии с контентом и вашей окружающей средой.</li><li>AI Smooth Motion Плавные изображения без размытия Получите более плавное воспроизведение движения в каждой сцене благодаря технологии AI Smooth Motion.</li></ul><p>Эта технология сочетает интеллектуальное уменьшение размытости с прогнозированием кадров в реальном времени, благодаря чему эффективно устраняет размытость, дрожание и задержки.</p><ul><li>Как во время просмотра динамичных спортивных событий, так и во время игр каждое движение выглядит четким и плавным.</li><li>Переменная частота обновления кадров 144 Гц, AMD FreeSync Premium Никаких разрывов изображения — только игра Технология переменной частоты обновления кадров (VRR) и поддержка AMD FreeSync Premium гарантируют плавный игровой процесс без разрывов изображения, даря вам максимальное погружение в игру.</li></ul>]]></description>
+<description_ua><![CDATA[<p>Режим гри зі стандартною частотою оновлення 144 Гц, HSR240Плавність дій у кожній сцені Пориньте у світ ігор без жодних перебоїв із режимом гри зі стандартною частотою оновлення 144 Гц. Технології VRR та обробка руху з низькою затримкою усувають затримки та розриви зображення, зберігаючи чіткість і ясність деталей, а також усувають розмиття, забезпечуючи керування з надзвичайно швидким реагуванням. Це плавність роботи монітора високого класу для ПК, збільшена відповідно до розмірів вітальні Технологія Hi-QLED Colour Яскраві та природні кольори Отримайте справжню візуальну насолоду з технологією Hi-QLED Colour. Кожен кадр — насичений, яскравий і реалістичний.</p><ul><li>Кожен відтінок, від найніжніших пастельних до найяскравіших, передається з приголомшливою чіткістю..</li><li>Dolby Vision Atmos, гра у форматі Dolby Абсолютно новий ігровий світ Dolby змінює ігровий процес.</li></ul><p>Відкрийте для себе неперевершене зображення й зануртеся в об’ємний звук. Насолоджуйтеся якіснішими зображенням і звуком і грайте, як ніколи раніше.</p><ul><li>Грайте по-новому.</li><li>Зображення, покращене штучним інтелектом Інтелектуальне автоматичне покращення зображення Нехай телевізор думає за вас.</li></ul><p>Від ретроситкомів до ігор нового покоління — нейронний двигун технології зображення, покращеного штучним інтелектом, кадр за кадром удосконалює глибину, колір і рух.</p><ul><li>Він автоматично налаштовує яскравість, контраст, насиченість і рівень шуму відповідно до контенту та вашого довкілля.</li><li>AI Smooth Motion Плавні зображення без розмивання Отримайте плавніше відтворення руху в кожній сцені завдяки технології AI Smooth Motion.</li></ul><p>Ця технологія поєднує інтелектуальне зменшення розмитості з прогнозуванням кадрів у реальному часі, завдяки чому ефективно усуває розмитість, тремтіння та затримки.</p><ul><li>Як під час перегляду динамічних спортивних подій, так і під час ігор кожен рух виглядає чітким і плавним.</li><li>Змінна частота оновлення кадрів 144 Гц, AMD FreeSync Premium Жодних розривань зображення — лише гра Технологія змінної частоти оновлення кадрів (VRR) і підтримка AMD FreeSync Premium гарантують плавний ігровий процес без розривів зображення, даруючи вам максимальне занурення в гру.</li></ul>]]></description_ua>
+<param name="Тип">Телевізор</param>
+<param name="Колір">Чорний</param>
+<param name="Bluetooth">Так</param>
+<param name="Wi-Fi">Так</param>
+<param name="Операційна система">VIDAA</param>
+<param name="Роздільна здатність відео">4K (3840 x 2160)</param>
+<param name="DVB-C">Так</param>
+<param name="DVB-S2">Так</param>
+<param name="DVB-T2">Так</param>
+<param name="SmartTV">Так</param>
+<param name="Потужність динаміків">20 Вт</param>
+<param name="DVB-T">Так</param>
+<param name="Аналоговий">Так</param>
+<param name="Частота розгортки екрана">144 Гц</param>
+<param name="DVB-S">Так</param>
+<param name="Діагональ екрана">55&quot;</param>
+<param name="Вага">12,4 кг</param>
+<param name="Розмір">715 х 1226 х 59 мм</param>
+<param name="Гарантія">24 місяці</param>
+</offer>
 <offer id="HT36381" available="true">
 <stock_quantity>1</stock_quantity>
 <price>11150.00</price>
@@ -112536,9 +112569,6 @@
 <price>33313.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000192021.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000192022.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000192023.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000192025.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000192026.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000192027.jpg</picture>
@@ -113188,13 +113218,8 @@
 <currencyId>UAH</currencyId>
 <categoryId>80037</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000184401.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000184402.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000184403.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000184404.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000184405.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000184406.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000184408.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000184409.jpg</picture>
 <vendor>Hisense</vendor>
 <article>65E7S</article>
 <name>Телевизор Hisense 65E7S Smart TV (65E7S)</name>
@@ -113354,6 +113379,7 @@
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000184974.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000184975.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000184977.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000184978.jpg</picture>
 <vendor>LG</vendor>
 <article>GC-B459EQYM</article>
 <name>Холодильник LG GC-B459EQYM (GC-B459EQYM)</name>
@@ -114139,7 +114165,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT36512" available="true">
-<stock_quantity>7</stock_quantity>
+<stock_quantity>6</stock_quantity>
 <price>5559.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80162</categoryId>
@@ -114343,7 +114369,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT36528" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>29188.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
