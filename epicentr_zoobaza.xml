@@ -50090,9 +50090,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4019008548175]]></param>
 </offer>
-<offer id="TX30112" available="true">
+<offer id="TX30112" available="false">
 <price>3773.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30112-1.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30112-2.jpg</picture>
@@ -64628,9 +64628,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4019008705684]]></param>
 </offer>
-<offer id="TX39627" available="true">
+<offer id="TX39627" available="false">
 <price>4284.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX39627-1.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX39627-2.jpg</picture>
@@ -101931,9 +101931,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT30426" available="true">
+<offer id="HT30426" available="false">
 <price>1011.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="98">Електрочайники</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000011861_5008802446_w640_h2048.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000011861_RKT79-S-Smart-2.jpg</picture>
@@ -101969,9 +101969,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT30427" available="true">
+<offer id="HT30427" available="false">
 <price>757.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="98">Електрочайники</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000011862_5008816995_w640_h640_5008816995.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000011862_RKT84-GS-3.jpg</picture>
@@ -104414,9 +104414,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT31926" available="true">
+<offer id="HT31926" available="false">
 <price>1052.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="98">Електрочайники</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000013364_RKT79-B%20Smart.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000013364_RKT79-B-Smart-2.jpg</picture>
@@ -131179,7 +131179,7 @@
 <param paramcode="173" name="Об&apos;єм чаші">1.5</param>
 </offer>
 <offer id="HT35815" available="true">
-<price>15895.00</price>
+<price>14569.00</price>
 <availability>in_stock</availability>
 <category code="161">Телевізори</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000180134.jpg</picture>
@@ -134373,7 +134373,7 @@
 <param paramcode="15020" name="Призначення" valuecode="ec3d7cd819a4f971b22ac92a94ece480,ae3e96c5e72044d7fd9c59b8f6d658e3">для вітальні,для спальні</param>
 </offer>
 <offer id="HT36380" available="true">
-<price>36438.00</price>
+<price>35125.00</price>
 <availability>in_stock</availability>
 <category code="161">Телевізори</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185882.jpg</picture>
