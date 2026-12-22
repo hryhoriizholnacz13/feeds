@@ -98848,9 +98848,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT24903" available="true">
+<offer id="HT24903" available="false">
 <price>1465.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="128">Машинки для стрижки</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000007440_2236988.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000007440_ZMB6000_3-1-600x558.jpg</picture>
@@ -103500,9 +103500,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT31386" available="true">
+<offer id="HT31386" available="false">
 <price>5164.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="111">Електричні печі</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000012822_421057507.jpg</picture>
 <name lang="ua">Духовка CASTLE CPE-45B</name>
@@ -112769,9 +112769,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT34255" available="false">
+<offer id="HT34255" available="true">
 <price>2290.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="355">Кріплення для ТВ</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000157271.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000157274.jpg</picture>
@@ -115450,9 +115450,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT35150" available="true">
+<offer id="HT35150" available="false">
 <price>10175.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="9756">Стайлери для волосся</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000169101.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000169102.jpg</picture>
