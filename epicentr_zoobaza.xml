@@ -111573,9 +111573,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT33665" available="true">
+<offer id="HT33665" available="false">
 <price>18762.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="80">Посудомийні машини</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000015103_247225927.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000015103_247225930.jpg</picture>
@@ -117933,9 +117933,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT35608" available="true">
+<offer id="HT35608" available="false">
 <price>7508.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="1619">Бойлери</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/6dc590ce821876bd.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/c5df82bf57df84e7.jpg</picture>
@@ -119212,9 +119212,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT35789" available="true">
+<offer id="HT35789" available="false">
 <price>5452.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="78">Холодильники</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000179541.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000179542.jpg</picture>
@@ -119349,9 +119349,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT35812" available="true">
+<offer id="HT35812" available="false">
 <price>977.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="8239">Кавоварки</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000180021.jpg</picture>
 <name lang="ua">Кавоварка KUMTEL HFCM-03 Black</name>
@@ -123520,9 +123520,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT36493" available="true">
+<offer id="HT36493" available="false">
 <price>6669.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="186">Проєктори</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000192561.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000192563.png</picture>
@@ -123949,9 +123949,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT5792" available="true">
+<offer id="HT5792" available="false">
 <price>6655.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="1619">Бойлери</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000000710_236013450.jpg</picture>
 <name lang="ua">Водонагрівач Novatec Standart NT-S 100</name>
@@ -123983,9 +123983,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT5831" available="true">
+<offer id="HT5831" available="false">
 <price>729.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="2559">Бутербродниці</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/27ac391c1d330dfd.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/bf4cf6fd13ec0f1f.jpg</picture>
