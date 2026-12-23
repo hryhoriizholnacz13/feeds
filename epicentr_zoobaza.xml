@@ -14199,9 +14199,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB4249" available="true">
+<offer id="ZB4249" available="false">
 <price>3868.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="4844">Корм для котів</category>
 <picture>https://www.zoobaza.com.ua/content/images/50/1024x768l80mc0/64765056883350.jpg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/50/1024x768l80mc0/30616159487946.jpg</picture>
@@ -15293,9 +15293,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB4291" available="false">
+<offer id="ZB4291" available="true">
 <price>943.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="4842">Корм для собак</category>
 <picture>https://www.zoobaza.com.ua/content/images/42/1024x768l80mc0/29227315946146.jpg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/42/1024x768l80mc0/83836894316905.jpg</picture>
@@ -32017,9 +32017,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB5081" available="true">
+<offer id="ZB5081" available="false">
 <price>108.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="4844">Корм для котів</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB5081-1.jpg</picture>
 <name lang="ua">Корм для котів Fitmin For Life Cream Sauce з куркою 100 г (312384018)</name>
