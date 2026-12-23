@@ -108635,9 +108635,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT33027" available="true">
+<offer id="HT33027" available="false">
 <price>1472.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="98">Електрочайники</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/5cb4b1c658564714.jpg</picture>
 <name lang="ua">Чайник CASTLE CK-04B</name>
@@ -114130,7 +114130,7 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
 <offer id="HT35030" available="true">
-<price>5940.00</price>
+<price>5301.00</price>
 <availability>in_stock</availability>
 <category code="87">Пилососи</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000166752.jpg</picture>
@@ -114583,9 +114583,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT35099" available="true">
+<offer id="HT35099" available="false">
 <price>16562.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="81">Кухонні плити</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000168585.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000168584.jpg</picture>
