@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-23 12:50">
+<yml_catalog date="2026-12-23 16:06">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -31140,40 +31140,6 @@
 <param name="Матеріал">Велюр</param>
 <param name="EAN">4823118701425</param>
 </offer>
-<offer id="ZBxs4823118701449" available="true">
-<stock_quantity>2</stock_quantity>
-<price>1170.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>4675999</categoryId>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/zoobaza/d927aa2497aa1652.jpg</picture>
-<vendor>ZooBaza</vendor>
-<name>Лежак ZooBaza Фокс овал №1 32х43х18 серый</name>
-<name_ua>Лежак ZooBaza Фокс овал №1 32х43х18 сірий</name_ua>
-<description><![CDATA[<p>Ткань: мебельный велюр+отделка рогожка+поролон+синтепон. Матрас вынимается. Дно оксфорд. Цвет: серый. Размер: №1 32х43х18.</p>]]></description>
-<description_ua><![CDATA[<p>Тканина: меблевий велюр+оздоблення рогожка+поролон+синтепон. Матрац достається. Дно оксфорд. Колір: сірий. Розмір: №1 32х43х18.</p>]]></description_ua>
-<param name="Розмір">№1 32х43х18</param>
-<param name="Тип">Лежак</param>
-<param name="Колір">Сірий</param>
-<param name="Матеріал">Велюр</param>
-<param name="EAN">4823118701449</param>
-</offer>
-<offer id="ZBxs4823118701456" available="true">
-<stock_quantity>2</stock_quantity>
-<price>1422.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>4675999</categoryId>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/zoobaza/d927aa2497aa1652.jpg</picture>
-<vendor>ZooBaza</vendor>
-<name>Лежак ZooBaza Фокс овал №2 37х49х18.5 серый</name>
-<name_ua>Лежак ZooBaza Фокс овал №2 37х49х18.5 сірий</name_ua>
-<description><![CDATA[<p>Ткань: мебельный велюр+отделка рогожка+поролон+синтепон. Матрас вынимается. Дно оксфорд. Цвет: серый. Размер: №2 37х49х18.5.</p>]]></description>
-<description_ua><![CDATA[<p>Тканина: меблевий велюр+оздоблення рогожка+поролон+синтепон. Матрац достається. Дно оксфорд. Колір: сірий. Розмір: №2 37х49х18.5.</p>]]></description_ua>
-<param name="Розмір">№2 37х49х18.5</param>
-<param name="Тип">Лежак</param>
-<param name="Колір">Сірий</param>
-<param name="Матеріал">Велюр</param>
-<param name="EAN">4823118701456</param>
-</offer>
 <offer id="ZBxs48231187014562" available="true">
 <stock_quantity>2</stock_quantity>
 <price>675.00</price>
@@ -31190,23 +31156,6 @@
 <param name="Колір">Різнокольоровий</param>
 <param name="Матеріал">Оксфорд</param>
 <param name="EAN">4823118701456</param>
-</offer>
-<offer id="ZBxs4823118701463" available="true">
-<stock_quantity>2</stock_quantity>
-<price>1611.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>4675999</categoryId>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/zoobaza/d927aa2497aa1652.jpg</picture>
-<vendor>ZooBaza</vendor>
-<name>Лежак ZooBaza Фокс овал №3 42х56х19 серый</name>
-<name_ua>Лежак ZooBaza Фокс овал №3 42х56х19 сірий</name_ua>
-<description><![CDATA[<p>Ткань: мебельный велюр+отделка рогожка+поролон+синтепон. Матрас вынимается. Дно оксфорд. Цвет: серый. Размер: №3 42х56х19.</p>]]></description>
-<description_ua><![CDATA[<p>Тканина: меблевий велюр+оздоблення рогожка+поролон+синтепон. Матрац достається. Дно оксфорд. Колір: сірий. Розмір: №3 42х56х19.</p>]]></description_ua>
-<param name="Розмір">№3 42х56х19</param>
-<param name="Тип">Лежак</param>
-<param name="Колір">Сірий</param>
-<param name="Матеріал">Велюр</param>
-<param name="EAN">4823118701463</param>
 </offer>
 <offer id="ZBxs48231187014632" available="true">
 <stock_quantity>2</stock_quantity>
@@ -31225,23 +31174,6 @@
 <param name="Матеріал">Оксфорд</param>
 <param name="EAN">4823118701463</param>
 </offer>
-<offer id="ZBxs4823118701470" available="true">
-<stock_quantity>2</stock_quantity>
-<price>1809.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>4675999</categoryId>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/zoobaza/d927aa2497aa1652.jpg</picture>
-<vendor>ZooBaza</vendor>
-<name>Лежак ZooBaza Фокс овал №4 46х62х19.5 серый</name>
-<name_ua>Лежак ZooBaza Фокс овал №4 46х62х19.5 сірий</name_ua>
-<description><![CDATA[<p>Ткань: мебельный велюр+отделка рогожка+поролон+синтепон. Матрас вынимается. Дно оксфорд. Цвет: серый. Размер: №4 46х62х19.5.</p>]]></description>
-<description_ua><![CDATA[<p>Тканина: меблевий велюр+оздоблення рогожка+поролон+синтепон. Матрац достається. Дно оксфорд. Колір: сірий. Розмір: №4 46х62х19.5.</p>]]></description_ua>
-<param name="Розмір">№4 46х62х19.5</param>
-<param name="Тип">Лежак</param>
-<param name="Колір">Сірий</param>
-<param name="Матеріал">Велюр</param>
-<param name="EAN">4823118701470</param>
-</offer>
 <offer id="ZBxs48231187014702" available="true">
 <stock_quantity>2</stock_quantity>
 <price>945.00</price>
@@ -31258,23 +31190,6 @@
 <param name="Колір">Різнокольоровий</param>
 <param name="Матеріал">Оксфорд</param>
 <param name="EAN">4823118701470</param>
-</offer>
-<offer id="ZBxs4823118701487" available="true">
-<stock_quantity>2</stock_quantity>
-<price>2169.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>4675999</categoryId>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/zoobaza/d927aa2497aa1652.jpg</picture>
-<vendor>ZooBaza</vendor>
-<name>Лежак ZooBaza Фокс овал №5 50х69х20 серый</name>
-<name_ua>Лежак ZooBaza Фокс овал №5 50х69х20 сірий</name_ua>
-<description><![CDATA[<p>Ткань: мебельный велюр+отделка рогожка+поролон+синтепон. Матрас вынимается. Дно оксфорд. Цвет: серый. Размер: №5 50х69х20.</p>]]></description>
-<description_ua><![CDATA[<p>Тканина: меблевий велюр+оздоблення рогожка+поролон+синтепон. Матрац достається. Дно оксфорд. Колір: сірий. Розмір: №5 50х69х20.</p>]]></description_ua>
-<param name="Розмір">№5 50х69х20</param>
-<param name="Тип">Лежак</param>
-<param name="Колір">Сірий</param>
-<param name="Матеріал">Велюр</param>
-<param name="EAN">4823118701487</param>
 </offer>
 <offer id="ZBxs48231187014872" available="true">
 <stock_quantity>2</stock_quantity>
@@ -31293,40 +31208,6 @@
 <param name="Матеріал">Оксфорд</param>
 <param name="EAN">4823118701487</param>
 </offer>
-<offer id="ZBxs4823118701494" available="true">
-<stock_quantity>2</stock_quantity>
-<price>2502.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>4675999</categoryId>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/zoobaza/d927aa2497aa1652.jpg</picture>
-<vendor>ZooBaza</vendor>
-<name>Лежак ZooBaza Фокс овал №6 54х76х21 серый</name>
-<name_ua>Лежак ZooBaza Фокс овал №6 54х76х21 сірий</name_ua>
-<description><![CDATA[<p>Ткань: мебельный велюр+отделка рогожка+поролон+синтепон. Матрас вынимается. Дно оксфорд. Цвет: серый. Размер: №6 54х76х21.</p>]]></description>
-<description_ua><![CDATA[<p>Тканина: меблевий велюр+оздоблення рогожка+поролон+синтепон. Матрац достається. Дно оксфорд. Колір: сірий. Розмір: №6 54х76х21.</p>]]></description_ua>
-<param name="Розмір">№6 54х76х21</param>
-<param name="Тип">Лежак</param>
-<param name="Колір">Сірий</param>
-<param name="Матеріал">Велюр</param>
-<param name="EAN">4823118701494</param>
-</offer>
-<offer id="ZBxs4823118701500" available="true">
-<stock_quantity>2</stock_quantity>
-<price>2714.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>4675999</categoryId>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/zoobaza/d927aa2497aa1652.jpg</picture>
-<vendor>ZooBaza</vendor>
-<name>Лежак ZooBaza Фокс овал №7 58х82х22 серый</name>
-<name_ua>Лежак ZooBaza Фокс овал №7 58х82х22 сірий</name_ua>
-<description><![CDATA[<p>Ткань: мебельный велюр+отделка рогожка+поролон+синтепон. Матрас вынимается. Дно оксфорд. Цвет: серый. Размер: №7 58х82х22.</p>]]></description>
-<description_ua><![CDATA[<p>Тканина: меблевий велюр+оздоблення рогожка+поролон+синтепон. Матрац достається. Дно оксфорд. Колір: сірий. Розмір: №7 58х82х22.</p>]]></description_ua>
-<param name="Розмір">№7 58х82х22</param>
-<param name="Тип">Лежак</param>
-<param name="Колір">Сірий</param>
-<param name="Матеріал">Велюр</param>
-<param name="EAN">4823118701500</param>
-</offer>
 <offer id="ZBxs48231187015002" available="true">
 <stock_quantity>2</stock_quantity>
 <price>1350.00</price>
@@ -31343,23 +31224,6 @@
 <param name="Колір">Різнокольоровий</param>
 <param name="Матеріал">Оксфорд</param>
 <param name="EAN">4823118701500</param>
-</offer>
-<offer id="ZBxs4823118701517" available="true">
-<stock_quantity>2</stock_quantity>
-<price>3213.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>4675999</categoryId>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/zoobaza/d927aa2497aa1652.jpg</picture>
-<vendor>ZooBaza</vendor>
-<name>Лежак ZooBaza Фокс овал №8 66х89х23 серый</name>
-<name_ua>Лежак ZooBaza Фокс овал №8 66х89х23 сірий</name_ua>
-<description><![CDATA[<p>Ткань: мебельный велюр+отделка рогожка+поролон+синтепон. Матрас вынимается. Дно оксфорд. Цвет: серый. Размер: №8 66х89х23.</p>]]></description>
-<description_ua><![CDATA[<p>Тканина: меблевий велюр+оздоблення рогожка+поролон+синтепон. Матрац достається. Дно оксфорд. Колір: сірий. Розмір: №8 66х89х23.</p>]]></description_ua>
-<param name="Розмір">№8 66х89х23</param>
-<param name="Тип">Лежак</param>
-<param name="Колір">Сірий</param>
-<param name="Матеріал">Велюр</param>
-<param name="EAN">4823118701517</param>
 </offer>
 <offer id="ZBxs4823118701593" available="true">
 <stock_quantity>2</stock_quantity>
@@ -77522,7 +77386,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT14152" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>1972.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>112986</categoryId>
@@ -78270,7 +78134,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT19077" available="true">
-<stock_quantity>7</stock_quantity>
+<stock_quantity>12</stock_quantity>
 <price>28782.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -79201,7 +79065,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT23201" available="true">
-<stock_quantity>13</stock_quantity>
+<stock_quantity>19</stock_quantity>
 <price>18738.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4674672</categoryId>
@@ -79955,7 +79819,7 @@
 <param name="Гарантія">60 міс</param>
 </offer>
 <offer id="HT24439" available="true">
-<stock_quantity>18</stock_quantity>
+<stock_quantity>17</stock_quantity>
 <price>716.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80071</categoryId>
@@ -80174,7 +80038,7 @@
 <param name="Матеріал корпусу">Папір</param>
 </offer>
 <offer id="HT25139" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>17100.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80203</categoryId>
@@ -80314,6 +80178,34 @@
 <param name="Розмір">38.8 х 59.5 х 40.1 см</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
+<offer id="HT25562" available="true">
+<stock_quantity>7</stock_quantity>
+<price>5658.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>80162</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_7c4a544e-1c49-11ec-89e5-dc4a3e701323.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_7c4a544e-1c49-11ec-89e5-dc4a3e701323.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_7c4a544e-1c49-11ec-89e5-dc4a3e701323.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000006815_6568485-1583323326.jpg</picture>
+<vendor>Whirlpool</vendor>
+<article>MWP251SB</article>
+<name>Микроволновая печь Whirlpool MWP 251 SB (MWP251SB)</name>
+<name_ua>Мікрохвильова піч Whirlpool MWP 251 SB (MWP251SB)</name_ua>
+<description><![CDATA[<ul><li>Функции приготовления Перечень доступных функций приготовления Подъём теста Идеальные настройки для приготовления теста Технологии / Функции Инновационные технологии, специальные функции и автоматические настройки помогут Вам приготовить вкусные блюда и сэкономить время Функция JET START Чрезвычайно быстрый нагрев.</li><li>Функция JetStart ускоряет нагрев до максимума за 30 секунд, обеспечивая идеальный температурный режим для разогрева еды с высоким содержанием воды, такой как бульоны или напитки.</li></ul><p>Приготовление здоровой еды Опции или программы для приготовления на пару Объём Объём микроволновой печи указан в литрах Дизайн Аутентичные элементы дизайна, простой в использовании интерфейс, эргономичные элементы управления и множество других привлекательных дизайнерских решений.</p>]]></description>
+<description_ua><![CDATA[<ul><li>Функції приготування Перелік доступних функцій приготування Підйом тіста Ідеальні налаштування для приготування тіста Технології / Функції Інноваційні технології, спеціальні функції та автоматичні налаштування допоможуть Вам приготувати смачні страви та заощадити час Функція JET START Надзвичайно швидкий нагрів.</li><li>Функція JetStart прискорює нагрів до максимуму за 30 секунд, забезпечуючи ідеальний температурний режим для розігірву їжі з високим вмістом води, таку як бульйони або напої.</li></ul><p>Приготування здорової їжі Опції або програми для приготування на парі Об'єм Об'єм мікрохвильової печі зазначено у літрах Дизайн Аутентичні елементи дизайну, простий у користуванні інтерфейс, ергономічні елементи управління та багато інших привабливих дизайнерських рішень.</p>]]></description_ua>
+<param name="Тип">Мікрохвильова піч</param>
+<param name="Колір">Чорний</param>
+<param name="Об`єм">25 л</param>
+<param name="Споживана потужність">900 Вт</param>
+<param name="Тип управління">Електронне</param>
+<param name="Ширина">48,3 см</param>
+<param name="Кількість рівнів">7</param>
+<param name="Тип НВЧ">Соло (Звичайний)</param>
+<param name="Вага">13,9 кг</param>
+<param name="Висота">28,1 см</param>
+<param name="Глибина">41,4 см</param>
+<param name="Гарантія">12 місяців</param>
+</offer>
 <offer id="HT25625" available="true">
 <stock_quantity>1</stock_quantity>
 <price>11275.00</price>
@@ -80382,13 +80274,12 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT26359" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>9</stock_quantity>
 <price>23132.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80123</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000005814_whirlpool_wic3c33pfe_1_.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000005814_whirlpool_wic3c33pfe_9_.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000005814_whirlpool_wic3c33pfe_11_.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000005814_whirlpool_wic3c33pfe_2_.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000005814_218282415.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/7_000005814_191401188.jpg</picture>
@@ -80409,6 +80300,42 @@
 <param name="Кількість програм мийки">8</param>
 <param name="Місткість комплектів посуду">14</param>
 <param name="Тип посудомийки">Вбудована</param>
+<param name="Споживання води">9,5 л</param>
+<param name="Тип сушіння">Конденсаційний</param>
+<param name="Вага">35,5 кг</param>
+<param name="Висота">82 см</param>
+<param name="Глибина">55,5 см</param>
+<param name="Гарантія">36 місяців</param>
+</offer>
+<offer id="HT26360" available="true">
+<stock_quantity>6</stock_quantity>
+<price>23132.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>80123</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_f6ca722b-628b-11ec-89eb-dc4a3e701323.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_f6ca722b-628b-11ec-89eb-dc4a3e701323.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_f6ca722b-628b-11ec-89eb-dc4a3e701323.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000007523_224278494.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000007523_224278489.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/7_000007523_216028478.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/8_000007523_224278491.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/9_000007523_224278493.jpg</picture>
+<vendor>Whirlpool</vendor>
+<article>WIC3C34PFES</article>
+<name>Посудомоечная машина Whirlpool WIC 3C34 PFE S (WIC3C34PFES)</name>
+<name_ua>Посудомийна машина Whirlpool WIC 3C34 PFE S (WIC3C34PFES)</name_ua>
+<description><![CDATA[<p>Профессиональный подход к чистоте Посудомоечная машина Whirlpool WIC3C34PFES обладает практичным функционалом и удобным управлением, чтобы легко справиться с мытьем до 14 комплектов посуды за один раз. Интеллектуальные технологии POWERCLEAN и 6TH SENSE обеспечивают качественный результат при оптимальном использовании ресурсов. Функция отложенного старта позволяет свободно распоряжаться своим временем. Идеально чистая посуда с POWERCLEAN Интеллектуальные датчики автоматически определяют степень загрязнения посуды и адаптируют давление воды таким образом, чтобы обеспечить удаление даже сложных пятен и загрязнений. После мытья с Whirlpool ваша посуда сияет чистотой. Технология 6TH SENSE Уникальная технология 6TH SENSE гарантирует, что ваша посуда будет чистой без единого пятнышка даже без предварительного замачивания или ручной очистки. Машина потребляет оптимальное количество воды и электроэнергии, чтобы достичь лучшего результата мытья. Технология NATURALDRY Технология NATURALDRY гарантирует высокую эффективность и отличный результат сушки. После завершения программы мытья машина автоматически открывает дверцу, обеспечивая свободную циркуляцию воздуха и естественные условия для сушки посуды. Отложенный старт Распоряжайтесь своим временем с функцией отложенного старта. Вы сможете установить удобное для вас время начала программы и свободно заниматься своими делами. Машина автоматически включится и обеспечит вас чистой посудой именно тогда, когда вам это нужно.</p>]]></description>
+<description_ua><![CDATA[<p>Професійний підхід до чистоти Посудомийна машина Whirlpool WIC3C34PFES володіє практичним функціоналом і зручним управлінням, щоб легко впоратися з миттям до 14 комплектів посуду за один раз. Інтелектуальні технології POWERCLEAN і 6TH SENSE забезпечують якісний результат при оптимальному використанні ресурсів. Функція відкладеного старту дозволяє вільно розпоряджатися своїм часом. Ідеально чистий посуд з POWERCLEAN Інтелектуальні датчики автоматично визначають ступінь забруднення посуду та адаптують тиск води таким чином, щоб забезпечити видалення навіть складних плям і забруднень. Після миття з Whirlpool ваш посуд сяє чистотою. Технологія 6TH SENSE Унікальна технологія 6TH SENSE гарантує, що ваш посуд буде чистим без жодної плямочки навіть без попереднього замочування або ручної очистки. Машина споживає оптимальну кількість води і електроенергії, щоб досягти кращого результату миття. Технологія NATURALDRY Технологія NATURALDRY гарантує високу ефективність і відмінний результату сушки. Після завершення програми миття машина автоматично відкриває дверцята, забезпечуючи вільну циркуляцію повітря і природні умови для сушки посуду. Відкладений старт Розпоряджайтеся своїм часом з функцією відкладеного старту. Ви зможете встановити зручний для вас час початку програми і вільно займатися своїми справами. Машина автоматично включиться і забезпечить вас чистим посудом саме тоді, коли вам це потрібно.</p>]]></description_ua>
+<param name="Тип">Посудомийна машина</param>
+<param name="Колір">Нержавіюча сталь</param>
+<param name="Споживана потужність">1900 Вт</param>
+<param name="Тип управління">Електронне</param>
+<param name="Ширина">59.8 см</param>
+<param name="Клас енергоспоживання">А+++</param>
+<param name="Кількість програм мийки">8</param>
+<param name="Місткість комплектів посуду">14</param>
+<param name="Тип посудомийки">Вбудована</param>
+<param name="Режим половинного завантаження">Так</param>
 <param name="Споживання води">9,5 л</param>
 <param name="Тип сушіння">Конденсаційний</param>
 <param name="Вага">35,5 кг</param>
@@ -80613,7 +80540,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT26694" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>18</stock_quantity>
 <price>14119.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -80647,7 +80574,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT26698" available="true">
-<stock_quantity>23</stock_quantity>
+<stock_quantity>33</stock_quantity>
 <price>14657.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -80787,7 +80714,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT26917" available="true">
-<stock_quantity>35</stock_quantity>
+<stock_quantity>50</stock_quantity>
 <price>17782.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -80822,7 +80749,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT26926" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>4994.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -81805,7 +81732,7 @@
 <param name="Гарантія">60 міс</param>
 </offer>
 <offer id="HT29331" available="true">
-<stock_quantity>16</stock_quantity>
+<stock_quantity>15</stock_quantity>
 <price>18163.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -82435,39 +82362,6 @@
 <param name="Іонізація">Так</param>
 <param name="Вага">0,37 кг</param>
 <param name="Гарантія">12 місяців</param>
-</offer>
-<offer id="HT29815" available="true">
-<stock_quantity>1</stock_quantity>
-<price>4011.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80161</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000011252_1677672948-311343216.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000011252_323965089.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000011252_323965090.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000011252_323965092.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000011252_323965093.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/7_000011252_323965094.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/8_000011252_323965095.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/9_000011252_323965096.jpg</picture>
-<vendor>Philips</vendor>
-<article>DST7030/20</article>
-<name>Утюг Philips DST7030/20 (DST7030/20)</name>
-<name_ua>Праска Philips DST7030/20 (DST7030/20)</name_ua>
-<description><![CDATA[<p>Подача пара до 50 г/мин лучше разглаживает складки Постоянная подача пара до 50 г/мин – это именно то количество пара, которое поможет эффективно разгладить все складки. Подошва SteamGlide Plus для лёгкого скольжения по любой ткани Наша эксклюзивная подошва SteamGlide Plus обеспечивает отличное скольжение по любой ткани. Подошва имеет антипригарное покрытие, защиту от царапин и легко моется. Паровой удар до 250 г для разглаживания жёстких складок Пар проникает глубоко в ткань, чтобы легко разгладить жёсткие складки. Quick Calc Release Система Quick Calc Release для удобной очистки утюга от накипи и оптимальной подачи пара надолго. Система "капля-стоп" предотвращает протекание воды на одежду Система "капля-стоп" предотвращает протекание - вы можете гладить при любой температуре, не беспокоясь о появлении пятен воды на одежде. 2800 Вт для быстрого нагрева и безупречной глажки Обеспечивает быстрый нагрев и оптимальную мощность для быстрой глажки. Большой резервуар для воды (300 мл) позволяет долго гладить, не доливая воду Резервуар увеличенного объёма 300 мл позволяет гладить дольше без долива воды. Вертикальное отпаривание Благодаря функции вертикального отпаривания вы можете освежать одежду, висящую на плечиках, и удалять складки на вертикально висящих тканях, таких как шторы. Гладильная доска не понадобится. Простая настройка температуры Благодаря удобному регулятору температуры и настройке подачи пара вы сможете легко и точно выбрать нужный температурный режим и режим отпаривания для любого типа ткани. Электронная функция отключения оставленного без присмотра утюга Утюг отключается автоматически, если его не перемещать. Прибор выключится через 30 секунд, если он оставлен в горизонтальном положении, и через 8 минут — в вертикальном.</p>]]></description>
-<description_ua><![CDATA[<p>Подача пари до 50 г/хв краще розгладжує складки Постійна подача пари до 50 г/хв – це саме та кількість пари, яка допоможе ефективно прасувати всі складки. Підошва SteamGlide Plus для легкого ковзання по будь-якій тканині Наша ексклюзивна підошва SteamGlide Plus забезпечує відмінне ковзання на будь-якій тканині. Підошва має антипригарне покриття, захист від подряпин і легко миється. Паровий удар до 250 г для розгладження жорстких складок Пара проникає глибоко у тканину, щоб легко розгладити жорсткі складки. Quick Calc Release Система Quick Calc Release для зручного очищення праски від накипу та оптимальної подачі пари надовго. Система "крапля-стоп" запобігає протіканню води на одяг Система "крапля-стоп" запобігає протіканню - ви можете прасувати при будь-якій температурі, не турбуючись про появу плям води на одязі. 2800 Вт для швидкого нагріву та бездоганного прасування Забезпечує швидке нагрівання та оптимальну потужність для швидкого прасування. Великий резервуар для води (300 мл) дозволяє довго прасувати, не доливаючи воду Резервуар збільшеного обсягу 300 мл дозволяє прасувати довше без доливу води. Вертикальне відпарювання Завдяки функції вертикального відпарювання ви можете надавати свіжість одягу, що висить на плічках, і видаляти складки на тканинах, що вертикально висять, таких як штори. Прасувальна дошка не буде потрібна. Просте налаштування температури Завдяки зручному регулятору температури та налаштуванню подачі пари ви зможете легко та точно вибрати потрібний температурний режим та режим відпарювання для будь-якого типу тканини. Електронна функція вимкнення залишає без нагляду праску Праска відключається автоматично, якщо її не переміщати. Прилад вимкнеться через 30 секунд, якщо він залишений у горизонтальному положенні, і через 8 хвилин у вертикальному.</p>]]></description_ua>
-<param name="Тип">Праска</param>
-<param name="Колір">Темно-синій</param>
-<param name="Призначення">Побутове</param>
-<param name="Споживана потужність">2800 Вт</param>
-<param name="Номінальна напруга">220-240 В</param>
-<param name="Об&apos;єм резервуару для води">300 мл</param>
-<param name="Покриття підошви">SteamGlide Plus</param>
-<param name="Постійна подача пари">50 г/хв</param>
-<param name="Тип праски">З парою</param>
-<param name="Паровий удар">250 г/хв</param>
-<param name="Вага">1,7 кг</param>
-<param name="Розмір">13.7 x 12.9 x 32 см</param>
-<param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT29826" available="true">
 <stock_quantity>1</stock_quantity>
@@ -84710,6 +84604,43 @@
 <param name="Розмір">320 х 310 х 32 мм</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
+<offer id="HT30811" available="true">
+<stock_quantity>7</stock_quantity>
+<price>15613.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>80141</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000012246_omk58hu1b-n-a-1.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000012246_omk58hu1b-n-a-3.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000012246_omk58hu1b-n-a-2.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000012246_omk58hu1b-n-a-4.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000012246_omk58hu1b-n-a-12.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000012246_omk58hu1b-n-a-13.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/7_000012246_omk58hu1b-n-a-14.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/8_000012246_omk58hu1b-n-a-11.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/9_000012246_328009977.jpg</picture>
+<vendor>Whirlpool</vendor>
+<article>OMK58HU1B</article>
+<name>Духовой шкаф Whirlpool OMK58HU1B (OMK58HU1B)</name>
+<name_ua>Духова шафа Whirlpool OMK58HU1B (OMK58HU1B)</name_ua>
+<description><![CDATA[<p>Встраиваемый электрический шкаф Whirlpool OMK58HU1 имеет высший класс энергоэффективности А/А+, что говорит о его экономичности в потреблении электроэнергии. С вместимостью 71 л он идеально подходит для приготовления как обычных, так и больших порций блюд. Функция Multifunction 8 дает разные режимы приготовления, включая опции для выпекания хлеба, пиццы, тортов, сдобы. А система Cook3 позволит приготовить три блюда одновременно, не смешивая их ароматов и вкуса. Электронное управление Удобная панель с экраном и электронным контролем температуры обеспечивает точность и потрясающий комфорт в настройке параметров. Вы сможете легко выбрать необходимый режим всего за несколько действий, при этом на дисплее показана вся необходимая для мониторинга информация. Слайдерные полочки Система выдвижных направляющих позволяет легко и удобно выдвигать листы внутри духовки. Это обеспечивает максимальный комфорт в процессе создания еды и проверки состояния блюд – ни одна емкость не перевернется. Гидролитическая очистка Технология Smart Clean обеспечивает легкость и эффективность в уходе за духовкой Whirlpool OMK58HU1. Гидролитическая очистка использует пар, чтобы сделать процесс удаления жира и грязи более простым и безопасным. Стоит добавить, что этот подход еще и экологичный, ведь можно избежать применения бытовой химии. Программа Auto Bread Режим предназначен специально для выпекания хлеба. Он автоматически настраивает температуру и время приготовления, чтобы получить идеально выпеченное изделие. Хлебобулочные изделия и сдоба будут безупречными, ведь для этого созданы все условия. Принудительная вентиляция Такая система духового шкафа Whirlpool OMK58HU1 обеспечивает равномерное распределение тепла внутри духовки, а новая технология конвекции придает блюдам сочность внутри и хрустящую корочку снаружи. И вам больше не нужно переворачивать блюдо в процессе приготовления.</p>]]></description>
+<description_ua><![CDATA[<p>Вбудована електрична шафа Whirlpool OMK58HU1 має найвищий клас енергоефективності А/А+, що говорить про його економічність у споживанні електроенергії. З місткістю 71 л він ідеально підходить для приготування як звичайних, так і великих порцій страв. Функція Multifunction 8 дає різні режими приготування, включаючи опції для випікання хліба, піци, тортів, здоби. А система Cook3 дозволить приготувати три страви одночасно, не змішуючи їх ароматів та смаку. Електроне керування Зручна панель з екраном та електронним контролем температури забезпечує точність та приголомшливий комфорт у налаштуванні параметрів. Ви зможете легко вибрати необхідний режим всього в кілька дій, при цьому на дисплеї показано всю необхідну для моніторингу інформацію. Слайдерні полички Система висувних напрямних дозволяє легко та зручно висувати листи всередині духовки. Це забезпечує максимальний комфорт у процесі створення їжі та перевірки стану страв – жодна ємність не перевернеться. Гідролітичне очищення Технологія Smart Clean забезпечує легкість та ефективність у догляді за духовкою Whirlpool OMK58HU1. Гідролітичне очищення використовує пару, щоб зробити процес видалення жиру та бруду більш простим та безпечним. Варто додати, що цей підхід ще й екологічний, адже можна уникнути застосування побутової хімії. Програма Auto Bread Режим призначений спеціально для випікання хліба. Він автоматично налаштовує температуру та час приготування, щоб отримати ідеально випечений виріб. Хлібобулочний сегмент та здоба будуть бездоганними, адже для цього створені всі умови. Примусова вентиляція Така система духової шафи Whirlpool OMK58HU1 забезпечує рівномірний розподіл тепла всередині духовки, а нова технологія конвекції дає стравам соковитість усередині та хрумку скоринку зовні. І вам більше не потрібно перевертати страву в процесі приготування.</p>]]></description_ua>
+<param name="Тип">Духова шафа</param>
+<param name="Колір">Чорний</param>
+<param name="Споживана потужність">2900 Вт</param>
+<param name="Тип управління">Електронне</param>
+<param name="Номінальна напруга">220-240 В</param>
+<param name="Ширина">59.5 см</param>
+<param name="Об&apos;єм духовки">71 л</param>
+<param name="Тип духової шафи">Електрична</param>
+<param name="Тип гриля">Електричний</param>
+<param name="Клас енергоспоживання">А+</param>
+<param name="Кількість програм приготування">12</param>
+<param name="Технологія чищення">Гідролітична</param>
+<param name="Вага">26,9 кг</param>
+<param name="Висота">59,5 см</param>
+<param name="Глибина">55,1 см</param>
+<param name="Гарантія">36 місяців</param>
+</offer>
 <offer id="HT30815" available="true">
 <stock_quantity>4</stock_quantity>
 <price>411.00</price>
@@ -84813,7 +84744,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT30835" available="true">
-<stock_quantity>7</stock_quantity>
+<stock_quantity>12</stock_quantity>
 <price>58500.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80125</categoryId>
@@ -85013,7 +84944,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT30915" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>8</stock_quantity>
 <price>29963.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -85184,7 +85115,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT31039" available="true">
-<stock_quantity>1</stock_quantity>
+<stock_quantity>6</stock_quantity>
 <price>32169.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80123</categoryId>
@@ -85410,6 +85341,35 @@
 <param name="Розмір">7.7 х 7.5 х 3.9 см</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
+<offer id="HT31300" available="true">
+<stock_quantity>10</stock_quantity>
+<price>4037.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>80162</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000012737_222801740.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000012737_222801798.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000012737_222801807.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000012737_222801787.jpg</picture>
+<vendor>Whirlpool</vendor>
+<article>MWP 101 W</article>
+<name>Микроволновая печь Whirlpool MWP 101 W (MWP 101 W)</name>
+<name_ua>Мікрохвильова піч Whirlpool MWP 101 W (MWP 101 W)</name_ua>
+<description><![CDATA[<p>Разогревайте в любое время Наслаждайтесь горячими блюдами за считанные минуты, просто выберите необходимый уровень мощности: 300 Вт - для гуляша, масла и сыра; 375 Вт - для блюд с деликатными ингредиентами (например, яйца и сыр); 500 Вт - для блюд, которые можно смешивать; 600 Вт - для рыбы, мяса и овощей; MAX - для подогрева напитков, воды, супов, кофе, чая или других продуктов с высоким содержанием воды. Быстрое размораживание Идеально подходит для размораживания мяса, птицы, рыбы и овощей. Исключительно быстрый нагрев Функция JetStart ускоряет нагрев до максимума за 30 секунд, обеспечивая идеальный температурный режим для разогрева пищи с высоким содержанием воды: бульонов, супов и напитков.</p>]]></description>
+<description_ua><![CDATA[<p>Розігрівайте в будь-який час Насолоджуйтесь гарячими стравами в лічені хвилини, лише оберіть необхідний рівень потужності: 300 Вт - для гуляшу, масла і сиру; 375 Вт - для страв з делікатними інгредієнтами (наприклад, яйця і сир); 500 Вт - для страв, які можна змішувати; 600 Вт - для риби, м'яса і овочів; MAX - для підігріву напоїв, води, супів, кави, чаю або інших продуктів з високим вмістом води. Швидке розморожування Ідеально підходить для розморожування м'яса, птиці, риби та овочів. Винятково швидкий нагрів Функція JetStart прискорює нагрів до максимуму за 30 секунд, забезпечуючи ідеальний температурний режим для розігірву їжі з високим вмістом води: бульйонів, супів та напоїв.</p>]]></description_ua>
+<param name="Тип">Мікрохвильова піч</param>
+<param name="Колір">Білий з чорним</param>
+<param name="Об`єм">20 л</param>
+<param name="Споживана потужність">700 Вт</param>
+<param name="Тип управління">Механічне</param>
+<param name="Ширина">45,2 см</param>
+<param name="Гриль">Ні</param>
+<param name="Кількість рівнів">6</param>
+<param name="Тип НВЧ">Соло (Звичайний)</param>
+<param name="Вага">12 кг</param>
+<param name="Висота">26,2 см</param>
+<param name="Глибина">36,5 см</param>
+<param name="Гарантія">12 місяців</param>
+</offer>
 <offer id="HT31318" available="true">
 <stock_quantity>1</stock_quantity>
 <price>5963.00</price>
@@ -85527,7 +85487,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT31350" available="true">
-<stock_quantity>15</stock_quantity>
+<stock_quantity>13</stock_quantity>
 <price>576.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4672863</categoryId>
@@ -85548,7 +85508,7 @@
 <param name="Гарантія">60 міс</param>
 </offer>
 <offer id="HT31351" available="true">
-<stock_quantity>15</stock_quantity>
+<stock_quantity>13</stock_quantity>
 <price>576.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4672863</categoryId>
@@ -85599,7 +85559,7 @@
 <param name="Гарантія">3 місяці</param>
 </offer>
 <offer id="HT31384" available="true">
-<stock_quantity>12</stock_quantity>
+<stock_quantity>11</stock_quantity>
 <price>2025.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80155</categoryId>
@@ -85756,37 +85716,8 @@
 <param name="Матеріал корпусу">Нержавіюча сталь + пластик</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
-<offer id="HT31420" available="true">
-<stock_quantity>1</stock_quantity>
-<price>8057.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80203</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000012857_228461475.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000012857_interlux-ilf-0060sf-004.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000012857_interlux-ilf-0060sf-003.jpg</picture>
-<vendor>INTERLUX</vendor>
-<article>ILF-0060SF</article>
-<name>Морозильная камера INTERLUX ILF-0060SF (ILF-0060SF)</name>
-<name_ua>Морозильна камера INTERLUX ILF-0060SF (ILF-0060SF)</name_ua>
-<description><![CDATA[<p>Морозильная камера INTERLUX ILF-0060SF является высокоэффективным решением для хранения замороженных продуктов, отличающимся высоким классом энергопотребления A+. Благодаря инновационным технологиям и продуманной конструкции, потребление электроэнергии этой камеры снижено на 20% по сравнению с аналогичными моделями. Это позволяет сократить энергозатраты и сэкономить деньги на счетах за электроэнергию. Высокий класс энергопотребления A+ подтверждает экономичность и энергоэффективность этой морозильной камеры. Она обеспечивает оптимальные условия хранения продуктов при минимальных затратах энергии, что делает её идеальным выбором для тех, кто ценит экономию и заботится об окружающей среде.</p>]]></description>
-<description_ua><![CDATA[<p>Морозильна камера INTERLUX ILF-0060SF є високоефективним рішенням для зберігання заморожених продуктів, що відрізняється високим класом енергоспоживання A+. Завдяки інноваційним технологіям та продуманій конструкції, споживання електроенергії цієї камери знижено на 20% порівняно з аналогічними моделями. Це дозволяє скоротити енерговитрати та заощадити гроші на рахунках за електроенергію. Високий клас енергоспоживання A+ підтверджує економічність та енергоефективність цієї морозильної камери. Вона забезпечує оптимальні умови зберігання продуктів за мінімальних витрат енергії, що робить її ідеальним вибором для тих, хто цінує економію та піклується про навколишнє середовище.</p>]]></description_ua>
-<param name="Тип">Морозильна камера</param>
-<param name="Колір">Білий</param>
-<param name="Споживана потужність">164 кВт/год</param>
-<param name="Тип управління">Механічне</param>
-<param name="Кількість відділень">3</param>
-<param name="Клас енергоспоживання">А+</param>
-<param name="Об&apos;єм морозильної камери">60 л</param>
-<param name="Тип камери">Камера</param>
-<param name="Система охолодження">Статична</param>
-<param name="Тип компресора">Звичайний</param>
-<param name="Автономне збереження холоду">15 год</param>
-<param name="Вага">24 кг</param>
-<param name="Розмір">84 x 48 x 50 см</param>
-<param name="Гарантія">36 місяців</param>
-</offer>
 <offer id="HT31433" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>702.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80145</categoryId>
@@ -85814,7 +85745,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT31469" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>5486.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80156</categoryId>
@@ -85925,57 +85856,6 @@
 <param name="Висота">84 см</param>
 <param name="Глибина">59 см</param>
 </offer>
-<offer id="HT31546" available="true">
-<stock_quantity>1</stock_quantity>
-<price>1741.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80161</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000012985_429298309.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000012985_429298311.jpg</picture>
-<vendor>CASTLE</vendor>
-<article>CHS-01</article>
-<name>Отпариватель ручной CASTLE CHS-01 (CHS-01)</name>
-<name_ua>Відпарювач ручний CASTLE CHS-01 (CHS-01)</name_ua>
-<description><![CDATA[<p>Отпариватель CASTLE CHS-01 создан для идеального ухода за вашей одеждой. С мощностью 1800 Вт и быстрым временем нагрева всего 30 секунд он обеспечивает эффективное вертикальное отпаривание и постоянный пар. Резервуар для воды объемом 300 мл и длина шнура 1.9 м делают его удобным в использовании как дома, так и в дороге. Дополнительные функции включают два уровня пара, автоотключение для безопасности и кнопочное управление, что делает его идеальным выбором для тех, кто ценит качество и функциональность. Стильный синий цвет и современный дизайн дополнят любой интерьер.</p>]]></description>
-<description_ua><![CDATA[<p>Відпарювач CASTLE CHS-01 створений для ідеального догляду за вашим одягом. З потужністю 1800 Вт і швидким часом нагріву всього 30 секунд, він забезпечує ефективне вертикальне відпарювання і постійний пар. Резервуар для води об'ємом 300 мл і довжина шнура 1.9 м роблять його зручним у використанні як вдома, так і в дорозі. Додаткові функції включають два рівні пари, автовідключення для безпеки і кнопкове управління, що робить його ідеальним вибором для тих, хто цінує якість і функціональність. Стильний синій колір і сучасний дизайн доповнять будь-який інтер'єр.</p>]]></description_ua>
-<param name="Тип">Відпарювач ручний</param>
-<param name="Колір">Синій</param>
-<param name="Призначення">Побутове</param>
-<param name="Споживана потужність">1800 Вт</param>
-<param name="Тип управління">Кнопкове</param>
-<param name="Матеріал корпусу">Пластик</param>
-<param name="Об&apos;єм резервуару для води">300 мл</param>
-<param name="Постійна подача пари">30 г/хв</param>
-<param name="Тип праски">Відпарювач</param>
-<param name="Вага">0,96 кг</param>
-<param name="Розмір">18.4 x 11.85 x 26.1 см</param>
-<param name="Гарантія">12 місяців</param>
-</offer>
-<offer id="HT31547" available="true">
-<stock_quantity>1</stock_quantity>
-<price>1516.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80161</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000012986_429302413.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000012986_429302414.jpg</picture>
-<vendor>CASTLE</vendor>
-<article>CHS-03</article>
-<name>Отпариватель ручной CASTLE CHS-03 (CHS-03)</name>
-<name_ua>Відпарювач ручний CASTLE CHS-03 (CHS-03)</name_ua>
-<description><![CDATA[<p>Отпариватель CASTLE CHS-03 предназначен для идеального ухода за вашей одеждой. С мощностью 1500 Вт и быстрым временем нагрева всего 25 секунд он обеспечивает эффективное вертикальное отпаривание и постоянный пар. Резервуар для воды объемом 300 мл и длина шнура 1.8 м делают его удобным в использовании как дома, так и в дороге. Дополнительные функции включают автоотключение для безопасности и кнопочное управление, что делает его идеальным выбором для тех, кто ценит качество и функциональность. Стильный черный цвет и современный дизайн дополнят любой интерьер.</p>]]></description>
-<description_ua><![CDATA[<p>Відпарювач CASTLE CHS-03 призначений для ідеального догляду за вашим одягом. З потужністю 1500 Вт і швидким часом нагріву всього 25 секунд, він забезпечує ефективне вертикальне відпарювання та постійну пару. Резервуар для води об'ємом 300 мл та довжина шнура 1.8 м роблять його зручним у використанні як удома, так і в дорозі. Додаткові функції включають автовідключення для безпеки та кнопкове керування, що робить його ідеальним вибором для тих, хто цінує якість та функціональність. Стильний чорний колір та сучасний дизайн доповнять будь-який інтер'єр.</p>]]></description_ua>
-<param name="Тип">Відпарювач ручний</param>
-<param name="Колір">Чорний</param>
-<param name="Споживана потужність">1500 Вт</param>
-<param name="Тип управління">Кнопкове</param>
-<param name="Матеріал корпусу">Пластик + метал</param>
-<param name="Об&apos;єм резервуару для води">300 мл</param>
-<param name="Постійна подача пари">23 г/хв</param>
-<param name="Тип праски">Відпарювач</param>
-<param name="Вага">0,96 кг</param>
-<param name="Розмір">13.6 x 11.6 x 28 см</param>
-<param name="Гарантія">12 місяців</param>
-</offer>
 <offer id="HT31548" available="true">
 <stock_quantity>3</stock_quantity>
 <price>4533.00</price>
@@ -86006,7 +85886,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT31549" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>1496.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80156</categoryId>
@@ -86125,7 +86005,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT31703" available="true">
-<stock_quantity>1</stock_quantity>
+<stock_quantity>8</stock_quantity>
 <price>9475.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80162</categoryId>
@@ -86155,7 +86035,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT31712" available="true">
-<stock_quantity>22</stock_quantity>
+<stock_quantity>21</stock_quantity>
 <price>1601.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80071</categoryId>
@@ -86209,7 +86089,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT31802" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>3719.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>112986</categoryId>
@@ -88562,7 +88442,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT32505" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>4434.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4674720</categoryId>
@@ -89208,7 +89088,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT32713" available="true">
-<stock_quantity>28</stock_quantity>
+<stock_quantity>38</stock_quantity>
 <price>9694.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80162</categoryId>
@@ -90646,7 +90526,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT33242" available="true">
-<stock_quantity>26</stock_quantity>
+<stock_quantity>25</stock_quantity>
 <price>1741.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80071</categoryId>
@@ -91682,7 +91562,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT33534" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>2839.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80156</categoryId>
@@ -92306,7 +92186,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT33722" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>5691.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4631249</categoryId>
@@ -93031,7 +92911,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT33877" available="true">
-<stock_quantity>12</stock_quantity>
+<stock_quantity>17</stock_quantity>
 <price>22900.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80123</categoryId>
@@ -93342,7 +93222,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT34035" available="true">
-<stock_quantity>17</stock_quantity>
+<stock_quantity>15</stock_quantity>
 <price>576.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4672863</categoryId>
@@ -93971,7 +93851,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT34146" available="true">
-<stock_quantity>7</stock_quantity>
+<stock_quantity>6</stock_quantity>
 <price>24363.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80123</categoryId>
@@ -94550,7 +94430,7 @@
 <param name="Гарантія">10 років</param>
 </offer>
 <offer id="HT34255" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>2177.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80071</categoryId>
@@ -94632,7 +94512,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT34276" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>358.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80148</categoryId>
@@ -94910,7 +94790,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT34337" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>841.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80148</categoryId>
@@ -94938,7 +94818,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT34338" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>570.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80148</categoryId>
@@ -94991,7 +94871,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT34340" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>3944.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>112986</categoryId>
@@ -96130,7 +96010,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT34720" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>18250.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -96564,7 +96444,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT34857" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>2297.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81667</categoryId>
@@ -97083,7 +96963,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT34979" available="true">
-<stock_quantity>49</stock_quantity>
+<stock_quantity>50</stock_quantity>
 <price>20688.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -98138,7 +98018,7 @@
 <param name="Матеріал корпусу">Пластик</param>
 </offer>
 <offer id="HT35151" available="true">
-<stock_quantity>24</stock_quantity>
+<stock_quantity>23</stock_quantity>
 <price>2072.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81227</categoryId>
@@ -98790,7 +98670,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35241" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>7169.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -99088,7 +98968,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35273" available="true">
-<stock_quantity>7</stock_quantity>
+<stock_quantity>6</stock_quantity>
 <price>3223.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80155</categoryId>
@@ -99117,7 +98997,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35276" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>25619.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -99255,7 +99135,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35286" available="true">
-<stock_quantity>14</stock_quantity>
+<stock_quantity>19</stock_quantity>
 <price>21632.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80141</categoryId>
@@ -100249,28 +100129,6 @@
 <param name="Площа обігріву">До 25 м²</param>
 <param name="Потужність">25 Вт</param>
 <param name="Вага">0,7 кг</param>
-<param name="Гарантія">24 місяці</param>
-</offer>
-<offer id="HT35367" available="true">
-<stock_quantity>1</stock_quantity>
-<price>1489.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80130</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000174001.jpg</picture>
-<vendor>Saturn</vendor>
-<article>ST-AH2119</article>
-<name>Увлажнитель воздуха ультразвуковой Saturn ST-AH2119 (ST-AH2119)</name>
-<name_ua>Зволожувач повітря ультразвуковий Saturn ST-AH2119 (ST-AH2119)</name_ua>
-<description><![CDATA[<p>Увлажнитель воздуха Saturn ST-AH2119 — это надежный и экономный прибор, предназначенный для поддержания комфортной влажности в помещениях площадью до 35 м². Благодаря мощности в 25 Вт он эффективно использует электроэнергию, обеспечивая длительное время работы.</p><ul><li>Это особенно удобно для тех, кто ищет экономичное решение для улучшения микроклимата дома или в офисе.</li><li>Основным преимуществом данной модели является большой резервуар для воды объемом 5 литров, который позволяет увлажнителю работать без частого доливания.</li></ul><p>Устройство способно испарять до 370 мл воды в час, что способствует быстрому и эффективному увлажнению воздуха.</p><ul><li>Дополнительно пользователь может регулировать уровень влажности благодаря встроенному гигростату, настраивая комфортный микроклимат в соответствии с личными потребностями.</li><li>Увлажнитель оснащен автоматической системой выключения при низком уровне воды, что обеспечивает безопасность эксплуатации.</li></ul><p>Наличие фильтра гарантирует чистоту воды, которая используется для увлажнения, предотвращая образование накипи или микробов.</p><ul><li>Благодаря этому устройство не только увлажняет воздух, но и поддерживает его чистоту.</li><li>Saturn ST-AH2119 — это отличный выбор для создания здоровой атмосферы в любом помещении.</li></ul>]]></description>
-<description_ua><![CDATA[<p>Зволожувач повітря Saturn ST-AH2119 — це надійний та економний прилад, призначений для підтримання комфортної вологості в приміщеннях площею до 35 м². Завдяки потужності у 25 Вт, він ефективно використовує електроенергію, забезпечуючи тривалий час роботи.</p><ul><li>Це особливо зручно для тих, хто шукає економічне рішення для покращення мікроклімату вдома або в офісі.</li><li>Основною перевагою даної моделі є великий резервуар для води об'ємом 5 літрів, що дозволяє зволожувачу працювати без частого доливання.</li></ul><p>Пристрій здатний випаровувати до 370 мл води на годину, що сприяє швидкому та ефективному зволоженню повітря.</p><ul><li>Додатково, користувач може регулювати рівень вологості завдяки вбудованому гігростату, налаштовуючи комфортний мікроклімат відповідно до особистих потреб.</li><li>Зволожувач оснащений автоматичною системою вимкнення при низькому рівні води, що забезпечує безпеку експлуатації.</li></ul><p>Наявність фільтра гарантує чистоту води, що використовується для зволоження, запобігаючи утворенню накипу або мікробів.</p><ul><li>Завдяки цьому, пристрій не лише зволожує повітря, але й підтримує його чистоту.</li><li>Saturn ST-AH2119 — це чудовий вибір для створення здорової атмосфери в будь-якому приміщенні.</li></ul>]]></description_ua>
-<param name="Тип">Зволожувач повітря ультразвуковий</param>
-<param name="Колір">Білий з блакитним</param>
-<param name="Керування">Механічне</param>
-<param name="Матеріал корпусу">Пластик</param>
-<param name="Об&apos;єм резервуару для води">5 л</param>
-<param name="Площа обігріву">До 35 м²</param>
-<param name="Потужність">25 Вт</param>
-<param name="Вага">1,8 кг</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35368" available="true">
@@ -101734,27 +101592,6 @@
 <param name="Потужність">300 Вт</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
-<offer id="HT35471" available="true">
-<stock_quantity>1</stock_quantity>
-<price>705.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80186</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000174951.jpg</picture>
-<vendor>Saturn</vendor>
-<article>ST-FN8301W</article>
-<name>Вентилятор настольный Saturn ST-FN8301W (ST-FN8301W)</name>
-<name_ua>Вентилятор настільний Saturn ST-FN8301W (ST-FN8301W)</name_ua>
-<description><![CDATA[<p>Настольный вентилятор Saturn ST-FN8301W — это компактный бытовой прибор, предназначенный для локального охлаждения воздуха в небольших помещениях или на рабочем месте. Он имеет классическую лопастную конструкцию, несколько скоростей обдува и механическое управление, что позволяет легко регулировать интенсивность воздушного потока.</p><ul><li>Благодаря небольшим размерам и легкому весу вентилятор удобно размещается на столе, тумбе или полке и не занимает много места.</li><li>Модель этого бренда имеет мощность 30 Вт и диаметр лопастей 23 см, что обеспечивает достаточную циркуляцию воздуха для персонального использования.</li></ul><p>Устройство изготовлено из пластика, оснащено защитной решеткой и рассчитано на длительную работу в домашних или офисных условиях.</p>]]></description>
-<description_ua><![CDATA[<p>Настільний вентилятор Saturn ST-FN8301W — це компактний побутовий прилад, призначений для локального охолодження повітря в невеликих приміщеннях або на робочому місці. Він має класичну лопатеву конструкцію, кілька швидкостей обдуву та механічне керування, що дозволяє легко регулювати інтенсивність повітряного потоку.</p><ul><li>Завдяки невеликим розмірам і легкій вазі вентилятор зручно розміщується на столі, тумбі чи полиці та не займає багато місця.</li><li>Модель цього бренду має потужність 30 Вт і діаметр лопатей 23 см, що забезпечує достатню циркуляцію повітря для персонального використання.</li></ul><p>Пристрій виготовлений із пластику, оснащений захисною решіткою та розрахований на тривалу роботу в домашніх або офісних умовах.</p>]]></description_ua>
-<param name="Тип">Вентилятор настільний</param>
-<param name="Колір">Білий</param>
-<param name="Кількість швидкостей">2</param>
-<param name="Керування">Механічне</param>
-<param name="Тип вентилятора">Підлоговий</param>
-<param name="Потужність">30 Вт</param>
-<param name="Вага">1 кг</param>
-<param name="Гарантія">24 місяці</param>
-</offer>
 <offer id="HT35477" available="true">
 <stock_quantity>3</stock_quantity>
 <price>1999.00</price>
@@ -101780,7 +101617,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35478" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>1377.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81227</categoryId>
@@ -101892,7 +101729,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35493" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>1536.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80155</categoryId>
@@ -102234,37 +102071,6 @@
 <param name="Загальний об&apos;єм">385 л</param>
 <param name="Висота">203 см</param>
 <param name="Глибина">65.8 см</param>
-<param name="Гарантія">36 місяців</param>
-</offer>
-<offer id="HT35550" available="true">
-<stock_quantity>1</stock_quantity>
-<price>46125.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80125</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000176383.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000176384.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000176385.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000176386.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000176387.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000176388.jpg</picture>
-<vendor>Samsung</vendor>
-<article>BRB70F26C1F0UA</article>
-<name>Холодильник Samsung BRB70F26C1F0UA (BRB70F26C1F0UA)</name>
-<name_ua>Холодильник Samsung BRB70F26C1F0UA (BRB70F26C1F0UA)</name_ua>
-<description><![CDATA[<p>Больше свежих продуктов, больше места для хранения SmartThings Режим AI Energy – до 10%Уменьшайте потребление электроэнергии до 10% с помощью режима AI Energy. Если ваш средний счет за электроэнергию превышает установленную вами норму, он поможет вам сэкономить.</p><ul><li>Режим AI Energy оптимизирует скорость компрессора и цикл разморозки в зависимости от способа использования и среды.</li><li>Дольше сохраняет свежесть продуктов All-around Cooling Убедитесь, что все ваши продукты охлаждены независимо от их размещения в холодильнике.</li></ul><p>Система всестороннего охлаждения All-Around Cooling постоянно проверяет температуру и циркулирует холодный воздух.</p><ul><li>Этот режим охлаждает холодильник равномерно, поэтому каждый продукт дольше остаётся свежим.</li><li>Отличные условия для сохранения свежести мяса и рыбы Optimal Fresh +Optimal Fresh + является отдельной камерой для хранения, что идеально подходит для сохранения мяса и рыбы.</li></ul><ul><li>Она поддерживает более низкую температуру, чем в холодильнике, чтобы мясо и рыба сохраняли свою свежесть и вкус как можно дольше.</li><li>Энергоэффективность умного домохозяйства SmartThings Energy Управляйте потреблением энергии, чтобы уменьшать выбросы углекислого газа в атмосферу и экономить средства.</li></ul><p>SmartThings Energy дает советы по энергоэффективности.</p><ul><li>Функция также отслеживает энергопотребление приборов в режиме реального времени и сравнивает его с предыдущим месяцем, предупреждая вас, если ваши месячные цели энергопотребления были превышены.</li><li>Автоматический уход и диагностика проблем SmartThings Home Care Уход за холодильником стал ещё проще.</li></ul><p>SmartThings Home Care обеспечивает мониторинг и оповещения в реальном времени. Вы можете проверить состояние холодильника, включая состояние фильтра для воды.</p><ul><li>SmartThings Home Care также автоматически сообщает вам, если определенные детали требуют замены или если выявлены проблемы, и предлагает решения.</li><li>Умное приготовление.</li></ul><ul><li>Вкусная еда.</li><li>SmartThings Food Эффективнее управляйте продуктами в холодильнике, а также покупками и приготовлением пищи.</li></ul><p>SmartThings Food позволяет создавать список продуктов в вашем холодильнике и управлять их сроками годности, чтобы вы могли проверить, что у вас есть, в любое время и в любом месте.</p><ul><li>SmartThings Food также рекомендует персонализированные рецепты на основе ваших предпочтений и имеющихся ингредиентов.</li><li>Сохраняет холод для длительной свежести Metal Cooling Поддерживайте оптимальную температуру внутри холодильника, чтобы продукты оставались свежими, даже если вы часто открываете и закрываете дверцы.</li></ul><p>Металлическая охлаждающая панель, металлическая полка и плоский металлический воздуховод удерживают холод из воздуха и помогают восполнить потерю тепла. Они стильно выглядят и просты в чистке. Более длительная свежесть продуктов без намерзания льда No Frost Не тратьте время и энергию на размораживание холодильника. Технология No Frost улучшает циркуляцию воздуха для поддержания постоянной температуры, что предотвращает образование льда.</p><ul><li>Нужная температура достигается значительно быстрее, что снижает нагрузку на систему охлаждения и увеличивает ее срок службы.</li><li>Быстрая заморозка Мощная заморозка Заморозьте продукты или мгновенно получите лед.</li></ul><p>При нажатии одной кнопки Power Freeze автоматически устанавливается самая низкая температура и обеспечивается быстрый поток холодного воздуха в морозильную камеру.</p><ul><li>Эта функция идеально подходит для заморозки или укрепления замороженных продуктов, а также для быстрого приготовления льда.</li><li>Внутренняя подсветка не слепит глаз Мягкая подсветка Ваши глаза не напрягаются из-за слишком яркого света.</li></ul><p>Функция мягкой подсветки в приложении SmartThings позволяет настроить яркость внутреннего освещения.</p><ul><li>Режим затемнения включает освещение постепенно, а режим ночной подсветки регулирует яркость в зависимости от времени суток.</li><li>Еще больше места для бутылок и продуктов. Многофункциональная полка Rack &amp; Shelf. Наслаждайтесь улучшенным использованием пространства холодильника с многофункциональной полкой Rack &amp; Shelf.</li></ul><p>Продуманный дизайн с широкой выемкой позволяет хранить даже бутылки из-под шампанского, а плоская форма полок может быть использована для хранения других продуктов, например, коробок из-под пиццы или лотков для яиц.</p>]]></description>
-<description_ua><![CDATA[<p>Більше свіжих продуктів, більше місця для зберігання SmartThings Режим AI Energy – до 10%Зменшуйте споживання електроенергії до 10% за допомогою режиму AI Energy. Якщо ваш середній рахунок за електроенергію перевищує встановлену вами норму, він допоможе вам заощадити.</p><ul><li>Режим AI Energy оптимізує швидкість компресора та цикл розморожування залежно від способу використання та середовища.</li><li>Довше зберігає свіжість продуктів All-around Cooling Переконайтеся, що всі ваші продукти охолоджені незалежно від їхнього розміщення у холодильнику.</li></ul><p>Система всебічного охолодження All-Around Cooling постійно перевіряє температуру і циркулює холодне повітря.</p><ul><li>Цей режим охолоджує холодильник рівномірно, тому кожен продукт довше залишається свіжим.</li><li>Відмінні умови для збереження свіжості м'яса та риби Optimal Fresh +Optimal Fresh + є окремою камерою для зберігання, що ідеально підходить для збереження м'яса та риби.</li></ul><ul><li>Вона підтримує нижчу температуру, ніж у холодильнику, щоб м'ясо та риба зберігали свою свіжість і смак якнайдовше.</li><li>Енергоефективність розумного домогосподарства SmartThings Energy Керуйте споживанням енергії, щоб зменшувати викиди вуглецевого газу в атмосферу та заощаджувати кошти.</li></ul><p>SmartThings Energy надає поради щодо енергоефективності.</p><ul><li>Функція також відстежує енергоспоживання приладів у режимі реального часу та порівнює його з попереднім місяцем, попереджаючи вас, якщо ваші місячні цілі енергоспоживання були перевищені.</li><li>Автоматичний догляд і діагностика проблем SmartThings Home Care Догляд за холодильником став ще простішим.</li></ul><p>SmartThings Home Care забезпечує моніторинг і сповіщення в реальному часі. Ви можете перевірити стан холодильника, включно зі станом фільтра для води.</p><ul><li>SmartThings Home Care також автоматично повідомляє вас, якщо певні деталі потребують заміни або якщо виявлені проблеми, і пропонує рішення.</li><li>Розумне приготування.</li></ul><ul><li>Смачна їжа.</li><li>SmartThings Food Ефективніше керуйте продуктами в холодильнику, а також купівлею та приготуванням їжі.</li></ul><p>SmartThings Food дозволяє створювати список продуктів у вашому холодильнику та керувати їхніми термінами придатності, щоб ви могли перевірити, що у вас є будь-коли та будь-де.</p><ul><li>SmartThings Food також рекомендує персоналізовані рецепти на основі ваших уподобань і наявних інгредієнтів.</li><li>Зберігає холод для тривалої свіжості Metal Cooling Підтримуйте оптимальну температуру всередині холодильника, щоб продукти залишалися свіжими, навіть якщо ви часто відчиняєте та зачиняєте дверцята.</li></ul><p>Металева охолоджувальна панель, металева полиця та плаский металевий повітропровід утримують холод із повітря та допомагають відновити втрату тепла. Вони стильно виглядають та прості в чищенні. Триваліша свіжість продуктів без намерзання льоду No Frost Не витрачайте час і енергію на розморожування холодильника. Технологія No Frost покращує циркуляцію повітря для підтримання постійної температури, що запобігає утворенню льоду.</p><ul><li>Потрібна температура досягається набагато швидше, що зменшує навантаження на систему охолодження та збільшує її термін служби.</li><li>Швидке заморожування Потужне заморожування Заморожуйте продукти чи миттєво отримуйте лід.</li></ul><p>При натисканні однієї кнопки Power Freeze автоматично встановлюється найнижча температура та забезпечується швидкий потік холодного повітря в морозильну камеру.</p><ul><li>Ця функція ідеально підходить для заморожування або зміцнення заморожених продуктів, а також для швидкого приготування льоду.</li><li>Внутрішня підсвітка не сліпить очі М'яка підсвітка Ваші очі не напружуються через занадто яскраве світло.</li></ul><p>Функція м'якої підсвітки в застосунку SmartThings дозволяє налаштувати яскравість внутрішнього освітлення.</p><ul><li>Режим затемнення вмикає освітлення поступово, а режим нічної підсвітки регулює яскравість залежно від часу доби.</li><li>Ще більше місця для пляшок і продуктів Багатофункціональна полиця Rack &amp; Shelf Насолоджуйтесь удосконаленим використанням простору холодильника з багатофункціональною полицею Rack &amp; Shelf.</li></ul><p>Продуманий дизайн із широкою виїмкою дозволяє зберігати навіть пляшки з-під шампанського, а плоска форма полиць може бути використана для зберігання інших продуктів, наприклад, коробок з-під піци чи лотків для яєць.</p>]]></description_ua>
-<param name="Тип">Холодильник</param>
-<param name="Колір">Білий</param>
-<param name="Ширина">54 см</param>
-<param name="Керування">Електронне</param>
-<param name="Клас енергоспоживання">Е</param>
-<param name="Об&apos;єм морозильної камери">72 л</param>
-<param name="Система охолодження">NoFrost</param>
-<param name="Тип компресора">Інверторний</param>
-<param name="Автономне збереження холоду">10 год</param>
-<param name="Загальний об&apos;єм">275 л</param>
-<param name="Висота">177,5 см</param>
-<param name="Глибина">55 см</param>
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT35551" available="true">
@@ -102860,7 +102666,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35605" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>1853.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80155</categoryId>
@@ -103145,7 +102951,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35654" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>4255.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81089</categoryId>
@@ -103712,7 +103518,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35724" available="true">
-<stock_quantity>10</stock_quantity>
+<stock_quantity>9</stock_quantity>
 <price>417.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80148</categoryId>
@@ -104580,6 +104386,32 @@
 <param name="Вага">5.8 кг</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
+<offer id="HT35789" available="true">
+<stock_quantity>2</stock_quantity>
+<price>4957.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>80125</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000179541.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000179542.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000179543.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000179544.jpg</picture>
+<vendor>CASTLE</vendor>
+<article>CR-50B</article>
+<name>Холодильник CASTLE CR-50B черный (CR-50B)</name>
+<name_ua>Холодильник CASTLE CR-50B чорний (CR-50B)</name_ua>
+<description><![CDATA[<p>Однокамерный холодильник CASTLE CR-50BХолодильник CASTLE CR-50B – компактная однокамерная модель объемом 46 литров, предназначенная для хранения продуктов и напитков в условиях ограниченного пространства. Благодаря лаконичному дизайну и черному цвету корпус гармонично вписывается в интерьер квартиры, офиса, гостиничного номера, дачи или рабочего кабинета.</p><ul><li>Устройство отличается экономичным энергопотреблением и простым механическим управлением.</li><li>Продукт имеет следующие особенности: Компактные размеры для удобного размещения в небольших помещениях.</li><li>Экономичный класс энергопотребления A+.</li><li>Перевешиваемая дверь для выбора удобной стороны открывания.</li><li>Скрытая ручка для современного вида.</li><li>Регулируемые ножки для устойчивой установки.</li><li>Низкий уровень шума для комфортной эксплуатации.</li><li>Стеклянная полка внутри камеры.</li><li>Дверные полки для хранения бутылок и упаковок разного размера.</li><li>Применение: Холодильник предназначен для охлаждения и хранения продуктов питания, напитков, фруктов и других продуктов.</li></ul><ul><li>Подходит для использования в квартирах, офисах, гостиницах, общежитиях, на дачах и в других помещениях, где требуется компактное холодильное оборудование.</li><li>Характеристики: Тип: однокамерный холодильник.</li><li>Общий объем: 46 л.</li><li>Климатический класс: N, ST.</li><li>Потребление электроэнергии: 0,29 кВт·ч/24 ч.</li><li>Потребление электроэнергии: 106 кВт·ч/год.</li><li>Уровень шума: 39 дБ.</li><li>Тип управления: механическое.</li><li>Размораживание: ручное.</li><li>Хладагент: R600a (13 г).</li><li>Внутреннее освещение: отсутствует.</li><li>Количество основных полок: 1 стеклянная.</li><li>Количество дверных полок: 2 пластиковые.</li><li>Контейнер для овощей и фруктов: отсутствует.</li><li>Перевешиваемая дверь: есть.</li><li>Регулируемые ножки: есть.</li><li>Тип ручки: скрытая.</li><li>Вес нетто: 14 кг.</li><li>Вес брутто: 16 кг.</li><li>Габариты (Ш×Г×В): 453×455×503 мм.</li><li>Цвет: черный.</li></ul>]]></description>
+<description_ua><![CDATA[<p>Однокамерний холодильник CASTLE CR-50BХолодильник CASTLE CR-50B – компактна однокамерна модель об'ємом 46 літрів, призначена для зберігання продуктів та напоїв в умовах обмеженого простору. Завдяки лаконічному дизайну та чорному кольору корпус гармонійно вписується в інтер'єр квартири, офісу, готельного номера, дачі чи робочого кабінету.</p><ul><li>Пристрій відрізняється економічним енергоспоживанням та простим механічним управлінням.</li><li>Продукт має такі особливості: Компактні розміри для зручного розміщення у невеликих приміщеннях.</li><li>Економічний клас енергоспоживання A+.</li><li>Двері, що перенавішуються, для вибору зручної сторони відкривання.</li><li>Прихована ручка для сучасного вигляду.</li><li>Регульовані ніжки для стійкого встановлення.</li><li>Низький рівень шуму для комфортної експлуатації.</li><li>Скляна полиця всередині камери.</li><li>Дверні полиці для зберігання пляшок та упаковок різного розміру.</li><li>Застосування: Холодильник призначений для охолодження та зберігання продуктів харчування, напоїв, фруктів та інших продуктів.</li></ul><ul><li>Підходить для використання в квартирах, офісах, готелях, гуртожитках, на дачах та інших приміщеннях, де потрібне компактне холодильне обладнання.</li><li>Характеристики: Тип: однокамерний холодильник.</li><li>Загальний об'єм: 46 л.</li><li>Кліматичний клас: N, ST.</li><li>Споживання електроенергії: 0,29 кВт·год/24 год.</li><li>Споживання електроенергії: 106 кВт·год/рік.</li><li>Рівень шуму: 39 дБ.</li><li>Тип керування: механічне.</li><li>Розморожування: ручне.</li><li>Холодоагент: R600a (13 г).</li><li>Внутрішнє висвітлення: відсутнє.</li><li>Кількість основних полиць: 1 скляна.</li><li>Кількість дверних полиць: 2 пластикові.</li><li>Контейнер для овочів та фруктів: відсутній.</li><li>Двері, що перенавішують: є.</li><li>Регульовані ніжки: є.</li><li>Тип ручки: прихована.</li><li>Вага нетто: 14 кг.</li><li>Вага брутто: 16 кг.</li><li>Габарити (Ш×Г×В): 453×455×503 мм.</li><li>Колір: чорний.</li></ul>]]></description_ua>
+<param name="Тип">Холодильник</param>
+<param name="Колір">Чорний</param>
+<param name="Ширина">45,4 см</param>
+<param name="Керування">Механічне</param>
+<param name="Система охолодження">Крапельна</param>
+<param name="Тип компресора">Звичайний</param>
+<param name="Загальний об&apos;єм">46 л</param>
+<param name="Висота">53 см</param>
+<param name="Глибина">45,5 см</param>
+<param name="Гарантія">24 місяці</param>
+</offer>
 <offer id="HT35790" available="true">
 <stock_quantity>1</stock_quantity>
 <price>4657.00</price>
@@ -105368,7 +105200,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35865" available="true">
-<stock_quantity>1</stock_quantity>
+<stock_quantity>11</stock_quantity>
 <price>10200.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80225</categoryId>
@@ -106943,7 +106775,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT36046" available="true">
-<stock_quantity>36</stock_quantity>
+<stock_quantity>35</stock_quantity>
 <price>1291.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4634449</categoryId>
@@ -106988,30 +106820,6 @@
 <param name="Кількість конфорок">1</param>
 <param name="Матеріал решіток">Емальована сталь</param>
 <param name="Глибина">30 см</param>
-<param name="Гарантія">12 місяців</param>
-</offer>
-<offer id="HT36048" available="true">
-<stock_quantity>1</stock_quantity>
-<price>914.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80163</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000184892.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000184893.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000184894.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000184895.jpg</picture>
-<vendor>FIRST</vendor>
-<article>FA-5114-BL</article>
-<name>Измельчитель FIRST Austria FA-5114-BL (FA-5114-BL)</name>
-<name_ua>Подрібнювач FIRST Austria FA-5114-BL (FA-5114-BL)</name_ua>
-<description><![CDATA[<p>Электрический универсальный измельчитель – мощный помощник, который измельчает, режет, перемешивает и делает пюре из продуктов. Блендер подходит для приготовления и запекания разных блюд, нарезки зелени для салата, измельчения орехов и превращения фруктов в полезные смузи. Благодаря мощности 400 Вт и четырем ножам из нержавеющей стали все ингредиенты точно нарезаются и собираются в стеклянный контейнер объемом 0,5 л. Современный дизайн и удобный размер делают этот мощный кухонный комбайн незаменимым на каждой кухне.</p>]]></description>
-<description_ua><![CDATA[<p>Електричний універсальний подрібнювач – потужний помічник, який подрібнює, ріже, перемішує та робить пюре із продуктів. Блендер підходить для приготування та запікання різних страв, нарізки зелені для салату, подрібнення горіхів та перетворення фруктів на корисні смузі. Завдяки потужності 400 Вт та чотирьом ножам з нержавіючої сталі всі інгредієнти точно нарізаються та збираються у скляний контейнер об'ємом 0,5 л. Сучасний дизайн та зручний розмір роблять цей потужний кухонний комбайн незамінним на кожній кухні.</p>]]></description_ua>
-<param name="Тип">Подрібнювач</param>
-<param name="Колір">Бірюзовий</param>
-<param name="Керування">Механічне</param>
-<param name="Матеріал корпусу">Пластик</param>
-<param name="Тип ножа">Двосторонній</param>
-<param name="Ємність чаші">500 мл</param>
-<param name="Потужність">400 Вт</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT36050" available="true">
@@ -107064,34 +106872,8 @@
 <param name="Потужність">1500 Вт</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
-<offer id="HT36053" available="true">
-<stock_quantity>1</stock_quantity>
-<price>2654.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80180</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000184251.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000184252.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000184253.jpg</picture>
-<vendor>Rotex</vendor>
-<article>RSM422-B</article>
-<name>Бутербродница Rotex RSM422-B 4in1 XL (RSM422-B)</name>
-<name_ua>Бутербродниця Rotex RSM422-B 4in1 XL (RSM422-B)</name_ua>
-<description><![CDATA[<p>Мощность 1400 W. Мультимейкер 4 в 1. Размер XL пластин: 25.4X21.5 см. Съемные пластины для гриля, вафель, орешков и пончиков. Антипригарное покрытие пластин. Теплоизоляция корпуса. Индикатор работы. Материал: пластик. Цвет черный.</p>]]></description>
-<description_ua><![CDATA[<p>Потужність 1400 W. Мультимейкер 4 в 1. Розмір XL пластин: 25.4X21.5 см. Знімні пластини для гриля, вафель, горішок та пончиків. Антипригарне покриття пластин. Теплоізоляція корпусу. Індикатор роботи. Матеріал: пластик. Колір чорний.</p>]]></description_ua>
-<param name="Тип">Бутербродниця</param>
-<param name="Колір">Чорний</param>
-<param name="Покриття пластин">Антипригарне</param>
-<param name="Тип пристрою">Мультимейкер</param>
-<param name="Регулятор температури">Так</param>
-<param name="Кількість відділень">2</param>
-<param name="Керування">Механічне</param>
-<param name="Тип гриля">Електричний</param>
-<param name="Матеріал корпусу">Пластик</param>
-<param name="Потужність">1400 Вт</param>
-<param name="Гарантія">24 місяці</param>
-</offer>
 <offer id="HT36055" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>384.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80148</categoryId>
@@ -108115,39 +107897,6 @@
 <param name="Глибина">56,4 см</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
-<offer id="HT36158" available="true">
-<stock_quantity>1</stock_quantity>
-<price>12500.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80162</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000187421.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000187422.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000187423.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000187424.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000187425.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000187426.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000187427.jpg</picture>
-<vendor>Samsung</vendor>
-<article>MG22M8074AT/UA</article>
-<name>Микроволновая печь Samsung MG22M8074AT/UA (MG22M8074AT/UA)</name>
-<name_ua>Мікрохвильова піч Samsung MG22M8074AT/UA (MG22M8074AT/UA)</name_ua>
-<description><![CDATA[<p>Совершенный стиль. Лучшие блюда Встраиваемая микроволновая печь SAMSUNG идеально сочетает стиль, современные технологии и абсолютную эргономику. Воплощайте любые рецепты легко и наслаждайтесь безупречным вкусом блюд, которые будут приготовлены без лишних хлопот. Мясные закуски, ароматная выпечка и десерты - теперь вы сможете удивлять родных разнообразным меню каждый день. А благодаря функции удаления запахов и особому керамическому покрытию эта микроволновая печь упростит уход, чтобы вы не тратили время на утомительную очистку. И все это с экономичной работой, которая снизит расход электричества в режиме ожидания.</p><ul><li>SAMSUNG - воплощение стиля и лучших технологий.</li><li>Идеальная структура, вкус и аромат в каждой порции Доверьте приготовление технологически совершенной микроволновой печи SAMSUNG.</li></ul><p>Оборудованная функцией гриля, она знает секрет идеально нежной текстуры блюд внутри и румяной корочки снаружи.</p><ul><li>Увеличивая время тепловой обработки всего на 30 секунд, она сделает каждую порцию невероятно аппетитной.</li><li>Функция автоматического подогрева Наслаждайтесь отличным вкусом только что приготовленных блюд, даже если гости немного задерживаются.</li></ul><p>Готовьте пиццу, куриные крылышки и пирог, не беспокоясь, что они остынут до прихода друзей.</p><ul><li>Благодаря функции подогрева микроволновая печь будет поддерживать оптимальную температуру каждого кулинарного шедевра, чтобы вы наслаждались отличным вкусом без лишних ожиданий.</li><li>Быстрое размораживание заготовок Больше не нужно тратить время на длительное размораживание продуктов.</li></ul><p>Микроволновая печь ускорит этот процесс и сохранит натуральный вкус, структуру каждой заготовки.</p><ul><li>Приступайте к приготовлению без ожиданий и используйте исключительно свежие заготовки мяса, рыбы и овощей, получая наслаждение от идеального вкуса каждого блюда.</li><li>Простой уход благодаря покрытию CERAMIC INSIDEСозданная для службы годами, микроволновая печь SAMSUNG сохранит свой отличный внешний вид при частой эксплуатации.</li></ul><p>Гладкое керамическое покрытие камеры CERAMIC INSIDE поможет избежать коррозии и повреждений.</p><ul><li>При этом вы сможете легко очистить его от остатков еды и жира после приготовления, поддерживая исключительную гигиену.</li><li>Экономный расход энергии Отвечая требованиям экологичности, SAMSUNG будет разумно потреблять энергоресурсы.</li></ul><p>В режиме ECO Mode микроволновая печь снизит расход энергии в режиме ожидания, обеспечивая максимальную экологичность работы.</p>]]></description>
-<description_ua><![CDATA[<p>Досконалий стиль. Кращі страви Вбудована мікрохвильова піч SAMSUNG ідеально поєднує стиль, сучасні технології і абсолютну ергономіку. Втілюйте будь рецепти легко та насолоджуйтеся бездоганним смаком страв, які будуть приготовлені без зайвого клопоту. М'ясні закуски, ароматна випічка і десерти - тепер ви зможете дивувати рідних різноманітним меню щодня. А завдяки функції видалення запахів та особливому керамічному покриттю, ця мікрохвильова піч спростить догляд, щоб ви не витрачали час на стомлюючу очистку. І все це з економічною роботою, яка знизить витрату електрики в режимі очікування.</p><ul><li>SAMSUNG - втілення стилю і кращих технологій.</li><li>Ідеальна структура, смак та аромат у кожній порції Довірте приготування технологічно досконалій мікрохвильовій печі SAMSUNG.</li></ul><p>Обладнана функцією гриля, вона знає секрет ідеально ніжної текстури страв всередині та рум'яної скоринки зовні.</p><ul><li>Збільшуючи час теплової обробки всього на 30 секунд, вона зробить кожну порцію неймовірно апетитною.</li><li>Функція автоматичного підігріву Насолоджуйтесь чудовим смаком щойно приготованих страв, навіть якщо гості трохи затримуються.</li></ul><p>Готуйте піцу, курячі крильця і пиріг, не турбуючись, що вони охолонуть до приходу друзів.</p><ul><li>Завдяки функції підігріву мікрохвильова піч буде підтримувати оптимальну температуру кожного кулінарного шедевру, щоб ви насолоджувалися чудовим смаком без зайвих очікувань.</li><li>Швидке розморожування заготовок Більше не потрібно витрачати час на тривале розморожування продуктів.</li></ul><p>Мікрохвильова піч прискорить цей процес і збереже натуральний смак, структуру кожної заготовки.</p><ul><li>Приступайте до приготування без очікувань та використовуйте виключно свіжі заготовки м'яса, риби та овочів, отримуючи насолоду від ідеального смаку кожної страви.</li><li>Простий догляд завдяки покриттю CERAMIC INSIDEСтворена для служби роками, мікрохвильова піч SAMSUNG збереже свій чудовий зовнішній вигляд при частій експлуатації.</li></ul><p>Гладке керамічне покриття камери CERAMIC INSIDE допоможе уникнути корозії і пошкоджень.</p><ul><li>При цьому ви зможете легко очистити його від залишків їжі та жиру після приготування, підтримуючи виняткову гігієну.</li><li>Економна витрата енергії Відповідаючи вимогам екологічності, SAMSUNG буде розумно споживати енергоресурси.</li></ul><p>У режимі ECO Mode мікрохвильова піч знизить витрату енергії в режимі очікування, забезпечуючи максимальну екологічність роботи.</p>]]></description_ua>
-<param name="Тип">Мікрохвильова піч</param>
-<param name="Колір">Нержавіюча сталь</param>
-<param name="Об`єм">22 л</param>
-<param name="Ширина">59.5 см</param>
-<param name="Керування">Сенсорне</param>
-<param name="Гриль">Так</param>
-<param name="Кількість рівнів">5</param>
-<param name="Тип НВЧ">Вбудована</param>
-<param name="Внутрішнє покриття">біо-керамічна емаль</param>
-<param name="Діаметр поворотного столу">25см</param>
-<param name="Вага">15,5 кг</param>
-<param name="Висота">38 см</param>
-<param name="Глибина">32 см</param>
-<param name="Гарантія">36 місяців</param>
-</offer>
 <offer id="HT36159" available="true">
 <stock_quantity>7</stock_quantity>
 <price>3898.00</price>
@@ -108695,7 +108444,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT36212" available="true">
-<stock_quantity>1</stock_quantity>
+<stock_quantity>16</stock_quantity>
 <price>17488.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80125</categoryId>
@@ -108721,7 +108470,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT36213" available="true">
-<stock_quantity>1</stock_quantity>
+<stock_quantity>11</stock_quantity>
 <price>17844.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80125</categoryId>
@@ -109538,7 +109287,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT36307" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>52057.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80125</categoryId>
@@ -109566,7 +109315,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT36310" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>1847.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80155</categoryId>
@@ -111860,7 +111609,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT36430" available="true">
-<stock_quantity>7</stock_quantity>
+<stock_quantity>6</stock_quantity>
 <price>24038.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -113662,45 +113411,6 @@
 <param name="Вага">4 кг</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
-<offer id="HT36533" available="true">
-<stock_quantity>2</stock_quantity>
-<price>12988.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80037</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000187231.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000187232.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000187233.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000187234.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000187235.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000187236.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000187237.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000187238.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000187239.jpg</picture>
-<vendor>TCL</vendor>
-<article>32S5L</article>
-<name>Телевизор TCL 32S5L (32S5L)</name>
-<name_ua>Телевізор TCL 32S5L (32S5L)</name_ua>
-<description><![CDATA[<p>Новаторская технология квантовых точек TCL остаётся на переднем крае инноваций, инвестируя значительные средства в технологию QLED, имея в общей сложности 2485 патентов.</p><ul><li>Имея команду из почти 100 экспертов и международную лабораторию квантовых точек, TCL постоянно расширяет границы технологии отображения.</li><li>В 2 раза больше пикселей, больше деталей Экран Full HD (1920 x 1080 пикселей) предлагает в 2 раза больше пикселей, чем разрешение HD, что приводит к более четкому изображению и улучшенной читаемости даже мельчайших деталей.</li><li>Более четкое изображение с HDR 10Этот телевизор поддерживает контент HDR10, интеллектуально анализируя изображение в различных сценах и динамически регулируя сигнал для повышения контрастности.</li></ul><ul><li>Даже контент, не являющийся HDR, получает улучшенное качество.</li><li>Захватывающий Dolby Audio Наслаждайтесь реалистичным, улучшенным звуком с Dolby Audio.</li></ul><p>Разработан, чтобы перенести вас в самое сердце событий с кристальной четкостью, более четкими диалогами и насыщенными деталями.</p><ul><li>От игры до вашего любимого сериала, развлечения ещё никогда не звучали так хорошо.</li><li>Тонкая металлическая рамка, безрамочное совершенство S5L может похвастаться металлическим безрамочным дизайном, который сочетает элегантность с захватывающим просмотром.</li></ul><p>Тонкая рамка придаёт нотку изысканности. Почувствуйте элегантность и инновации с S5L.</p>]]></description>
-<description_ua><![CDATA[<p>Новаторська технологія квантових точок TCL залишається на передовій інновацій, інвестуючи значні кошти в технологію QLED, маючи загалом 2485 патентів.</p><ul><li>Маючи команду з майже 100 експертів та міжнародну лабораторію квантових точок, TCL постійно розширює межі технології відображення.</li><li>У 2 рази більше пікселів, більше деталей Екран Full HD (1920 x 1080 пікселів) пропонує в 2 рази більше пікселів, ніж роздільна здатність HD, що призводить до чіткішого зображення та покращеної читабельності навіть найдрібніших деталей.</li><li>Чіткіше зображення з HDR 10Цей телевізор підтримує контент HDR10, інтелектуально аналізуючи зображення в різних сценах та динамічно регулюючи сигнал для підвищення контрастності.</li></ul><ul><li>Навіть контент, що не є HDR, отримує покращену якість.</li><li>Захопливий Dolby Audio Насолоджуйтесь реалістичним, покращеним звуком із Dolby Audio.</li></ul><p>Розроблений, щоб перенести вас у саме серце подій з кришталевою чіткістю, чіткішими діалогами та насиченими деталями.</p><ul><li>Від гри до вашого улюбленого серіалу, розваги ще ніколи не звучали так добре.</li><li>Тонка металева рамка, безрамкова досконалість S5L може похвалитися металевим безрамковим дизайном, який поєднує елегантність із захопливим переглядом.</li></ul><p>Тонка рамка додає нотку вишуканості. Відчуйте елегантність та інновації з S5L.</p>]]></description_ua>
-<param name="Тип">Телевізор</param>
-<param name="Колір">Чорний</param>
-<param name="Bluetooth">Так</param>
-<param name="Wi-Fi">Так</param>
-<param name="Операційна система">Android TV</param>
-<param name="Роздільна здатність відео">Full HD (1920х1080)</param>
-<param name="DVB-C">Так</param>
-<param name="DVB-S2">Так</param>
-<param name="DVB-T2">Так</param>
-<param name="SmartTV">Так</param>
-<param name="Потужність динаміків">16 Вт</param>
-<param name="Аналоговий">Так</param>
-<param name="Частота розгортки екрана">60 Гц</param>
-<param name="Вбудована пам&apos;ять">2 Гб</param>
-<param name="Діагональ екрана">32&quot;</param>
-<param name="Вага">4,5 кг</param>
-<param name="Розмір">422 х 715 х 75 мм</param>
-<param name="Гарантія">24 місяці</param>
-</offer>
 <offer id="HT4817" available="true">
 <stock_quantity>2</stock_quantity>
 <price>821.00</price>
@@ -114080,7 +113790,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT6890" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>1939.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>112986</categoryId>
