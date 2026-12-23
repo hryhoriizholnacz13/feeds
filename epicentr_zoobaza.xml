@@ -103634,9 +103634,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_k_t">компл.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT31420" available="true">
+<offer id="HT31420" available="false">
 <price>8862.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="79">Морозильні камери та скрині</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000012857_interlux-ilf-0060sf-004.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000012857_interlux-ilf-0060sf-003.jpg</picture>
@@ -103804,9 +103804,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT31546" available="true">
+<offer id="HT31546" available="false">
 <price>1740.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="2791">Відпарювачі</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/4297e5f5de1c7cd9.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/fd2eb06ee5b2e26a.jpg</picture>
@@ -103834,9 +103834,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT31547" available="true">
+<offer id="HT31547" available="false">
 <price>1506.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="2791">Відпарювачі</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/6074e2ee37f8b7d6.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/9541c33f747e61f3.jpg</picture>
@@ -119212,9 +119212,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT35789" available="false">
+<offer id="HT35789" available="true">
 <price>5452.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="78">Холодильники</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000179541.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000179542.jpg</picture>
@@ -121013,9 +121013,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT36048" available="true">
+<offer id="HT36048" available="false">
 <price>880.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="117">Кухонні комбайни</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000184892.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000184893.jpg</picture>
@@ -121075,9 +121075,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT36053" available="true">
+<offer id="HT36053" available="false">
 <price>2689.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="2559">Бутербродниці</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000184253.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000184251.jpg</picture>
