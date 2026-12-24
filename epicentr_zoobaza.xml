@@ -14850,6 +14850,7 @@
 <param paramcode="11357" name="Розмір" valuecode="58f875b9e149880d5fc48a426749888b">для усіх порід</param>
 <param paramcode="11322" name="Клас" valuecode="72657116936fe6b1920d6d7623f6d896">холістік</param>
 <param paramcode="11324" name="Вік" valuecode="a8de94c00bfed5f6cad310daced5abed">для всіх</param>
+<param paramcode="11361" name="Призначення корму" valuecode="64616fdf65ff179097333a21e6bf66bd">основне годування</param>
 <param paramcode="width" name="Ширина"><![CDATA[170]]></param>
 <param paramcode="height" name="Висота"><![CDATA[98]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[120]]></param>
@@ -14876,6 +14877,7 @@
 <param paramcode="11324" name="Вік" valuecode="a8de94c00bfed5f6cad310daced5abed">для всіх</param>
 <param paramcode="11357" name="Розмір" valuecode="58f875b9e149880d5fc48a426749888b">для усіх порід</param>
 <param paramcode="11322" name="Клас" valuecode="72657116936fe6b1920d6d7623f6d896">холістік</param>
+<param paramcode="11361" name="Призначення корму" valuecode="64616fdf65ff179097333a21e6bf66bd">основне годування</param>
 <param paramcode="width" name="Ширина"><![CDATA[170]]></param>
 <param paramcode="height" name="Висота"><![CDATA[98]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[120]]></param>
@@ -15305,6 +15307,7 @@
 <param paramcode="2305" name="Вид упаковки" valuecode="069372634d6bfc9211bca259e3daf01b">пауч</param>
 <param paramcode="11357" name="Розмір" valuecode="58f875b9e149880d5fc48a426749888b">для усіх порід</param>
 <param paramcode="11322" name="Клас" valuecode="ea046dbc8d58499c0124e91a598d7b82">преміум</param>
+<param paramcode="11361" name="Призначення корму" valuecode="64616fdf65ff179097333a21e6bf66bd">основне годування</param>
 <param paramcode="width" name="Ширина"><![CDATA[170]]></param>
 <param paramcode="height" name="Висота"><![CDATA[98]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[120]]></param>
@@ -15661,6 +15664,8 @@
 <param paramcode="11322" name="Клас" valuecode="7e660bbb7cfc61c1cbf5691e7632f19e">суперпреміум</param>
 <param paramcode="11357" name="Розмір" valuecode="cd016a229dc1ba3a2f97cc2400d00f8e">для малих порід</param>
 <param paramcode="6777" name="Порода" valuecode="88c189b6b3df67524ca0209887a55656">усі породи</param>
+<param paramcode="11323" name="Тип" valuecode="fa1442ff48f1626772e88ab8d5affb92">сухий корм</param>
+<param paramcode="2305" name="Вид упаковки" valuecode="f0727564a8d022455c2e47fc3bb3f118">пачка</param>
 <param paramcode="width" name="Ширина"><![CDATA[240]]></param>
 <param paramcode="height" name="Висота"><![CDATA[98]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[170]]></param>
@@ -16110,6 +16115,8 @@
 <param paramcode="11357" name="Розмір" valuecode="cd016a229dc1ba3a2f97cc2400d00f8e">для малих порід</param>
 <param paramcode="6777" name="Порода" valuecode="88c189b6b3df67524ca0209887a55656">усі породи</param>
 <param paramcode="11322" name="Клас" valuecode="ea046dbc8d58499c0124e91a598d7b82">преміум</param>
+<param paramcode="11323" name="Тип" valuecode="fa1442ff48f1626772e88ab8d5affb92">сухий корм</param>
+<param paramcode="2305" name="Вид упаковки" valuecode="f0727564a8d022455c2e47fc3bb3f118">пачка</param>
 <param paramcode="width" name="Ширина"><![CDATA[240]]></param>
 <param paramcode="height" name="Висота"><![CDATA[208]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[240]]></param>
@@ -16190,6 +16197,8 @@
 <param paramcode="6777" name="Порода" valuecode="88c189b6b3df67524ca0209887a55656">усі породи</param>
 <param paramcode="11357" name="Розмір" valuecode="58f875b9e149880d5fc48a426749888b">для усіх порід</param>
 <param paramcode="11322" name="Клас" valuecode="ea046dbc8d58499c0124e91a598d7b82">преміум</param>
+<param paramcode="11323" name="Тип" valuecode="fa1442ff48f1626772e88ab8d5affb92">сухий корм</param>
+<param paramcode="2305" name="Вид упаковки" valuecode="f0727564a8d022455c2e47fc3bb3f118">пачка</param>
 <param paramcode="width" name="Ширина"><![CDATA[240]]></param>
 <param paramcode="height" name="Висота"><![CDATA[208]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[240]]></param>
@@ -16440,6 +16449,8 @@
 <param paramcode="11322" name="Клас" valuecode="ea046dbc8d58499c0124e91a598d7b82">преміум</param>
 <param paramcode="6777" name="Порода" valuecode="88c189b6b3df67524ca0209887a55656">усі породи</param>
 <param paramcode="11357" name="Розмір" valuecode="58f875b9e149880d5fc48a426749888b">для усіх порід</param>
+<param paramcode="11323" name="Тип" valuecode="fa1442ff48f1626772e88ab8d5affb92">сухий корм</param>
+<param paramcode="2305" name="Вид упаковки" valuecode="f0727564a8d022455c2e47fc3bb3f118">пачка</param>
 <param paramcode="width" name="Ширина"><![CDATA[240]]></param>
 <param paramcode="height" name="Висота"><![CDATA[208]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[240]]></param>
@@ -16495,6 +16506,8 @@
 <param paramcode="11322" name="Клас" valuecode="ea046dbc8d58499c0124e91a598d7b82">преміум</param>
 <param paramcode="6777" name="Порода" valuecode="88c189b6b3df67524ca0209887a55656">усі породи</param>
 <param paramcode="11357" name="Розмір" valuecode="58f875b9e149880d5fc48a426749888b">для усіх порід</param>
+<param paramcode="11323" name="Тип" valuecode="fa1442ff48f1626772e88ab8d5affb92">сухий корм</param>
+<param paramcode="2305" name="Вид упаковки" valuecode="f0727564a8d022455c2e47fc3bb3f118">пачка</param>
 <param paramcode="width" name="Ширина"><![CDATA[240]]></param>
 <param paramcode="height" name="Висота"><![CDATA[208]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[240]]></param>
@@ -22509,6 +22522,7 @@
 <param paramcode="5117" name="Сезон" valuecode="ecc5aee1c13bf91c6bc37c77a8ed8065,3f12f16d16a12b55d7d076fb6a685e33">осінь,зима</param>
 <param paramcode="51" name="Вид" valuecode="59474de51063a">комбінезон</param>
 <param paramcode="12097" name="Базовий колір" valuecode="0820c9c4601c3f21afd927638b26c101,7474159555fd1f85a1773df29241afbb">помаранчевий,синій</param>
+<param paramcode="78" name="Колір виробника" valuecode="lcjfhn4e,roiaf3xb">помаранчевий,синій</param>
 <param paramcode="width" name="Ширина"><![CDATA[340]]></param>
 <param paramcode="height" name="Висота"><![CDATA[98]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[240]]></param>
@@ -22533,6 +22547,7 @@
 <param paramcode="5117" name="Сезон" valuecode="ecc5aee1c13bf91c6bc37c77a8ed8065,3f12f16d16a12b55d7d076fb6a685e33">осінь,зима</param>
 <param paramcode="51" name="Вид" valuecode="59474de51063a">комбінезон</param>
 <param paramcode="12097" name="Базовий колір" valuecode="0820c9c4601c3f21afd927638b26c101,7474159555fd1f85a1773df29241afbb">помаранчевий,синій</param>
+<param paramcode="78" name="Колір виробника" valuecode="lcjfhn4e,roiaf3xb">помаранчевий,синій</param>
 <param paramcode="width" name="Ширина"><![CDATA[340]]></param>
 <param paramcode="height" name="Висота"><![CDATA[98]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[240]]></param>
@@ -22557,6 +22572,7 @@
 <param paramcode="5117" name="Сезон" valuecode="ecc5aee1c13bf91c6bc37c77a8ed8065,3f12f16d16a12b55d7d076fb6a685e33">осінь,зима</param>
 <param paramcode="51" name="Вид" valuecode="59474de51063a">комбінезон</param>
 <param paramcode="12097" name="Базовий колір" valuecode="0820c9c4601c3f21afd927638b26c101,7474159555fd1f85a1773df29241afbb">помаранчевий,синій</param>
+<param paramcode="78" name="Колір виробника" valuecode="lcjfhn4e,roiaf3xb">помаранчевий,синій</param>
 <param paramcode="width" name="Ширина"><![CDATA[340]]></param>
 <param paramcode="height" name="Висота"><![CDATA[98]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[240]]></param>
@@ -22581,6 +22597,7 @@
 <param paramcode="5117" name="Сезон" valuecode="ecc5aee1c13bf91c6bc37c77a8ed8065,3f12f16d16a12b55d7d076fb6a685e33">осінь,зима</param>
 <param paramcode="51" name="Вид" valuecode="59474de51063a">комбінезон</param>
 <param paramcode="12097" name="Базовий колір" valuecode="0820c9c4601c3f21afd927638b26c101,7474159555fd1f85a1773df29241afbb">помаранчевий,синій</param>
+<param paramcode="78" name="Колір виробника" valuecode="lcjfhn4e,roiaf3xb">помаранчевий,синій</param>
 <param paramcode="width" name="Ширина"><![CDATA[340]]></param>
 <param paramcode="height" name="Висота"><![CDATA[98]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[240]]></param>
@@ -22605,6 +22622,7 @@
 <param paramcode="5117" name="Сезон" valuecode="ecc5aee1c13bf91c6bc37c77a8ed8065,3f12f16d16a12b55d7d076fb6a685e33">осінь,зима</param>
 <param paramcode="51" name="Вид" valuecode="59474de51063a">комбінезон</param>
 <param paramcode="12097" name="Базовий колір" valuecode="5e9692ab552d40c07b097adea08524ac">різнокольоровий</param>
+<param paramcode="78" name="Колір виробника" valuecode="lcjfhn4e,roiaf3xb">помаранчевий,синій</param>
 <param paramcode="width" name="Ширина"><![CDATA[340]]></param>
 <param paramcode="height" name="Висота"><![CDATA[98]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[240]]></param>
@@ -22629,6 +22647,7 @@
 <param paramcode="5117" name="Сезон" valuecode="ecc5aee1c13bf91c6bc37c77a8ed8065,3f12f16d16a12b55d7d076fb6a685e33">осінь,зима</param>
 <param paramcode="51" name="Вид" valuecode="59474de51063a">комбінезон</param>
 <param paramcode="12097" name="Базовий колір" valuecode="0820c9c4601c3f21afd927638b26c101,7474159555fd1f85a1773df29241afbb">помаранчевий,синій</param>
+<param paramcode="78" name="Колір виробника" valuecode="lcjfhn4e,roiaf3xb">помаранчевий,синій</param>
 <param paramcode="width" name="Ширина"><![CDATA[340]]></param>
 <param paramcode="height" name="Висота"><![CDATA[98]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[240]]></param>
@@ -22653,6 +22672,7 @@
 <param paramcode="5117" name="Сезон" valuecode="ecc5aee1c13bf91c6bc37c77a8ed8065,3f12f16d16a12b55d7d076fb6a685e33">осінь,зима</param>
 <param paramcode="51" name="Вид" valuecode="59474de51063a">комбінезон</param>
 <param paramcode="12097" name="Базовий колір" valuecode="0820c9c4601c3f21afd927638b26c101,7474159555fd1f85a1773df29241afbb">помаранчевий,синій</param>
+<param paramcode="78" name="Колір виробника" valuecode="lcjfhn4e,roiaf3xb">помаранчевий,синій</param>
 <param paramcode="width" name="Ширина"><![CDATA[340]]></param>
 <param paramcode="height" name="Висота"><![CDATA[98]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[240]]></param>
@@ -37075,6 +37095,7 @@
 <param paramcode="5117" name="Сезон" valuecode="bdbbe8c30d26f0313b747b35d3aade8d,ecc5aee1c13bf91c6bc37c77a8ed8065">весна,осінь</param>
 <param paramcode="51" name="Вид" valuecode="t0zwbhprb9grx5ss">дощовик</param>
 <param paramcode="78" name="Колір виробника" valuecode="83e3da303353aa63cc507021cc975b39">червоно-сірий</param>
+<param paramcode="12097" name="Базовий колір" valuecode="c0ac579117df213cfe2a942ace8f1eca,59474de51f852">червоний,сірий</param>
 <param paramcode="width" name="Ширина"><![CDATA[340]]></param>
 <param paramcode="height" name="Висота"><![CDATA[98]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[240]]></param>
@@ -37306,6 +37327,7 @@
 <param paramcode="5117" name="Сезон" valuecode="bdbbe8c30d26f0313b747b35d3aade8d,ecc5aee1c13bf91c6bc37c77a8ed8065">весна,осінь</param>
 <param paramcode="51" name="Вид" valuecode="t0zwbhprb9grx5ss">дощовик</param>
 <param paramcode="78" name="Колір виробника" valuecode="83e3da303353aa63cc507021cc975b39">червоно-сірий</param>
+<param paramcode="12097" name="Базовий колір" valuecode="c0ac579117df213cfe2a942ace8f1eca,59474de51f852">червоний,сірий</param>
 <param paramcode="width" name="Ширина"><![CDATA[340]]></param>
 <param paramcode="height" name="Висота"><![CDATA[98]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[240]]></param>
@@ -37383,6 +37405,7 @@
 <param paramcode="5117" name="Сезон" valuecode="bdbbe8c30d26f0313b747b35d3aade8d,ecc5aee1c13bf91c6bc37c77a8ed8065">весна,осінь</param>
 <param paramcode="51" name="Вид" valuecode="t0zwbhprb9grx5ss">дощовик</param>
 <param paramcode="78" name="Колір виробника" valuecode="83e3da303353aa63cc507021cc975b39">червоно-сірий</param>
+<param paramcode="12097" name="Базовий колір" valuecode="c0ac579117df213cfe2a942ace8f1eca,59474de51f852">червоний,сірий</param>
 <param paramcode="width" name="Ширина"><![CDATA[340]]></param>
 <param paramcode="height" name="Висота"><![CDATA[98]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[240]]></param>
@@ -37460,6 +37483,7 @@
 <param paramcode="5117" name="Сезон" valuecode="bdbbe8c30d26f0313b747b35d3aade8d,ecc5aee1c13bf91c6bc37c77a8ed8065">весна,осінь</param>
 <param paramcode="51" name="Вид" valuecode="t0zwbhprb9grx5ss">дощовик</param>
 <param paramcode="78" name="Колір виробника" valuecode="83e3da303353aa63cc507021cc975b39">червоно-сірий</param>
+<param paramcode="12097" name="Базовий колір" valuecode="c0ac579117df213cfe2a942ace8f1eca,59474de51f852">червоний,сірий</param>
 <param paramcode="width" name="Ширина"><![CDATA[340]]></param>
 <param paramcode="height" name="Висота"><![CDATA[98]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[240]]></param>
@@ -93930,6 +93954,7 @@
 <param paramcode="11322" name="Клас" valuecode="7e660bbb7cfc61c1cbf5691e7632f19e">суперпреміум</param>
 <param paramcode="11323" name="Тип" valuecode="fa1442ff48f1626772e88ab8d5affb92">сухий корм</param>
 <param paramcode="12479" name="Вага" valuecode="0147ec82e4875d42f6145d9dd656ce55">10 кг</param>
+<param paramcode="11357" name="Розмір" valuecode="e713ead23059b45633de9f045beb5ca7">для крупних порід</param>
 <param paramcode="11361" name="Призначення корму" valuecode="64616fdf65ff179097333a21e6bf66bd,67045c393bc93aa3b26151c44ac43b0f">основне годування,для суглобів</param>
 <param paramcode="2305" name="Вид упаковки" valuecode="57e249844e0d08ecf2d0406737c57775">мішок</param>
 <param paramcode="width" name="Ширина"><![CDATA[200]]></param>
@@ -94204,6 +94229,7 @@
 <param paramcode="11322" name="Клас" valuecode="7e660bbb7cfc61c1cbf5691e7632f19e">суперпреміум</param>
 <param paramcode="11323" name="Тип" valuecode="fa1442ff48f1626772e88ab8d5affb92">сухий корм</param>
 <param paramcode="12479" name="Вага" valuecode="1cf53a022441718bbd5be2c1f97e234e">400 г</param>
+<param paramcode="11357" name="Розмір" valuecode="e713ead23059b45633de9f045beb5ca7">для крупних порід</param>
 <param paramcode="11361" name="Призначення корму" valuecode="64616fdf65ff179097333a21e6bf66bd">основне годування</param>
 <param paramcode="2305" name="Вид упаковки" valuecode="f0727564a8d022455c2e47fc3bb3f118">пачка</param>
 <param paramcode="width" name="Ширина"><![CDATA[140]]></param>
@@ -94234,6 +94260,7 @@
 <param paramcode="11322" name="Клас" valuecode="7e660bbb7cfc61c1cbf5691e7632f19e">суперпреміум</param>
 <param paramcode="11323" name="Тип" valuecode="fa1442ff48f1626772e88ab8d5affb92">сухий корм</param>
 <param paramcode="12479" name="Вага" valuecode="31dc4e4c4f49bfdeb9cf2fe5102bb7db">2 кг</param>
+<param paramcode="11357" name="Розмір" valuecode="e713ead23059b45633de9f045beb5ca7">для крупних порід</param>
 <param paramcode="11361" name="Призначення корму" valuecode="64616fdf65ff179097333a21e6bf66bd">основне годування</param>
 <param paramcode="2305" name="Вид упаковки" valuecode="f0727564a8d022455c2e47fc3bb3f118">пачка</param>
 <param paramcode="width" name="Ширина"><![CDATA[180]]></param>
@@ -96633,6 +96660,7 @@
 <param paramcode="2305" name="Вид упаковки" valuecode="57e249844e0d08ecf2d0406737c57775">мішок</param>
 <param paramcode="6777" name="Порода" valuecode="88c189b6b3df67524ca0209887a55656">усі породи</param>
 <param paramcode="11324" name="Вік" valuecode="a8de94c00bfed5f6cad310daced5abed">для всіх</param>
+<param paramcode="11357" name="Розмір" valuecode="58f875b9e149880d5fc48a426749888b">для усіх порід</param>
 <param paramcode="width" name="Ширина"><![CDATA[250]]></param>
 <param paramcode="height" name="Висота"><![CDATA[400]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[250]]></param>
@@ -96694,6 +96722,7 @@
 <param paramcode="2305" name="Вид упаковки" valuecode="57e249844e0d08ecf2d0406737c57775">мішок</param>
 <param paramcode="6777" name="Порода" valuecode="88c189b6b3df67524ca0209887a55656">усі породи</param>
 <param paramcode="11324" name="Вік" valuecode="a8de94c00bfed5f6cad310daced5abed">для всіх</param>
+<param paramcode="11357" name="Розмір" valuecode="58f875b9e149880d5fc48a426749888b">для усіх порід</param>
 <param paramcode="width" name="Ширина"><![CDATA[250]]></param>
 <param paramcode="height" name="Висота"><![CDATA[400]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[250]]></param>
@@ -96817,6 +96846,7 @@
 <param paramcode="2305" name="Вид упаковки" valuecode="57e249844e0d08ecf2d0406737c57775">мішок</param>
 <param paramcode="6777" name="Порода" valuecode="88c189b6b3df67524ca0209887a55656">усі породи</param>
 <param paramcode="11324" name="Вік" valuecode="a8de94c00bfed5f6cad310daced5abed">для всіх</param>
+<param paramcode="11357" name="Розмір" valuecode="58f875b9e149880d5fc48a426749888b">для усіх порід</param>
 <param paramcode="width" name="Ширина"><![CDATA[250]]></param>
 <param paramcode="height" name="Висота"><![CDATA[300]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[150]]></param>
@@ -96847,6 +96877,7 @@
 <param paramcode="2305" name="Вид упаковки" valuecode="57e249844e0d08ecf2d0406737c57775">мішок</param>
 <param paramcode="6777" name="Порода" valuecode="88c189b6b3df67524ca0209887a55656">усі породи</param>
 <param paramcode="11324" name="Вік" valuecode="a8de94c00bfed5f6cad310daced5abed">для всіх</param>
+<param paramcode="11357" name="Розмір" valuecode="58f875b9e149880d5fc48a426749888b">для усіх порід</param>
 <param paramcode="width" name="Ширина"><![CDATA[190]]></param>
 <param paramcode="height" name="Висота"><![CDATA[250]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[120]]></param>
@@ -97400,6 +97431,7 @@
 <param paramcode="11322" name="Клас" valuecode="7e660bbb7cfc61c1cbf5691e7632f19e">суперпреміум</param>
 <param paramcode="2305" name="Вид упаковки" valuecode="57e249844e0d08ecf2d0406737c57775">мішок</param>
 <param paramcode="6777" name="Порода" valuecode="3a3f516d626c6766e546ea376cf47f08">мопс</param>
+<param paramcode="11357" name="Розмір" valuecode="cd016a229dc1ba3a2f97cc2400d00f8e">для малих порід</param>
 <param paramcode="width" name="Ширина"><![CDATA[80]]></param>
 <param paramcode="height" name="Висота"><![CDATA[350]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[150]]></param>
@@ -97461,6 +97493,7 @@
 <param paramcode="11322" name="Клас" valuecode="7e660bbb7cfc61c1cbf5691e7632f19e">суперпреміум</param>
 <param paramcode="2305" name="Вид упаковки" valuecode="57e249844e0d08ecf2d0406737c57775">мішок</param>
 <param paramcode="6777" name="Порода" valuecode="740f859ed7cb340cc868e44254d7e04e">французький бульдог</param>
+<param paramcode="11357" name="Розмір" valuecode="e3d045c40679e25ef2e96d724eca500b">для середніх порід</param>
 <param paramcode="width" name="Ширина"><![CDATA[80]]></param>
 <param paramcode="height" name="Висота"><![CDATA[300]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[150]]></param>
@@ -97491,6 +97524,7 @@
 <param paramcode="11322" name="Клас" valuecode="7e660bbb7cfc61c1cbf5691e7632f19e">суперпреміум</param>
 <param paramcode="2305" name="Вид упаковки" valuecode="57e249844e0d08ecf2d0406737c57775">мішок</param>
 <param paramcode="6777" name="Порода" valuecode="740f859ed7cb340cc868e44254d7e04e">французький бульдог</param>
+<param paramcode="11357" name="Розмір" valuecode="e3d045c40679e25ef2e96d724eca500b">для середніх порід</param>
 <param paramcode="width" name="Ширина"><![CDATA[190]]></param>
 <param paramcode="height" name="Висота"><![CDATA[250]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[120]]></param>
@@ -97521,6 +97555,7 @@
 <param paramcode="11322" name="Клас" valuecode="7e660bbb7cfc61c1cbf5691e7632f19e">суперпреміум</param>
 <param paramcode="2305" name="Вид упаковки" valuecode="57e249844e0d08ecf2d0406737c57775">мішок</param>
 <param paramcode="6777" name="Порода" valuecode="740f859ed7cb340cc868e44254d7e04e">французький бульдог</param>
+<param paramcode="11357" name="Розмір" valuecode="e3d045c40679e25ef2e96d724eca500b">для середніх порід</param>
 <param paramcode="width" name="Ширина"><![CDATA[250]]></param>
 <param paramcode="height" name="Висота"><![CDATA[290]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[140]]></param>
@@ -97829,6 +97864,7 @@
 <param paramcode="2305" name="Вид упаковки" valuecode="57e249844e0d08ecf2d0406737c57775">мішок</param>
 <param paramcode="6777" name="Порода" valuecode="88c189b6b3df67524ca0209887a55656">усі породи</param>
 <param paramcode="11324" name="Вік" valuecode="a8de94c00bfed5f6cad310daced5abed">для всіх</param>
+<param paramcode="11357" name="Розмір" valuecode="58f875b9e149880d5fc48a426749888b">для усіх порід</param>
 <param paramcode="width" name="Ширина"><![CDATA[150]]></param>
 <param paramcode="height" name="Висота"><![CDATA[300]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[250]]></param>
@@ -97859,6 +97895,7 @@
 <param paramcode="2305" name="Вид упаковки" valuecode="57e249844e0d08ecf2d0406737c57775">мішок</param>
 <param paramcode="6777" name="Порода" valuecode="88c189b6b3df67524ca0209887a55656">усі породи</param>
 <param paramcode="11324" name="Вік" valuecode="a8de94c00bfed5f6cad310daced5abed">для всіх</param>
+<param paramcode="11357" name="Розмір" valuecode="58f875b9e149880d5fc48a426749888b">для усіх порід</param>
 <param paramcode="width" name="Ширина"><![CDATA[250]]></param>
 <param paramcode="height" name="Висота"><![CDATA[550]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[350]]></param>
@@ -98556,6 +98593,7 @@
 <param paramcode="12479" name="Вага" valuecode="998ade36b326ff42a4448be73c770a7c">85 г</param>
 <param paramcode="11357" name="Розмір" valuecode="58f875b9e149880d5fc48a426749888b">для усіх порід</param>
 <param paramcode="11324" name="Вік" valuecode="002e4c36a8cffc6a8a3e2f35173d8a74">дорослі</param>
+<param paramcode="11361" name="Призначення корму" valuecode="64616fdf65ff179097333a21e6bf66bd">основне годування</param>
 <param paramcode="2305" name="Вид упаковки" valuecode="069372634d6bfc9211bca259e3daf01b">пауч</param>
 <param paramcode="width" name="Ширина"><![CDATA[20]]></param>
 <param paramcode="height" name="Висота"><![CDATA[140]]></param>
@@ -98737,6 +98775,7 @@
 <param paramcode="11322" name="Клас" valuecode="7e660bbb7cfc61c1cbf5691e7632f19e">суперпреміум</param>
 <param paramcode="2305" name="Вид упаковки" valuecode="57e249844e0d08ecf2d0406737c57775">мішок</param>
 <param paramcode="6777" name="Порода" valuecode="3a3f516d626c6766e546ea376cf47f08">мопс</param>
+<param paramcode="11357" name="Розмір" valuecode="cd016a229dc1ba3a2f97cc2400d00f8e">для малих порід</param>
 <param paramcode="width" name="Ширина"><![CDATA[120]]></param>
 <param paramcode="height" name="Висота"><![CDATA[280]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[180]]></param>
@@ -98825,6 +98864,7 @@
 <param paramcode="12479" name="Вага" valuecode="998ade36b326ff42a4448be73c770a7c">85 г</param>
 <param paramcode="11357" name="Розмір" valuecode="58f875b9e149880d5fc48a426749888b">для усіх порід</param>
 <param paramcode="11324" name="Вік" valuecode="002e4c36a8cffc6a8a3e2f35173d8a74">дорослі</param>
+<param paramcode="11361" name="Призначення корму" valuecode="64616fdf65ff179097333a21e6bf66bd">основне годування</param>
 <param paramcode="2305" name="Вид упаковки" valuecode="069372634d6bfc9211bca259e3daf01b">пауч</param>
 <param paramcode="width" name="Ширина"><![CDATA[20]]></param>
 <param paramcode="height" name="Висота"><![CDATA[140]]></param>
@@ -99132,6 +99172,7 @@
 <param paramcode="11322" name="Клас" valuecode="7e660bbb7cfc61c1cbf5691e7632f19e">суперпреміум</param>
 <param paramcode="2305" name="Вид упаковки" valuecode="57e249844e0d08ecf2d0406737c57775">мішок</param>
 <param paramcode="6777" name="Порода" valuecode="88c189b6b3df67524ca0209887a55656">усі породи</param>
+<param paramcode="11357" name="Розмір" valuecode="58f875b9e149880d5fc48a426749888b">для усіх порід</param>
 <param paramcode="11324" name="Вік" valuecode="002e4c36a8cffc6a8a3e2f35173d8a74">дорослі</param>
 <param paramcode="width" name="Ширина"><![CDATA[375]]></param>
 <param paramcode="height" name="Висота"><![CDATA[720]]></param>
@@ -99560,6 +99601,7 @@
 <param paramcode="2305" name="Вид упаковки" valuecode="57e249844e0d08ecf2d0406737c57775">мішок</param>
 <param paramcode="6777" name="Порода" valuecode="88c189b6b3df67524ca0209887a55656">усі породи</param>
 <param paramcode="11324" name="Вік" valuecode="a8de94c00bfed5f6cad310daced5abed">для всіх</param>
+<param paramcode="11357" name="Розмір" valuecode="58f875b9e149880d5fc48a426749888b">для усіх порід</param>
 <param paramcode="width" name="Ширина"><![CDATA[300]]></param>
 <param paramcode="height" name="Висота"><![CDATA[100]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[400]]></param>
@@ -99775,6 +99817,7 @@
 <param paramcode="2305" name="Вид упаковки" valuecode="57e249844e0d08ecf2d0406737c57775">мішок</param>
 <param paramcode="6777" name="Порода" valuecode="88c189b6b3df67524ca0209887a55656">усі породи</param>
 <param paramcode="11324" name="Вік" valuecode="a8de94c00bfed5f6cad310daced5abed">для всіх</param>
+<param paramcode="11357" name="Розмір" valuecode="58f875b9e149880d5fc48a426749888b">для усіх порід</param>
 <param paramcode="width" name="Ширина"><![CDATA[350]]></param>
 <param paramcode="height" name="Висота"><![CDATA[100]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[200]]></param>
@@ -100895,42 +100938,6 @@
 <param paramcode="height" name="Висота"><![CDATA[300]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[315]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[4180]]></param>
-<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
-<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
-</offer>
-<offer id="HT14185" available="false">
-<price>3500.00</price>
-<availability>out_of_stock</availability>
-<category code="101">Мультиварки</category>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_bd74c146-5541-11e8-b68c-8c89a59571bd.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000000791_4657294.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000000791_4657296.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000000791_4657297.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/7_000000791_REPC72-B-8.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/8_000000791_REPC72-B-9.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/9_000000791_REPC72-B-1.jpg</picture>
-<name lang="ua">Мультиварка-скороварка Rotex REPC72-B</name>
-<name lang="ru">Мультиварка-скороварка Rotex REPC72-B</name>
-<description lang="ua"><![CDATA[<p>Готуйте смачно і зберігайте вітаміни Мультиварка Rotex REPC72-B замінює відразу декілька побутових приладів: безпосередньо мультиварку, скороварку, пароварку, йогуртницю, сковороду, фритюрницю і духовку. Готувати за допомогою цього пристрою легко, а результати готування будуть дивовижними. Користуючись різними режимами та програмами ви отримаєте смачні страви, щадні технології термообробки дозволяють зберегти в продуктах максимум вітамінів і мікроелементів. Тільки здорова їжа з мультиваркою Rotex Мультиварка готує в режимі пароварки і йогуртниці. Це дозволяє переглянути питання харчування в сім'ї та насолоджуватися смачною і здоровою їжею. Дієтичне харчування буде особливо потрібне в сім'ях з маленькими дітьми. Йогурти без барвників і консервантів, овочі, м'ясо і риба, приготовані без жиру на пару - все це легко можна реалізувати з мультиваркою Rotex REPC72-B. Готуючи на пару, використовуйте спеціальний контейнер, який йде в комплекті. Нагодувати велику компанію просто Мультиварка оснащена чашею на 5 літрів. Такий обсяг підійде для приготування страви для великої родини або компанії з 7-10 чоловік. Антипригарне покриття чаші дозволяє готувати при мінімальному використанні масла. Ніяких пригорань і налипання продуктів на стінках чаші. Для збереження антипригарних властивостей чаші користуйтеся ложкою, що йде в комплекті. Товсті стінки чаші забезпечують рівномірний нагрів і швидке приготування продуктів.</p>]]></description>
-<description lang="ru"><![CDATA[<p>Готовьте вкусно и сохраняйте витамины Мультиварка Rotex REPC72-B заменяет сразу несколько бытовых приборов: непосредственно мультиварку, скороварку, пароварку, йогуртницу, сковороду, фритюрницу и духовку. Готовить с помощью этого устройства легко, а результаты готовки будут удивительными. Пользуясь разными режимами и программами, вы получите вкусные блюда, щадящие технологии термообработки позволяют сохранить в продуктах максимум витаминов и микроэлементов. Только здоровая еда с мультиваркой Rotex Мультиварка готовит в режиме пароварки и йогуртницы. Это позволяет пересмотреть вопрос питания в семье и наслаждаться вкусной и здоровой едой. Диетическое питание будет особенно нужно в семьях с маленькими детьми. Йогурты без красителей и консервантов, овощи, мясо и рыба, приготовленные без жира на пару - все это легко можно реализовать с мультиваркой Rotex REPC72-B. Готовя на пару, используйте специальный контейнер, который идет в комплекте. Накормить большую компанию просто Мультиварка оснащена чашей на 5 литров. Такой объем подойдет для приготовления блюда для большой семьи или компании из 7-10 человек. Антипригарное покрытие чаши позволяет готовить при минимальном использовании масла. Никаких пригораний и налипания продуктов на стенках чаши. Для сохранения антипригарных свойств чаши пользуйтесь ложкой, которая идет в комплекте. Толстые стенки чаши обеспечивают равномерный нагрев и быстрое приготовление продуктов.</p>]]></description>
-<attribute_set code="101">Мультиварки</attribute_set>
-<param paramcode="brand" name="Бренд" valuecode="w7jol0xv">Rotex</param>
-<param paramcode="country_of_origin" name="Країна-виробник" valuecode="chn">Китай</param>
-<param paramcode="9562" name="Об&apos;єм чаші" valuecode="0cf86c57fce41b32ec141c3c14d4f64b">5 л</param>
-<param paramcode="78" name="Колір виробника" valuecode="658">чорний із сріблястим</param>
-<param paramcode="103" name="Потужність">900</param>
-<param paramcode="113" name="Гарантія">24</param>
-<param paramcode="762" name="Вага">5.7</param>
-<param paramcode="184" name="Кількість програм">17</param>
-<param paramcode="50" name="Тип" valuecode="6b0dbb4c1405db2283acc3c9e195a179,b575b9d0d8c6d4e9cacaf71f6c3d15e2">мультиварка,скороварка</param>
-<param paramcode="5017" name="Тип нагріву" valuecode="383778ee4bdd1dc24a616c7858a0840b">ТЕН-нагрів</param>
-<param paramcode="9561" name="Функції" valuecode="c11c864c37dbd56226dd0db98913becc,4681030d877bd1a17ac80ec8e2a75de6,c2880a4cb7b96af32691e2d1667ff0c4,6ae09f6e5c1c2d76b771cf5797ba4e05,5b3d0a0ec4aa144b6d6ec715721be503">йогуртниці,пароварки,духовки,підтримання температури,мультикухаря</param>
-<param paramcode="9563" name="Особливості" valuecode="a450cb3323ca5563105739e669daa216,182798f110ff25d7b6da05eb61b485ee,4317778199a2d8d205ef7762a66814c2,d07678ed0c8769a880e2cd07a21e39ca,5679cd46de1838aa0b5ca9da698776e3">таймер відкладення приготування,самостійне регулювання температури,автоматичне вимкнення,можливість програмування (мультикухар),сферична чаша</param>
-<param paramcode="9565" name="Внутрішнє покриття чаші" valuecode="ee6856b21c4ccee55e55ed63cbaa52f5">антипригарне</param>
-<param paramcode="width" name="Ширина"><![CDATA[375]]></param>
-<param paramcode="height" name="Висота"><![CDATA[350]]></param>
-<param paramcode="length" name="Глибина"><![CDATA[350]]></param>
-<param paramcode="weight" name="Вага"><![CDATA[6270]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
@@ -107099,43 +107106,6 @@
 <param paramcode="10973" name="Призначення пилососа" valuecode="10447e3b2f5001ff1b33e0cd8ad0bd20">для дому</param>
 <param paramcode="10974" name="Тип пилососа" valuecode="31d3f15940c399d3803d292808094f63">класичний</param>
 <param paramcode="234" name="Тип прибирання" valuecode="481af18005da68f285737bdfa9b021c6,f1339c64b728904ef1b0486074c4b2be,e45a071c8ed118d8b4e75058c2992c17">вологе (миючий),сухе,збирання води</param>
-<param paramcode="width" name="Ширина"><![CDATA[330]]></param>
-<param paramcode="height" name="Висота"><![CDATA[360]]></param>
-<param paramcode="length" name="Глибина"><![CDATA[376]]></param>
-<param paramcode="weight" name="Вага"><![CDATA[6050]]></param>
-<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
-<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
-</offer>
-<offer id="HT31200" available="false">
-<price>14789.00</price>
-<availability>out_of_stock</availability>
-<category code="87">Пилососи</category>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000012637_LEON_ZCV9140D.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000012637_LEON_ZCV9140D_2.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000012637_LEON_ZCV9140D_4.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000012637_LEON_ZCV9140D_6.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/7_000012637_LEON_ZCV9140D_7.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/8_000012637_9150_21.jpg</picture>
-<name lang="ua">Порохотяг Zelmer ZVC 9140 D миючий</name>
-<name lang="ru">Пылесос Zelmer ZVC 9140 D моющий</name>
-<description lang="ua"><![CDATA[<p>Представляємо вам інноваційний миючий пилосос ZSVC9140D W&amp;D Leon, який стане вашим незамінним помічником у прибиранні будинку. З потужністю 2100 Вт він забезпечить ефективне та швидке прибирання, забираючи навіть найменші забруднення. Об'єм бака для чистої води 1,9 л та для брудної води 5,2 л дозволяє вам продовжувати процес миття без перерв. Регулювання потужності всмоктування дозволяє точно налаштувати пристрій для різних типів поверхонь. Наявність щітки для паркету, щілинної насадки та насадки для оббивки забезпечує всебічне прибирання, незалежно від типу поверхні. Тип фільтру HEPA забезпечує високу ефективність у видаленні пилу та алергенів, що робить ваше прибирання безпечним для здоров'я. Гнучкий шланг та телескопічна трубка дозволяють легко дістатися до найважкодоступніших місць. Ретрактор шнура, робочий діапазон 9 м та зручна ручка для перенесення забезпечують зручність та мобільність у використанні пристрою. Зберігання аксесуарів, прогумовані колеса та додаткові функції, такі як миття та збір рідин, роблять цей пилосос універсальним помічником у вашій оселі. Додаткові аксесуари, такі як насадка для миття килимів, насадка для оббивки та насадка для збору води, додають ще більше функціональності та зручності в користуванні.</p>]]></description>
-<description lang="ru"><![CDATA[<p>Представляем вам инновационный моющий пылесос ZSVC9140D W&amp;D Leon, который станет вашим незаменимым помощником в уборке дома. С мощностью 2100 Вт он обеспечит эффективную и быструю уборку, удаляя даже мельчайшие загрязнения. Объём бака для чистой воды 1,9 л и для грязной воды 5,2 л позволяет вам продолжать процесс мытья без перерывов. Регулировка мощности всасывания позволяет точно настроить устройство для различных типов поверхностей. Наличие щётки для паркета, щелевой насадки и насадки для обивки обеспечивает всестороннюю уборку независимо от типа поверхности. Тип фильтра HEPA обеспечивает высокую эффективность в удалении пыли и аллергенов, что делает вашу уборку безопасной для здоровья. Гибкий шланг и телескопическая трубка позволяют легко добраться до труднодоступных мест. Ретрактор шнура, рабочий диапазон 9 м и удобная ручка для переноски обеспечивают удобство и мобильность в использовании устройства. Хранение аксессуаров, прорезиненные колёса и дополнительные функции, такие как мытьё и сбор жидкостей, делают этот пылесос универсальным помощником в вашем доме. Дополнительные аксессуары, такие как насадка для мытья ковров, насадка для обивки и насадка для сбора воды, добавляют ещё больше функциональности и удобства в использовании.</p>]]></description>
-<attribute_set code="87">Пилососи</attribute_set>
-<param paramcode="brand" name="Бренд" valuecode="ov8qvbmr">Zelmer</param>
-<param paramcode="country_of_origin" name="Країна-виробник" valuecode="chn">Китай</param>
-<param paramcode="762" name="Вага">5.5</param>
-<param paramcode="10937" name="Споживана потужність" valuecode="32ea61397841faa473b40f375f8a1858">2001-3000</param>
-<param paramcode="103" name="Потужність">2100</param>
-<param paramcode="113" name="Гарантія">24</param>
-<param paramcode="78" name="Колір виробника" valuecode="692">синій із сірим</param>
-<param paramcode="12097" name="Базовий колір" valuecode="7474159555fd1f85a1773df29241afbb,59474de51f852">синій,сірий</param>
-<param paramcode="244" name="Споживана потужність">2100</param>
-<param paramcode="4684" name="Вага" valuecode="bd6de36cfec70428b778171c15270e3c">4,1 - 7 кг</param>
-<param paramcode="10973" name="Призначення пилососа" valuecode="10447e3b2f5001ff1b33e0cd8ad0bd20">для дому</param>
-<param paramcode="10974" name="Тип пилососа" valuecode="31d3f15940c399d3803d292808094f63">класичний</param>
-<param paramcode="10975" name="Регулювання потужності" valuecode="9fe7a1e5610e9119c915867471951578">на корпусі</param>
-<param paramcode="234" name="Тип прибирання" valuecode="481af18005da68f285737bdfa9b021c6,f1339c64b728904ef1b0486074c4b2be,e45a071c8ed118d8b4e75058c2992c17">вологе (миючий),сухе,збирання води</param>
-<param paramcode="353" name="Насадки" valuecode="kuamgtokbqfxq2ha,qsauncoxmqers2hk,ltrstfyg,waqcxsu36mkpbi7c,z08z0uzw">паркетна,щілинна,для м&amp;#039;яких меблів,для збирання води,підлога-килим</param>
 <param paramcode="width" name="Ширина"><![CDATA[330]]></param>
 <param paramcode="height" name="Висота"><![CDATA[360]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[376]]></param>
@@ -116397,6 +116367,7 @@
 <param paramcode="10975" name="Регулювання потужності" valuecode="9fe7a1e5610e9119c915867471951578">на корпусі</param>
 <param paramcode="12097" name="Базовий колір" valuecode="59474de51f852">сірий</param>
 <param paramcode="353" name="Насадки" valuecode="ltrstfyg,qsauncoxmqers2hk">для м&amp;#039;яких меблів,щілинна</param>
+<param paramcode="78" name="Колір виробника" valuecode="gsyiryzw">сірий</param>
 <param paramcode="width" name="Ширина"><![CDATA[515]]></param>
 <param paramcode="height" name="Висота"><![CDATA[360]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[376]]></param>
@@ -119189,48 +119160,6 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT35253" available="false">
-<price>14294.00</price>
-<availability>out_of_stock</availability>
-<category code="81">Кухонні плити</category>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/5b468f1bd602959a.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/66e505ed01572dc2.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/461ec56874694e11.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/baa6251f4ee55ccf.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/b3afe99d8776525b.jpg</picture>
-<name lang="ua">Плита газова CASTLE CG-50X</name>
-<name lang="ru">Плита газовая CASTLE CG-50X</name>
-<description lang="ua"><![CDATA[<p>Газова плита Castle CG-50X — це компактна кухонна модель шириною 50 см, виконана в корпусі з нержавіючої сталі.</p><ul><li>Вона поєднує класичне газове приготування на варильній поверхні та в духовці, що робить її практичним вибором для невеликих кухоньОсновні характеристики:Варильна поверхня: Має 4 газові конфорки різної потужності.</li><li>Духова шафа: Повністю газова, об'ємом близько 54–58 літрів (залежно від модифікації).</li><li>Матеріали: Корпус та робоча поверхня виготовлені з нержавіючої сталі, що забезпечує довговічність та сучасний вигляд.</li></ul><ul><li>Решітки зазвичай емальовані.</li><li>Безпека: Оснащена системою газ-контролю, яка автоматично перекриває подачу газу, якщо полум'я випадково згасне.</li><li>Керування: Механічні поворотні перемикачі.</li></ul><ul><li>Більшість моделей цієї серії мають вбудований у ручки електропідпал.</li><li>Габарити: Стандартні розміри для вузьких плит — 85-86.5 см у висоту, 50 см у ширину та 60 см у глибину.</li></ul>]]></description>
-<description lang="ru"><![CDATA[<p>Газовая плита Castle CG-50X — это компактная кухонная модель шириной 50 см, выполненная в корпусе из нержавеющей стали.</p><ul><li>Она сочетает классическое газовое приготовление на варочной поверхности и в духовке, что делает ее практичным выбором для небольших кухоньОсновные характеристики:Варочная поверхность: Имеет 4 газовые конфорки разной мощности.</li><li>Духовой шкаф: Полностью газовый, объемом около 54–58 литров (в зависимости от модификации).</li><li>Материалы: Корпус и рабочая поверхность изготовлены из нержавеющей стали, что обеспечивает долговечность и современный вид.</li></ul><ul><li>Решетки обычно эмалированные.</li><li>Безопасность: Оснащена системой газ-контроля, которая автоматически перекрывает подачу газа, если пламя случайно погаснет.</li><li>Управление: Механические поворотные переключатели.</li></ul><ul><li>Большинство моделей этой серии имеют встроенный в ручки электроподжиг.</li><li>Габариты: Стандартные размеры для узких плит — 85-86.5 см в высоту, 50 см в ширину и 60 см в глубину.</li></ul>]]></description>
-<attribute_set code="81">Кухонні плити</attribute_set>
-<param paramcode="brand" name="Бренд" valuecode="5caffab0a4d211e580cf42f2e9bc64ff">Castle</param>
-<param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
-<param paramcode="110" name="Висота">86.5</param>
-<param paramcode="9910" name="Глибина" valuecode="51b6dd2027720437392fe6293757976d">47-55 см</param>
-<param paramcode="618" name="Тип поверхні" valuecode="89197fee54fd9d4d307af60655b41d3e">газова</param>
-<param paramcode="111" name="Ширина">50</param>
-<param paramcode="595" name="Об&apos;єм духовки">54</param>
-<param paramcode="112" name="Глибина">50</param>
-<param paramcode="113" name="Гарантія">24</param>
-<param paramcode="168" name="Керування" valuecode="26278d2d5b19fa4382210af095be4768">механічне</param>
-<param paramcode="762" name="Вага">30.9</param>
-<param paramcode="9908" name="Кількість конфорок" valuecode="5f5e1557520e2a40553934d885de297a">4</param>
-<param paramcode="9909" name="Ширина" valuecode="c20286b97e2ffd0925fc0db2b598d51b">45-55 см</param>
-<param paramcode="10772" name="Об&apos;єм духовки" valuecode="aa4a9fc06212dacc97634b198bcbee85">від 51 до 60 л</param>
-<param paramcode="13290" name="Тип плити" valuecode="16c59e287eb806b830590b9795acdc10">газова</param>
-<param paramcode="2129" name="Особливості" valuecode="38816f841afd83392ad7bbf011e788a7">з газ-контролем</param>
-<param paramcode="596" name="Клас енергоспоживання" valuecode="29a7558affaebc89f2182a20e9455f52">A</param>
-<param paramcode="619" name="Матеріал поверхні" valuecode="7bb0b1ec07f7c0f70f23655ae582dd55">нержавіюча сталь</param>
-<param paramcode="78" name="Колір виробника" valuecode="wdlnhtlh">срібний</param>
-<param paramcode="9904" name="Зони нагріву" valuecode="a82006c509fc61b9f629529ded5707da">газові</param>
-<param paramcode="9906" name="Решітки кухонної плити" valuecode="3186fb63eaec77c12025037eee8a8a2c">емальовані</param>
-<param paramcode="width" name="Ширина"><![CDATA[520]]></param>
-<param paramcode="height" name="Висота"><![CDATA[885]]></param>
-<param paramcode="length" name="Глибина"><![CDATA[520]]></param>
-<param paramcode="weight" name="Вага"><![CDATA[33990]]></param>
-<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
-<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
-</offer>
 <offer id="HT35256" available="true">
 <price>2063.00</price>
 <availability>in_stock</availability>
@@ -120354,38 +120283,6 @@
 <param paramcode="height" name="Висота"><![CDATA[870]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[580]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[50908]]></param>
-<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
-<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
-</offer>
-<offer id="HT35493" available="false">
-<price>1527.00</price>
-<availability>out_of_stock</availability>
-<category code="119">Блендери</category>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000175151.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000175154.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000175156.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000175159.jpg</picture>
-<name lang="ua">Блендер Rotex RTB1090-B MasterPower</name>
-<name lang="ru">Блендер Rotex RTB1090-B MasterPower</name>
-<description lang="ua"><![CDATA[<p>Rotex RTB1090-B MasterPower: потужність та функціональністьПредставляємо вашій увазі блендер Rotex RTB1090-B MasterPower - втілення потужності та універсальності в одному пристрої. Цей занурювальний блендер є ідеальним рішенням для тих, хто цінує якість та надійність у приготуванні їжі.</p><ul><li>Завдяки потужності в 1000 Вт, він справляється з різними завданнями на кухні, чи це збивання, подрібнення або змішування інгредієнтів.</li><li>Продумана конструкція та комплектаціяRotex RTB1090-B MasterPower оснащений занурювальною частиною з металу, що забезпечує довговічність та стійкість до зносу.</li></ul><p>У комплекті з блендером йдуть подрібнювач об'ємом 0.5 літра та мірна склянка на 0.7 літра, що дозволяє готувати страви будь-якої складності. Також у набір входить віночок, який ідеально підходить для збивання кремів та тіста.</p><ul><li>Всі елементи комплектації зручно зберігати та використовувати завдяки продуманій конструкції.</li><li>Додаткові функції та перевагиЦей блендер пропонує низку додаткових функцій, включаючи плавне регулювання швидкості, що дозволяє точно контролювати процес приготування.</li></ul><p>Петля для підвішування забезпечує зручність зберігання, а мірна чаша допомагає точно дозувати інгредієнти. Матеріал чаші виконаний з високоякісного пластику, що забезпечує легкість та зручність у використанні.</p>]]></description>
-<description lang="ru"><![CDATA[<p>Rotex RTB1090-B MasterPower: мощность и функциональностьПредставляем вашему вниманию блендер Rotex RTB1090-B MasterPower - воплощение мощности и универсальности в одном устройстве. Этот погружной блендер является идеальным решением для тех, кто ценит качество и надежность в приготовлении пищи.</p><ul><li>Благодаря мощности в 1000 Вт он справляется с разными задачами на кухне, будь то взбивание, измельчение или смешивание ингредиентов.</li><li>Продуманная конструкция и комплектацияRotex RTB1090-B MasterPower оснащен погружной частью из металла, что обеспечивает долговечность и стойкость к износу.</li></ul><p>В комплекте с блендером идут измельчитель объемом 0.5 литра и мерный стакан на 0.7 литра, что позволяет готовить блюда любой сложности. Также в набор входит венчик, который идеально подходит для взбивания кремов и теста.</p><ul><li>Все элементы комплектации удобно хранить и использовать благодаря продуманной конструкции.</li><li>Дополнительные функции и преимуществаЭтот блендер предлагает ряд дополнительных функций, включая плавную регулировку скорости, которая позволяет точно контролировать процесс приготовления.</li></ul><p>Петля для подвешивания обеспечивает удобство хранения, а мерная чаша помогает точно дозировать ингредиенты. Материал чаши выполнен из высококачественного пластика, что обеспечивает легкость и удобство в использовании.</p>]]></description>
-<attribute_set code="119">Блендери</attribute_set>
-<param paramcode="brand" name="Бренд" valuecode="w7jol0xv">Rotex</param>
-<param paramcode="country_of_origin" name="Країна-виробник" valuecode="chn">Китай</param>
-<param paramcode="9478" name="Потужність" valuecode="yctlmgps">більше 900 Вт</param>
-<param paramcode="9479" name="Кількість швидкостей" valuecode="aef8c5a9446447f3b87712788fa0e230">2</param>
-<param paramcode="103" name="Потужність">1000</param>
-<param paramcode="113" name="Гарантія">12</param>
-<param paramcode="78" name="Колір виробника" valuecode="ff8cwdpi">чорний</param>
-<param paramcode="2845" name="Колір" valuecode="e8cb20b018dbeb82208aa2b8b95b80a3">чорний</param>
-<param paramcode="16576" name="Тип живлення" valuecode="64fb3a448022b3889e9d16af257c4d71">від мережі</param>
-<param paramcode="3169" name="Призначення" valuecode="57a8728a411302e3e5c42598b12bdb32">для коління льоду</param>
-<param paramcode="9477" name="Тип" valuecode="d8df94e76b1db596ace7520f3c649356">заглибний</param>
-<param paramcode="9484" name="Насадки" valuecode="75be1b2ffc7fd3a444820d16fabbda00,88935ccee7149d617ff07bdf59369d45">вінчик,подрібнювач</param>
-<param paramcode="width" name="Ширина"><![CDATA[228]]></param>
-<param paramcode="height" name="Висота"><![CDATA[305]]></param>
-<param paramcode="length" name="Глибина"><![CDATA[228]]></param>
-<param paramcode="weight" name="Вага"><![CDATA[1900]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
@@ -122001,54 +121898,6 @@
 <param paramcode="height" name="Висота"><![CDATA[90]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[150]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[720]]></param>
-<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
-<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
-</offer>
-<offer id="HT35789" available="false">
-<price>5452.00</price>
-<availability>out_of_stock</availability>
-<category code="78">Холодильники</category>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000179541.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000179542.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000179543.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000179544.jpg</picture>
-<name lang="ua">Холодильник CASTLE CR-50B чорний</name>
-<name lang="ru">Холодильник CASTLE CR-50B черный</name>
-<description lang="ua"><![CDATA[<p>Однокамерний холодильник CASTLE CR-50BХолодильник CASTLE CR-50B – компактна однокамерна модель об'ємом 46 літрів, призначена для зберігання продуктів та напоїв в умовах обмеженого простору. Завдяки лаконічному дизайну та чорному кольору корпус гармонійно вписується в інтер'єр квартири, офісу, готельного номера, дачі чи робочого кабінету.</p><ul><li>Пристрій відрізняється економічним енергоспоживанням та простим механічним управлінням.</li><li>Продукт має такі особливості:Компактні розміри для зручного розміщення у невеликих приміщеннях.</li><li>Економічний клас енергоспоживання A+.</li><li>Двері, що перенавішуються, для вибору зручної сторони відкривання.</li><li>Прихована ручка для сучасного вигляду.</li><li>Регульовані ніжки для стійкого встановлення.</li><li>Низький рівень шуму для комфортної експлуатації.</li><li>Скляна полиця всередині камери.</li><li>Дверні полиці для зберігання пляшок та упаковок різного розміру.</li><li>Застосування:Холодильник призначений для охолодження та зберігання продуктів харчування, напоїв, фруктів та інших продуктів.</li></ul><ul><li>Підходить для використання в квартирах, офісах, готелях, гуртожитках, на дачах та інших приміщеннях, де потрібне компактне холодильне обладнання.</li><li>Характеристики:Тип: однокамерний холодильник.</li><li>Загальний об'єм: 46 л.</li><li>Кліматичний клас: N, ST.</li><li>Споживання електроенергії: 0,29 кВт·год/24 год.</li><li>Споживання електроенергії: 106 кВт·год/рік.</li><li>Рівень шуму: 39 дБ.</li></ul>]]></description>
-<description lang="ru"><![CDATA[<p>Однокамерный холодильник CASTLE CR-50BХолодильник CASTLE CR-50B – компактная однокамерная модель объемом 46 литров, предназначенная для хранения продуктов и напитков в условиях ограниченного пространства. Благодаря лаконичному дизайну и черному цвету корпус гармонично вписывается в интерьер квартиры, офиса, гостиничного номера, дачи или рабочего кабинета.</p><ul><li>Устройство отличается экономичным энергопотреблением и простым механическим управлением.</li><li>Продукт имеет следующие особенности:Компактные размеры для удобного размещения в небольших помещениях.</li><li>Экономичный класс энергопотребления A+.</li><li>Перевешиваемая дверь для выбора удобной стороны открывания.</li><li>Скрытая ручка для современного вида.</li><li>Регулируемые ножки для устойчивой установки.</li><li>Низкий уровень шума для комфортной эксплуатации.</li><li>Стеклянная полка внутри камеры.</li><li>Дверные полки для хранения бутылок и упаковок разного размера.</li><li>Применение:Холодильник предназначен для охлаждения и хранения продуктов питания, напитков, фруктов и других продуктов.</li></ul><ul><li>Подходит для использования в квартирах, офисах, гостиницах, общежитиях, на дачах и в других помещениях, где требуется компактное холодильное оборудование.</li><li>Характеристики:Тип: однокамерный холодильник.</li><li>Общий объем: 46 л.</li><li>Климатический класс: N, ST.</li><li>Потребление электроэнергии: 0,29 кВт·ч/24 ч.</li><li>Потребление электроэнергии: 106 кВт·ч/год.</li></ul>]]></description>
-<attribute_set code="78">Холодильники</attribute_set>
-<param paramcode="brand" name="Бренд" valuecode="5caffab0a4d211e580cf42f2e9bc64ff">Castle</param>
-<param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
-<param paramcode="16499" name="Глибина" valuecode="841af99198d3aa1aeffb8ed659526ac8">до 50 см</param>
-<param paramcode="16500" name="Ширина" valuecode="39c26161490e463dfa12df13502261c6">45–50 см</param>
-<param paramcode="111" name="Ширина">45.4</param>
-<param paramcode="112" name="Глибина">45.5</param>
-<param paramcode="2845" name="Колір" valuecode="e8cb20b018dbeb82208aa2b8b95b80a3">чорний</param>
-<param paramcode="9687" name="Висота" valuecode="5cac7ef1024df2de1a8b0fc79fb81ccd">менш ніж 60 см</param>
-<param paramcode="110" name="Висота">53</param>
-<param paramcode="395" name="Загальний об&apos;єм">46</param>
-<param paramcode="10952" name="Гарантія" valuecode="d9b077ebed4d3bb6448fc62cad307bc3">24 місяці</param>
-<param paramcode="14851" name="Загальний об&apos;єм" valuecode="0d67d7cb0cb3cd709fc35db7c7125f4f">до 100 л</param>
-<param paramcode="13470" name="Матеріал полиць" valuecode="159ed46a3b2ff5b084ba65067314f989">удароміцне скло</param>
-<param paramcode="13471" name="Компресор" valuecode="240cc4f90f480ddde9add13fad2e6285">лінійний (звичайний)</param>
-<param paramcode="13472" name="Тип ручок" valuecode="3a88783b0546ed3ea11ec895e7ebf7f3">приховані</param>
-<param paramcode="14405" name="Блокування кнопок від дітей" valuecode="no">ні</param>
-<param paramcode="14844" name="Кількість камер" valuecode="c1914c967eb06064f200fb79bc84cd2b">однокамерний</param>
-<param paramcode="14845" name="Тип розміщення" valuecode="a37158cf0fbc48f5924d291e31ed9962">окремо стоячий</param>
-<param paramcode="14852" name="Корисний об&apos;єм холодильного відділення" valuecode="efb6f4e09f00bdc453edbe0b69ad7501">до 100 л</param>
-<param paramcode="14853" name="Зона свіжості" valuecode="no">ні</param>
-<param paramcode="14858" name="Лоток для яєць" valuecode="no">ні</param>
-<param paramcode="14862" name="Морозильна камера" valuecode="no">ні</param>
-<param paramcode="14883" name="Захист від перепадів напруги" valuecode="no">ні</param>
-<param paramcode="14886" name="Перенавішувані дверцята" valuecode="yes">так</param>
-<param paramcode="14889" name="Дисплей" valuecode="d7cba2448ffa15f160896ce9cbc084d6">немає</param>
-<param paramcode="5401" name="Тип керування" valuecode="0270377d984b07d2df88df88d0a0aafd">кнопки / регулятори</param>
-<param paramcode="6637" name="Клас енергоспоживання" valuecode="28f9a0788406f15454dd32e7f232e92b">A+</param>
-<param paramcode="6806" name="Тип холодоагенту" valuecode="bde249d73f87a5b581fe8ddc87b2bdd5">R600a</param>
-<param paramcode="width" name="Ширина"><![CDATA[474]]></param>
-<param paramcode="height" name="Висота"><![CDATA[550]]></param>
-<param paramcode="length" name="Глибина"><![CDATA[475]]></param>
-<param paramcode="weight" name="Вага"><![CDATA[10735]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
@@ -124228,8 +124077,8 @@
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/d81a7fc6e1cdc1c9.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/6630fed97492fcc5.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/b41041854f436915.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/fae5603b82f740f1.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/8601b999afc7baf1.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/fae5603b82f740f1.jpg</picture>
 <name lang="ua">Телевізор Kivi 40F9000HB</name>
 <name lang="ru">Телевизор Kivi 40F9000HB</name>
 <description lang="ua"><![CDATA[<p>ТБ KIVI 40F9000HB: інновації в кожній деталіТелевізор KIVI 40F9000HB – це поєднання передових технологій та вишуканого дизайну, що надає користувачам виняткову якість зображення та звуку. З діагоналлю 40 дюймів та роздільною здатністю 1920 х 1080 (Full HD), цей телевізор забезпечує кришталево чисте зображення, яке пожвавлює кожен кадр.</p><ul><li>Широкоекранний формат 16:9 та частота розгортки 60 Гц роблять перегляд фільмів та телепередач по-справжньому захоплюючим.</li><li>Завдяки підтримці Smart TV та операційній системі VIDAA, користувачі отримують доступ до безлічі програм та онлайн-контенту.</li></ul><p>Платформа інтуїтивно зрозуміла і проста у використанні, що робить навігацію за додатками та налаштуваннями легкою та зручною.</p><ul><li>Технологія QLED та підсвічування Direct LED забезпечують яскравість 250 кд/м2 та контрастність 1800:1, що робить зображення більш насиченим та деталізованим.</li><li>Поліпшені технології зображення та звукуТелевізор KIVI 40F9000HB оснащений безліччю технологій для покращення зображення, таких як MPEG Noise reduction, Adaptive Luma Control, Flesh Tone, DI Film Mode, Max Vivid, SDR to HDR, Super Contrast Control, Blue Stretch та Color tuner.</li></ul><p>Ці функції дозволяють насолоджуватися зображенням високої якості з чіткістю та яскравістю, які задовольнять навіть найвибагливіших глядачів.</p>]]></description>
@@ -126686,9 +126535,9 @@
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000000964_4658239.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000000964_4658240.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000000964_REPC73-B-4.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000000964_REPC73-B-5.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/7_000000964_REPC73-B-6.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000000964_4658236.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000000964_REPC73-B-5.jpg</picture>
 <name lang="ua">Мультиварка-скороварка Rotex REPC73-B</name>
 <name lang="ru">Мультиварка-скороварка Rotex REPC73-B</name>
 <description lang="ua"><![CDATA[<p>Мультиварка Rotex REPC73-B допоможе не просто приготувати смачну і корисну їжу для вашої родини, але і насолодитися процедурою щоденного приготування. Сучасна техніка потужністю 900 Вт допоможе вам готувати смачно і різноманітно, і при цьому зекономить час проводження на кухні і позбавить від гори немитого посуду. Ця чудова мультиварка в чорно-сріблястому стильному корпусі має сучасний дизайн, а значить відмінно доповнить і прикрасить інтер'єр будь-якої кухні. Містка чаша з подвійним керамічним покриттям ємністю 5 літрів нікого не залишить голодним. Наявність міцного антипригарного покриття гарантує якість ваших страв, довговічність і надійність пристрою. 17 автоматичних програм пропонують широкий вибір способів термічної обробки продуктів: це і тушкування, варіння, запікання, випічка і страви на пару. Опція підтримки страви гарячою і таймер відстрочки дозволяє готувати до потрібного часу і подавати на стіл свіжу і гарячу їжу. Алюмінієва пароварка, мірна чашка, ложка, ополоник і книга рецептів йдуть додатково в комплекті з пристроєм. Стильна мультиварка Rotex REPC73-B стане чудовим подарунком для кожної господині. З нею приготування їжі стане приємним і простим заняттям.</p>]]></description>
@@ -127233,6 +127082,7 @@
 <param paramcode="11416" name="Тип тварини" valuecode="698c6f19632b1577a1a0d8c4efe49bbd,94dc51e9793472b8d4e58c01de983aa9">для котів,для собак</param>
 <param paramcode="11417" name="Тип" valuecode="c343ecada69d812117cb48e51df97147">шампунь</param>
 <param paramcode="11418" name="Призначення" valuecode="d8ffbf4f8e5ab7b4d5b4992706a5bda9,f23ce343e1d2e1e255537fd7a7a1d0fe">зволожувальний,відновлюючий</param>
+<param paramcode="2305" name="Вид упаковки" valuecode="475f898d458497ee6eea8debf10e7d1f">пластикова тара</param>
 <param paramcode="width" name="Ширина"><![CDATA[400]]></param>
 <param paramcode="height" name="Висота"><![CDATA[285]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[340]]></param>
@@ -127257,6 +127107,7 @@
 <param paramcode="11416" name="Тип тварини" valuecode="94dc51e9793472b8d4e58c01de983aa9,698c6f19632b1577a1a0d8c4efe49bbd">для собак,для котів</param>
 <param paramcode="11417" name="Тип" valuecode="c343ecada69d812117cb48e51df97147">шампунь</param>
 <param paramcode="11418" name="Призначення" valuecode="d8ffbf4f8e5ab7b4d5b4992706a5bda9,f23ce343e1d2e1e255537fd7a7a1d0fe">зволожувальний,відновлюючий</param>
+<param paramcode="2305" name="Вид упаковки" valuecode="475f898d458497ee6eea8debf10e7d1f">пластикова тара</param>
 <param paramcode="width" name="Ширина"><![CDATA[400]]></param>
 <param paramcode="height" name="Висота"><![CDATA[285]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[340]]></param>
@@ -127352,6 +127203,7 @@
 <param paramcode="11416" name="Тип тварини" valuecode="94dc51e9793472b8d4e58c01de983aa9,698c6f19632b1577a1a0d8c4efe49bbd">для собак,для котів</param>
 <param paramcode="11417" name="Тип" valuecode="c343ecada69d812117cb48e51df97147">шампунь</param>
 <param paramcode="11418" name="Призначення" valuecode="d8ffbf4f8e5ab7b4d5b4992706a5bda9,f23ce343e1d2e1e255537fd7a7a1d0fe">зволожувальний,відновлюючий</param>
+<param paramcode="2305" name="Вид упаковки" valuecode="6b4e21f65717ead1d368f85322c15aea">флакон</param>
 <param paramcode="width" name="Ширина"><![CDATA[340]]></param>
 <param paramcode="height" name="Висота"><![CDATA[98]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[240]]></param>
@@ -129235,6 +129087,7 @@
 <param paramcode="11323" name="Тип" valuecode="c598d44391d6aaa4c0d839d46d428930">вологий корм</param>
 <param paramcode="11324" name="Вік" valuecode="a8de94c00bfed5f6cad310daced5abed">для всіх</param>
 <param paramcode="11357" name="Розмір" valuecode="58f875b9e149880d5fc48a426749888b">для усіх порід</param>
+<param paramcode="11361" name="Призначення корму" valuecode="c93104440b38f3646136518eea9bbcd7">додаткове годування</param>
 <param paramcode="12479" name="Вага" valuecode="062a09591ca3e6884727f90014d6837e">70 г</param>
 <param paramcode="2305" name="Вид упаковки" valuecode="c8dde5ebc4c33250198aae8f5ff25aed">металева банка</param>
 <param paramcode="width" name="Ширина"><![CDATA[170]]></param>
@@ -129261,6 +129114,7 @@
 <param paramcode="11323" name="Тип" valuecode="c598d44391d6aaa4c0d839d46d428930">вологий корм</param>
 <param paramcode="11324" name="Вік" valuecode="a8de94c00bfed5f6cad310daced5abed">для всіх</param>
 <param paramcode="11357" name="Розмір" valuecode="58f875b9e149880d5fc48a426749888b">для усіх порід</param>
+<param paramcode="11361" name="Призначення корму" valuecode="c93104440b38f3646136518eea9bbcd7">додаткове годування</param>
 <param paramcode="12479" name="Вага" valuecode="062a09591ca3e6884727f90014d6837e">70 г</param>
 <param paramcode="2305" name="Вид упаковки" valuecode="c8dde5ebc4c33250198aae8f5ff25aed">металева банка</param>
 <param paramcode="width" name="Ширина"><![CDATA[170]]></param>
@@ -129287,6 +129141,7 @@
 <param paramcode="11323" name="Тип" valuecode="c598d44391d6aaa4c0d839d46d428930">вологий корм</param>
 <param paramcode="11324" name="Вік" valuecode="a8de94c00bfed5f6cad310daced5abed">для всіх</param>
 <param paramcode="11357" name="Розмір" valuecode="58f875b9e149880d5fc48a426749888b">для усіх порід</param>
+<param paramcode="11361" name="Призначення корму" valuecode="c93104440b38f3646136518eea9bbcd7">додаткове годування</param>
 <param paramcode="12479" name="Вага" valuecode="062a09591ca3e6884727f90014d6837e">70 г</param>
 <param paramcode="2305" name="Вид упаковки" valuecode="c8dde5ebc4c33250198aae8f5ff25aed">металева банка</param>
 <param paramcode="width" name="Ширина"><![CDATA[170]]></param>
@@ -129340,6 +129195,7 @@
 <param paramcode="11323" name="Тип" valuecode="c598d44391d6aaa4c0d839d46d428930">вологий корм</param>
 <param paramcode="11324" name="Вік" valuecode="a8de94c00bfed5f6cad310daced5abed">для всіх</param>
 <param paramcode="11357" name="Розмір" valuecode="58f875b9e149880d5fc48a426749888b">для усіх порід</param>
+<param paramcode="11361" name="Призначення корму" valuecode="c93104440b38f3646136518eea9bbcd7">додаткове годування</param>
 <param paramcode="12479" name="Вага" valuecode="062a09591ca3e6884727f90014d6837e">70 г</param>
 <param paramcode="2305" name="Вид упаковки" valuecode="c8dde5ebc4c33250198aae8f5ff25aed">металева банка</param>
 <param paramcode="width" name="Ширина"><![CDATA[170]]></param>
@@ -129420,6 +129276,7 @@
 <param paramcode="11323" name="Тип" valuecode="c598d44391d6aaa4c0d839d46d428930">вологий корм</param>
 <param paramcode="11324" name="Вік" valuecode="a8de94c00bfed5f6cad310daced5abed">для всіх</param>
 <param paramcode="11357" name="Розмір" valuecode="58f875b9e149880d5fc48a426749888b">для усіх порід</param>
+<param paramcode="11361" name="Призначення корму" valuecode="c93104440b38f3646136518eea9bbcd7">додаткове годування</param>
 <param paramcode="12479" name="Вага" valuecode="062a09591ca3e6884727f90014d6837e">70 г</param>
 <param paramcode="2305" name="Вид упаковки" valuecode="c8dde5ebc4c33250198aae8f5ff25aed">металева банка</param>
 <param paramcode="width" name="Ширина"><![CDATA[170]]></param>
@@ -129550,6 +129407,7 @@
 <param paramcode="1098" name="Об&apos;єм">1000</param>
 <param paramcode="11416" name="Тип тварини" valuecode="94dc51e9793472b8d4e58c01de983aa9,698c6f19632b1577a1a0d8c4efe49bbd">для собак,для котів</param>
 <param paramcode="11417" name="Тип" valuecode="d9cc9732e08349ac1d3ae4f9a79181e2">кондиціонер</param>
+<param paramcode="11418" name="Призначення" valuecode="d6ea9aa54b7a90d22f0a4be2abadca5c,d8ffbf4f8e5ab7b4d5b4992706a5bda9,f23ce343e1d2e1e255537fd7a7a1d0fe,c2b4ad91e83d67eeb17d3d8d42c32d79">живильний,зволожувальний,відновлюючий,дезодоруючий</param>
 <param paramcode="width" name="Ширина"><![CDATA[340]]></param>
 <param paramcode="height" name="Висота"><![CDATA[98]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[240]]></param>
@@ -129573,6 +129431,7 @@
 <param paramcode="1098" name="Об&apos;єм">120</param>
 <param paramcode="11416" name="Тип тварини" valuecode="94dc51e9793472b8d4e58c01de983aa9,698c6f19632b1577a1a0d8c4efe49bbd">для собак,для котів</param>
 <param paramcode="11417" name="Тип" valuecode="aab7b8027f0499b3e399fbc7f9386782">спрей</param>
+<param paramcode="11418" name="Призначення" valuecode="d8ffbf4f8e5ab7b4d5b4992706a5bda9">зволожувальний</param>
 <param paramcode="width" name="Ширина"><![CDATA[50]]></param>
 <param paramcode="height" name="Висота"><![CDATA[190]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[50]]></param>
@@ -129761,6 +129620,7 @@
 <param paramcode="11416" name="Тип тварини" valuecode="698c6f19632b1577a1a0d8c4efe49bbd,94dc51e9793472b8d4e58c01de983aa9">для котів,для собак</param>
 <param paramcode="11417" name="Тип" valuecode="c343ecada69d812117cb48e51df97147">шампунь</param>
 <param paramcode="11418" name="Призначення" valuecode="a2b9a18fa34cb24464cb1296b3bc0339,d8ffbf4f8e5ab7b4d5b4992706a5bda9,bd66553a9e36457edf8d540607693ba3">розплутуючий,зволожувальний,проти линьки</param>
+<param paramcode="2305" name="Вид упаковки" valuecode="475f898d458497ee6eea8debf10e7d1f">пластикова тара</param>
 <param paramcode="width" name="Ширина"><![CDATA[400]]></param>
 <param paramcode="height" name="Висота"><![CDATA[285]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[340]]></param>
@@ -129784,6 +129644,7 @@
 <param paramcode="1098" name="Об&apos;єм">500</param>
 <param paramcode="11416" name="Тип тварини" valuecode="94dc51e9793472b8d4e58c01de983aa9,698c6f19632b1577a1a0d8c4efe49bbd">для собак,для котів</param>
 <param paramcode="11417" name="Тип" valuecode="093d25aede3197ca08614dae7681567b">лосьйон</param>
+<param paramcode="11418" name="Призначення" valuecode="c2b4ad91e83d67eeb17d3d8d42c32d79,2a025d5c63eb23e05858b8f749bcc04a,d8ffbf4f8e5ab7b4d5b4992706a5bda9">дезодоруючий,заспокійливий,зволожувальний</param>
 <param paramcode="2305" name="Вид упаковки" valuecode="6b4e21f65717ead1d368f85322c15aea">флакон</param>
 <param paramcode="width" name="Ширина"><![CDATA[240]]></param>
 <param paramcode="height" name="Висота"><![CDATA[98]]></param>
@@ -129809,6 +129670,7 @@
 <param paramcode="11416" name="Тип тварини" valuecode="698c6f19632b1577a1a0d8c4efe49bbd,94dc51e9793472b8d4e58c01de983aa9">для котів,для собак</param>
 <param paramcode="11417" name="Тип" valuecode="c343ecada69d812117cb48e51df97147">шампунь</param>
 <param paramcode="11418" name="Призначення" valuecode="d8ffbf4f8e5ab7b4d5b4992706a5bda9">зволожувальний</param>
+<param paramcode="2305" name="Вид упаковки" valuecode="6b4e21f65717ead1d368f85322c15aea">флакон</param>
 <param paramcode="width" name="Ширина"><![CDATA[340]]></param>
 <param paramcode="height" name="Висота"><![CDATA[98]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[240]]></param>
@@ -130023,6 +129885,7 @@
 <param paramcode="11416" name="Тип тварини" valuecode="94dc51e9793472b8d4e58c01de983aa9,698c6f19632b1577a1a0d8c4efe49bbd">для собак,для котів</param>
 <param paramcode="11417" name="Тип" valuecode="c343ecada69d812117cb48e51df97147">шампунь</param>
 <param paramcode="11418" name="Призначення" valuecode="d8ffbf4f8e5ab7b4d5b4992706a5bda9">зволожувальний</param>
+<param paramcode="2305" name="Вид упаковки" valuecode="475f898d458497ee6eea8debf10e7d1f">пластикова тара</param>
 <param paramcode="width" name="Ширина"><![CDATA[400]]></param>
 <param paramcode="height" name="Висота"><![CDATA[285]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[340]]></param>
@@ -130072,6 +129935,7 @@
 <param paramcode="11416" name="Тип тварини" valuecode="94dc51e9793472b8d4e58c01de983aa9,698c6f19632b1577a1a0d8c4efe49bbd">для собак,для котів</param>
 <param paramcode="11417" name="Тип" valuecode="c343ecada69d812117cb48e51df97147">шампунь</param>
 <param paramcode="11418" name="Призначення" valuecode="c2b4ad91e83d67eeb17d3d8d42c32d79,d8ffbf4f8e5ab7b4d5b4992706a5bda9">дезодоруючий,зволожувальний</param>
+<param paramcode="2305" name="Вид упаковки" valuecode="475f898d458497ee6eea8debf10e7d1f">пластикова тара</param>
 <param paramcode="width" name="Ширина"><![CDATA[400]]></param>
 <param paramcode="height" name="Висота"><![CDATA[285]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[340]]></param>
@@ -130096,6 +129960,7 @@
 <param paramcode="11416" name="Тип тварини" valuecode="94dc51e9793472b8d4e58c01de983aa9,698c6f19632b1577a1a0d8c4efe49bbd">для собак,для котів</param>
 <param paramcode="11417" name="Тип" valuecode="c343ecada69d812117cb48e51df97147">шампунь</param>
 <param paramcode="11418" name="Призначення" valuecode="e471224fad75e3afa695d4234663e97d">для довгошерстих</param>
+<param paramcode="2305" name="Вид упаковки" valuecode="6b4e21f65717ead1d368f85322c15aea">флакон</param>
 <param paramcode="width" name="Ширина"><![CDATA[340]]></param>
 <param paramcode="height" name="Висота"><![CDATA[98]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[240]]></param>
@@ -130193,6 +130058,7 @@
 <param paramcode="11416" name="Тип тварини" valuecode="94dc51e9793472b8d4e58c01de983aa9,698c6f19632b1577a1a0d8c4efe49bbd">для собак,для котів</param>
 <param paramcode="11417" name="Тип" valuecode="c343ecada69d812117cb48e51df97147">шампунь</param>
 <param paramcode="11418" name="Призначення" valuecode="1e1652429a2bf2fc6e83ec68a01b7436">для об&amp;#039;єму</param>
+<param paramcode="2305" name="Вид упаковки" valuecode="475f898d458497ee6eea8debf10e7d1f">пластикова тара</param>
 <param paramcode="width" name="Ширина"><![CDATA[400]]></param>
 <param paramcode="height" name="Висота"><![CDATA[285]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[340]]></param>
@@ -130217,6 +130083,7 @@
 <param paramcode="11416" name="Тип тварини" valuecode="94dc51e9793472b8d4e58c01de983aa9,698c6f19632b1577a1a0d8c4efe49bbd">для собак,для котів</param>
 <param paramcode="11417" name="Тип" valuecode="c343ecada69d812117cb48e51df97147">шампунь</param>
 <param paramcode="11418" name="Призначення" valuecode="7faab3cfa765e57dc908fd3e3e1ca5b4">для білих та світлих мастей</param>
+<param paramcode="2305" name="Вид упаковки" valuecode="6b4e21f65717ead1d368f85322c15aea">флакон</param>
 <param paramcode="width" name="Ширина"><![CDATA[340]]></param>
 <param paramcode="height" name="Висота"><![CDATA[98]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[240]]></param>
@@ -130241,6 +130108,7 @@
 <param paramcode="11416" name="Тип тварини" valuecode="94dc51e9793472b8d4e58c01de983aa9,698c6f19632b1577a1a0d8c4efe49bbd">для собак,для котів</param>
 <param paramcode="11417" name="Тип" valuecode="c343ecada69d812117cb48e51df97147">шампунь</param>
 <param paramcode="11418" name="Призначення" valuecode="7faab3cfa765e57dc908fd3e3e1ca5b4,d8ffbf4f8e5ab7b4d5b4992706a5bda9">для білих та світлих мастей,зволожувальний</param>
+<param paramcode="2305" name="Вид упаковки" valuecode="475f898d458497ee6eea8debf10e7d1f">пластикова тара</param>
 <param paramcode="width" name="Ширина"><![CDATA[400]]></param>
 <param paramcode="height" name="Висота"><![CDATA[285]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[340]]></param>
@@ -130577,6 +130445,7 @@
 <param paramcode="1098" name="Об&apos;єм">120</param>
 <param paramcode="11416" name="Тип тварини" valuecode="94dc51e9793472b8d4e58c01de983aa9,698c6f19632b1577a1a0d8c4efe49bbd">для собак,для котів</param>
 <param paramcode="11417" name="Тип" valuecode="aab7b8027f0499b3e399fbc7f9386782">спрей</param>
+<param paramcode="11418" name="Призначення" valuecode="d8ffbf4f8e5ab7b4d5b4992706a5bda9,c2b4ad91e83d67eeb17d3d8d42c32d79">зволожувальний,дезодоруючий</param>
 <param paramcode="2305" name="Вид упаковки" valuecode="170da9d6eb4ff8adf68beae23cd53672">флакон із дозатором</param>
 <param paramcode="width" name="Ширина"><![CDATA[50]]></param>
 <param paramcode="height" name="Висота"><![CDATA[190]]></param>
@@ -130627,6 +130496,7 @@
 <param paramcode="11416" name="Тип тварини" valuecode="698c6f19632b1577a1a0d8c4efe49bbd,94dc51e9793472b8d4e58c01de983aa9">для котів,для собак</param>
 <param paramcode="11417" name="Тип" valuecode="c343ecada69d812117cb48e51df97147">шампунь</param>
 <param paramcode="11418" name="Призначення" valuecode="aecd061049de6ffcd7e7c3216e41b252,d8ffbf4f8e5ab7b4d5b4992706a5bda9">гіпоалергенний,зволожувальний</param>
+<param paramcode="2305" name="Вид упаковки" valuecode="6b4e21f65717ead1d368f85322c15aea">флакон</param>
 <param paramcode="width" name="Ширина"><![CDATA[340]]></param>
 <param paramcode="height" name="Висота"><![CDATA[98]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[240]]></param>
@@ -131030,6 +130900,7 @@
 <param paramcode="1098" name="Об&apos;єм">250</param>
 <param paramcode="11416" name="Тип тварини" valuecode="94dc51e9793472b8d4e58c01de983aa9">для собак</param>
 <param paramcode="11417" name="Тип" valuecode="c343ecada69d812117cb48e51df97147">шампунь</param>
+<param paramcode="11418" name="Призначення" valuecode="a53ffec6a97a36ffbe396b9900d033d9">антибактеріальний</param>
 <param paramcode="2305" name="Вид упаковки" valuecode="b1571faaab7583cd38e597fb07f2bfa0">тюбик</param>
 <param paramcode="width" name="Ширина"><![CDATA[50]]></param>
 <param paramcode="height" name="Висота"><![CDATA[190]]></param>
@@ -131697,6 +131568,7 @@
 <param paramcode="11416" name="Тип тварини" valuecode="94dc51e9793472b8d4e58c01de983aa9,698c6f19632b1577a1a0d8c4efe49bbd">для собак,для котів</param>
 <param paramcode="11417" name="Тип" valuecode="c343ecada69d812117cb48e51df97147">шампунь</param>
 <param paramcode="11418" name="Призначення" valuecode="1e1652429a2bf2fc6e83ec68a01b7436">для об&amp;#039;єму</param>
+<param paramcode="2305" name="Вид упаковки" valuecode="6b4e21f65717ead1d368f85322c15aea">флакон</param>
 <param paramcode="width" name="Ширина"><![CDATA[340]]></param>
 <param paramcode="height" name="Висота"><![CDATA[98]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[240]]></param>
@@ -131811,6 +131683,201 @@
 <param paramcode="height" name="Висота"><![CDATA[190]]></param>
 <param paramcode="length" name="Глибина"><![CDATA[50]]></param>
 <param paramcode="weight" name="Вага"><![CDATA[250]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+</offer>
+<offer id="HT14185" available="false">
+<price>3500.00</price>
+<availability>out_of_stock</availability>
+<category code="101">Мультиварки</category>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_bd74c146-5541-11e8-b68c-8c89a59571bd.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000000791_4657294.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000000791_4657296.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000000791_4657297.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/7_000000791_REPC72-B-8.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/8_000000791_REPC72-B-9.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/9_000000791_REPC72-B-1.jpg</picture>
+<name lang="ua">Мультиварка-скороварка Rotex REPC72-B</name>
+<name lang="ru">Мультиварка-скороварка Rotex REPC72-B</name>
+<description lang="ua"><![CDATA[<p>Готуйте смачно і зберігайте вітаміни Мультиварка Rotex REPC72-B замінює відразу декілька побутових приладів: безпосередньо мультиварку, скороварку, пароварку, йогуртницю, сковороду, фритюрницю і духовку. Готувати за допомогою цього пристрою легко, а результати готування будуть дивовижними. Користуючись різними режимами та програмами ви отримаєте смачні страви, щадні технології термообробки дозволяють зберегти в продуктах максимум вітамінів і мікроелементів. Тільки здорова їжа з мультиваркою Rotex Мультиварка готує в режимі пароварки і йогуртниці. Це дозволяє переглянути питання харчування в сім'ї та насолоджуватися смачною і здоровою їжею. Дієтичне харчування буде особливо потрібне в сім'ях з маленькими дітьми. Йогурти без барвників і консервантів, овочі, м'ясо і риба, приготовані без жиру на пару - все це легко можна реалізувати з мультиваркою Rotex REPC72-B. Готуючи на пару, використовуйте спеціальний контейнер, який йде в комплекті. Нагодувати велику компанію просто Мультиварка оснащена чашею на 5 літрів. Такий обсяг підійде для приготування страви для великої родини або компанії з 7-10 чоловік. Антипригарне покриття чаші дозволяє готувати при мінімальному використанні масла. Ніяких пригорань і налипання продуктів на стінках чаші. Для збереження антипригарних властивостей чаші користуйтеся ложкою, що йде в комплекті. Товсті стінки чаші забезпечують рівномірний нагрів і швидке приготування продуктів.</p>]]></description>
+<description lang="ru"><![CDATA[<p>Готовьте вкусно и сохраняйте витамины Мультиварка Rotex REPC72-B заменяет сразу несколько бытовых приборов: непосредственно мультиварку, скороварку, пароварку, йогуртницу, сковороду, фритюрницу и духовку. Готовить с помощью этого устройства легко, а результаты готовки будут удивительными. Пользуясь разными режимами и программами, вы получите вкусные блюда, щадящие технологии термообработки позволяют сохранить в продуктах максимум витаминов и микроэлементов. Только здоровая еда с мультиваркой Rotex Мультиварка готовит в режиме пароварки и йогуртницы. Это позволяет пересмотреть вопрос питания в семье и наслаждаться вкусной и здоровой едой. Диетическое питание будет особенно нужно в семьях с маленькими детьми. Йогурты без красителей и консервантов, овощи, мясо и рыба, приготовленные без жира на пару - все это легко можно реализовать с мультиваркой Rotex REPC72-B. Готовя на пару, используйте специальный контейнер, который идет в комплекте. Накормить большую компанию просто Мультиварка оснащена чашей на 5 литров. Такой объем подойдет для приготовления блюда для большой семьи или компании из 7-10 человек. Антипригарное покрытие чаши позволяет готовить при минимальном использовании масла. Никаких пригораний и налипания продуктов на стенках чаши. Для сохранения антипригарных свойств чаши пользуйтесь ложкой, которая идет в комплекте. Толстые стенки чаши обеспечивают равномерный нагрев и быстрое приготовление продуктов.</p>]]></description>
+<attribute_set code="101">Мультиварки</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="w7jol0xv">Rotex</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="chn">Китай</param>
+<param paramcode="9562" name="Об&apos;єм чаші" valuecode="0cf86c57fce41b32ec141c3c14d4f64b">5 л</param>
+<param paramcode="78" name="Колір виробника" valuecode="658">чорний із сріблястим</param>
+<param paramcode="103" name="Потужність">900</param>
+<param paramcode="113" name="Гарантія">24</param>
+<param paramcode="762" name="Вага">5.7</param>
+<param paramcode="184" name="Кількість програм">17</param>
+<param paramcode="50" name="Тип" valuecode="6b0dbb4c1405db2283acc3c9e195a179,b575b9d0d8c6d4e9cacaf71f6c3d15e2">мультиварка,скороварка</param>
+<param paramcode="5017" name="Тип нагріву" valuecode="383778ee4bdd1dc24a616c7858a0840b">ТЕН-нагрів</param>
+<param paramcode="9561" name="Функції" valuecode="c11c864c37dbd56226dd0db98913becc,4681030d877bd1a17ac80ec8e2a75de6,c2880a4cb7b96af32691e2d1667ff0c4,6ae09f6e5c1c2d76b771cf5797ba4e05,5b3d0a0ec4aa144b6d6ec715721be503">йогуртниці,пароварки,духовки,підтримання температури,мультикухаря</param>
+<param paramcode="9563" name="Особливості" valuecode="a450cb3323ca5563105739e669daa216,182798f110ff25d7b6da05eb61b485ee,4317778199a2d8d205ef7762a66814c2,d07678ed0c8769a880e2cd07a21e39ca,5679cd46de1838aa0b5ca9da698776e3">таймер відкладення приготування,самостійне регулювання температури,автоматичне вимкнення,можливість програмування (мультикухар),сферична чаша</param>
+<param paramcode="9565" name="Внутрішнє покриття чаші" valuecode="ee6856b21c4ccee55e55ed63cbaa52f5">антипригарне</param>
+<param paramcode="width" name="Ширина"><![CDATA[375]]></param>
+<param paramcode="height" name="Висота"><![CDATA[350]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[350]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[6270]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+</offer>
+<offer id="HT31200" available="false">
+<price>14789.00</price>
+<availability>out_of_stock</availability>
+<category code="87">Пилососи</category>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000012637_LEON_ZCV9140D.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000012637_LEON_ZCV9140D_2.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000012637_LEON_ZCV9140D_4.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000012637_LEON_ZCV9140D_6.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/7_000012637_LEON_ZCV9140D_7.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/8_000012637_9150_21.jpg</picture>
+<name lang="ua">Порохотяг Zelmer ZVC 9140 D миючий</name>
+<name lang="ru">Пылесос Zelmer ZVC 9140 D моющий</name>
+<description lang="ua"><![CDATA[<p>Представляємо вам інноваційний миючий пилосос ZSVC9140D W&amp;D Leon, який стане вашим незамінним помічником у прибиранні будинку. З потужністю 2100 Вт він забезпечить ефективне та швидке прибирання, забираючи навіть найменші забруднення. Об'єм бака для чистої води 1,9 л та для брудної води 5,2 л дозволяє вам продовжувати процес миття без перерв. Регулювання потужності всмоктування дозволяє точно налаштувати пристрій для різних типів поверхонь. Наявність щітки для паркету, щілинної насадки та насадки для оббивки забезпечує всебічне прибирання, незалежно від типу поверхні. Тип фільтру HEPA забезпечує високу ефективність у видаленні пилу та алергенів, що робить ваше прибирання безпечним для здоров'я. Гнучкий шланг та телескопічна трубка дозволяють легко дістатися до найважкодоступніших місць. Ретрактор шнура, робочий діапазон 9 м та зручна ручка для перенесення забезпечують зручність та мобільність у використанні пристрою. Зберігання аксесуарів, прогумовані колеса та додаткові функції, такі як миття та збір рідин, роблять цей пилосос універсальним помічником у вашій оселі. Додаткові аксесуари, такі як насадка для миття килимів, насадка для оббивки та насадка для збору води, додають ще більше функціональності та зручності в користуванні.</p>]]></description>
+<description lang="ru"><![CDATA[<p>Представляем вам инновационный моющий пылесос ZSVC9140D W&amp;D Leon, который станет вашим незаменимым помощником в уборке дома. С мощностью 2100 Вт он обеспечит эффективную и быструю уборку, удаляя даже мельчайшие загрязнения. Объём бака для чистой воды 1,9 л и для грязной воды 5,2 л позволяет вам продолжать процесс мытья без перерывов. Регулировка мощности всасывания позволяет точно настроить устройство для различных типов поверхностей. Наличие щётки для паркета, щелевой насадки и насадки для обивки обеспечивает всестороннюю уборку независимо от типа поверхности. Тип фильтра HEPA обеспечивает высокую эффективность в удалении пыли и аллергенов, что делает вашу уборку безопасной для здоровья. Гибкий шланг и телескопическая трубка позволяют легко добраться до труднодоступных мест. Ретрактор шнура, рабочий диапазон 9 м и удобная ручка для переноски обеспечивают удобство и мобильность в использовании устройства. Хранение аксессуаров, прорезиненные колёса и дополнительные функции, такие как мытьё и сбор жидкостей, делают этот пылесос универсальным помощником в вашем доме. Дополнительные аксессуары, такие как насадка для мытья ковров, насадка для обивки и насадка для сбора воды, добавляют ещё больше функциональности и удобства в использовании.</p>]]></description>
+<attribute_set code="87">Пилососи</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="ov8qvbmr">Zelmer</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="chn">Китай</param>
+<param paramcode="762" name="Вага">5.5</param>
+<param paramcode="10937" name="Споживана потужність" valuecode="32ea61397841faa473b40f375f8a1858">2001-3000</param>
+<param paramcode="103" name="Потужність">2100</param>
+<param paramcode="113" name="Гарантія">24</param>
+<param paramcode="78" name="Колір виробника" valuecode="692">синій із сірим</param>
+<param paramcode="12097" name="Базовий колір" valuecode="7474159555fd1f85a1773df29241afbb,59474de51f852">синій,сірий</param>
+<param paramcode="244" name="Споживана потужність">2100</param>
+<param paramcode="4684" name="Вага" valuecode="bd6de36cfec70428b778171c15270e3c">4,1 - 7 кг</param>
+<param paramcode="10973" name="Призначення пилососа" valuecode="10447e3b2f5001ff1b33e0cd8ad0bd20">для дому</param>
+<param paramcode="10974" name="Тип пилососа" valuecode="31d3f15940c399d3803d292808094f63">класичний</param>
+<param paramcode="10975" name="Регулювання потужності" valuecode="9fe7a1e5610e9119c915867471951578">на корпусі</param>
+<param paramcode="234" name="Тип прибирання" valuecode="481af18005da68f285737bdfa9b021c6,f1339c64b728904ef1b0486074c4b2be,e45a071c8ed118d8b4e75058c2992c17">вологе (миючий),сухе,збирання води</param>
+<param paramcode="353" name="Насадки" valuecode="kuamgtokbqfxq2ha,qsauncoxmqers2hk,ltrstfyg,waqcxsu36mkpbi7c,z08z0uzw">паркетна,щілинна,для м&amp;#039;яких меблів,для збирання води,підлога-килим</param>
+<param paramcode="width" name="Ширина"><![CDATA[330]]></param>
+<param paramcode="height" name="Висота"><![CDATA[360]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[376]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[6050]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+</offer>
+<offer id="HT35253" available="false">
+<price>14294.00</price>
+<availability>out_of_stock</availability>
+<category code="81">Кухонні плити</category>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/5b468f1bd602959a.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/66e505ed01572dc2.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/461ec56874694e11.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/baa6251f4ee55ccf.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/b3afe99d8776525b.jpg</picture>
+<name lang="ua">Плита газова CASTLE CG-50X</name>
+<name lang="ru">Плита газовая CASTLE CG-50X</name>
+<description lang="ua"><![CDATA[<p>Газова плита Castle CG-50X — це компактна кухонна модель шириною 50 см, виконана в корпусі з нержавіючої сталі.</p><ul><li>Вона поєднує класичне газове приготування на варильній поверхні та в духовці, що робить її практичним вибором для невеликих кухоньОсновні характеристики:Варильна поверхня: Має 4 газові конфорки різної потужності.</li><li>Духова шафа: Повністю газова, об'ємом близько 54–58 літрів (залежно від модифікації).</li><li>Матеріали: Корпус та робоча поверхня виготовлені з нержавіючої сталі, що забезпечує довговічність та сучасний вигляд.</li></ul><ul><li>Решітки зазвичай емальовані.</li><li>Безпека: Оснащена системою газ-контролю, яка автоматично перекриває подачу газу, якщо полум'я випадково згасне.</li><li>Керування: Механічні поворотні перемикачі.</li></ul><ul><li>Більшість моделей цієї серії мають вбудований у ручки електропідпал.</li><li>Габарити: Стандартні розміри для вузьких плит — 85-86.5 см у висоту, 50 см у ширину та 60 см у глибину.</li></ul>]]></description>
+<description lang="ru"><![CDATA[<p>Газовая плита Castle CG-50X — это компактная кухонная модель шириной 50 см, выполненная в корпусе из нержавеющей стали.</p><ul><li>Она сочетает классическое газовое приготовление на варочной поверхности и в духовке, что делает ее практичным выбором для небольших кухоньОсновные характеристики:Варочная поверхность: Имеет 4 газовые конфорки разной мощности.</li><li>Духовой шкаф: Полностью газовый, объемом около 54–58 литров (в зависимости от модификации).</li><li>Материалы: Корпус и рабочая поверхность изготовлены из нержавеющей стали, что обеспечивает долговечность и современный вид.</li></ul><ul><li>Решетки обычно эмалированные.</li><li>Безопасность: Оснащена системой газ-контроля, которая автоматически перекрывает подачу газа, если пламя случайно погаснет.</li><li>Управление: Механические поворотные переключатели.</li></ul><ul><li>Большинство моделей этой серии имеют встроенный в ручки электроподжиг.</li><li>Габариты: Стандартные размеры для узких плит — 85-86.5 см в высоту, 50 см в ширину и 60 см в глубину.</li></ul>]]></description>
+<attribute_set code="81">Кухонні плити</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="5caffab0a4d211e580cf42f2e9bc64ff">Castle</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
+<param paramcode="110" name="Висота">86.5</param>
+<param paramcode="9910" name="Глибина" valuecode="51b6dd2027720437392fe6293757976d">47-55 см</param>
+<param paramcode="618" name="Тип поверхні" valuecode="89197fee54fd9d4d307af60655b41d3e">газова</param>
+<param paramcode="111" name="Ширина">50</param>
+<param paramcode="595" name="Об&apos;єм духовки">54</param>
+<param paramcode="112" name="Глибина">50</param>
+<param paramcode="113" name="Гарантія">24</param>
+<param paramcode="168" name="Керування" valuecode="26278d2d5b19fa4382210af095be4768">механічне</param>
+<param paramcode="762" name="Вага">30.9</param>
+<param paramcode="9908" name="Кількість конфорок" valuecode="5f5e1557520e2a40553934d885de297a">4</param>
+<param paramcode="9909" name="Ширина" valuecode="c20286b97e2ffd0925fc0db2b598d51b">45-55 см</param>
+<param paramcode="10772" name="Об&apos;єм духовки" valuecode="aa4a9fc06212dacc97634b198bcbee85">від 51 до 60 л</param>
+<param paramcode="13290" name="Тип плити" valuecode="16c59e287eb806b830590b9795acdc10">газова</param>
+<param paramcode="2129" name="Особливості" valuecode="38816f841afd83392ad7bbf011e788a7">з газ-контролем</param>
+<param paramcode="596" name="Клас енергоспоживання" valuecode="29a7558affaebc89f2182a20e9455f52">A</param>
+<param paramcode="619" name="Матеріал поверхні" valuecode="7bb0b1ec07f7c0f70f23655ae582dd55">нержавіюча сталь</param>
+<param paramcode="78" name="Колір виробника" valuecode="wdlnhtlh">срібний</param>
+<param paramcode="9904" name="Зони нагріву" valuecode="a82006c509fc61b9f629529ded5707da">газові</param>
+<param paramcode="9906" name="Решітки кухонної плити" valuecode="3186fb63eaec77c12025037eee8a8a2c">емальовані</param>
+<param paramcode="width" name="Ширина"><![CDATA[520]]></param>
+<param paramcode="height" name="Висота"><![CDATA[885]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[520]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[33990]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+</offer>
+<offer id="HT35493" available="false">
+<price>1527.00</price>
+<availability>out_of_stock</availability>
+<category code="119">Блендери</category>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000175151.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000175154.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000175156.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000175159.jpg</picture>
+<name lang="ua">Блендер Rotex RTB1090-B MasterPower</name>
+<name lang="ru">Блендер Rotex RTB1090-B MasterPower</name>
+<description lang="ua"><![CDATA[<p>Rotex RTB1090-B MasterPower: потужність та функціональністьПредставляємо вашій увазі блендер Rotex RTB1090-B MasterPower - втілення потужності та універсальності в одному пристрої. Цей занурювальний блендер є ідеальним рішенням для тих, хто цінує якість та надійність у приготуванні їжі.</p><ul><li>Завдяки потужності в 1000 Вт, він справляється з різними завданнями на кухні, чи це збивання, подрібнення або змішування інгредієнтів.</li><li>Продумана конструкція та комплектаціяRotex RTB1090-B MasterPower оснащений занурювальною частиною з металу, що забезпечує довговічність та стійкість до зносу.</li></ul><p>У комплекті з блендером йдуть подрібнювач об'ємом 0.5 літра та мірна склянка на 0.7 літра, що дозволяє готувати страви будь-якої складності. Також у набір входить віночок, який ідеально підходить для збивання кремів та тіста.</p><ul><li>Всі елементи комплектації зручно зберігати та використовувати завдяки продуманій конструкції.</li><li>Додаткові функції та перевагиЦей блендер пропонує низку додаткових функцій, включаючи плавне регулювання швидкості, що дозволяє точно контролювати процес приготування.</li></ul><p>Петля для підвішування забезпечує зручність зберігання, а мірна чаша допомагає точно дозувати інгредієнти. Матеріал чаші виконаний з високоякісного пластику, що забезпечує легкість та зручність у використанні.</p>]]></description>
+<description lang="ru"><![CDATA[<p>Rotex RTB1090-B MasterPower: мощность и функциональностьПредставляем вашему вниманию блендер Rotex RTB1090-B MasterPower - воплощение мощности и универсальности в одном устройстве. Этот погружной блендер является идеальным решением для тех, кто ценит качество и надежность в приготовлении пищи.</p><ul><li>Благодаря мощности в 1000 Вт он справляется с разными задачами на кухне, будь то взбивание, измельчение или смешивание ингредиентов.</li><li>Продуманная конструкция и комплектацияRotex RTB1090-B MasterPower оснащен погружной частью из металла, что обеспечивает долговечность и стойкость к износу.</li></ul><p>В комплекте с блендером идут измельчитель объемом 0.5 литра и мерный стакан на 0.7 литра, что позволяет готовить блюда любой сложности. Также в набор входит венчик, который идеально подходит для взбивания кремов и теста.</p><ul><li>Все элементы комплектации удобно хранить и использовать благодаря продуманной конструкции.</li><li>Дополнительные функции и преимуществаЭтот блендер предлагает ряд дополнительных функций, включая плавную регулировку скорости, которая позволяет точно контролировать процесс приготовления.</li></ul><p>Петля для подвешивания обеспечивает удобство хранения, а мерная чаша помогает точно дозировать ингредиенты. Материал чаши выполнен из высококачественного пластика, что обеспечивает легкость и удобство в использовании.</p>]]></description>
+<attribute_set code="119">Блендери</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="w7jol0xv">Rotex</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="chn">Китай</param>
+<param paramcode="9478" name="Потужність" valuecode="yctlmgps">більше 900 Вт</param>
+<param paramcode="9479" name="Кількість швидкостей" valuecode="aef8c5a9446447f3b87712788fa0e230">2</param>
+<param paramcode="103" name="Потужність">1000</param>
+<param paramcode="113" name="Гарантія">12</param>
+<param paramcode="78" name="Колір виробника" valuecode="ff8cwdpi">чорний</param>
+<param paramcode="2845" name="Колір" valuecode="e8cb20b018dbeb82208aa2b8b95b80a3">чорний</param>
+<param paramcode="16576" name="Тип живлення" valuecode="64fb3a448022b3889e9d16af257c4d71">від мережі</param>
+<param paramcode="3169" name="Призначення" valuecode="57a8728a411302e3e5c42598b12bdb32">для коління льоду</param>
+<param paramcode="9477" name="Тип" valuecode="d8df94e76b1db596ace7520f3c649356">заглибний</param>
+<param paramcode="9484" name="Насадки" valuecode="75be1b2ffc7fd3a444820d16fabbda00,88935ccee7149d617ff07bdf59369d45">вінчик,подрібнювач</param>
+<param paramcode="width" name="Ширина"><![CDATA[228]]></param>
+<param paramcode="height" name="Висота"><![CDATA[305]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[228]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[1900]]></param>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+</offer>
+<offer id="HT35789" available="false">
+<price>5452.00</price>
+<availability>out_of_stock</availability>
+<category code="78">Холодильники</category>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000179541.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000179542.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000179543.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000179544.jpg</picture>
+<name lang="ua">Холодильник CASTLE CR-50B чорний</name>
+<name lang="ru">Холодильник CASTLE CR-50B черный</name>
+<description lang="ua"><![CDATA[<p>Однокамерний холодильник CASTLE CR-50BХолодильник CASTLE CR-50B – компактна однокамерна модель об'ємом 46 літрів, призначена для зберігання продуктів та напоїв в умовах обмеженого простору. Завдяки лаконічному дизайну та чорному кольору корпус гармонійно вписується в інтер'єр квартири, офісу, готельного номера, дачі чи робочого кабінету.</p><ul><li>Пристрій відрізняється економічним енергоспоживанням та простим механічним управлінням.</li><li>Продукт має такі особливості:Компактні розміри для зручного розміщення у невеликих приміщеннях.</li><li>Економічний клас енергоспоживання A+.</li><li>Двері, що перенавішуються, для вибору зручної сторони відкривання.</li><li>Прихована ручка для сучасного вигляду.</li><li>Регульовані ніжки для стійкого встановлення.</li><li>Низький рівень шуму для комфортної експлуатації.</li><li>Скляна полиця всередині камери.</li><li>Дверні полиці для зберігання пляшок та упаковок різного розміру.</li><li>Застосування:Холодильник призначений для охолодження та зберігання продуктів харчування, напоїв, фруктів та інших продуктів.</li></ul><ul><li>Підходить для використання в квартирах, офісах, готелях, гуртожитках, на дачах та інших приміщеннях, де потрібне компактне холодильне обладнання.</li><li>Характеристики:Тип: однокамерний холодильник.</li><li>Загальний об'єм: 46 л.</li><li>Кліматичний клас: N, ST.</li><li>Споживання електроенергії: 0,29 кВт·год/24 год.</li><li>Споживання електроенергії: 106 кВт·год/рік.</li><li>Рівень шуму: 39 дБ.</li></ul>]]></description>
+<description lang="ru"><![CDATA[<p>Однокамерный холодильник CASTLE CR-50BХолодильник CASTLE CR-50B – компактная однокамерная модель объемом 46 литров, предназначенная для хранения продуктов и напитков в условиях ограниченного пространства. Благодаря лаконичному дизайну и черному цвету корпус гармонично вписывается в интерьер квартиры, офиса, гостиничного номера, дачи или рабочего кабинета.</p><ul><li>Устройство отличается экономичным энергопотреблением и простым механическим управлением.</li><li>Продукт имеет следующие особенности:Компактные размеры для удобного размещения в небольших помещениях.</li><li>Экономичный класс энергопотребления A+.</li><li>Перевешиваемая дверь для выбора удобной стороны открывания.</li><li>Скрытая ручка для современного вида.</li><li>Регулируемые ножки для устойчивой установки.</li><li>Низкий уровень шума для комфортной эксплуатации.</li><li>Стеклянная полка внутри камеры.</li><li>Дверные полки для хранения бутылок и упаковок разного размера.</li><li>Применение:Холодильник предназначен для охлаждения и хранения продуктов питания, напитков, фруктов и других продуктов.</li></ul><ul><li>Подходит для использования в квартирах, офисах, гостиницах, общежитиях, на дачах и в других помещениях, где требуется компактное холодильное оборудование.</li><li>Характеристики:Тип: однокамерный холодильник.</li><li>Общий объем: 46 л.</li><li>Климатический класс: N, ST.</li><li>Потребление электроэнергии: 0,29 кВт·ч/24 ч.</li><li>Потребление электроэнергии: 106 кВт·ч/год.</li></ul>]]></description>
+<attribute_set code="78">Холодильники</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="5caffab0a4d211e580cf42f2e9bc64ff">Castle</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="esp">Іспанія</param>
+<param paramcode="16499" name="Глибина" valuecode="841af99198d3aa1aeffb8ed659526ac8">до 50 см</param>
+<param paramcode="16500" name="Ширина" valuecode="39c26161490e463dfa12df13502261c6">45–50 см</param>
+<param paramcode="111" name="Ширина">45.4</param>
+<param paramcode="112" name="Глибина">45.5</param>
+<param paramcode="2845" name="Колір" valuecode="e8cb20b018dbeb82208aa2b8b95b80a3">чорний</param>
+<param paramcode="9687" name="Висота" valuecode="5cac7ef1024df2de1a8b0fc79fb81ccd">менш ніж 60 см</param>
+<param paramcode="110" name="Висота">53</param>
+<param paramcode="395" name="Загальний об&apos;єм">46</param>
+<param paramcode="10952" name="Гарантія" valuecode="d9b077ebed4d3bb6448fc62cad307bc3">24 місяці</param>
+<param paramcode="14851" name="Загальний об&apos;єм" valuecode="0d67d7cb0cb3cd709fc35db7c7125f4f">до 100 л</param>
+<param paramcode="13470" name="Матеріал полиць" valuecode="159ed46a3b2ff5b084ba65067314f989">удароміцне скло</param>
+<param paramcode="13471" name="Компресор" valuecode="240cc4f90f480ddde9add13fad2e6285">лінійний (звичайний)</param>
+<param paramcode="13472" name="Тип ручок" valuecode="3a88783b0546ed3ea11ec895e7ebf7f3">приховані</param>
+<param paramcode="14405" name="Блокування кнопок від дітей" valuecode="no">ні</param>
+<param paramcode="14844" name="Кількість камер" valuecode="c1914c967eb06064f200fb79bc84cd2b">однокамерний</param>
+<param paramcode="14845" name="Тип розміщення" valuecode="a37158cf0fbc48f5924d291e31ed9962">окремо стоячий</param>
+<param paramcode="14852" name="Корисний об&apos;єм холодильного відділення" valuecode="efb6f4e09f00bdc453edbe0b69ad7501">до 100 л</param>
+<param paramcode="14853" name="Зона свіжості" valuecode="no">ні</param>
+<param paramcode="14858" name="Лоток для яєць" valuecode="no">ні</param>
+<param paramcode="14862" name="Морозильна камера" valuecode="no">ні</param>
+<param paramcode="14883" name="Захист від перепадів напруги" valuecode="no">ні</param>
+<param paramcode="14886" name="Перенавішувані дверцята" valuecode="yes">так</param>
+<param paramcode="14889" name="Дисплей" valuecode="d7cba2448ffa15f160896ce9cbc084d6">немає</param>
+<param paramcode="5401" name="Тип керування" valuecode="0270377d984b07d2df88df88d0a0aafd">кнопки / регулятори</param>
+<param paramcode="6637" name="Клас енергоспоживання" valuecode="28f9a0788406f15454dd32e7f232e92b">A+</param>
+<param paramcode="6806" name="Тип холодоагенту" valuecode="bde249d73f87a5b581fe8ddc87b2bdd5">R600a</param>
+<param paramcode="width" name="Ширина"><![CDATA[474]]></param>
+<param paramcode="height" name="Висота"><![CDATA[550]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[475]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[10735]]></param>
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
