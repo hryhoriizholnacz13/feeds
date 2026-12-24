@@ -133562,9 +133562,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT32116" available="false">
+<offer id="HT32116" available="true">
 <price>8319.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="82">Духові шафи</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000013553_5828491028_5828491028.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000013553_5828491031_5828491031.jpg</picture>
