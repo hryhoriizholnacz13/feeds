@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-24 08:06">
+<yml_catalog date="2026-12-24 12:06">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -77295,7 +77295,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT12172" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>2654.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80155</categoryId>
@@ -78929,32 +78929,6 @@
 <param name="Кількість насадок">2</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
-<offer id="HT22340" available="true">
-<stock_quantity>2</stock_quantity>
-<price>9625.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80155</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000009767_151054101.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000009767_151054526.jpg</picture>
-<vendor>Braun</vendor>
-<article>MQ9195XLI</article>
-<name>Блендер Braun MQ9195XLI (MQ9195XLI)</name>
-<name_ua>Блендер Braun MQ9195XLI (MQ9195XLI)</name_ua>
-<description><![CDATA[<p>Традиционно считается, что ручные блендеры являются относительно простыми приборами, которые можно использовать как вспомогательный инструмент и не более. Если вы тоже так думаете, наверняка настало время купить погружной блендер Braun MQ 9195 XLI. По функционалу он легко сравнится с кухонным комбайном и подойдёт для решения почти любых кулинарных задач. Незаменимое приобретение для современной кухни! В эргономичном корпусе размещён мощный моторный блок на 1200 Вт с особой фирменной системой регулирования скорости. Привычных кнопок у блендера нет, переключатель скоростных режимов встроен в рукоятку - чем сильнее сжимаете, тем выше скорость вращения лезвий или насадок. Широкий набор насадок венчик для взбивания, измельчитель, вместимостью 500 мл. (Со специальным ножом для колки льда), а т. ж. Большая закрытая насадка кухонный комбайн (вмещает до 2л). Насадка-комбайн является почти самостоятельным прибором. Подключите её к блендерной ножке, если стандартных ножей ActiveBlade уже недостаточно. В вашем распоряжении целый набор сменных инструментов, причём некоторые из них уникальны. Насадка-комбайн может оснащаться: металлическим ножом для измельчения, крюком для замешивания густого теста, несколькими разновидностями тёрок, насадкой для приготовления жюльена и нарезки ломтиков картофеля фри.</p>]]></description>
-<description_ua><![CDATA[<p>Традиційно вважається, що ручні блендери є відносно простими приладами, які можна використовувати як допоміжний інструмент та не більше. Якщо ви теж так думаєте, напевно настав час купити погружний блендер Braun MQ 9195 XLI. За функціоналом він легко зрівняється з кухонним комбайном і підійде для вирішення майже будь-яких кулінарних завдань. Незамінне придбання для сучасної кухні! В ергономічному корпусі розміщено потужний моторний блок на 1200 Вт із особливою фірмовою системою регулювання швидкості. Звичних кнопок у блендера немає, перемикач швидкісних режимів вбудований в рукоятку - чим сильніше стискаєте, тим вища швидкість обертання лез або насадок. Широкий набір насадок вінчик для збивання, подрібнювач, місткістю 500 мл. (Зі спеціальним ножем для колки льоду), а т. ж. Велика закрита насадка кухонний комбайн (вміщує до 2л). Насадка комбайн є майже самостійним приладом. Підключіть її до блендерної ноги, якщо стандартних ножів ActiveBlade вже недостатньо. До ваших послуг цілий набір змінних інструментів, причому деякі з них унікальні. Насадка-комбайн може оснащуватися: металевий ножем для подрібнення, гаком для замішування густого тіста, декількома різновидами терок, насадкою для приготування жюльєну та нарізування скибочок картоплі-фрі.</p>]]></description_ua>
-<param name="Тип">Блендер</param>
-<param name="Колір">Чорний з сріблястим</param>
-<param name="Споживана потужність">1200 Вт</param>
-<param name="Ємність мірної склянки">600 мл</param>
-<param name="Матеріал занурювальної частини">Метал</param>
-<param name="Насадка вінчик">Так</param>
-<param name="Тип блендера">Занурювальний</param>
-<param name="Подрібнювач">Так</param>
-<param name="Ємність подрібнювача">500 мл</param>
-<param name="Насадка пюре">Так</param>
-<param name="Розмір">41 x 6.8 x 6.8 см</param>
-<param name="Гарантія">12 місяців</param>
-</offer>
 <offer id="HT22390" available="true">
 <stock_quantity>1</stock_quantity>
 <price>1079.00</price>
@@ -79014,7 +78988,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT22561" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>1211.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80180</categoryId>
@@ -80452,34 +80426,6 @@
 <param name="Розмір">38.8 х 59.5 х 40.1 см</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
-<offer id="HT25562" available="true">
-<stock_quantity>7</stock_quantity>
-<price>5658.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80162</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_7c4a544e-1c49-11ec-89e5-dc4a3e701323.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_7c4a544e-1c49-11ec-89e5-dc4a3e701323.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_7c4a544e-1c49-11ec-89e5-dc4a3e701323.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000006815_6568485-1583323326.jpg</picture>
-<vendor>Whirlpool</vendor>
-<article>MWP251SB</article>
-<name>Микроволновая печь Whirlpool MWP 251 SB (MWP251SB)</name>
-<name_ua>Мікрохвильова піч Whirlpool MWP 251 SB (MWP251SB)</name_ua>
-<description><![CDATA[<ul><li>Функции приготовления Перечень доступных функций приготовления Подъём теста Идеальные настройки для приготовления теста Технологии / Функции Инновационные технологии, специальные функции и автоматические настройки помогут Вам приготовить вкусные блюда и сэкономить время Функция JET START Чрезвычайно быстрый нагрев.</li><li>Функция JetStart ускоряет нагрев до максимума за 30 секунд, обеспечивая идеальный температурный режим для разогрева еды с высоким содержанием воды, такой как бульоны или напитки.</li></ul><p>Приготовление здоровой еды Опции или программы для приготовления на пару Объём Объём микроволновой печи указан в литрах Дизайн Аутентичные элементы дизайна, простой в использовании интерфейс, эргономичные элементы управления и множество других привлекательных дизайнерских решений.</p>]]></description>
-<description_ua><![CDATA[<ul><li>Функції приготування Перелік доступних функцій приготування Підйом тіста Ідеальні налаштування для приготування тіста Технології / Функції Інноваційні технології, спеціальні функції та автоматичні налаштування допоможуть Вам приготувати смачні страви та заощадити час Функція JET START Надзвичайно швидкий нагрів.</li><li>Функція JetStart прискорює нагрів до максимуму за 30 секунд, забезпечуючи ідеальний температурний режим для розігірву їжі з високим вмістом води, таку як бульйони або напої.</li></ul><p>Приготування здорової їжі Опції або програми для приготування на парі Об'єм Об'єм мікрохвильової печі зазначено у літрах Дизайн Аутентичні елементи дизайну, простий у користуванні інтерфейс, ергономічні елементи управління та багато інших привабливих дизайнерських рішень.</p>]]></description_ua>
-<param name="Тип">Мікрохвильова піч</param>
-<param name="Колір">Чорний</param>
-<param name="Об`єм">25 л</param>
-<param name="Споживана потужність">900 Вт</param>
-<param name="Тип управління">Електронне</param>
-<param name="Ширина">48,3 см</param>
-<param name="Кількість рівнів">7</param>
-<param name="Тип НВЧ">Соло (Звичайний)</param>
-<param name="Вага">13,9 кг</param>
-<param name="Висота">28,1 см</param>
-<param name="Глибина">41,4 см</param>
-<param name="Гарантія">12 місяців</param>
-</offer>
 <offer id="HT25625" available="true">
 <stock_quantity>1</stock_quantity>
 <price>11275.00</price>
@@ -80817,7 +80763,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT26639" available="true">
-<stock_quantity>33</stock_quantity>
+<stock_quantity>32</stock_quantity>
 <price>23732.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -80848,7 +80794,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT26694" available="true">
-<stock_quantity>18</stock_quantity>
+<stock_quantity>17</stock_quantity>
 <price>14119.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -81716,7 +81662,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT28043" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>1847.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -82944,7 +82890,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT29985" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>1714.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80180</categoryId>
@@ -83093,7 +83039,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT30009" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>5486.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80153</categoryId>
@@ -85035,26 +84981,6 @@
 <param name="Вага">0,47 кг</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
-<offer id="HT30820" available="true">
-<stock_quantity>4</stock_quantity>
-<price>1754.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>4626676</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000012262_143447887.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000012262_143447864.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000012262_7556701-1639035173.jpg</picture>
-<vendor>Maxmark</vendor>
-<article>MK-K08</article>
-<name>Набор ножей Maxmark MK-K08 (MK-K08)</name>
-<name_ua>Набір ножів Maxmark MK-K08 (MK-K08)</name_ua>
-<description><![CDATA[<p>Набор ножей MaxMark из 9 предметов с подставкой, с отделениями для ножей, которые открываются, как веер, и вращается на 360°. Состав набора: Секач (Топорик): 165х2.5 мм Нож «Шеф-повар»: 203х2.5 мм Нож для нарезки: 203х2.5 мм Нож стандартный: 127х2.0 мм Нож для чистки овощей: 90х2.0 мм Керамическая овощечистка Точилка: 310 мм Ножницы: 255x4.0 мм Подставка, с отделениями для ножей, которые открываются, как веер, и вращается на 360°.</p>]]></description>
-<description_ua><![CDATA[<p>Набір ножів MaxMark з 9 предметів із підставкою, з відділеннями для ножів, які відкриваються, як віяло, й обертається на 360°. Склад набору: Сікач (Сокирка): 165х2.5 мм Ніж «Шеф-кухар»: 203х2.5 мм Ніж для нарізування: 203х2.5 мм Ніж стандартний: 127х2.0 мм Ніж для чищення овочів: 90х2.0 мм Керамічна овочечистка Точило: 310 мм Ножиці: 255x4.0 мм Підставка, з відділеннями для ножів, які відкриваються, як віяло, й обертається на 360°.</p>]]></description_ua>
-<param name="Тип">Набір ножів</param>
-<param name="Колір">Чорний</param>
-<param name="Призначення">Побутове</param>
-<param name="Матеріал корпусу">Нержавіюча сталь + пластик</param>
-<param name="Гарантія">12 місяців</param>
-</offer>
 <offer id="HT30821" available="true">
 <stock_quantity>8</stock_quantity>
 <price>1754.00</price>
@@ -85712,7 +85638,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT31300" available="true">
-<stock_quantity>8</stock_quantity>
+<stock_quantity>7</stock_quantity>
 <price>4037.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80162</categoryId>
@@ -86459,7 +86385,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT31802" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>3719.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>112986</categoryId>
@@ -86717,7 +86643,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT31943" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>31000.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80125</categoryId>
@@ -93389,7 +93315,7 @@
 <param name="Розмір">41 х 7 х 6,3 см</param>
 </offer>
 <offer id="HT33903" available="true">
-<stock_quantity>9</stock_quantity>
+<stock_quantity>8</stock_quantity>
 <price>2310.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81229</categoryId>
@@ -94176,33 +94102,6 @@
 <param name="Тип пральної машини">Напівавтомат</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
-<offer id="HT34136" available="true">
-<stock_quantity>1</stock_quantity>
-<price>2317.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80160</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000155911.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000155912.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000155913.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000155914.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000155915.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000155916.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000155917.jpg</picture>
-<vendor>Zelmer</vendor>
-<article>ZCK7950</article>
-<name>Чайник Zelmer ZCK7950 (ZCK7950)</name>
-<name_ua>Чайник Zelmer ZCK7950 (ZCK7950)</name_ua>
-<description><![CDATA[<p>Электрочайник Zelmer ZCK7950 — это сочетание элегантного дизайна и высокой функциональности, оснащенный мощностью 2000 Вт для быстрого кипячения воды, имеет объем 1.7 л, что позволяет приготовить напиток для всей семьи или гостей. Благодаря контроллеру STRIX чайник обеспечивает точный контроль температуры и долговечность, а скрытый нагревательный элемент уменьшает образование накипи. Вращающаяся на 360° база делает пользование удобным как для правшей, так и для левшей, а подсвеченная ручка добавляет современного вида и облегчает использование в условиях слабого освещения. Корпус из нержавеющей стали гарантирует прочность и стиль, а многоуровневая система безопасности включает автоматическое выключение после закипания, защиту от перегрева и включения без воды. Электрочайник Zelmer ZCK7950 — это надежность, комфорт и стиль в каждой детали.</p>]]></description>
-<description_ua><![CDATA[<p>Електрочайник Zelmer ZCK7950 — це поєднання елегантного дизайну та високої функціональності, оснащений потужністю 2000 Вт для швидкого кип’ятіння води, має об’єм 1.7 л, що дозволяє приготувати напій для всієї родини або гостей. Завдяки контролеру STRIX, чайник забезпечує точний контроль температури та довговічність, а прихований нагрівальний елемент зменшує утворення накипу. Обертаюча на 360° база робить користування зручним як для правшів, так і для лівшів, а підсвічена ручка додає сучасного вигляду та полегшує використання в умовах слабкого освітлення. Корпус із нержавіючої сталі гарантує міцність і стиль, а багаторівнева система безпеки включає автоматичне вимкнення після закипання, захист від перегріву та ввімкнення без води. Електрочайник Zelmer ZCK7950 — це надійність, комфорт і стиль у кожній деталі.</p>]]></description_ua>
-<param name="Тип">Чайник</param>
-<param name="Колір">Сріблястий</param>
-<param name="Керування">Механічне</param>
-<param name="Матеріал корпусу">Нержавіюча сталь</param>
-<param name="Об&apos;єм чайника">1,7 л</param>
-<param name="Потужність">2000 Вт</param>
-<param name="Підсвітка">Так</param>
-<param name="Гарантія">24 місяці</param>
-</offer>
 <offer id="HT34137" available="true">
 <stock_quantity>2</stock_quantity>
 <price>4963.00</price>
@@ -94718,7 +94617,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT34239" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>3680.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81089</categoryId>
@@ -95281,7 +95180,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT34340" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>3944.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>112986</categoryId>
@@ -99222,7 +99121,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35256" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>2052.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675058</categoryId>
@@ -99323,7 +99222,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35273" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>3223.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80155</categoryId>
@@ -100330,7 +100229,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35354" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>364.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80148</categoryId>
@@ -103844,7 +103743,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35719" available="true">
-<stock_quantity>10</stock_quantity>
+<stock_quantity>11</stock_quantity>
 <price>6063.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80037</categoryId>
@@ -105490,7 +105389,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35860" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>14263.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80141</categoryId>
@@ -106877,7 +106776,7 @@
 <param name="Об`єм">200 г</param>
 </offer>
 <offer id="HT36020" available="true">
-<stock_quantity>29</stock_quantity>
+<stock_quantity>27</stock_quantity>
 <price>11738.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80125</categoryId>
@@ -107632,7 +107531,7 @@
 <param name="Глибина">59 см</param>
 </offer>
 <offer id="HT36084" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>28838.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80125</categoryId>
@@ -108704,7 +108603,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT36195" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>4950.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80131</categoryId>
@@ -109362,7 +109261,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT36253" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>19825.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -113939,7 +113838,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT36527" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>7744.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80037</categoryId>
@@ -114410,40 +114309,6 @@
 <param name="Розмір">29 х 26.5 х 26.5 см</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
-<offer id="HT6890" available="true">
-<stock_quantity>1</stock_quantity>
-<price>1939.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>112986</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_e578171d-6968-11e8-a892-8c89a59571bd.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000001000_4409662.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000001000_4409973.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000001000_4409664.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000001000_RMC507-B-6.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000001000_RMC507-B-7.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/7_000001000_RMC507-B-8.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/8_000001000_RMC507-B-9.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/9_000001000_RMC507-B-11.jpg</picture>
-<vendor>Rotex</vendor>
-<article>RMC507-B</article>
-<name>Мультиварка Rotex RMC507-B (RMC507-B)</name>
-<name_ua>Мультиварка Rotex RMC507-B (RMC507-B)</name_ua>
-<description><![CDATA[<p>Мультиварка Rotex RMC507-B – хорошая и надежная мультиварка мощностью 900 Вт, представленная в корпусе габаритами 280 мм на 295 мм, весом около 3,8 кг. Она обладает очень простой панелью управления электронного типа, в основе которой лежит цифровой LED-дисплей с подсветкой. Для приготовления любимых семейных блюд будущие пользователи смогут воспользоваться 14 автоматическими программами. Все ингредиенты погружаются в 5-литровую чашу с толщиной стенки 1,8 мм. Отметим, что она имеет двойное антипригарное покрытие. Работает Rotex RMC507-B при подключении к обычной электросети через шнур длиной 1,2 м. Если говорить о дополнительных возможностях техники, здесь стоит отметить наличие функции поддержания тепла и таймер отсрочки. Благодаря последнему процесс приготовления можно перенести на 24 ч. В упаковке товара присутствуют пластиковый контейнер для варки на пару, ложка с половником, мерный стаканчик и книга с сотней рецептов. ТМ Rotex – бытовая техника, которая сочетает в себе качество, надежность, функциональность, стиль и привлекательную цену.</p>]]></description>
-<description_ua><![CDATA[<p>Мультиварка Rotex RMC507-B – хороша і надійна мультиварка потужністю 900 Вт, представлена в корпусі габаритами 280 мм на 295 мм, вагою близько 3,8 кг. Вона володіє дуже простою панеллю управління електронного типу, в основі якої лежить цифровий LED-дисплей, що підсвічується. Для приготування улюблених сімейних страв майбутні користувачі зможуть скористатися 14 автоматичними програмами. Всі інгредієнти занурюються в 5-літрову чашу з товщиною стінки 1,8 мм. Зазначимо, що вона має подвійне антипригарне покриття. Працює Rotex RMC507-B при підключенні до звичайної електромережі через шнур завдовжки 1,2 м. Якщо говорити про додаткові можливості техніки, тут варто відзначити наявність функції підтримання тепла і таймер відстрочки. Завдяки останньому процес приготування можна перенести на 24 год. В упаковці товару присутні пластиковий контейнер для варіння на пару, ложка з ополоником, мірний стаканчик і книга з сотнею рецептів. ТМ Rotex – побутова техніка, яка поєднує в собі якість, надійність, функціональність, стиль і привабливу ціну.</p>]]></description_ua>
-<param name="Тип">Мультиварка</param>
-<param name="Колір">Чорний з сріблястим</param>
-<param name="Призначення">Побутове</param>
-<param name="Споживана потужність">900 Вт</param>
-<param name="Тип управління">Електронне</param>
-<param name="Покриття чаші">Подвійне антипригарне</param>
-<param name="Матеріал корпусу">Нержавіюча сталь</param>
-<param name="Кількість програм приготування">14</param>
-<param name="Відстрочка старту">Так</param>
-<param name="Об&apos;єм чаші">5 л</param>
-<param name="Вага">3,8 кг</param>
-<param name="Розмір">29,5 х 28 х 28 см</param>
-<param name="Гарантія">24 місяці</param>
-</offer>
 <offer id="HT6930" available="true">
 <stock_quantity>1</stock_quantity>
 <price>3408.00</price>
@@ -114848,7 +114713,7 @@
 <param name="EAN">5055037403374</param>
 </offer>
 <offer id="DB00004949" available="true">
-<stock_quantity>96</stock_quantity>
+<stock_quantity>73</stock_quantity>
 <price>506.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3439219</categoryId>
@@ -116901,7 +116766,7 @@
 <param name="EAN">100000160381</param>
 </offer>
 <offer id="DB00005460" available="true">
-<stock_quantity>20</stock_quantity>
+<stock_quantity>19</stock_quantity>
 <price>329.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -117476,7 +117341,7 @@
 <param name="EAN">690100044402</param>
 </offer>
 <offer id="DB00006436" available="true">
-<stock_quantity>48</stock_quantity>
+<stock_quantity>47</stock_quantity>
 <price>1672.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -117508,7 +117373,7 @@
 <param name="EAN">690100041203</param>
 </offer>
 <offer id="DB00006438" available="true">
-<stock_quantity>23</stock_quantity>
+<stock_quantity>22</stock_quantity>
 <price>968.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -117605,7 +117470,7 @@
 <param name="EAN">690100044808</param>
 </offer>
 <offer id="DB00006444" available="true">
-<stock_quantity>86</stock_quantity>
+<stock_quantity>85</stock_quantity>
 <price>1320.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -118074,7 +117939,7 @@
 <param name="EAN">7898574024422</param>
 </offer>
 <offer id="DB00007150" available="true">
-<stock_quantity>100</stock_quantity>
+<stock_quantity>98</stock_quantity>
 <price>855.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -118176,7 +118041,7 @@
 <param name="EAN">7898574026983</param>
 </offer>
 <offer id="DB00007156" available="true">
-<stock_quantity>87</stock_quantity>
+<stock_quantity>86</stock_quantity>
 <price>855.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -118410,7 +118275,7 @@
 <param name="EAN">7898574025351</param>
 </offer>
 <offer id="DB00007175" available="true">
-<stock_quantity>26</stock_quantity>
+<stock_quantity>25</stock_quantity>
 <price>1108.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -118829,7 +118694,7 @@
 <param name="Розмір">S</param>
 </offer>
 <offer id="DB00007204" available="true">
-<stock_quantity>48</stock_quantity>
+<stock_quantity>46</stock_quantity>
 <price>819.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -118877,7 +118742,7 @@
 <param name="EAN">7898574027126</param>
 </offer>
 <offer id="DB00007207" available="true">
-<stock_quantity>21</stock_quantity>
+<stock_quantity>19</stock_quantity>
 <price>796.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -119021,7 +118886,7 @@
 <param name="EAN">7898574026471</param>
 </offer>
 <offer id="DB00007219" available="true">
-<stock_quantity>40</stock_quantity>
+<stock_quantity>38</stock_quantity>
 <price>766.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -119508,7 +119373,7 @@
 <param name="EAN">8031398128078</param>
 </offer>
 <offer id="DB00007282" available="true">
-<stock_quantity>15</stock_quantity>
+<stock_quantity>12</stock_quantity>
 <price>617.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -119525,7 +119390,7 @@
 <param name="EAN">8031398253954</param>
 </offer>
 <offer id="DB00007283" available="true">
-<stock_quantity>96</stock_quantity>
+<stock_quantity>85</stock_quantity>
 <price>341.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -119675,7 +119540,7 @@
 <param name="EAN">8031398127668</param>
 </offer>
 <offer id="DB00007295" available="true">
-<stock_quantity>67</stock_quantity>
+<stock_quantity>56</stock_quantity>
 <price>177.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -119819,7 +119684,7 @@
 <param name="EAN">8031398252759</param>
 </offer>
 <offer id="DB00007308" available="true">
-<stock_quantity>99</stock_quantity>
+<stock_quantity>93</stock_quantity>
 <price>358.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -119931,7 +119796,7 @@
 <param name="EAN">8031398252087</param>
 </offer>
 <offer id="DB00007321" available="true">
-<stock_quantity>44</stock_quantity>
+<stock_quantity>43</stock_quantity>
 <price>573.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4632096</categoryId>
@@ -119963,7 +119828,7 @@
 <param name="EAN">8031398252117</param>
 </offer>
 <offer id="DB00007324" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>573.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4632096</categoryId>
@@ -119979,7 +119844,7 @@
 <param name="EAN">8031398252124</param>
 </offer>
 <offer id="DB00007326" available="true">
-<stock_quantity>84</stock_quantity>
+<stock_quantity>83</stock_quantity>
 <price>554.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -120531,7 +120396,7 @@
 <param name="EAN">4820266800925</param>
 </offer>
 <offer id="DB00007613" available="true">
-<stock_quantity>86</stock_quantity>
+<stock_quantity>84</stock_quantity>
 <price>267.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675022</categoryId>
@@ -120702,7 +120567,7 @@
 <param name="EAN">4820266800697</param>
 </offer>
 <offer id="DB00007629" available="true">
-<stock_quantity>97</stock_quantity>
+<stock_quantity>94</stock_quantity>
 <price>313.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675022</categoryId>
@@ -121115,7 +120980,7 @@
 <param name="EAN">4820266800239</param>
 </offer>
 <offer id="DB00007669" available="true">
-<stock_quantity>15</stock_quantity>
+<stock_quantity>14</stock_quantity>
 <price>146.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675022</categoryId>
@@ -121159,7 +121024,7 @@
 <param name="Вид тварин">Собаки</param>
 <param name="EAN">4820266800246</param>
 </offer>
-<offer id="DB00007674" available="true">
+<offer id="DB00007674" available="false">
 <stock_quantity>1</stock_quantity>
 <price>146.00</price>
 <currencyId>UAH</currencyId>
@@ -123663,7 +123528,7 @@
 <param name="EAN">8031398149912</param>
 </offer>
 <offer id="DB00009865" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>415.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -123940,7 +123805,7 @@
 <param name="Фасовка">200 мл</param>
 </offer>
 <offer id="DB00010121" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>375.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -123971,7 +123836,7 @@
 <param name="Вид тварин">Собаки/Коти</param>
 <param name="Фасовка">200 мл</param>
 </offer>
-<offer id="DB00010123" available="true">
+<offer id="DB00010123" available="false">
 <stock_quantity>1</stock_quantity>
 <price>505.00</price>
 <currencyId>UAH</currencyId>
@@ -124436,7 +124301,7 @@
 <param name="EAN">4820266801472</param>
 </offer>
 <offer id="DB00010550" available="true">
-<stock_quantity>41</stock_quantity>
+<stock_quantity>39</stock_quantity>
 <price>760.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675022</categoryId>
