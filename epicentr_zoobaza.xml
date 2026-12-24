@@ -107106,9 +107106,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT31200" available="true">
+<offer id="HT31200" available="false">
 <price>14789.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="87">Пилососи</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000012637_LEON_ZCV9140D.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000012637_LEON_ZCV9140D_2.jpg</picture>
@@ -119189,9 +119189,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT35253" available="true">
+<offer id="HT35253" available="false">
 <price>14294.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="81">Кухонні плити</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/5b468f1bd602959a.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/66e505ed01572dc2.jpg</picture>
@@ -122004,9 +122004,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT35789" available="true">
+<offer id="HT35789" available="false">
 <price>5452.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="78">Холодильники</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000179541.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000179542.jpg</picture>
