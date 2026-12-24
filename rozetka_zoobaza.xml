@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-24 16:05">
+<yml_catalog date="2026-12-24 18:52">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -78438,7 +78438,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT19195" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>735.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>85432</categoryId>
@@ -80699,7 +80699,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT26638" available="true">
-<stock_quantity>33</stock_quantity>
+<stock_quantity>34</stock_quantity>
 <price>22688.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -87581,6 +87581,36 @@
 <param name="Кількість насадок">1</param>
 <param name="Вага">0,4 кг</param>
 <param name="Розмір">12 х 26 х 6</param>
+<param name="Гарантія">12 місяців</param>
+</offer>
+<offer id="HT32116" available="true">
+<stock_quantity>1</stock_quantity>
+<price>7563.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>80141</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000013553_5828491028_5828491028.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000013553_5828491031_5828491031.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000013553_5828491032_5828491032.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000013553_5828491034_5828491034.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/7_000013553_5828491038_5828491038.jpg</picture>
+<vendor>KUMTEL</vendor>
+<article>EKO B66-SF3 MT BLACK</article>
+<name>Духовой шкаф KUMTEL EKO B66-SF3 BLACK (EKO B66-SF3 MT BLACK)</name>
+<name_ua>Духова шафа KUMTEL EKO B66-SF3 BLACK (EKO B66-SF3 MT BLACK)</name_ua>
+<description><![CDATA[<p>Электрический духовой шкаф B66-SF3 (MT) – хорошее решение и для повседневных блюд, и для смелых экспериментов. Максимальная температура – 240 градусов, однако вы можете готовить и при низком нагреве, который нужен, например, для безе или сушки овощей и фруктов. Следите за процессом, не открывая дверцу: яркая подсветка не даст пропустить, когда пирожки поднимутся и подрумянятся. Функция таймера позволит легко подать обед в самое подходящее время. Таймер даст вам знать, когда блюдо будет готово.</p>]]></description>
+<description_ua><![CDATA[<p>Електрична духова шафа B66-SF3 (MT) – гарне рішення і для повсякденних страв, і для сміливих експериментів. Максимальна температура – 240 градусів, проте ви можете готувати і при низькому нагріванні, яке потрібно, наприклад, для безе або сушіння овочів та фруктів. Слідкуйте за процесом, не відкриваючи дверцят: яскраве підсвічування не дасть пропустити, коли пиріжки піднімуться і зарум'яняться. Функція таймера дозволить легко подати обід у найкращий час. Таймер дасть вам знати, коли страва буде готова.</p>]]></description_ua>
+<param name="Тип">Духова шафа</param>
+<param name="Колір">Чорний</param>
+<param name="Тип управління">Механічне</param>
+<param name="Ширина">59.5 см</param>
+<param name="Об&apos;єм духовки">56 л</param>
+<param name="Тип духової шафи">Електрична</param>
+<param name="Максимальна температура нагріву">240 °C</param>
+<param name="Клас енергоспоживання">А+</param>
+<param name="Конвекція">Так</param>
+<param name="Технологія чищення">Емаль легкого очищення</param>
+<param name="Висота">59,5 см</param>
+<param name="Глибина">57,5 см</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT32132" available="true">
@@ -94489,7 +94519,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT34241" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>4262.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81089</categoryId>
@@ -100591,7 +100621,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35401" available="true">
-<stock_quantity>7</stock_quantity>
+<stock_quantity>6</stock_quantity>
 <price>795.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80161</categoryId>
@@ -101682,7 +101712,6 @@
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000175435.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000175436.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000175437.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000175438.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000175439.jpg</picture>
 <vendor>Midea</vendor>
 <article>MF200W90WB/ W-UA</article>
@@ -101990,7 +102019,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT35546" available="true">
-<stock_quantity>11</stock_quantity>
+<stock_quantity>10</stock_quantity>
 <price>1039.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -102369,7 +102398,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35576" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>18107.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80122</categoryId>
@@ -104837,37 +104866,6 @@
 <param name="Матеріал корпусу">Пластик</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
-<offer id="HT35839" available="true">
-<stock_quantity>1</stock_quantity>
-<price>21844.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80122</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000176001.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000176002.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000176003.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000176004.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000176005.jpg</picture>
-<vendor>Gorenje</vendor>
-<article>GKS5C70HXF</article>
-<name>Плита комбинированная Gorenje GKS5C70HXF (GKS5C70HXF)</name>
-<name_ua>Плита комбінована Gorenje GKS5C70HXF (GKS5C70HXF)</name_ua>
-<description><![CDATA[<ul><li>Функция приготовления пиццы Лучшая пицца в округе Эта программа с возможностью настройки температуры выпекания до 275 °C создана специально для облегчения приготовления непревзойденной пиццы, фокаччи, коржей и подобных блюд.</li><li>Функция приготовления пиццы Самый быстрый способ выпечки замороженных продуктов Эта эффективная программа выпечки идеально подходит для всех типов замороженных продуктов и полуфабрикатов.</li><li>Характеристики Тип комбинированная (газ+электро)Дисплей есть Газ-контроль поверхности Электроподжиг конфорок Технические характеристики и особенности Мощность гриля: 2000 Вт Напряжение: 230 ВПотребление электроэнергии (классическое/вентиляционное нагревание): 1,03/0,8 кВт Механический замок дверцы Дверца CompactDoor: 2 стекла + 1 термослой GentleClose: шарнир с плавным закрыванием дверцы духовки Съёмные дверцы Эргономичные переключатели и ручка Электронный программатор Описание поверхности Зоны нагрева газовые Электроподжиг поверхности в ручке Крышка варочной поверхности НЕТМатериал решёток поверхности чугунные Количество конфорок 4Мощность и тип конфорок Передняя левая: малая O 5.4 см, 1 кВт, Передняя правая: большая O 9.9 см, 3 кВт, Задняя левая: нормальная O 7.4 см, 1.9 кВт, Задняя правая: нормальная O 7.7 см, 1.9 кВт Описание духовки Тип духовки электрическая Полезный объём 70 л Гриль есть Конвекция есть Таймер есть Функция пара: есть Тип очистки очистка паром AquaClean Внутреннее покрытие Эмаль EcoClean Индикатор температуры нет Телескопические направляющие есть Телескопические направляющие, частично выдвигающиеся, на 1- уровне Функции духовки Быстрый нагрев (FastPreheat)Классический нагрев с вентилятором Большой инфракрасный гриль с вентилятором AirFry: интенсивное запекание Круговой нагревательный элемент с паром Нижний и верхний нагревательные элементы с паром Большой инфракрасный гриль Pizza - Приготовление пиццы FrozenBake: приготовление замороженных блюд Размораживание Очистка паром AquaClean Комплектацияглубокий противень, мелкий лист, решётки, Форсунки для сжиженного газа G30/30Габариты, вес, цвет Габариты (Вх Шх Г) 85х50х60 см Габариты в упаковке (Вх Шх Г) 95х57, 6х71, 5 см Вес: 44,3Вес в упаковке 47,5 кг</li></ul>]]></description>
-<description_ua><![CDATA[<ul><li>Функція приготування піци Найкраща піца в окрузі Ця програма з можливістю налаштування температури випікання до 275 °C створена спеціально для полегшення приготування неперевершеної піци, фокачі, коржів і подібних страв.</li><li>Функція приготування піци Найшвидший спосіб випікання заморожених продуктів Ця ефективна програма випікання ідеально підходить для всіх типів заморожених продуктів і напівфабрикатів.</li><li>Характеристики Тип комбінована (газ+електро)Дисплей є Газ-контроль поверхні Електрозапалювання конфорок Технічні характеристики та особливості Потужність грилю: 2000 Вт Напруга: 230 ВСпоживання електроенергії (класичне/вентиляційне нагрівання): 1,03/0,8 кВт Механічний замок дверцят Дверцята CompactDoor: 2 скла + 1 термошар GentleClose: шарнір із плавним зачиненням дверцят духовки Знімні дверцята Ергономічні перемикачі та ручка Електронний програматор Опис поверхні Зони нагрівання газові Електрозапалювання поверхні в ручці Кришка варильної поверхні НЕМАМатеріал грат поверхні чавунні Кількість конфорок 4Потужність та тип конфорок Передня ліва: мала O 5.4 см, 1 кВт, Передня права: велика O 9.9 см, 3 кВт, Задня ліва: нормальна O 7.4 см, 1.9 кВт, Задня права: нормальна O 7.7 см, 1.9 кВт Опис духовки Тип духовки електрична Корисний об'єм 70 л Гриль є Конвекція є Таймер є Функція пари: є Тип очищення очищення парою AquaClean Внутрішнє покриття Емаль EcoClean Індикатор температури немає Телескопічні напрямні є Телескопічні напрямні, що частково висуваються, на 1- рівні Функції духовки Швидке нагрівання (FastPreheat)Класичний нагрів із вентилятором Великий інфрачервоний гриль із вентилятором AirFry: інтенсивне запікання Круговий нагрівальний елемент із парою Нижній і верхній нагрівальні елементи з парою Великий інфрачервоний гриль Pizza - Приготування піци FrozenBake: приготуваня заморожених страв Розморожування Очищення парою AquaClean Комплектаціяглибоке деко, дрібний лист, грати, Форсунки для скрапленого газу G30/30Габарити, вага, колір Габарити (Вх Шх Г) 85х50х60 см Габарити в упаковці (Вх Шх Г) 95х57, 6х71, 5 см Вага: 44,3Вага в упаковці 47,5 кг</li></ul>]]></description_ua>
-<param name="Тип">Плита комбінована</param>
-<param name="Колір">Нержавіюча сталь</param>
-<param name="Ширина">50 см</param>
-<param name="Керування">Механічне</param>
-<param name="Об&apos;єм духовки">70 л</param>
-<param name="Тип духової шафи">Електрична</param>
-<param name="Тип варильної панелі">Газова</param>
-<param name="Газ-контроль конфорок">Так</param>
-<param name="Електропідпал">Так</param>
-<param name="Кількість конфорок">4</param>
-<param name="Матеріал решіток">Чавун</param>
-<param name="Висота">85 см</param>
-<param name="Глибина">60 см</param>
-<param name="Гарантія">24 місяці</param>
-</offer>
 <offer id="HT35841" available="true">
 <stock_quantity>5</stock_quantity>
 <price>3508.00</price>
@@ -105141,7 +105139,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35863" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>6713.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80203</categoryId>
@@ -105712,7 +105710,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35932" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>6000.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80163</categoryId>
@@ -106292,7 +106290,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT36002" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>4699.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80007</categoryId>
@@ -109347,6 +109345,35 @@
 <param name="Глибина">45 см</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
+<offer id="HT36300" available="true">
+<stock_quantity>1</stock_quantity>
+<price>18307.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>80124</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000186091.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000186092.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000186093.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000186096.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000186097.jpg</picture>
+<vendor>Saturn</vendor>
+<article>ST-WM1024WD</article>
+<name>Стиральная машина Saturn ST-WM1024WD (ST-WM1024WD)</name>
+<name_ua>Пральна машина Saturn ST-WM1024WD (ST-WM1024WD)</name_ua>
+<description><![CDATA[<p>Стиральная машина полногабаритная Saturn ST-WM1024WD — автоматическая модель с фронтальной загрузкой и вместимостью до 10 кг белья. Инверторный двигатель обеспечивает эффективную работу, а максимальная скорость отжима составляет 1200 об/мин.</p><ul><li>Полногабаритный корпус глубиной 53 см позволяет сочетать большую вместимость с удобной загрузкой белья.</li><li>Модель оснащена 14 программами стирки для различных типов тканей и потребностей.</li></ul><p>Дополнительно предусмотрена функция пара, расширяющая возможности ухода за бельём.</p><ul><li>Увеличенный люк диаметром 520 мм обеспечивает более удобную загрузку и выгрузку вещей, особенно крупногабаритных текстильных изделий.</li><li>Сенсорное управление и дисплей делают настройку программ удобной и понятной.</li></ul><ul><li>Пользователь может выбрать нужный режим и контролировать параметры стирки, а блокировка от детей помогает предотвратить случайное изменение настроек во время работы прибора.</li><li>Saturn ST-WM1024WD сочетает вместимость 10 кг, инверторный двигатель, отжим до 1200 об/мин, функцию пара и современное сенсорное управление.</li></ul><p>Габариты 84 × 60 × 53 см и увеличенный люк делают модель практичным решением для большой семьи и регулярной стирки значительных объёмов белья.</p>]]></description>
+<description_ua><![CDATA[<p>Пральна машина повногабаритна Saturn ST-WM1024WD — автоматична модель із фронтальним завантаженням та місткістю до 10 кг білизни. Інверторний двигун забезпечує ефективну роботу, а максимальна швидкість віджимання становить 1200 об/хв.</p><ul><li>Повногабаритний корпус глибиною 53 см дозволяє поєднати велику місткість із зручним завантаженням білизни.</li><li>Модель оснащена 14 програмами прання для різних типів тканин і потреб.</li></ul><p>Додатково передбачена функція пари, яка розширює можливості догляду за білизною.</p><ul><li>Збільшений люк діаметром 520 мм забезпечує зручніше завантаження та вивантаження речей, особливо великогабаритних текстильних виробів.</li><li>Сенсорне керування та дисплей роблять налаштування програм зручним і зрозумілим.</li></ul><ul><li>Користувач може обрати потрібний режим та контролювати параметри прання, а блокування від дітей допомагає запобігти випадковій зміні налаштувань під час роботи приладу.</li><li>Saturn ST-WM1024WD поєднує місткість 10 кг, інверторний двигун, віджим до 1200 об/хв, функцію пари та сучасне сенсорне керування.</li></ul><p>Габарити 84 × 60 × 53 см і збільшений люк роблять модель практичним рішенням для великої родини та регулярного прання значних обсягів білизни.</p>]]></description_ua>
+<param name="Тип">Пральна машина</param>
+<param name="Колір">Білий</param>
+<param name="Ширина">60 см</param>
+<param name="Керування">Електронно-механічне</param>
+<param name="Клас енергоспоживання">А++</param>
+<param name="Макс. швидкість віджиму">1200 об/хв</param>
+<param name="Максимальне завантаження">10 кг</param>
+<param name="Двигун">Інверторний</param>
+<param name="Привід">Прямий</param>
+<param name="Висота">84 см</param>
+<param name="Глибина">53 см</param>
+<param name="Гарантія">24 місяці</param>
+</offer>
 <offer id="HT36301" available="true">
 <stock_quantity>1</stock_quantity>
 <price>23232.00</price>
@@ -111220,7 +111247,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT36403" available="true">
-<stock_quantity>62</stock_quantity>
+<stock_quantity>60</stock_quantity>
 <price>411.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -111420,6 +111447,38 @@
 <param name="Висота">85 см</param>
 <param name="Глибина">60 см</param>
 </offer>
+<offer id="HT36413" available="true">
+<stock_quantity>1</stock_quantity>
+<price>28419.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>80124</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000189021.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000189022.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000189023.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000189024.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000189025.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000189026.jpg</picture>
+<vendor>Whirlpool</vendor>
+<article>BI WMWG 71483E EU N</article>
+<name>Стиральная машина Whirlpool BI WMWG 71483E EU N (BI WMWG 71483E EU N)</name>
+<name_ua>Пральна машина Whirlpool BI WMWG 71483E EU N (BI WMWG 71483E EU N)</name_ua>
+<description><![CDATA[<p>Встраиваемая стиральная машина Whirlpool BI WMWG 71483E EU N — практичное решение для современной кухни или ванной комнаты с загрузкой до 7 кг и максимальной скоростью отжима 1400 об/мин.</p><ul><li>Фронтальная загрузка и встроенная конструкция позволяют гармонично интегрировать технику в мебель, сохраняя целостный вид интерьера.</li><li>Модель оснащена 15 программами стирки для различных типов тканей и потребностей.</li></ul><p>Среди них программы для хлопка, синтетики, шерсти, деликатных, спортивных и цветных вещей, а также специальные режимы Эко 40–60, 20°C и быстрая стирка 30 минут.</p><ul><li>Программа для одеял и пуховых вещей обеспечивает дополнительные возможности для ухода за объёмными изделиями.</li><li>Фирменные технологии 6th Sense и FreshCare помогают оптимизировать процесс стирки и поддерживать свежесть белья.</li></ul><p>Функции Clean+, интенсивной стирки и отложенного запуска позволяют адаптировать работу машины в соответствии с потребностями пользователя.</p><ul><li>Класс стирки A обеспечивает эффективную очистку белья, а класс отжима B — качественное удаление лишней влаги.</li><li>Whirlpool BI WMWG 71483E EU N сочетает функциональность, продуманное управление и возможность полностью интегрировать стиральную машину в интерьер.</li></ul><p>Уровень шума составляет 46 дБ при стирке и 72 дБ при отжиме, а блокировка от детей повышает безопасность использования.</p>]]></description>
+<description_ua><![CDATA[<p>Вбудована пральна машина Whirlpool BI WMWG 71483E EU N — практичне рішення для сучасної кухні або ванної кімнати із завантаженням до 7 кг та максимальною швидкістю віджимання 1400 об/хв.</p><ul><li>Фронтальне завантаження та вбудована конструкція дозволяють гармонійно інтегрувати техніку в меблі, зберігаючи цілісний вигляд інтер'єру.</li><li>Модель оснащена 15 програмами прання для різних типів тканин і потреб.</li></ul><p>Серед них програми для бавовни, синтетики, вовни, делікатних, спортивних і кольорових речей, а також спеціальні режими Еко 40–60, 20°C та швидке прання 30 хвилин.</p><ul><li>Програма для ковдр і пухових речей забезпечує додаткові можливості для догляду за об'ємними виробами.</li><li>Фірмові технології 6th Sense та FreshCare допомагають оптимізувати процес прання та підтримувати свіжість білизни.</li></ul><p>Функції Clean+, інтенсивного прання та відкладеного запуску дозволяють адаптувати роботу машини відповідно до потреб користувача.</p><ul><li>Клас прання A забезпечує ефективне очищення білизни, а клас віджимання B — якісне видалення зайвої вологи.</li><li>Whirlpool BI WMWG 71483E EU N поєднує функціональність, продумане керування та можливість повністю інтегрувати пральну машину в інтер'єр.</li></ul><p>Рівень шуму становить 46 дБ під час прання та 72 дБ під час віджимання, а блокування від дітей підвищує безпеку використання.</p>]]></description_ua>
+<param name="Тип">Пральна машина</param>
+<param name="Колір">Білий</param>
+<param name="Ширина">59,5 см</param>
+<param name="Керування">Механічне</param>
+<param name="Клас енергоспоживання">А++</param>
+<param name="Макс. швидкість віджиму">1400 об/хв</param>
+<param name="Максимальне завантаження">7 кг</param>
+<param name="Тип двигуна">Асинхронний</param>
+<param name="Тип пральної машини">Вбудована</param>
+<param name="Кількість програм">15</param>
+<param name="Вага">66 кг</param>
+<param name="Висота">81,5 см</param>
+<param name="Глибина">54,5 см</param>
+<param name="Гарантія">36 місяців</param>
+</offer>
 <offer id="HT36414" available="true">
 <stock_quantity>2</stock_quantity>
 <price>31625.00</price>
@@ -111511,7 +111570,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT36419" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>43144.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80125</categoryId>
