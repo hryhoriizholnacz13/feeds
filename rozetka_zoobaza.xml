@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-24 12:51">
+<yml_catalog date="2026-12-24 16:05">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -77829,7 +77829,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT17324" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>2297.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -78925,7 +78925,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT22395" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>2303.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80155</categoryId>
@@ -79042,7 +79042,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT22608" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>576.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80148</categoryId>
@@ -79127,7 +79127,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT23012" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>11782.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80225</categoryId>
@@ -79703,7 +79703,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT23783" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>5208.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80142</categoryId>
@@ -79785,7 +79785,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT23888" available="true">
-<stock_quantity>7</stock_quantity>
+<stock_quantity>6</stock_quantity>
 <price>4216.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80142</categoryId>
@@ -79979,7 +79979,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT24151" available="true">
-<stock_quantity>47</stock_quantity>
+<stock_quantity>45</stock_quantity>
 <price>981.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4674561</categoryId>
@@ -80699,7 +80699,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT26638" available="true">
-<stock_quantity>34</stock_quantity>
+<stock_quantity>33</stock_quantity>
 <price>22688.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -80733,7 +80733,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT26639" available="true">
-<stock_quantity>32</stock_quantity>
+<stock_quantity>31</stock_quantity>
 <price>23732.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -81808,7 +81808,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT28803" available="true">
-<stock_quantity>7</stock_quantity>
+<stock_quantity>6</stock_quantity>
 <price>30438.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80125</categoryId>
@@ -82859,33 +82859,6 @@
 <param name="Глибина">60 см</param>
 <param name="Гарантія">36 місяців</param>
 </offer>
-<offer id="HT29985" available="true">
-<stock_quantity>1</stock_quantity>
-<price>1714.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80180</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000114190.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000114191.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000114192.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000114193.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000114194.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/00001141996.jpg</picture>
-<vendor>Rotex</vendor>
-<article>RSM225-W</article>
-<name>Бутербродница Rotex RSM225-W (RSM225-W)</name>
-<name_ua>Бутербродниця Rotex RSM225-W (RSM225-W)</name_ua>
-<description><![CDATA[<p>Питание - 220-240В, 50Гц, Мощность 800 W. Мультимейкер 5 в 1. Съемные пластины для гриля, сэндвичей, вафель, орехов и пончиков. . Антипригарное покрытие пластин. Теплоизоляция корпуса. Индикатор работы. Материал корпуса: пластик. Цвет белый.</p>]]></description>
-<description_ua><![CDATA[<p>Живлення - 220-240В, 50Гц, Потужність 800 W. Мультимейкер 5 в 1. Знімні пластини для гриля, сендвічів, вафель, горіхів та пончиків. . Антипригарне покриття пластин. Теплоізоляція корпусу. Індикатор роботи. Матеріал корпусу: пластик. Колір білий.</p>]]></description_ua>
-<param name="Тип">Бутербродниця</param>
-<param name="Колір">Білий</param>
-<param name="Споживана потужність">800 Вт</param>
-<param name="Номінальна напруга">220-240 В</param>
-<param name="Пластини для приготування">Вафель, Гриля, Горішків, Сендвічів</param>
-<param name="Покриття пластин">Антипригарне</param>
-<param name="Матеріал корпусу">Пластик</param>
-<param name="Вага">2,2 кг</param>
-<param name="Гарантія">24 місяці</param>
-</offer>
 <offer id="HT29986" available="true">
 <stock_quantity>1</stock_quantity>
 <price>4388.00</price>
@@ -83384,7 +83357,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT30351" available="true">
-<stock_quantity>9</stock_quantity>
+<stock_quantity>8</stock_quantity>
 <price>3839.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81089</categoryId>
@@ -84516,7 +84489,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT30651" available="true">
-<stock_quantity>17</stock_quantity>
+<stock_quantity>16</stock_quantity>
 <price>490.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -84819,7 +84792,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT30791" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>450.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4626183</categoryId>
@@ -85536,6 +85509,7 @@
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000012636_406969744.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000012636_406969746.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/7_000012636_406969749.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/8_000012636_406969750.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/9_000012636_406969741.jpg</picture>
 <vendor>Zelmer</vendor>
 <article>ZVC 9130 M</article>
@@ -85547,36 +85521,6 @@
 <param name="Колір">Синій із сірим</param>
 <param name="Споживана потужність">2100 Вт</param>
 <param name="Тип управління">Електронне</param>
-<param name="Живлення">від мережі</param>
-<param name="Матеріал корпусу">Пластик</param>
-<param name="Об&apos;єм резервуару для води">5,2 л</param>
-<param name="Кількість насадок">5</param>
-<param name="Тип пилососа">Миючий пилосос</param>
-<param name="Вид прибирання">Вологе, Сухе, Збирання рідини</param>
-<param name="Об`єм пилозбірника">3,5 л</param>
-<param name="Вага">5,5 кг</param>
-<param name="Гарантія">24 місяці</param>
-</offer>
-<offer id="HT31200" available="true">
-<stock_quantity>1</stock_quantity>
-<price>13444.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>4631256</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000012637_LEON_ZCV9140D.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000012637_LEON_ZCV9140D_2.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000012637_LEON_ZCV9140D_4.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000012637_LEON_ZCV9140D_6.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/7_000012637_LEON_ZCV9140D_7.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/9_000012637_406987497.jpg</picture>
-<vendor>Zelmer</vendor>
-<article>ZVC 9140 D</article>
-<name>Пылесос Zelmer ZVC 9140 D моющий (ZVC 9140 D)</name>
-<name_ua>Порохотяг Zelmer ZVC 9140 D миючий (ZVC 9140 D)</name_ua>
-<description><![CDATA[<p>Представляем вам инновационный моющий пылесос ZSVC9140D W&amp;D Leon, который станет вашим незаменимым помощником в уборке дома. С мощностью 2100 Вт он обеспечит эффективную и быструю уборку, удаляя даже мельчайшие загрязнения. Объём бака для чистой воды 1,9 л и для грязной воды 5,2 л позволяет вам продолжать процесс мытья без перерывов. Регулировка мощности всасывания позволяет точно настроить устройство для различных типов поверхностей. Наличие щётки для паркета, щелевой насадки и насадки для обивки обеспечивает всестороннюю уборку независимо от типа поверхности. Тип фильтра HEPA обеспечивает высокую эффективность в удалении пыли и аллергенов, что делает вашу уборку безопасной для здоровья. Гибкий шланг и телескопическая трубка позволяют легко добраться до труднодоступных мест. Ретрактор шнура, рабочий диапазон 9 м и удобная ручка для переноски обеспечивают удобство и мобильность в использовании устройства. Хранение аксессуаров, прорезиненные колёса и дополнительные функции, такие как мытьё и сбор жидкостей, делают этот пылесос универсальным помощником в вашем доме. Дополнительные аксессуары, такие как насадка для мытья ковров, насадка для обивки и насадка для сбора воды, добавляют ещё больше функциональности и удобства в использовании.</p>]]></description>
-<description_ua><![CDATA[<p>Представляємо вам інноваційний миючий пилосос ZSVC9140D W&amp;D Leon, який стане вашим незамінним помічником у прибиранні будинку. З потужністю 2100 Вт він забезпечить ефективне та швидке прибирання, забираючи навіть найменші забруднення. Об'єм бака для чистої води 1,9 л та для брудної води 5,2 л дозволяє вам продовжувати процес миття без перерв. Регулювання потужності всмоктування дозволяє точно налаштувати пристрій для різних типів поверхонь. Наявність щітки для паркету, щілинної насадки та насадки для оббивки забезпечує всебічне прибирання, незалежно від типу поверхні. Тип фільтру HEPA забезпечує високу ефективність у видаленні пилу та алергенів, що робить ваше прибирання безпечним для здоров'я. Гнучкий шланг та телескопічна трубка дозволяють легко дістатися до найважкодоступніших місць. Ретрактор шнура, робочий діапазон 9 м та зручна ручка для перенесення забезпечують зручність та мобільність у використанні пристрою. Зберігання аксесуарів, прогумовані колеса та додаткові функції, такі як миття та збір рідин, роблять цей пилосос універсальним помічником у вашій оселі. Додаткові аксесуари, такі як насадка для миття килимів, насадка для оббивки та насадка для збору води, додають ще більше функціональності та зручності в користуванні.</p>]]></description_ua>
-<param name="Тип">Порохотяг</param>
-<param name="Колір">Синій із сірим</param>
-<param name="Споживана потужність">2100 Вт</param>
 <param name="Живлення">від мережі</param>
 <param name="Матеріал корпусу">Пластик</param>
 <param name="Об&apos;єм резервуару для води">5,2 л</param>
@@ -85903,7 +85847,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT31388" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>3375.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4631249</categoryId>
@@ -85926,7 +85870,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT31400" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>1781.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4626676</categoryId>
@@ -86152,7 +86096,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT31549" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>1496.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80156</categoryId>
@@ -86387,7 +86331,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT31803" available="true">
-<stock_quantity>21</stock_quantity>
+<stock_quantity>20</stock_quantity>
 <price>437.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -86476,7 +86420,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT31860" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>1701.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4626754</categoryId>
@@ -86611,36 +86555,6 @@
 <param name="Нагрівальний елемент">Дисковий</param>
 <param name="Об&apos;єм чайника">1,7 л</param>
 <param name="Гарантія">12 місяців</param>
-</offer>
-<offer id="HT31943" available="true">
-<stock_quantity>1</stock_quantity>
-<price>31000.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80125</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000013379_451005699.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/7_000013379_451005698.jpg</picture>
-<vendor>Samsung</vendor>
-<article>RB34C600ES9/UA</article>
-<name>Холодильник Samsung RB34C600ES9/UA (RB34C600ES9/UA)</name>
-<name_ua>Холодильник Samsung RB34C600ES9/UA (RB34C600ES9/UA)</name_ua>
-<description><![CDATA[<p>Больше пространства внутри Технология SpaceMax Храните больше продуктов в большом холодильнике объемом 385 литров с глубиной 600 мм. Уникальная технология SpaceMax использует специальную высокоуретановую изоляцию, которая позволяет сделать стенки намного тоньше, не ухудшая при этом энергоэффективности. Таким образом, внутри становится больше пространства. Равномерно охлаждает от угла до угла Всестороннее охлаждение Гарантирует, что вся ваша еда надлежащим образом охлаждена. Система всестороннего охлаждения равномерно охлаждает каждое отделение от угла до угла. Она постоянно проверяет температуру и обеспечивает циркуляцию холодного воздуха через оптимально расположенные вентиляционные отверстия. Долговечная свежесть продуктов без образования льда Система No Frost с автоматическим размораживанием Не тратьте время и энергию на размораживание холодильника. Технология No Frost улучшает циркуляцию воздуха для поддержания постоянной температуры, что предотвращает образование льда. Благодаря ей необходимая температура достигается намного быстрее, и система охлаждения работает с меньшей нагрузкой. Быстрое охлаждение и замораживание по необходимости Power Cool + Power Freeze Наслаждайтесь быстрым охлаждением. Одним нажатием кнопки Power Cool интенсивно вдувает холодный воздух в холодильник, чтобы быстро охладить ваши продукты или любимые напитки. Power Freeze обеспечивает быструю подачу холодного воздуха в морозильную камеру. Чистота, надежность и защита Легкая очистка Очистить заднюю стенку вашего холодильника намного проще. Защитный короб защищает кабели и легко очищается, так что можно не переживать за комплектующие холодильника. Работает очень тихо и энергоэффективно Технология цифрового инвертора Наслаждайтесь меньшим уровнем шума и большей энергоэффективностью. Цифровой инверторный компрессор автоматически регулирует скорость вращения в соответствии с потребностью в охлаждении. Поэтому он работает очень тихо, как в библиотеке, создавая всего 35 дБ(А). Инвертор также соответствует новым энергетическим нормам и помогает экономить энергию.</p>]]></description>
-<description_ua><![CDATA[<p>Більше простору всередині Технологія SpaceMax Зберігайте більше продуктів у великому холодильнику об'ємом 385 літрів з глибиною 600 мм. Унікальна технологія SpaceMax використовує спеціальну високоуретанову ізоляцію, яка дає змогу зробити стінки набагато тоншими, не погіршуючи водночас енергоефективності. Таким чином, всередині стає більше простору. Рівномірно охолоджує від кута до кута Всебічне охолодження Гарантує, що вся ваша їжа належним чином охолоджена. Система всебічного охолодження рівномірно охолоджує кожне відділення від кута до кута. Вона постійно перевіряє температуру та забезпечує циркуляцію холодного повітря через оптимально розташовані вентиляційні отвори. Довговічна свіжість продуктів без утворення льоду Система No Frost з автоматичним розморожуванням Не витрачайте час та енергію на розморожування холодильника. Технологія No Frost покращує циркуляцію повітря для підтримання постійної температури, що запобігає утворенню льоду. Завдяки їй необхідна температура досягається набагато швидше, і система охолодження працює з меншим навантаженням. Швидке охолодження та заморожування за потребою Power Cool + Power Freeze Насолоджуйтеся швидким охолодженням. Одним натисканням кнопки Power Cool інтенсивно вдуває холодне повітря в холодильник, щоб швидко охолодити ваші продукти або улюблені напої. Power Freeze забезпечує швидке подавання холодного повітря в морозильну камеру. Чистота, надійність і захист Легке очищення Очистити задню стінку вашого холодильника набагато простіше. Захисний короб захищає кабелі та легко очищається, тож можна не переживати за комплектуючі холодильника. Працює дуже тихо та енергоефективно Технологія цифрового інвертора Насолоджуйтесь меншим рівнем шуму та більшою енергоефективністю. Цифровий інверторний компресор автоматично регулює швидкість обертання відповідно до потреби в охолодженні. Тому він працює дуже тихо як у бібліотеці, створюючи лише 35 дБ(А). Інвертор також відповідає новим енергетичним нормам і допомагає економити енергію.</p>]]></description_ua>
-<param name="Тип">Холодильник</param>
-<param name="Колір">Нержавіюча сталь</param>
-<param name="Споживана потужність">300 кВт-год/рік</param>
-<param name="Тип управління">Електронне</param>
-<param name="Ширина">59.5 см</param>
-<param name="Клас енергоспоживання">А+</param>
-<param name="Об&apos;єм морозильної камери">112 л</param>
-<param name="Система охолодження">NoFrost</param>
-<param name="Тип компресора">Інверторний</param>
-<param name="Об&apos;єм холодильної камери">228 л</param>
-<param name="Автономне збереження холоду">18 год</param>
-<param name="Загальний об&apos;єм">355 л</param>
-<param name="Вага">62 кг</param>
-<param name="Висота">185,3 см</param>
-<param name="Глибина">65.8 см</param>
-<param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT31944" available="true">
 <stock_quantity>1</stock_quantity>
@@ -87530,7 +87444,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT32078" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>1886.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675067</categoryId>
@@ -88388,7 +88302,7 @@
 <param name="Кількість циклів прання">60</param>
 </offer>
 <offer id="HT32373" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>2890.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>651392</categoryId>
@@ -91729,7 +91643,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT33504" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>5486.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80156</categoryId>
@@ -92625,7 +92539,7 @@
 <param name="Гарантія">5 років</param>
 </offer>
 <offer id="HT33736" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>543.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -93412,7 +93326,7 @@
 <param name="Тип фреону">R32</param>
 </offer>
 <offer id="HT33954" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>29375.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80141</categoryId>
@@ -93921,7 +93835,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT34086" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>543.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81232</categoryId>
@@ -94545,39 +94459,8 @@
 <param name="Розмір">43.6 x 32.4 x 30.3см</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
-<offer id="HT34239" available="true">
-<stock_quantity>2</stock_quantity>
-<price>3680.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>81089</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000157040.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000157041.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000157042.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000157043.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000157045.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000157046.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000157047.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000157048.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000157049.jpg</picture>
-<vendor>Rotex</vendor>
-<article>ROM760-XL UP&amp;DownFry</article>
-<name>Мультипечь-фритюрница Rotex ROM760-XL UP&amp;DownFry (ROM760-XL UP&amp;DownFry)</name>
-<name_ua>Мультипіч-фритюрниця Rotex ROM760-XL UP&amp;DownFry (ROM760-XL UP&amp;DownFry)</name_ua>
-<description><![CDATA[<p>Мощность 2000Вт, Объем чаши: 7.5л. Верхний/нижний нагрев. 8 автоматических программ: Овощи, Рыба, Пицца, Картофель фри, Стейк, Курица, Креветки, Маффины. Объем корзины 6.5л, Тип управления: сенсорный.</p>]]></description>
-<description_ua><![CDATA[<p>Потужність 2000Вт, Об'єм чаші: 7.5л. Верхній/нижній нагрів. 8 автоматичних програм: Овочі, Риба, Піца, Картопля фрі, Стейк, Курка, Креветки, Мафіни. Об'єм кошика 6.5л, Тип управління: сенсорний.</p>]]></description_ua>
-<param name="Тип">Мультипіч-фритюрниця</param>
-<param name="Колір">Нержавіюча сталь з чорним</param>
-<param name="Об`єм">7,5 л</param>
-<param name="Покриття чаші">Антипригарне</param>
-<param name="Керування">Сенсорне</param>
-<param name="Кількість програм приготування">8</param>
-<param name="Потужність">2000 Вт</param>
-<param name="Комплектація">Чаша 7.5 л;Кошик 6.5 л;Інструкція</param>
-<param name="Розмір">38 x 38.5 x 38 см</param>
-<param name="Гарантія">24 місяці</param>
-</offer>
 <offer id="HT34240" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>3600.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81089</categoryId>
@@ -94606,7 +94489,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT34241" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>4262.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81089</categoryId>
@@ -95027,36 +94910,8 @@
 <param name="Розмір">31х31х110,6 см</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
-<offer id="HT34337" available="true">
-<stock_quantity>2</stock_quantity>
-<price>841.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80148</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000158111.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000158112.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000158113.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000158115.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000158116.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000158117.jpg</picture>
-<vendor>Rotex</vendor>
-<article>RSK18-S</article>
-<name>Весы кухонные Rotex RSK18-S (RSK18-S)</name>
-<name_ua>Ваги кухонні Rotex RSK18-S (RSK18-S)</name_ua>
-<description><![CDATA[<p>Весы кухонные электронные, до 5 кг, точность 1 г.. LCD дисплей, автоотключение, автообнуление, индикатор перегрузки, индикатор батарейки, батарейка 2 х ААА (в комплекте), чаша из нержавеющей стали 2 л, корпус - пластик. Гарантия - 1 год.</p>]]></description>
-<description_ua><![CDATA[<p>Ваги кухонні електронні, до 5 кг, точність 1 г.. LCD дисплей, автовідключення, автообнулення, індикатор перевантаження, індикатор батарейки, батарейка 2 х ААА (в комплекті), чаша із нержавіючої сталі 2 л, корпус - пластик. Гарантія - 1 рік.</p>]]></description_ua>
-<param name="Тип">Ваги кухонні</param>
-<param name="Колір">Сірий</param>
-<param name="Живлення">2 х AАA</param>
-<param name="Конструкція">З чашею</param>
-<param name="Матеріал платформи">Пластик</param>
-<param name="Керування">Електронне</param>
-<param name="Елементи живлення в комплекті">Так</param>
-<param name="Максимальний вага, кг">5 кг</param>
-<param name="Розмір">23 х 23 х 14,7 см</param>
-<param name="Гарантія">12 місяців</param>
-</offer>
 <offer id="HT34338" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>570.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80148</categoryId>
@@ -95107,37 +94962,6 @@
 <param name="Елементи живлення в комплекті">Так</param>
 <param name="Розмір">30 x 30 x 2 см</param>
 <param name="Гарантія">12 місяців</param>
-</offer>
-<offer id="HT34340" available="true">
-<stock_quantity>1</stock_quantity>
-<price>3944.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>112986</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000158100.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000158101.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000158103.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000158104.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000158105.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000158106.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000158107.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000158108.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/00001581099.jpg</picture>
-<vendor>Rotex</vendor>
-<article>REPC79-B Universal</article>
-<name>Мультиварка-скороварка Rotex REPC79-B Universal (REPC79-B Universal)</name>
-<name_ua>Мультиварка-скороварка Rotex REPC79-B Universal (REPC79-B Universal)</name_ua>
-<description><![CDATA[<p>Мощность 900 Вт, объем чаши 5 л, керамическое покрытие чаши черного цвета, чаша с пластиковой крышкой, электронное управление, Smart Cooking. 22 программы. Комплектация: баночки для приготовления йогурта, пароварка, ложка, половник, мерный стакан, инструкция, книга рецептов. Корпус: нержавеющая сталь чёрного цвета, цвет пластика: чёрный.</p>]]></description>
-<description_ua><![CDATA[<p>Потужність 900 Вт, об'єм чаші 5 л, керамічне покриття чаші чорного кольору, чаша з пластиковою кришкою, електронне управління, Smart Cooking. 22 програми. Комплектація: баночки для приготування йогурту, пароварка, ложка, ополоник, мірний стакан, інструкція, книга рецептів. Корпус: нержавіюча сталь чорний, колір пластику: чорний.</p>]]></description_ua>
-<param name="Тип">Мультиварка-скороварка</param>
-<param name="Колір">Чорний</param>
-<param name="Покриття чаші">Подвійне: керамічне всередині, антипригарне зовні</param>
-<param name="Керування">Електронне</param>
-<param name="Кількість програм приготування">22</param>
-<param name="Ємність чаші">5 л</param>
-<param name="Особливості">Книга на 100 рецептів</param>
-<param name="Потужність">900 Вт</param>
-<param name="Розмір">31 х 29 х 29 см</param>
-<param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT34343" available="true">
 <stock_quantity>1</stock_quantity>
@@ -95781,7 +95605,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT34606" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>15988.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80122</categoryId>
@@ -95813,7 +95637,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT34615" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>17244.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80122</categoryId>
@@ -96279,6 +96103,34 @@
 <param name="Глибина">40 см</param>
 <param name="Гарантія">36 місяців</param>
 </offer>
+<offer id="HT34726" available="true">
+<stock_quantity>1</stock_quantity>
+<price>31063.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>80125</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000162172.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000162173.jpg</picture>
+<vendor>Samsung</vendor>
+<article>RB34C600ESA</article>
+<name>Холодильник Samsung RB34C600ESA (RB34C600ESA)</name>
+<name_ua>Холодильник Samsung RB34C600ESA (RB34C600ESA)</name_ua>
+<description><![CDATA[<p>Холодильник с нижней морозильной камерой Samsung RB34C600ESA — это стильный и функциональный прибор, который сочетает современный дизайн с удобными технологиями для хранения продуктов.</p><ul><li>Его объём 344 л (≈230 л холодильная камера + 114 л морозильная) позволяет комфортно использовать его в домохозяйстве из 2–4 человек.</li><li>Основные преимущества Технология SpaceMax: благодаря тонким стенкам внутренний объём увеличивается без увеличения внешних габаритов.</li></ul><p>No Frost (Total No Frost): не требует ручной разморозки — удобно и экономно в использовании. All-Around Cooling: равномерное охлаждение по всему объему, которое помогает дольше сохранять свежесть продуктов. Smart WiFi / SmartThings: возможность подключения к сети и управления основными функциями через приложение.</p><ul><li>Тихий режим работы ( 35 дБ) — комфортно для жилых помещений.</li><li>Технические характеристики Общий объём: 344 л.</li></ul><p>Объём холодильника: 230 л; морозильника: 114 л. Энергетический класс: E, годовое потребление 254 кВт·ч. Уровень шума: 35 дБ (А). Габариты: высота 1853 мм, ширина 595 мм, глубина 658 мм. Тип установки: отдельно стоящий, морозильная камера снизу. Инверторный компрессор (цифровой), позволяющий уменьшить энергопотребление и повысить надёжность.</p><ul><li>Идеально для семьи среднего размера (2–4 человека), которые ищут современный холодильник с большим объёмом и дополнительными “умными” функциями.</li><li>Для кухонь со стандартными шкафами, поскольку глубина соответствует стандарту 60 см.</li><li>Для тех, кто ценит технологии — WiFi-управление, автоматическое охлаждение, No Frost.</li><li>Если хотите решение «на годы» — инверторный компрессор и известный бренд повышают долговечность.</li></ul>]]></description>
+<description_ua><![CDATA[<p>Холодильник з нижньою морозильною камерою Samsung RB34C600ESA — це стильний та функціональний прилад, який поєднує сучасний дизайн із зручними технологіями для зберігання продуктів.</p><ul><li>Його об’єм 344 л (≈230 л холодильна камера + 114 л морозильна) дозволяє комфортно використовувати його в домогосподарстві з 2–4 осіб.</li><li>Основні переваги Технологія SpaceMax: завдяки тонким стінкам внутрішній об'єм збільшується без збільшення габаритів зовнішніх.</li></ul><p>No Frost (Total No Frost): не вимагає ручного розморожування — зручно й економно у використанні. All-Around Cooling: рівномірне охолодження по всьому об’єму, що допомагає довше зберігати свіжість продуктів. Smart WiFi / SmartThings: можливість підключення до мережі та управління основними функціями через додаток.</p><ul><li>Тихий режим роботи ( 35 дБ) — комфортно для житлових приміщень.</li><li>Технічні характеристики Загальний об’єм: 344 л.</li></ul><p>Об’єм холодильника: 230 л; морозильника: 114 л. Енергетичний клас: E, річне споживання 254 кВт·год. Рівень шуму: 35 дБ (А). Габарити: висота 1853 мм, ширина 595 мм, глибина 658 мм. Тип установки: окремо стоячий, морозильна камера знизу. Інверторний компресор (цифровий), що дозволяє зменшити енергоспоживання та підвищити надійність.</p><ul><li>Ідеально для сім’ї середнього розміру (2–4 особи), які шукають сучасний холодильник із великим об’ємом і додатковими “розумними” функціями.</li><li>Для кухонь із стандартними шафами, оскільки глибина відповідає 60 см стандарту.</li><li>Для тих, хто цінує технології — WiFi-управління, автоматичне охолодження, No Frost.</li><li>Якщо хочете рішення «на роки» — інверторний компресор і відомий бренд підвищують довговічність.</li></ul>]]></description_ua>
+<param name="Тип">Холодильник</param>
+<param name="Колір">нержавійна</param>
+<param name="Ширина">59,5 см</param>
+<param name="Клас енергоспоживання">А+</param>
+<param name="Об&apos;єм морозильної камери">112 л</param>
+<param name="Система охолодження">NoFrost</param>
+<param name="Тип компресора">Поршневий</param>
+<param name="Об&apos;єм холодильної камери">228 л</param>
+<param name="Автономне збереження холоду">10 год</param>
+<param name="Загальний об&apos;єм">340 л</param>
+<param name="Вага">64 кг</param>
+<param name="Висота">185,3 см</param>
+<param name="Глибина">65,7 см</param>
+<param name="Гарантія">12 місяців</param>
+</offer>
 <offer id="HT34738" available="true">
 <stock_quantity>9</stock_quantity>
 <price>34769.00</price>
@@ -96599,7 +96451,7 @@
 <param name="Призначення">Для пральних машин</param>
 </offer>
 <offer id="HT34841" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>7057.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80142</categoryId>
@@ -97173,7 +97025,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT34979" available="true">
-<stock_quantity>50</stock_quantity>
+<stock_quantity>49</stock_quantity>
 <price>20688.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -97322,7 +97174,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35014" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>927.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80143</categoryId>
@@ -98582,7 +98434,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35216" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>2641.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80180</categoryId>
@@ -98991,36 +98843,6 @@
 <param name="Вага">2,28 кг</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
-<offer id="HT35253" available="true">
-<stock_quantity>1</stock_quantity>
-<price>12994.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80122</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171151.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171152.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171153.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171154.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171155.jpg</picture>
-<vendor>CASTLE</vendor>
-<article>CG-50X</article>
-<name>Плита газовая CASTLE CG-50X (CG-50X)</name>
-<name_ua>Плита газова CASTLE CG-50X (CG-50X)</name_ua>
-<description><![CDATA[<p>Газовая плита Castle CG-50X — это компактная кухонная модель шириной 50 см, выполненная в корпусе из нержавеющей стали.</p><ul><li>Она сочетает классическое газовое приготовление на варочной поверхности и в духовке, что делает ее практичным выбором для небольших кухонь Основные характеристики: Варочная поверхность: Имеет 4 газовые конфорки разной мощности.</li><li>Духовой шкаф: Полностью газовый, объемом около 54–58 литров (в зависимости от модификации).</li><li>Материалы: Корпус и рабочая поверхность изготовлены из нержавеющей стали, что обеспечивает долговечность и современный вид.</li></ul><ul><li>Решетки обычно эмалированные.</li><li>Безопасность: Оснащена системой газ-контроля, которая автоматически перекрывает подачу газа, если пламя случайно погаснет.</li><li>Управление: Механические поворотные переключатели.</li></ul><ul><li>Большинство моделей этой серии имеют встроенный в ручки электроподжиг.</li><li>Габариты: Стандартные размеры для узких плит — 85-86.5 см в высоту, 50 см в ширину и 60 см в глубину.</li></ul>]]></description>
-<description_ua><![CDATA[<p>Газова плита Castle CG-50X — це компактна кухонна модель шириною 50 см, виконана в корпусі з нержавіючої сталі.</p><ul><li>Вона поєднує класичне газове приготування на варильній поверхні та в духовці, що робить її практичним вибором для невеликих кухонь Основні характеристики: Варильна поверхня: Має 4 газові конфорки різної потужності.</li><li>Духова шафа: Повністю газова, об'ємом близько 54–58 літрів (залежно від модифікації).</li><li>Матеріали: Корпус та робоча поверхня виготовлені з нержавіючої сталі, що забезпечує довговічність та сучасний вигляд.</li></ul><ul><li>Решітки зазвичай емальовані.</li><li>Безпека: Оснащена системою газ-контролю, яка автоматично перекриває подачу газу, якщо полум'я випадково згасне.</li><li>Керування: Механічні поворотні перемикачі.</li></ul><ul><li>Більшість моделей цієї серії мають вбудований у ручки електропідпал.</li><li>Габарити: Стандартні розміри для вузьких плит — 85-86.5 см у висоту, 50 см у ширину та 60 см у глибину.</li></ul>]]></description_ua>
-<param name="Тип">Плита газова</param>
-<param name="Колір">Сріблястий</param>
-<param name="Ширина">50 см</param>
-<param name="Керування">Механічне</param>
-<param name="Об&apos;єм духовки">54 л</param>
-<param name="Тип духової шафи">Газова</param>
-<param name="Тип варильної панелі">Газова</param>
-<param name="Кількість конфорок">4</param>
-<param name="Матеріал решіток">Емальована сталь</param>
-<param name="Вага">30,9 кг</param>
-<param name="Висота">86.5 см</param>
-<param name="Глибина">50 см</param>
-<param name="Гарантія">24 місяці</param>
-</offer>
 <offer id="HT35254" available="true">
 <stock_quantity>1</stock_quantity>
 <price>2310.00</price>
@@ -99127,7 +98949,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35269" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>3633.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80155</categoryId>
@@ -99237,7 +99059,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT35281" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>39875.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80125</categoryId>
@@ -99268,7 +99090,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35284" available="true">
-<stock_quantity>9</stock_quantity>
+<stock_quantity>8</stock_quantity>
 <price>543.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -99293,7 +99115,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35285" available="true">
-<stock_quantity>11</stock_quantity>
+<stock_quantity>10</stock_quantity>
 <price>543.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -99512,7 +99334,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35307" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>1542.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81235</categoryId>
@@ -99783,7 +99605,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35334" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>4335.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81089</categoryId>
@@ -100132,7 +99954,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35353" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>437.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80148</categoryId>
@@ -100800,7 +100622,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35402" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>722.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80161</categoryId>
@@ -101752,7 +101574,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35466" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>768.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80155</categoryId>
@@ -102193,7 +102015,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35549" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>34313.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80125</categoryId>
@@ -102903,7 +102725,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35621" available="true">
-<stock_quantity>71</stock_quantity>
+<stock_quantity>69</stock_quantity>
 <price>10694.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80131</categoryId>
@@ -103588,7 +103410,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35712" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>11550.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80037</categoryId>
@@ -103827,7 +103649,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35737" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>1364.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80156</categoryId>
@@ -104537,32 +104359,6 @@
 <param name="Вага">5.8 кг</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
-<offer id="HT35789" available="true">
-<stock_quantity>2</stock_quantity>
-<price>4957.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80125</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000179541.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000179542.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000179543.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000179544.jpg</picture>
-<vendor>CASTLE</vendor>
-<article>CR-50B</article>
-<name>Холодильник CASTLE CR-50B черный (CR-50B)</name>
-<name_ua>Холодильник CASTLE CR-50B чорний (CR-50B)</name_ua>
-<description><![CDATA[<p>Однокамерный холодильник CASTLE CR-50BХолодильник CASTLE CR-50B – компактная однокамерная модель объемом 46 литров, предназначенная для хранения продуктов и напитков в условиях ограниченного пространства. Благодаря лаконичному дизайну и черному цвету корпус гармонично вписывается в интерьер квартиры, офиса, гостиничного номера, дачи или рабочего кабинета.</p><ul><li>Устройство отличается экономичным энергопотреблением и простым механическим управлением.</li><li>Продукт имеет следующие особенности: Компактные размеры для удобного размещения в небольших помещениях.</li><li>Экономичный класс энергопотребления A+.</li><li>Перевешиваемая дверь для выбора удобной стороны открывания.</li><li>Скрытая ручка для современного вида.</li><li>Регулируемые ножки для устойчивой установки.</li><li>Низкий уровень шума для комфортной эксплуатации.</li><li>Стеклянная полка внутри камеры.</li><li>Дверные полки для хранения бутылок и упаковок разного размера.</li><li>Применение: Холодильник предназначен для охлаждения и хранения продуктов питания, напитков, фруктов и других продуктов.</li></ul><ul><li>Подходит для использования в квартирах, офисах, гостиницах, общежитиях, на дачах и в других помещениях, где требуется компактное холодильное оборудование.</li><li>Характеристики: Тип: однокамерный холодильник.</li><li>Общий объем: 46 л.</li><li>Климатический класс: N, ST.</li><li>Потребление электроэнергии: 0,29 кВт·ч/24 ч.</li><li>Потребление электроэнергии: 106 кВт·ч/год.</li><li>Уровень шума: 39 дБ.</li><li>Тип управления: механическое.</li><li>Размораживание: ручное.</li><li>Хладагент: R600a (13 г).</li><li>Внутреннее освещение: отсутствует.</li><li>Количество основных полок: 1 стеклянная.</li><li>Количество дверных полок: 2 пластиковые.</li><li>Контейнер для овощей и фруктов: отсутствует.</li><li>Перевешиваемая дверь: есть.</li><li>Регулируемые ножки: есть.</li><li>Тип ручки: скрытая.</li><li>Вес нетто: 14 кг.</li><li>Вес брутто: 16 кг.</li><li>Габариты (Ш×Г×В): 453×455×503 мм.</li><li>Цвет: черный.</li></ul>]]></description>
-<description_ua><![CDATA[<p>Однокамерний холодильник CASTLE CR-50BХолодильник CASTLE CR-50B – компактна однокамерна модель об'ємом 46 літрів, призначена для зберігання продуктів та напоїв в умовах обмеженого простору. Завдяки лаконічному дизайну та чорному кольору корпус гармонійно вписується в інтер'єр квартири, офісу, готельного номера, дачі чи робочого кабінету.</p><ul><li>Пристрій відрізняється економічним енергоспоживанням та простим механічним управлінням.</li><li>Продукт має такі особливості: Компактні розміри для зручного розміщення у невеликих приміщеннях.</li><li>Економічний клас енергоспоживання A+.</li><li>Двері, що перенавішуються, для вибору зручної сторони відкривання.</li><li>Прихована ручка для сучасного вигляду.</li><li>Регульовані ніжки для стійкого встановлення.</li><li>Низький рівень шуму для комфортної експлуатації.</li><li>Скляна полиця всередині камери.</li><li>Дверні полиці для зберігання пляшок та упаковок різного розміру.</li><li>Застосування: Холодильник призначений для охолодження та зберігання продуктів харчування, напоїв, фруктів та інших продуктів.</li></ul><ul><li>Підходить для використання в квартирах, офісах, готелях, гуртожитках, на дачах та інших приміщеннях, де потрібне компактне холодильне обладнання.</li><li>Характеристики: Тип: однокамерний холодильник.</li><li>Загальний об'єм: 46 л.</li><li>Кліматичний клас: N, ST.</li><li>Споживання електроенергії: 0,29 кВт·год/24 год.</li><li>Споживання електроенергії: 106 кВт·год/рік.</li><li>Рівень шуму: 39 дБ.</li><li>Тип керування: механічне.</li><li>Розморожування: ручне.</li><li>Холодоагент: R600a (13 г).</li><li>Внутрішнє висвітлення: відсутнє.</li><li>Кількість основних полиць: 1 скляна.</li><li>Кількість дверних полиць: 2 пластикові.</li><li>Контейнер для овочів та фруктів: відсутній.</li><li>Двері, що перенавішують: є.</li><li>Регульовані ніжки: є.</li><li>Тип ручки: прихована.</li><li>Вага нетто: 14 кг.</li><li>Вага брутто: 16 кг.</li><li>Габарити (Ш×Г×В): 453×455×503 мм.</li><li>Колір: чорний.</li></ul>]]></description_ua>
-<param name="Тип">Холодильник</param>
-<param name="Колір">Чорний</param>
-<param name="Ширина">45,4 см</param>
-<param name="Керування">Механічне</param>
-<param name="Система охолодження">Крапельна</param>
-<param name="Тип компресора">Звичайний</param>
-<param name="Загальний об&apos;єм">46 л</param>
-<param name="Висота">53 см</param>
-<param name="Глибина">45,5 см</param>
-<param name="Гарантія">24 місяці</param>
-</offer>
 <offer id="HT35790" available="true">
 <stock_quantity>1</stock_quantity>
 <price>4657.00</price>
@@ -104908,7 +104704,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35824" available="true">
-<stock_quantity>21</stock_quantity>
+<stock_quantity>20</stock_quantity>
 <price>17563.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -107616,6 +107412,32 @@
 <param name="Глибина">54 см</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
+<offer id="HT36095" available="true">
+<stock_quantity>1</stock_quantity>
+<price>2700.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>80697</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185361.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185362.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185363.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185364.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185365.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185366.jpg</picture>
+<vendor>Gorenje</vendor>
+<article>FDK24DW</article>
+<name>Сушилка для фруктов Gorenje FDK24DW (FDK24DW)</name>
+<name_ua>Сушарка для фруктів Gorenje FDK24DW (FDK24DW)</name_ua>
+<description><![CDATA[<p>Описание Сушилка для фруктов и овощей Gorenje FDK24DWСушилка для фруктов и овощей Gorenje FDK24DWЛюбите сухофрукты, но высокие цены не позволяют вам часто баловать себя такими изысканными, натуральными и очень полезными лакомствами? Сушилка для овощей и фруктов Gorenje FDK24DW – отличный способ заготовить любимые сезонные продукты на зиму и пополнять свой организм витаминами и полезными микроэлементами в период авитаминоза.</p><ul><li>Кроме привычных для нас яблок, груш, абрикосов, винограда, с помощью такого чудо-устройства можно приготовить экзотические лакомства из киви, ананаса, папайи.</li><li>Выбор сушилки Gorenje FDK24DW – серьезная задача Современные аптеки просто кишат разнообразием препаратов для восполнения баланса витаминов в нашем организме, которых так не хватает зимой.</li></ul><p>Но совсем необязательно пичкать себя синтетическими микроэлементами, если под рукой всегда могут быть ароматные и вкусные сухофрукты.</p><ul><li>Gorenje FDK24DW позаботится о том, чтобы в них сохранилось максимум витаминов и минералов.</li><li>На фруктах не заканчиваются возможности FDK24DW, с ее помощью можно превратить в сушку овощи, ароматные травы и даже грибы.</li></ul><p>Вы будете уверены в качестве и натуральности полученных продуктов, их без капли сомнения можно давать маленьким детям и регулярно добавлять в блюда для всей семьи. Первое, что можно оценить визуально - прекрасная эргономичность устройства. Компактные лотки расположены один над другим, за один сеанс можно высушивать разные продукты без смешивания запаха.</p><ul><li>Вертикальный поток воздуха подается снизу вверх с помощью вентилятора.</li><li>Сушить или не сушить – нужно ли покупать сушилку для овощей Gorenje FDK24DW?</li><li>Если у вас еще остались сомнения по поводу такого целесообразного приобретения, как сушилка от Gorenje, предлагаем вашему вниманию преимущества данного оборудования: равномерное распределение тепла на всех уровнях; регулировка температуры и времени работы; возможность предварительного программирования; хороший обзор продуктов и контроль процесса сушки; большая загрузка за один раз; регулируемая высота лотков, которую можно настраивать в зависимости от потребности – 2,8 или 5 см; простое управление и уход – разобрать, очистить, высушить и снова собрать такой аппарат не составляет большой сложности.</li></ul>]]></description>
+<description_ua><![CDATA[<p>Опис Сушарка для фруктів та овочів Gorenje FDK24DWСушарка для фруктів та овочів Gorenje FDK24DWЛюбите сухофрукти, але високі ціни не дозволяють вам часто балувати себе такими вишуканими, натуральними і дуже корисними ласощами? Сушіння для овочів та фруктів Gorenje FDK24DW – відмінний спосіб заготовити улюблені сезонні продукти на зиму, та поповнювати свій організм вітамінами та корисними мікроелементами в період авітамінозу.</p><ul><li>Крім звичних для нас яблук, груш, абрикос, винограду, за допомогою такого чудо-пристрою можна приготувати екзотичні ласощі з ківі, ананаса, папайї.</li><li>Вибір сушіння Gorenje FDK24DW – серйозне завдання Сучасні аптеки просто кишать різноманітністю препаратів для заповнення балансу вітамінів у нашому організмі, яких так не вистачає взимку.</li></ul><p>Але зовсім необов'язково напихати себе синтетичними мікроелементами, якщо під рукою завжди можуть бути ароматні та смачні сухофрукти.</p><ul><li>Gorenje FDK24DW подбає про те, щоб у них збереглося максимум вітамінів та мінералів.</li><li>На фруктах не закінчуються можливості FDK24DW, з її допомогою можна перетворити на сушку овочі, ароматні трави і навіть гриби.</li></ul><p>Ви будете впевнені в якості та натуральності отриманих продуктів, їх без краплі сумніву можна давати маленьким дітям та регулярно додавати у страви для всієї родини. Перше, що можна оцінити візуально - чудова ергономічність пристрою. Компактні лотки розташовані один над одним, за один сеанс можна висушувати різні продукти без перемішування запаху.</p><ul><li>Вертикальний потік повітря подається знизу нагору за допомогою вентилятора.</li><li>Сушити чи не сушити – чи потрібно купувати сушарку для овочів Gorenje FDK24DW?</li><li>Якщо у вас ще залишилися сумніви щодо такого доцільного придбання, як сушіння від Gorenje, пропонуємо до вашої уваги переваги даного обладнання: рівномірний розподіл тепла на всіх рівнях; регулювання температури та часу роботи; можливість попереднього програмування; добрий огляд продуктів та контроль процесу сушіння; велике завантаження за один раз; регульована висота лотків, яку можна настроювати залежно від потреби – 2,8 або 5 см; просте управління та догляд – розібрати, очистити, висушити і знову зібрати такий апарат не становить великої складності.</li></ul>]]></description_ua>
+<param name="Тип">Сушарка для фруктів</param>
+<param name="Колір">Білий</param>
+<param name="Керування">Електронне</param>
+<param name="Матеріал корпусу">Пластик</param>
+<param name="Кількість секцій">5</param>
+<param name="Загальний об&apos;єм">10 л</param>
+<param name="Потужність">380 Вт</param>
+<param name="Гарантія">24 місяці</param>
+</offer>
 <offer id="HT36097" available="true">
 <stock_quantity>6</stock_quantity>
 <price>1033.00</price>
@@ -107932,34 +107754,6 @@
 <param name="Вага">70 кг</param>
 <param name="Висота">203 см</param>
 <param name="Глибина">65.8 см</param>
-<param name="Гарантія">24 місяці</param>
-</offer>
-<offer id="HT36133" available="true">
-<stock_quantity>1</stock_quantity>
-<price>636.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80145</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000186791.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000186792.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000186793.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000186794.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000186795.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000186796.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000186797.jpg</picture>
-<vendor>Rotex</vendor>
-<article>RTM115-B</article>
-<name>Тостер Rotex RTM115-B (RTM115-B)</name>
-<name_ua>Тостер Rotex RTM115-B (RTM115-B)</name_ua>
-<description><![CDATA[<p>Тостер Rotex RTM115-B — компактный и практичный помощник для ежедневного приготовления хрустящих тостов.</p><ul><li>Оснащен двумя отделениями и поддерживает 7 степеней обжаривания, что позволяет выбрать желаемый уровень подрумянивания в соответствии с вашими предпочтениями.</li><li>Функция автоцентрирования обеспечивает равномерное обжаривание ломтиков хлеба, а кнопка «Стоп» позволяет в любой момент прервать процесс приготовления.</li></ul><ul><li>После завершения работы тостер автоматически выключается для дополнительной безопасности.</li><li>Съемный поддон для крошек облегчает очистку прибора и помогает поддерживать порядок на кухне.</li></ul><ul><li>Корпус из пластика имеет небольшой вес и лаконичный дизайн, который гармонично дополнит любой интерьер.</li><li>Особенности: Мощность — 750 Вт2 отделения для тостов7 степеней обжаривания Автоцентрирование ломтиков Кнопка «Стоп»Автоматическое выключение Съемный поддон для крошек Пластиковый корпус</li></ul>]]></description>
-<description_ua><![CDATA[<p>Тостер Rotex RTM115-B — компактний і практичний помічник для щоденного приготування хрустких тостів.</p><ul><li>Оснащений двома відділеннями та підтримує 7 ступенів обсмажування, що дозволяє обрати бажаний рівень підрум'янення відповідно до ваших уподобань.</li><li>Функція автоцентрування забезпечує рівномірне обсмажування скибочок хліба, а кнопка «Стоп» дозволяє у будь-який момент перервати процес приготування.</li></ul><ul><li>Після завершення роботи тостер автоматично вимикається для додаткової безпеки.</li><li>Знімний піддон для крихт полегшує очищення приладу та допомагає підтримувати порядок на кухні.</li></ul><ul><li>Корпус із пластику має невелику вагу та лаконічний дизайн, який гармонійно доповнить будь-який інтер'єр.</li><li>Особливості: Потужність — 750 Вт2 відділення для тостів7 ступенів обсмажування Автоцентрування скибочок Кнопка «Стоп»Автоматичне вимкнення Знімний піддон для крихт Пластиковий корпус</li></ul>]]></description_ua>
-<param name="Тип">Тостер</param>
-<param name="Колір">Чорний</param>
-<param name="Ширина">15 см</param>
-<param name="Керування">Механічне</param>
-<param name="Матеріал корпусу">Пластик + метал</param>
-<param name="Кількість порцій за одне завантаження">2</param>
-<param name="Потужність">750Вт</param>
-<param name="Вага">0.85 кг</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT36135" available="true">
@@ -108618,7 +108412,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT36204" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>3038.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -109065,7 +108859,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT36242" available="true">
-<stock_quantity>20</stock_quantity>
+<stock_quantity>18</stock_quantity>
 <price>4381.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80162</categoryId>
@@ -109338,7 +109132,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT36265" available="true">
-<stock_quantity>10</stock_quantity>
+<stock_quantity>9</stock_quantity>
 <price>15625.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80125</categoryId>
@@ -110029,7 +109823,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT36331" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>15025.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80125</categoryId>
@@ -110409,7 +110203,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT36349" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>4553.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80162</categoryId>
@@ -110647,7 +110441,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT36367" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>19394.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -111505,7 +111299,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT36407" available="true">
-<stock_quantity>23</stock_quantity>
+<stock_quantity>22</stock_quantity>
 <price>570.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -112650,33 +112444,6 @@
 <param name="Потужність">2000 Вт</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
-<offer id="HT36467" available="true">
-<stock_quantity>1</stock_quantity>
-<price>1628.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80160</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000182361.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000182362.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000182363.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000182364.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000182365.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000182366.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000182367.jpg</picture>
-<vendor>Gorenje</vendor>
-<article>K15DWW</article>
-<name>Чайник Gorenje K15DWW (K15DWW)</name>
-<name_ua>Чайник Gorenje K15DWW (K15DWW)</name_ua>
-<description><![CDATA[<p>Вода не разливается Вкусный чай или кофе можно приготовить даже одной рукой.</p><ul><li>Крышка открывается легким нажатием кнопки, а ее специальная конструкция с защитой от протекания гарантирует, что чайник не будет капать горячей водой.</li><li>Чудесный внешний вид и никакого силикона внутри Двойная стенка обеспечивает лучшую теплоизоляцию и дольше сохраняет воду горячей.</li></ul><ul><li>Кроме того, благодаря такой конструкции силикон не контактирует с внутренней частью чайника, а температура корпуса снаружи снижается даже во время кипячения.</li><li>Внутренний корпус из нержавеющей стали Двойная стенка обеспечивает надежное сохранение тепла и уменьшает нагрев корпуса снаружи, когда вода горячая или кипит.</li></ul><ul><li>Внутренняя часть изготовлена из высококачественной нержавеющей стали, что гарантирует долговечность и безопасность.</li><li>Никаких ограничений длины шнура Шнур питания прикреплен к отдельной подставке, благодаря чему воду можно легко наливать и выливать, не ограничиваясь длиной кабеля.</li></ul><p>На подставке есть держатель для намотки шнура, что облегчает хранение и делает использование прибора еще удобнее.</p>]]></description>
-<description_ua><![CDATA[<p>Вода не розливається Смачний чай або каву можна приготувати навіть однією рукою.</p><ul><li>Кришка відкривається легким натисканням кнопки, а її спеціальна конструкція із захистом від протікання гарантує, що чайник не капатиме гарячу воду.</li><li>Чудовий зовнішній вигляд і жодного силікону всередині Подвійна стінка забезпечує кращу теплоізоляцію та довше зберігає воду гарячою.</li></ul><ul><li>Крім того, завдяки такій конструкції силікон не контактує з внутрішньою частиною чайника, а температура корпусу зовні знижується навіть під час кип’ятіння.</li><li>Внутрішній корпус із нержавіючої сталі Подвійна стінка забезпечує надійне збереження тепла та зменшує нагрівання корпусу зовні, коли вода гаряча або кипить.</li></ul><ul><li>Внутрішня частина виготовлена з високоякісної нержавіючої сталі, що гарантує довговічність і безпеку.</li><li>Жодних обмежень довжини шнура Шнур живлення прикріплений до окремої підставки, завдяки чому воду можна легко наливати та виливати, не обмежуючись довжиною кабелю.</li></ul><p>На підставці є тримач для намотування шнура, що полегшує зберігання та робить використання приладу ще зручнішим.</p>]]></description_ua>
-<param name="Тип">Чайник</param>
-<param name="Колір">Білий</param>
-<param name="Керування">Механічне</param>
-<param name="Матеріал корпусу">Пластик</param>
-<param name="Нагрівальний елемент">Закритий</param>
-<param name="Об&apos;єм чайника">1,5 л</param>
-<param name="Потужність">2200 Вт</param>
-<param name="Гарантія">24 місяці</param>
-</offer>
 <offer id="HT36470" available="true">
 <stock_quantity>4</stock_quantity>
 <price>2250.00</price>
@@ -113701,26 +113468,26 @@
 <param name="Глибина">67 см</param>
 <param name="Гарантія">36 місяців</param>
 </offer>
-<offer id="HT36525" available="true">
-<stock_quantity>3</stock_quantity>
-<price>11925.00</price>
+<offer id="HT36526" available="true">
+<stock_quantity>2</stock_quantity>
+<price>14575.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80037</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185155.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185152.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000185154.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000166691.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000166692.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000166693.jpg</picture>
 <vendor>Samsung</vendor>
-<article>UE32H5000FUXUA</article>
-<name>Телевизор Samsung UE32H5000FUXUA (UE32H5000FUXUA)</name>
-<name_ua>Телевізор Samsung UE32H5000FUXUA (UE32H5000FUXUA)</name_ua>
-<description><![CDATA[<p>Samsung UE32H5000FUXUA — компактный Smart TV для вашего дома Телевизор Samsung UE32H5000FUXUA сочетает удобный 32-дюймовый формат, фирменное качество изображения Samsung и современные смарт-возможности.</p><ul><li>Благодаря тонким рамкам, легкому весу и лаконичному дизайну он органично впишется в интерьер кухни, спальни, детской комнаты или дачного дома.</li><li>Яркое и реалистичное изображение Экран с разрешением HD (1366 × 768) поддерживает технологии HDR10+, PurColor и Contrast Enhancer.</li></ul><ul><li>Они расширяют палитру оттенков, усиливают глубину контраста и помогают разглядеть детали как в светлых, так и в самых темных сценах.</li><li>Объемный и чистый звук Аудиосистема мощностью 10 Вт с технологией OTS Lite создает эффект звука, следующего за объектами на экране.</li></ul><ul><li>Функция Adaptive Sound автоматически подстраивает звучание под тип контента (новости, кино или спорт), а поддержка Q-Symphony позволяет синхронизировать динамики телевизора с совместимым саундбаром Samsung.</li><li>Удобный Smart TV на базе ОС Tizen Фирменная платформа Tizen открывает быстрый доступ к популярным стриминговым сервисам (YouTube, Netflix, Megogo, Sweet.tv и т. п.) и цифровому телевидению.</li></ul><ul><li>За безопасность ваших личных данных отвечает система Samsung Knox Security, а поддержка AirPlay 2 позволяет в одно касание транслировать фото и видео со смартфона или планшета на большой экран.</li><li>Все необходимое для подключения• Беспроводные интерфейсы: стабильный Wi-Fi 5 и Bluetooth 5.3 для подключения наушников или акустики.• Разъемы: 2 порта HDMI (с поддержкой eARC), USB для просмотра медиа с флешки, оптический аудиовыход, LAN (Ethernet) и слот CI+.• Встроенные тюнеры: прием эфирного (DVB-T2), кабельного (DVB-C) и спутникового (DVB-S2) телевидения без дополнительных приставок.</li><li>Телевизор легко устанавливается на комплектные ножки или крепится на стену с помощью стандартного кронштейна VESA 200 × 200 мм.</li></ul>]]></description>
-<description_ua><![CDATA[<p>Samsung UE32H5000FUXUA — компактний Smart TV для вашого дому Телевізор Samsung UE32H5000FUXUA поєднує зручний 32-дюймовий формат, фірмову якість зображення Samsung та сучасні смарт-можливості.</p><ul><li>Завдяки тонким рамкам, легкій вазі та лаконічному дизайну він органічно впишеться в інтер’єр кухні, спальні, дитячої кімнати чи дачного будинку.</li><li>Яскраве та реалістичне зображення Екран із роздільною здатністю HD (1366 × 768) підтримує технології HDR10+, PurColor та Contrast Enhancer.</li></ul><ul><li>Вони розширюють палітру відтінків, підсилюють глибину контрасту та допомагають розгледіти деталі як у світлих, так і в найтемніших сценах.</li><li>Об’ємний та чистий звук Аудіосистема потужністю 10 Вт із технологією OTS Lite створює ефект звуку, що слідує за об’єктами на екрані.</li></ul><ul><li>Функція Adaptive Sound автоматично підлаштовує звучання під тип контенту (новини, кіно чи спорт), а підтримка Q-Symphony дозволяє синхронізувати динаміки телевізора із сумісним саундбаром Samsung.</li><li>Зручний Smart TV на базі ОС Tizen Фірмова платформа Tizen відкриває швидкий доступ до популярних стримінгових сервісів (YouTube, Netflix, Megogo, Sweet.tv тощо) та цифрового телебачення.</li></ul><ul><li>За безпеку ваших особистих даних відповідає система Samsung Knox Security, а підтримка AirPlay 2 дозволяє в один дотик транслювати фото й відео зі смартфона чи планшета на великий екран.</li><li>Усе необхідне для підключення• Бездротові інтерфейси: стабільний Wi-Fi 5 та Bluetooth 5.3 для підключення навушників чи акустики.• Роз’єми: 2 порти HDMI (із підтримкою eARC), USB для перегляду медіа з флешки, оптичний аудіовихід, LAN (Ethernet) та слот CI+.• Вбудовані тюнери: прийом ефірного (DVB-T2), кабельного (DVB-C) та супутникового (DVB-S2) телебачення без додаткових приставок.</li><li>Телевізор легко встановлюється на комплектні ніжки або кріпиться на стіну за допомогою стандартного кронштейна VESA 200 × 200 мм.</li></ul>]]></description_ua>
+<article>UE32F6000FUXUA</article>
+<name>Телевизор Samsung UE32F6000FUXUA (UE32F6000FUXUA)</name>
+<name_ua>Телевізор Samsung UE32F6000FUXUA (UE32F6000FUXUA)</name_ua>
+<description><![CDATA[<p>Телевизор Samsung UE32F6000FUXUA (32" Full HD, Smart TV)Ищете компактный, стильный и надежный телевизор для спальни, кухни или детской комнаты?</p><ul><li>Samsung UE32F6000FUXUA объединяет в себе четкую детализацию изображения, современные функции Smart TV и элегантный безрамочный дизайн, который легко впишется в любой интерьер.</li><li>Четкое и насыщенное изображение в формате Full HDВ отличие от многих базовых 32-дюймовых моделей с разрешением HD, этот телевизор оснащен матрицей Full HD (1920×1080).</li></ul><ul><li>Это обеспечивает высокую плотность пикселей и четкое изображение даже при просмотре с близкого расстояния.• PurColor и HDR10+: расширяют палитру оттенков и улучшают контрастность в светлых и темных сценах.• Contrast Enhancer: анализирует участки кадра и добавляет изображению глубины.</li><li>Быстрый и удобный Smart TV на базе Tizen OSОперационная система Samsung Tizen открывает доступ к популярным стриминговым сервисам (YouTube, Netflix, Megogo, Sweet.tv и др.), встроенному браузеру и бесплатному контенту.• Беспроводные подключения: двухдиапазонный Wi-Fi 5, Bluetooth 5.3 для наушников или саундбара, а также поддержка Apple AirPlay 2 для быстрой трансляции фото и видео со смартфона на большой экран.• Защита Samsung Knox: многоуровневая система безопасности оберегает ваши пароли, личные данные и подключенные устройства умного дома.</li><li>Объемный звук и продуманная эргономика Два встроенных динамика мощностью 10 Вт поддерживают технологию OTS Lite (звук, следующий за объектами на экране) и Adaptive Sound для оптимизации звучания под конкретный тип контента.</li></ul><ul><li>При необходимости вы можете подключить саундбар Samsung и синхронизировать его с динамиками телевизора благодаря функции Q-Symphony.</li><li>Тонкий корпус с минимальными рамками с трех сторон выглядит современно и не перегружает пространство.</li></ul><p>Телевизор легко устанавливается на фирменные ножки или крепится на стену с помощью стандартного кронштейна VESA 200×200 мм.</p>]]></description>
+<description_ua><![CDATA[<p>Телевізор Samsung UE32F6000FUXUA (32" Full HD, Smart TV)Шукаєте компактний, стильний та надійний телевізор для спальні, кухні чи дитячої кімнати?</p><ul><li>Samsung UE32F6000FUXUA поєднує в собі чітку деталізацію зображення, сучасні функції Smart TV та елегантний безрамковий дизайн, який легко впишеться в будь-який інтер’єр.</li><li>Чітке та насичене зображення у форматі Full HDНа відміну від багатьох базових 32-дюймових моделей із роздільною здатністю HD, цей телевізор оснащений матрицею Full HD (1920×1080).</li></ul><ul><li>Це забезпечує високу щільність пікселів та чітку картинку навіть під час перегляду з близької відстані.• PurColor та HDR10+: розширюють палітру відтінків і покращують контрастність у світлих і темних сценах.• Contrast Enhancer: аналізує ділянки кадру та додає зображенню глибини.</li><li>Швидкий та зручний Smart TV на базі Tizen OSОпераційна система Samsung Tizen відкриває доступ до популярних стримінгових сервісів (YouTube, Netflix, Megogo, Sweet.tv та ін.), вбудованого браузера і безкоштовного контенту.• Бездротові підключення: дводіапазонний Wi-Fi 5, Bluetooth 5.3 для навушників чи саундбару, а також підтримка Apple AirPlay 2 для швидкої трансляції фото й відео зі смартфона на великий екран.• Захист Samsung Knox: багаторівнева система безпеки оберігає ваші паролі, особисті дані та підключені пристрої розумного дому.</li><li>Об’ємний звук та продумана ергономіка Два вбудовані динаміки потужністю 10 Вт підтримують технологію OTS Lite (звук, що слідує за об’єктами на екрані) та Adaptive Sound для оптимізації звучання під конкретний тип контенту.</li></ul><ul><li>За потреби ви можете підключити саундбар Samsung і синхронізувати його з динаміками телевізора завдяки функції Q-Symphony.</li><li>Тонкий корпус із мінімальними рамками з трьох сторін виглядає сучасно та не перевантажує простір.</li></ul><p>Телевізор легко встановлюється на фірмові ніжки або кріпиться на стіну за допомогою стандартного кронштейна VESA 200×200 мм.</p>]]></description_ua>
 <param name="Тип">Телевізор</param>
 <param name="Колір">Чорний</param>
 <param name="Bluetooth">Так</param>
 <param name="Wi-Fi">Так</param>
 <param name="Операційна система">Tizen</param>
-<param name="Роздільна здатність відео">1366 х 768</param>
+<param name="Роздільна здатність відео">FHD (1920 x 1080)</param>
 <param name="DVB-C">Так</param>
 <param name="DVB-S2">Так</param>
 <param name="DVB-T2">Так</param>
@@ -113731,11 +113498,11 @@
 <param name="Частота розгортки екрана">50 Гц</param>
 <param name="Діагональ екрана">32&quot;</param>
 <param name="Вага">5,5 кг</param>
-<param name="Розмір">438,9 х 733,2 х 72,2 мм</param>
+<param name="Розмір">438,7 х 732,9 х 73,2 мм</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT36527" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>7</stock_quantity>
 <price>7744.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80037</categoryId>
@@ -114113,7 +113880,7 @@
 <param name="Гарантія">6 місяців</param>
 </offer>
 <offer id="HT6464" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>2489.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80176</categoryId>
@@ -114449,7 +114216,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT9988" available="true">
-<stock_quantity>8</stock_quantity>
+<stock_quantity>6</stock_quantity>
 <price>543.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
