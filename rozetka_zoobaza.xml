@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-25 06:51">
+<yml_catalog date="2026-12-25 08:06">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -23962,6 +23962,7 @@
 <categoryId>4675999</categoryId>
 <picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/9.png?v=1769118368</picture>
 <picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/8_728c1c45-7372-4573-a9ae-ab8eb16e84bc.png?v=1769118368</picture>
+<picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/10_817193ba-82bc-4d1f-aac6-aa580a5426fe.png?v=1769118368</picture>
 <vendor>PAWEAREA</vendor>
 <name>Лежак-диван PAWEAREA Heritage Leather Bed L 76х106х20 зеленый</name>
 <name_ua>Лежак-диван PAWEAREA Heritage Leather Bed L 76х106х20 зелений</name_ua>
@@ -24055,6 +24056,7 @@
 <categoryId>4675999</categoryId>
 <picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/9.png?v=1769118368</picture>
 <picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/8_728c1c45-7372-4573-a9ae-ab8eb16e84bc.png?v=1769118368</picture>
+<picture>https://cdn.shopify.com/s/files/1/0962/0760/2006/files/10_817193ba-82bc-4d1f-aac6-aa580a5426fe.png?v=1769118368</picture>
 <vendor>PAWEAREA</vendor>
 <name>Лежак-диван PAWEAREA Heritage Leather Bed M 56х66х18 зеленый</name>
 <name_ua>Лежак-диван PAWEAREA Heritage Leather Bed M 56х66х18 зелений</name_ua>
@@ -79789,7 +79791,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT23894" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>7425.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80142</categoryId>
@@ -79875,7 +79877,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT24044" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>1079.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4674720</categoryId>
@@ -88338,7 +88340,7 @@
 <param name="Підтримка відеовикликів">Так</param>
 </offer>
 <offer id="HT32374" available="true">
-<stock_quantity>9</stock_quantity>
+<stock_quantity>8</stock_quantity>
 <price>2890.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>651392</categoryId>
@@ -91366,7 +91368,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT33390" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>4341.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4631249</categoryId>
@@ -94965,6 +94967,37 @@
 <param name="Розмір">30 x 30 x 2 см</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
+<offer id="HT34340" available="true">
+<stock_quantity>1</stock_quantity>
+<price>3944.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>112986</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000158100.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000158101.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000158103.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000158104.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000158105.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000158106.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000158107.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000158108.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/00001581099.jpg</picture>
+<vendor>Rotex</vendor>
+<article>REPC79-B Universal</article>
+<name>Мультиварка-скороварка Rotex REPC79-B Universal (REPC79-B Universal)</name>
+<name_ua>Мультиварка-скороварка Rotex REPC79-B Universal (REPC79-B Universal)</name_ua>
+<description><![CDATA[<p>Мощность 900 Вт, объем чаши 5 л, керамическое покрытие чаши черного цвета, чаша с пластиковой крышкой, электронное управление, Smart Cooking. 22 программы. Комплектация: баночки для приготовления йогурта, пароварка, ложка, половник, мерный стакан, инструкция, книга рецептов. Корпус: нержавеющая сталь чёрного цвета, цвет пластика: чёрный.</p>]]></description>
+<description_ua><![CDATA[<p>Потужність 900 Вт, об'єм чаші 5 л, керамічне покриття чаші чорного кольору, чаша з пластиковою кришкою, електронне управління, Smart Cooking. 22 програми. Комплектація: баночки для приготування йогурту, пароварка, ложка, ополоник, мірний стакан, інструкція, книга рецептів. Корпус: нержавіюча сталь чорний, колір пластику: чорний.</p>]]></description_ua>
+<param name="Тип">Мультиварка-скороварка</param>
+<param name="Колір">Чорний</param>
+<param name="Покриття чаші">Подвійне: керамічне всередині, антипригарне зовні</param>
+<param name="Керування">Електронне</param>
+<param name="Кількість програм приготування">22</param>
+<param name="Ємність чаші">5 л</param>
+<param name="Особливості">Книга на 100 рецептів</param>
+<param name="Потужність">900 Вт</param>
+<param name="Розмір">31 х 29 х 29 см</param>
+<param name="Гарантія">24 місяці</param>
+</offer>
 <offer id="HT34343" available="true">
 <stock_quantity>1</stock_quantity>
 <price>14175.00</price>
@@ -96365,7 +96398,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT34780" available="true">
-<stock_quantity>1</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>4977.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81089</categoryId>
@@ -105053,7 +105086,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35860" available="true">
-<stock_quantity>1</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>14263.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80141</categoryId>
@@ -109462,7 +109495,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT36312" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>477.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81232</categoryId>
