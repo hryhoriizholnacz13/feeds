@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-25 16:05">
+<yml_catalog date="2026-12-25 18:51">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -17179,6 +17179,7 @@
 <currencyId>UAH</currencyId>
 <categoryId>4675996</categoryId>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB4675-1.jpg</picture>
+<picture>https://www.zoobaza.com.ua/content/images/26/420x420l80mc0/sumka-kapsula-zoobaza--23x40x31-98567398431238.jpg</picture>
 <vendor>ZooBaza</vendor>
 <name>Сумка ZooBaza Капсула 23х40х31 см</name>
 <name_ua>Сумка ZooBaza Капсула 23х40х31 см</name_ua>
@@ -19318,6 +19319,7 @@
 <currencyId>UAH</currencyId>
 <categoryId>4675999</categoryId>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB4845-1.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/zoobaza/cf5d0406ce5d60f5.jpg</picture>
 <vendor>ZooBaza</vendor>
 <name>Будка ZooBaza Геросс 36х32х32 см серый</name>
 <name_ua>Будка ZooBaza Геросс 36х32х32 см сірий</name_ua>
@@ -19337,6 +19339,7 @@
 <currencyId>UAH</currencyId>
 <categoryId>4675999</categoryId>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB4846-1.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/zoobaza/cf5d0406ce5d60f5.jpg</picture>
 <vendor>ZooBaza</vendor>
 <name>Будка ZooBaza Геросс 42х37х37 см серый</name>
 <name_ua>Будка ZooBaza Геросс 42х37х37 см сірий</name_ua>
@@ -19355,6 +19358,7 @@
 <currencyId>UAH</currencyId>
 <categoryId>4675999</categoryId>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB4847-1.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/zoobaza/cf5d0406ce5d60f5.jpg</picture>
 <vendor>ZooBaza</vendor>
 <name>Будка ZooBaza Геросс 36х32х32 см коричневый</name>
 <name_ua>Будка ZooBaza Геросс 36х32х32 см коричневий</name_ua>
@@ -39142,33 +39146,6 @@
 <param name="Тип">Светри</param>
 <param name="Розмір">45 см</param>
 <param name="EAN">4019008424165</param>
-</offer>
-<offer id="TX30164" available="false">
-<stock_quantity>0</stock_quantity>
-<price>1650.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>3935762</categoryId>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30164-1.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30164-2.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30164-3.jpg</picture>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX30164-4.jpg</picture>
-<vendor>Wolters</vendor>
-<article>30164</article>
-<name>Вязаный свитер для собаки Wolters Thore 50 см Зеленый (30164)</name>
-<name_ua>В&apos;язаний светр для собаки Wolters Thore 50 см Зелений (30164)</name_ua>
-<description><![CDATA[<p>Свитер для собак – это не просто стильный аксессуар. Так же, как и у людей, у собак есть индивидуальное чувство холода. В частности, маленькие собаки быстро начинают замерзать в холодную погоду. Удобный свитер может подарить им уют и облегчить жизнь тем, у кого есть проблемы со здоровьем. Свитера для собак от Wolters изготовлены из комфортного материала, обеспечивая плотное прилегание и удобство для вашего четырехлапого друга.</p><p>Удобный вязаный свитер – это уютная альтернатива собачьей куртке, отлично подходящая для вечеров дома. Мягкий материал из полиэстера дарит вашей собаке тепло и уют, а стильный Скандинавский узор делает этот свитер особенно волшебным. Обещаем, в праздничные дни внимание всех будет приковано к вашему пушистому другу. Высокий воротник чрезвычайно удобен и гарантирует идеальное прилегание, что делает этот свитер особенно популярным среди быстро замерзающих собак.</p><p>Совет по очистке: Свитер можно стирать при температуре 30 градусов C в деликатном режиме. Используйте мягкое моющее средство и избегайте использования средств для смягчения ткани. Сушить на воздухе, избегать использования сушильной машины.</p><p><strong>Детали продукта:</strong></p><p><strong>Удобный свитер для собаки на прохладные дни;</strong></p><p><strong>Сезонный дизайн со стильным скандинавским узором;</strong></p><p><strong>Приятный и очень удобный материал;</strong></p><p><strong>Идеален для холодных праздничных зимних дней;</strong></p><p><strong>Высокий воротник гарантирует хорошее прилегание;</strong></p><p><strong>Отличная альтернатива куртке для собаки;</strong></p><p><strong>Легко чистить и стирать;</strong></p><p>100% полиэстер.</p>]]></description>
-<description_ua><![CDATA[<p>Светр для собак - це не просто стильний аксесуар. Так само, як і у людей, у собак є індивідуальне відчуття холоду. Зокрема, маленькі собаки швидко починають мерзнути у холодну погоду. Зручний светрик може надати їм затишок і полегшити життя тим, у кого є проблеми зі здоров’ям. Светрики для собак від Wolters виготовлені з комфортного матеріалу, забезпечуючи щільне прилягання та зручність для вашого чотирилапого друга.</p><p>Зручний в’язаний светр – це затишна альтернатива собачій куртці і відмінно підходить для проведення вечорів вдома. М'який матеріал з поліестеру дарує вашій собаці тепло та затишок, а стильний скандинавський візерунок робить цей светрик особливо чарівним. Обіцяємо, у святкові дні увага всіх буде прикута до вашого пухнастого друга. Високий комір надзвичайно зручний та гарантує ідеальне прилягання, що робить цей светрик особливо популярним серед собак, які швидко замерзають.</p><p>Порада щодо очищення: Цей светрик можна прати при температурі 30 градусів C у делікатному режимі. Будь ласка, використовуйте м’який миючий засіб і уникайте використання засобів для пом’якшення тканини. Сушити на повітрі, уникати використання сушильної машини.</p><p><strong>Деталі продукту:</strong></p><p><strong>Зручний светрик для собаки на прохолодні дні;</strong></p><p><strong>Сезонний дизайн із стильним скандинавським візерунком;</strong></p><p><strong>Приємний і дуже зручний матеріал;</strong></p><p><strong>Ідеальний для холодних святкових зимових днів;</strong></p><p><strong>Високий комір гарантує гарне прилягання;</strong></p><p><strong>Відмінна альтернатива куртці для собаки;</strong></p><p><strong>Легко чистити та прати;</strong></p><p>100% поліестер.</p>]]></description_ua>
-<param name="Довжина">50 см</param>
-<param name="Особливості">С узором</param>
-<param name="Матеріал">Поліестер</param>
-<param name="Вид">Светри</param>
-<param name="Тематика">Новый год</param>
-<param name="Колір">Зелений</param>
-<param name="Тварина">Собака</param>
-<param name="Сезон">Зима</param>
-<param name="Тип">Светри</param>
-<param name="Розмір">50 см</param>
-<param name="EAN">4019008424172</param>
 </offer>
 <offer id="TX30170" available="false">
 <stock_quantity>0</stock_quantity>
@@ -79731,7 +79708,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT23888" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>4216.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80142</categoryId>
@@ -87759,7 +87736,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT32155" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>874.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>102312</categoryId>
@@ -100710,7 +100687,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35408" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>934.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80163</categoryId>
@@ -111582,6 +111559,7 @@
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000192037.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000192038.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000192039.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000192099.jpg</picture>
 <vendor>Braun</vendor>
 <article>IS7262GY</article>
 <name>Отпариватель стационарный Braun IS7262GY (IS7262GY)</name>
