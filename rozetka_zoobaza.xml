@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-25 08:06">
+<yml_catalog date="2026-12-25 12:05">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -85526,7 +85526,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT31300" available="true">
-<stock_quantity>9</stock_quantity>
+<stock_quantity>8</stock_quantity>
 <price>4037.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80162</categoryId>
@@ -87475,7 +87475,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT32092" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>464.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81227</categoryId>
@@ -91715,7 +91715,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT33516" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>25244.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80122</categoryId>
@@ -96057,29 +96057,6 @@
 <param name="Кількість рівнів потужності">3</param>
 <param name="Вага">1,2 кг</param>
 <param name="Гарантія">24 місяці</param>
-</offer>
-<offer id="HT34694" available="true">
-<stock_quantity>1</stock_quantity>
-<price>2178.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>81667</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000161861.jpg</picture>
-<vendor>MPM</vendor>
-<article>MKE-22</article>
-<name>Плитка MPM MKE-22 (MKE-22)</name>
-<name_ua>Плитка MPM MKE-22 (MKE-22)</name_ua>
-<description><![CDATA[<p>MPM MKE-22 - это компактная и функциональная электрическая плита, которая сочетает в себе простоту использования, высокую производительность и привлекательный дизайн.</p><ul><li>Благодаря небольшому размеру и ручкам с обеих сторон устройство можно легко перемещать в любое место.</li><li>Варочная поверхность изготовлена из керамики, что обеспечивает высокую эффективность нагрева, а корпус из нержавеющей стали отличается прочностью и длительным использованием техники.</li></ul><ul><li>Световые индикаторы состояния информируют о работе устройства.</li><li>Модель оснащена автоматическим выключателем безопасности, защитой от перегрева и ножками.</li></ul><ul><li>Нагревательная пластина диаметром 16 см и высокой мощностью 2000 Вт гарантирует мгновенный нагрев ваших любимых блюд при низком энергопотреблении.</li><li>Регулируемая керамическая плита MKE-22 оснащена термостатом, который обеспечивает плавную регулировку температуры.</li><li>Характеристики: Количество зон нагрева: 1Мощность: 2000 Вт Размер конфорки: 160 мм Термостат Индикация работы Материал конфорок: стеклокерамика Материал корпуса: нержавеющая сталь Защита от перегрева Нескользящие ножки</li></ul>]]></description>
-<description_ua><![CDATA[<p>MPM MKE-22 - це компактна та функціональна електрична плита, яка поєднує в собі простоту використання, високу продуктивність та привабливий дизайн.</p><ul><li>Завдяки невеликому розміру та ручкам з обох боків пристрій можна легко переміщати в будь-яке місце.</li><li>Варильна поверхня виготовлена з кераміки, що забезпечує високу ефективність нагрівання, а корпус із нержавіючої сталі відрізняється міцністю та тривалим використанням техніки.</li></ul><ul><li>Світлові індикатори стану інформують про роботу пристрою.</li><li>Модель оснащена автоматичним вимикачем безпеки, захистом від перегріву та ніжками.</li></ul><ul><li>Нагрівальна пластина діаметром 16 см та високою потужністю 2000 Вт гарантує миттєве нагрівання ваших улюблених страв при низькому енергоспоживання.</li><li>Регульована керамічна плита MKE-22 оснащена термостатом, що забезпечує плавне регулювання температури.</li><li>Характеристики: Кількість зон нагріву: 1Потужність: 2000 Вт Розмір конфорки: 160 мм Термостат Індикація роботи Матеріал конфорок: склокераміка Матеріал корпусу: нержавіюча сталь Захист від перегріву Нековзні ніжки</li></ul>]]></description_ua>
-<param name="Тип">Плитка</param>
-<param name="Колір">Сірий</param>
-<param name="Ширина">34 см</param>
-<param name="Керування">Механічне</param>
-<param name="Тип варильної панелі">Електрична</param>
-<param name="Матеріал корпусу">Склокераміка</param>
-<param name="Кількість конфорок">1</param>
-<param name="Вага">2,3 кг</param>
-<param name="Глибина">9 мм</param>
-<param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT34715" available="true">
 <stock_quantity>4</stock_quantity>
@@ -101224,7 +101201,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT35435" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>16388.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80125</categoryId>
@@ -112837,7 +112814,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT36484" available="true">
-<stock_quantity>11</stock_quantity>
+<stock_quantity>10</stock_quantity>
 <price>5030.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80162</categoryId>
@@ -114308,7 +114285,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="DB00004854" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>408.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
@@ -117134,7 +117111,7 @@
 <param name="EAN">690100044402</param>
 </offer>
 <offer id="DB00006436" available="true">
-<stock_quantity>47</stock_quantity>
+<stock_quantity>46</stock_quantity>
 <price>1672.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -117150,7 +117127,7 @@
 <param name="EAN">691000512022</param>
 </offer>
 <offer id="DB00006437" available="true">
-<stock_quantity>38</stock_quantity>
+<stock_quantity>37</stock_quantity>
 <price>1672.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -117263,7 +117240,7 @@
 <param name="EAN">690100044808</param>
 </offer>
 <offer id="DB00006444" available="true">
-<stock_quantity>85</stock_quantity>
+<stock_quantity>83</stock_quantity>
 <price>1320.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -118663,7 +118640,7 @@
 <param name="EAN">7898574029243</param>
 </offer>
 <offer id="DB00007218" available="true">
-<stock_quantity>52</stock_quantity>
+<stock_quantity>51</stock_quantity>
 <price>766.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -118695,7 +118672,7 @@
 <param name="EAN">7898574026808</param>
 </offer>
 <offer id="DB00007220" available="true">
-<stock_quantity>91</stock_quantity>
+<stock_quantity>90</stock_quantity>
 <price>766.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -119166,7 +119143,7 @@
 <param name="EAN">8031398128078</param>
 </offer>
 <offer id="DB00007282" available="true">
-<stock_quantity>12</stock_quantity>
+<stock_quantity>9</stock_quantity>
 <price>617.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -119183,7 +119160,7 @@
 <param name="EAN">8031398253954</param>
 </offer>
 <offer id="DB00007283" available="true">
-<stock_quantity>85</stock_quantity>
+<stock_quantity>81</stock_quantity>
 <price>341.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -119333,7 +119310,7 @@
 <param name="EAN">8031398127668</param>
 </offer>
 <offer id="DB00007295" available="true">
-<stock_quantity>56</stock_quantity>
+<stock_quantity>39</stock_quantity>
 <price>177.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -119349,7 +119326,7 @@
 <param name="EAN">8031398123134</param>
 </offer>
 <offer id="DB00007296" available="true">
-<stock_quantity>7</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>311.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -119735,7 +119712,7 @@
 <param name="EAN">8031398252728</param>
 </offer>
 <offer id="DB00007340" available="true">
-<stock_quantity>38</stock_quantity>
+<stock_quantity>37</stock_quantity>
 <price>512.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -119751,7 +119728,7 @@
 <param name="EAN">8031398125190</param>
 </offer>
 <offer id="DB00007341" available="true">
-<stock_quantity>62</stock_quantity>
+<stock_quantity>61</stock_quantity>
 <price>592.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -119799,7 +119776,7 @@
 <param name="EAN">8031398125213</param>
 </offer>
 <offer id="DB00007344" available="true">
-<stock_quantity>82</stock_quantity>
+<stock_quantity>81</stock_quantity>
 <price>512.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -119815,7 +119792,7 @@
 <param name="EAN">8031398128047</param>
 </offer>
 <offer id="DB00007345" available="true">
-<stock_quantity>37</stock_quantity>
+<stock_quantity>36</stock_quantity>
 <price>512.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -119847,7 +119824,7 @@
 <param name="EAN">8031398128030</param>
 </offer>
 <offer id="DB00007358" available="true">
-<stock_quantity>62</stock_quantity>
+<stock_quantity>61</stock_quantity>
 <price>529.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -119879,7 +119856,7 @@
 <param name="EAN">8031398128023</param>
 </offer>
 <offer id="DB00007361" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>554.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -119911,7 +119888,7 @@
 <param name="EAN">8031398253893</param>
 </offer>
 <offer id="DB00007364" available="true">
-<stock_quantity>9</stock_quantity>
+<stock_quantity>8</stock_quantity>
 <price>545.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4626409</categoryId>
@@ -120189,7 +120166,7 @@
 <param name="EAN">4820266800925</param>
 </offer>
 <offer id="DB00007613" available="true">
-<stock_quantity>84</stock_quantity>
+<stock_quantity>82</stock_quantity>
 <price>267.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675022</categoryId>
@@ -120360,7 +120337,7 @@
 <param name="EAN">4820266800697</param>
 </offer>
 <offer id="DB00007629" available="true">
-<stock_quantity>94</stock_quantity>
+<stock_quantity>93</stock_quantity>
 <price>313.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675022</categoryId>
@@ -120743,7 +120720,7 @@
 <param name="EAN">4820266800314</param>
 </offer>
 <offer id="DB00007664" available="true">
-<stock_quantity>33</stock_quantity>
+<stock_quantity>30</stock_quantity>
 <price>221.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675022</categoryId>
@@ -120773,7 +120750,7 @@
 <param name="EAN">4820266800239</param>
 </offer>
 <offer id="DB00007669" available="true">
-<stock_quantity>14</stock_quantity>
+<stock_quantity>10</stock_quantity>
 <price>146.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675022</categoryId>
