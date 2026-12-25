@@ -107370,9 +107370,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT31388" available="true">
+<offer id="HT31388" available="false">
 <price>3438.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="87">Пилососи</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000012825_421048758.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000012825_421048760.jpg</picture>
@@ -110189,9 +110189,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT32285" available="true">
+<offer id="HT32285" available="false">
 <price>1073.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="89">Праски</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000013722_343377323.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000013722_343377325.jpg</picture>
@@ -122852,9 +122852,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT35983" available="true">
+<offer id="HT35983" available="false">
 <price>13029.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="161">Телевізори</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000183021.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000183022.jpg</picture>
