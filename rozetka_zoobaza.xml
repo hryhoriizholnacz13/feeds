@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-26 12:05">
+<yml_catalog date="2026-12-26 12:50">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -77714,37 +77714,6 @@
 <param name="Розмір">16.4 х 4.3 х 4.3 см</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
-<offer id="HT14152" available="true">
-<stock_quantity>1</stock_quantity>
-<price>1972.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>112986</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_66c42803-acfb-11e8-a85c-8c89a59571bd.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000001295_rotex_rmc508-w_3.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000001295_rotex_rmc508-w_1_1.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000001295_rotex_rmc508-w_2_2.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000001295_RMC508-W-3.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000001295_RMC508-W-8.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/9_000001295_RMC508-W-11.jpg</picture>
-<vendor>Rotex</vendor>
-<article>RMC508-W</article>
-<name>Мультиварка Rotex RMC508-W (RMC508-W)</name>
-<name_ua>Мультиварка Rotex RMC508-W (RMC508-W)</name_ua>
-<description><![CDATA[<p>Мультиварка Rotex RMC508-W - ваш идеальный выбор для оснащения кухни надежной и современной техникой. Это устройство 6 в 1 заменит несколько кухонных устройств, что позволит не только сэкономить место на столе, но и уменьшить расходы. Мультиварка включает в себя функции мультиварки, пароварки, йогуртницы, сковородки, фритюрницы и духовки, все это в компактном и эргономичном корпусе с удобным блоком управления и ярким дисплеем. Оснащенная простым в использовании управлением, мультиварка Rotex RMC508-W идеально подойдет как для начинающих, так и для опытных хозяек. Просто загрузите ингредиенты, выберите нужный режим на панели управления и нажмите кнопку «Старт». Все кнопки четко обозначены для максимального удобства. Чаша мультиварки имеет двойное керамическое покрытие, что позволяет готовить с минимальным использованием масла и жира. Ее отличные антипригарные свойства гарантируют отсутствие пригорания или прилипания продуктов. Объем чаши - 5 литров, что позволяет готовить блюда для большой компании (7-10 человек). Одной из ключевых функций является отложенный старт, который позволяет настроить время приготовления таким образом, чтобы блюдо было готово именно в нужный момент. Больше не нужно переживать из-за времени приготовления перед вечеринкой или праздничным обедом - просто установите время, и мультиварка сделает остальное.</p>]]></description>
-<description_ua><![CDATA[<p>Мультиварка Rotex RMC508-W - ваш ідеальний вибір для обладнання кухні надійною та сучасною технікою. Цей пристрій 6 в 1 замінить кілька кухонних пристроїв, що дозволить не лише зекономити місце на столі, а й зменшити витрати. Мультиварка включає в себе функції мультиварки, пароварки, йогуртниці, сковорідки, фритюрниці і духовки, все це у компактному та ергономічному корпусі з зручним блоком управління і яскравим дисплеєм. Оснащена простим у використанні управлінням, мультиварка Rotex RMC508-W ідеально підійде як для початківців, так і для досвідчених господинь. Просто завантажте інгредієнти, оберіть потрібний режим на панелі управління і натисніть кнопку «Старт». Всі кнопки чітко позначені для максимальної зручності. Чаша мультиварки має подвійне керамічне покриття, що дозволяє готувати з мінімальним використанням масла і жиру. Її відмінні антипригарні властивості гарантують відсутність пригорання або прилипання продуктів. Обсяг чаші - 5 літрів, що дозволяє готувати страви для великої компанії (7-10 чоловік). Однією з ключових функцій є відкладений старт, який дозволяє налаштувати час приготування таким чином, щоб страва була готова саме в потрібний момент. Більше не потрібно переживати через час приготування перед вечіркою або святковим обідом - просто встановіть час, і мультиварка зробить решту.</p>]]></description_ua>
-<param name="Тип">Мультиварка</param>
-<param name="Колір">Нержавіюча сталь з білим</param>
-<param name="Споживана потужність">900 Вт</param>
-<param name="Тип управління">Електронне</param>
-<param name="Покриття чаші">Подвійне керамічне</param>
-<param name="Матеріал корпусу">Нержавіюча сталь + пластик</param>
-<param name="Кількість програм приготування">14</param>
-<param name="Відстрочка старту">Так</param>
-<param name="Ємність чаші">5 л</param>
-<param name="Вага">3,8 кг</param>
-<param name="Розмір">28 x 29,5 x 28 см</param>
-<param name="Гарантія">24 місяці</param>
-</offer>
 <offer id="HT14561" available="true">
 <stock_quantity>2</stock_quantity>
 <price>15875.00</price>
@@ -78099,6 +78068,7 @@
 <currencyId>UAH</currencyId>
 <categoryId>4672828</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000001829_RIP5017-C-1.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_31e34c37-44b0-11e9-b6d2-8c89a59571bd.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3000001829.jpg</picture>
 <vendor>Rotex</vendor>
 <article>RIP5017-C</article>
@@ -80241,34 +80211,6 @@
 <param name="Розмір">22,4 x 7 x 14 см</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
-<offer id="HT24854" available="true">
-<stock_quantity>1</stock_quantity>
-<price>1377.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>81229</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_a6b1072d-0b84-11e8-a64b-8c89a59571bd.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000000129_273253691.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000000129_0bcb0a2f2c694bb28dbeae7800dc17c9.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000000129_f5126e3bcbae4884bf8cae77013f12d7.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000000129_4ae60cf582fa4f9e862fae890152b941.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/7_000000129_6786dc9a643348d2b7f0ae7800d292eb.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/8_000000129_0248299d7cae4e268ec7ae7d00c42895.jpg</picture>
-<vendor>Philips</vendor>
-<article>QC5115/15</article>
-<name>Машинка для стрижки Philips QC 5115/15 (QC5115/15)</name>
-<name_ua>Машинка для стрижки Philips QC 5115/15 (QC5115/15)</name_ua>
-<description><![CDATA[<p>11 настроек длины с фиксацией Просто выберите и зафиксируйте нужную длину с помощью регулируемого гребня. Настройка длины от 3 мм до 21 мм С шагом 2 мм между каждой настройкой. Безопасные для кожи гребни и лезвия Закругленные кончики гладко перемещаются по коже без царапин для всегда безопасной, приятной стрижки. Только проводное использование Шнур питания обеспечивает постоянное питание прибора. Чрезвычайно тихо работает! Ее бесперебойный двигатель создан для мощной работы с меньшей вибрацией. Машинка для стрижки волос QC5115 – это самая тихая машинка Philips для взрослых и детей. Компактная и легкая. Независимо от того, кого вы стрижете, она имеет эргономичную форму для легкой маневренности и оптимального контроля, что гарантирует комфортную стрижку.</p>]]></description>
-<description_ua><![CDATA[<p>11 налаштувань довжини з фіксацією Просто виберіть і зафіксуйте потрібну довжину за допомогою регульованого гребінця. Налаштування довжини від 3 мм до 21 мм Із кроком 2 мм між кожним налаштуванням. Безпечні для шкіри гребінці та леза Заокруглені кінчики гладко переміщаються по шкірі без подряпин для завжди безпечного, приємного підстригання. Лише дротове використання Шнур живлення забезпечує постійне живлення прибору. Надзвичайно тихо працює! Її безперебійний двигун створено для потужної роботи з меншою вібрацією. Машинка для підстригання волосся QC5115 – це найтихіша машинка Philips для дорослих та дітей. Компактна та легка. Незалежно від того, кого ви підстригаєте, вона має ергономічну форму для легкої маневреності й оптимального контролю, що гарантує комфортне підстригання.</p>]]></description_ua>
-<param name="Тип">Машинка для стрижки</param>
-<param name="Колір">Чорний</param>
-<param name="Керування">Повзункове</param>
-<param name="Джерело живлення">Мережа</param>
-<param name="Довжина стрижки">3 - 21 мм</param>
-<param name="Технологія чищення">Суха</param>
-<param name="Вага">0.4 кг</param>
-<param name="Розмір">25,3 х 14 х 7 см</param>
-<param name="Гарантія">24 місяці</param>
-</offer>
 <offer id="HT25000" available="true">
 <stock_quantity>3</stock_quantity>
 <price>2581.00</price>
@@ -80757,7 +80699,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT26638" available="true">
-<stock_quantity>34</stock_quantity>
+<stock_quantity>31</stock_quantity>
 <price>22688.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -81480,7 +81422,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT27573" available="true">
-<stock_quantity>25</stock_quantity>
+<stock_quantity>22</stock_quantity>
 <price>126.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4627031</categoryId>
@@ -81499,7 +81441,7 @@
 <param name="Гарантія">14 днів</param>
 </offer>
 <offer id="HT27574" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>139.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4627031</categoryId>
@@ -81560,7 +81502,7 @@
 <param name="Гарантія">14 днів</param>
 </offer>
 <offer id="HT27585" available="true">
-<stock_quantity>20</stock_quantity>
+<stock_quantity>14</stock_quantity>
 <price>120.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4627031</categoryId>
@@ -81579,7 +81521,7 @@
 <param name="Гарантія">14 днів</param>
 </offer>
 <offer id="HT27586" available="true">
-<stock_quantity>29</stock_quantity>
+<stock_quantity>23</stock_quantity>
 <price>159.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4627031</categoryId>
@@ -84316,7 +84258,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT30629" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>2561.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80176</categoryId>
@@ -84762,7 +84704,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT30786" available="true">
-<stock_quantity>37</stock_quantity>
+<stock_quantity>36</stock_quantity>
 <price>346.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4674121</categoryId>
@@ -87628,7 +87570,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT32132" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>530.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81232</categoryId>
@@ -87969,7 +87911,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT32162" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>1039.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80161</categoryId>
@@ -88354,7 +88296,7 @@
 <param name="Підтримка відеовикликів">Так</param>
 </offer>
 <offer id="HT32374" available="true">
-<stock_quantity>7</stock_quantity>
+<stock_quantity>6</stock_quantity>
 <price>2890.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>651392</categoryId>
@@ -93062,7 +93004,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT33854" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>5438.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80131</categoryId>
@@ -98871,33 +98813,6 @@
 <param name="Матеріал решіток">Емальована сталь</param>
 <param name="Вага">2,9 кг</param>
 <param name="Глибина">10 см</param>
-<param name="Гарантія">12 місяців</param>
-</offer>
-<offer id="HT35256" available="true">
-<stock_quantity>1</stock_quantity>
-<price>2052.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>4675058</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171121.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171124.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171126.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171127.jpg</picture>
-<vendor>Adler</vendor>
-<article>AD-2327P</article>
-<name>Стайлер/выпрямитель Adler AD-2327P (AD-2327P)</name>
-<name_ua>Стайлер/вирівнювач Adler AD-2327P (AD-2327P)</name_ua>
-<description><![CDATA[<p>Выпрямитель для волос ADLER AD-2327P — это удобный и функциональный прибор, созданный для комфортного стайлинга дома и в путешествиях. Оснащенный механическим терморегулятором с тремя режимами температуры: 160°C, 190°C и 220°C, он позволяет подобрать оптимальный нагрев для разных типов волос.</p><ul><li>Благодаря плавающим пластинам прибор бережно выпрямляет пряди, сохраняя их структуру, а также подходит для создания гладкой прически или естественных волн.</li><li>Устройство работает от встроенного аккумулятора и обеспечивает до 50 минут автономной работы при минимальной температуре.</li></ul><p>В комплект входят чехол и кабель. Также предусмотрены индикаторы заряда (100%, 75%, 25%) и автоматическое выключение через 20 минут, что гарантирует безопасность и энергоэффективность. Мощность устройства — 60–70 Вт, а шнур, вращающийся на 360°, делает процесс укладки еще удобнее.</p>]]></description>
-<description_ua><![CDATA[<p>Випрямляч для волосся ADLER AD-2327P — це зручний і функціональний прилад, створений для комфортного стайлінгу вдома та в подорожах. Оснащений механічним терморегулятором з трьома режимами температури: 160°C, 190°C і 220°C, він дозволяє підібрати оптимальний нагрів для різних типів волосся.</p><ul><li>Завдяки плаваючим пластинам прилад дбайливо вирівнює пасма, зберігаючи їхню структуру, а також підходить для створення гладкої зачіски або природних хвиль.</li><li>Пристрій працює від вбудованого акумулятора та забезпечує до 50 хвилин автономної роботи за мінімальної температури.</li></ul><p>У комплект входять чохол та кабель. Також передбачені індикатори заряду (100%, 75%, 25%) і автоматичне вимкнення через 20 хвилин, що гарантує безпеку та енергоефективність. Потужність пристрою — 60–70 Вт, а шнур, що обертається на 360°, робить процес укладки ще зручнішим.</p>]]></description_ua>
-<param name="Тип">Стайлер/вирівнювач</param>
-<param name="Колір">Pink</param>
-<param name="Покриття пластин">Кераміка</param>
-<param name="Керування">Механічне</param>
-<param name="Матеріал корпусу">Пластик</param>
-<param name="Кількість температурних режимів">3 шт</param>
-<param name="Матеріал покриття">Металокераміка</param>
-<param name="Температура нагріву">160 - 220 °С</param>
-<param name="Іонізація">Так</param>
-<param name="Вага">0,5 кг</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35266" available="true">
@@ -104954,7 +104869,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35853" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>1225.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80145</categoryId>
@@ -114018,6 +113933,7 @@
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_7bcfe28b-f49c-11e9-b867-8c89a59571bd.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_7bcfe28b-f49c-11e9-b867-8c89a59571bd.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/4_7bcfe28b-f49c-11e9-b867-8c89a59571bd.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_7bcfe28b-f49c-11e9-b867-8c89a59571bd.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/6_7bcfe28b-f49c-11e9-b867-8c89a59571bd.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/7_7bcfe28b-f49c-11e9-b867-8c89a59571bd.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/8_000002347_RMC505-W-Excellence-1.jpg</picture>
