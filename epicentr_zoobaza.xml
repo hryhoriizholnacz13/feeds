@@ -106239,9 +106239,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT30476" available="true">
+<offer id="HT30476" available="false">
 <price>255.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="2607">Мішки для пилососа</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000011912_P-03%20C-II.jpg</picture>
 <name lang="ua">Мішок д/пилососа о/р СЛОН P-03 C-II c до Philips</name>
