@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-26 08:06">
+<yml_catalog date="2026-12-26 12:05">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -80057,7 +80057,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT24433" available="true">
-<stock_quantity>16</stock_quantity>
+<stock_quantity>15</stock_quantity>
 <price>179.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4672863</categoryId>
@@ -80095,7 +80095,7 @@
 <param name="Гарантія">60 міс</param>
 </offer>
 <offer id="HT24439" available="true">
-<stock_quantity>17</stock_quantity>
+<stock_quantity>16</stock_quantity>
 <price>716.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80071</categoryId>
@@ -80822,7 +80822,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT26694" available="true">
-<stock_quantity>17</stock_quantity>
+<stock_quantity>16</stock_quantity>
 <price>14119.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -83823,27 +83823,6 @@
 <param name="Колір">Білий</param>
 <param name="Призначення">Для пилососа</param>
 <param name="Матеріал корпусу">Мікроволокно</param>
-</offer>
-<offer id="HT30476" available="true">
-<stock_quantity>1</stock_quantity>
-<price>312.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>4626138</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000011912_P-03%20C-II.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000011912_514708584.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000011912_514708607.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000011912_514708591.jpg</picture>
-<vendor>СЛОН</vendor>
-<article>P-03 C-II c</article>
-<name>Мешок для пылесоса одноразовый СЛОН P-03 C-II c к Philips (P-03 C-II c)</name>
-<name_ua>Мішок для пилососа одноразовий СЛОН P-03 C-II c до Philips (P-03 C-II c)</name_ua>
-<description><![CDATA[<p>Пылесборники СЛОН P-03 C-II Philips-Electrolux S-bag Classic В упаковке 5 мешков + микрофильтр материал исполнения - фильтровальная бумага производство - Украина Данные мешки украинского производства являются аналогами оригинальных наборов: S-bag Classic Long Performance Philips FC8021/03, FC8022/04, FC8023/04 Electrolux E201S, E201B, 9001684589 Подходят для большинства современных мешковых пылесосов Philips, Electrolux.</p>]]></description>
-<description_ua><![CDATA[<p>Пилозбірники СЛОН P-03 C-II Philips-Electrolux S-bag Classic В упаковці 5 мішків + мікрофільтр матеріал виконання - фільтрувальний папір виробництво - Україна Дані мішки українського виробництва є аналогами оригінальних наборів: S-bag Classic Long Performance Philips FC8021/03, FC8022/04, FC8023/04 Electrolux E201S, E201B, 9001684589 Підходять для більшості сучасних мішкових пилососів Philips, Electrolux.</p>]]></description_ua>
-<param name="Тип">Мішок д/пилососа о/р</param>
-<param name="Колір">Бежевий</param>
-<param name="Об`єм">3 л</param>
-<param name="Призначення">Для пилососа</param>
-<param name="Матеріал корпусу">Папір</param>
 </offer>
 <offer id="HT30477" available="true">
 <stock_quantity>17</stock_quantity>
@@ -88375,7 +88354,7 @@
 <param name="Підтримка відеовикликів">Так</param>
 </offer>
 <offer id="HT32374" available="true">
-<stock_quantity>8</stock_quantity>
+<stock_quantity>7</stock_quantity>
 <price>2890.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>651392</categoryId>
@@ -98895,7 +98874,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35256" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>2052.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675058</categoryId>
@@ -99113,7 +99092,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35284" available="true">
-<stock_quantity>8</stock_quantity>
+<stock_quantity>7</stock_quantity>
 <price>543.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -114470,7 +114449,7 @@
 <param name="EAN">5055037403374</param>
 </offer>
 <offer id="DB00004949" available="true">
-<stock_quantity>73</stock_quantity>
+<stock_quantity>72</stock_quantity>
 <price>506.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3439219</categoryId>
@@ -114598,7 +114577,7 @@
 <param name="EAN">6971883204240</param>
 </offer>
 <offer id="DB00004971" available="true">
-<stock_quantity>13</stock_quantity>
+<stock_quantity>12</stock_quantity>
 <price>1885.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3439219</categoryId>
@@ -116773,7 +116752,7 @@
 <param name="EAN">4894512017252</param>
 </offer>
 <offer id="DB00005602" available="true">
-<stock_quantity>23</stock_quantity>
+<stock_quantity>22</stock_quantity>
 <price>1310.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4626659</categoryId>
@@ -116939,7 +116918,7 @@
 <param name="EAN">4894512017030</param>
 </offer>
 <offer id="DB00006255" available="true">
-<stock_quantity>15</stock_quantity>
+<stock_quantity>14</stock_quantity>
 <price>1514.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4626659</categoryId>
@@ -118114,7 +118093,7 @@
 <param name="EAN">7898574024378</param>
 </offer>
 <offer id="DB00007180" available="true">
-<stock_quantity>60</stock_quantity>
+<stock_quantity>59</stock_quantity>
 <price>5040.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -118317,7 +118296,7 @@
 <param name="EAN">7898574024354</param>
 </offer>
 <offer id="DB00007192" available="true">
-<stock_quantity>75</stock_quantity>
+<stock_quantity>74</stock_quantity>
 <price>5184.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -118691,7 +118670,7 @@
 <param name="EAN">7898574026457</param>
 </offer>
 <offer id="DB00007222" available="true">
-<stock_quantity>20</stock_quantity>
+<stock_quantity>19</stock_quantity>
 <price>1921.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -118803,7 +118782,7 @@
 <param name="EAN">7898574026204</param>
 </offer>
 <offer id="DB00007231" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>1739.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -119585,7 +119564,7 @@
 <param name="EAN">8031398252117</param>
 </offer>
 <offer id="DB00007324" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>573.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4632096</categoryId>
@@ -119827,7 +119806,7 @@
 <param name="EAN">8031398123967</param>
 </offer>
 <offer id="DB00007359" available="true">
-<stock_quantity>29</stock_quantity>
+<stock_quantity>28</stock_quantity>
 <price>623.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -123349,7 +123328,7 @@
 <param name="EAN">5000200000003</param>
 </offer>
 <offer id="DB00010065" available="true">
-<stock_quantity>22</stock_quantity>
+<stock_quantity>21</stock_quantity>
 <price>389.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -123481,7 +123460,7 @@
 <param name="Фасовка">200 мл</param>
 </offer>
 <offer id="DB00010113" available="true">
-<stock_quantity>19</stock_quantity>
+<stock_quantity>18</stock_quantity>
 <price>322.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
