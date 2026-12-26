@@ -132268,9 +132268,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB4739" available="false">
+<offer id="ZB4739" available="true">
 <price>1098.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="492">Будинки та лежаки для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/386177bf89b6e93c.jpg</picture>
 <name lang="ua">Лежак ЗооБаза Денді 37х49х18,5 см</name>
@@ -132297,9 +132297,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB4740" available="false">
+<offer id="ZB4740" available="true">
 <price>1271.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="492">Будинки та лежаки для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/386177bf89b6e93c.jpg</picture>
 <name lang="ua">Лежак ЗооБаза Денді 42х56х19 см</name>
@@ -132355,9 +132355,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB4742" available="false">
+<offer id="ZB4742" available="true">
 <price>1609.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="492">Будинки та лежаки для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/386177bf89b6e93c.jpg</picture>
 <name lang="ua">Лежак ЗооБаза Денді 50х69х20 см</name>
@@ -132413,9 +132413,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB4744" available="false">
+<offer id="ZB4744" available="true">
 <price>2013.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="492">Будинки та лежаки для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/386177bf89b6e93c.jpg</picture>
 <name lang="ua">Лежак ЗооБаза Денді 58х82х22 см</name>
@@ -132443,9 +132443,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823118711868]]></param>
 </offer>
-<offer id="ZB4745" available="false">
+<offer id="ZB4745" available="true">
 <price>2273.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="492">Будинки та лежаки для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/386177bf89b6e93c.jpg</picture>
 <name lang="ua">Лежак ЗооБаза Денді 66х89х23 см</name>
@@ -132531,9 +132531,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB4748" available="false">
+<offer id="ZB4748" available="true">
 <price>953.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="492">Будинки та лежаки для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/386177bf89b6e93c.jpg</picture>
 <name lang="ua">Лежак ЗооБаза Денді 42х56х12 см</name>
@@ -132560,9 +132560,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB4749" available="false">
+<offer id="ZB4749" available="true">
 <price>1069.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="492">Будинки та лежаки для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/386177bf89b6e93c.jpg</picture>
 <name lang="ua">Лежак ЗооБаза Денді 46х62х12 см</name>
@@ -132589,9 +132589,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB4750" available="false">
+<offer id="ZB4750" available="true">
 <price>1135.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="492">Будинки та лежаки для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/386177bf89b6e93c.jpg</picture>
 <name lang="ua">Лежак ЗооБаза Денді 50х69х12 см</name>
@@ -132618,9 +132618,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB4751" available="false">
+<offer id="ZB4751" available="true">
 <price>1300.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="492">Будинки та лежаки для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/386177bf89b6e93c.jpg</picture>
 <name lang="ua">Лежак ЗооБаза Денді 54х76х14 см</name>
@@ -132647,9 +132647,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB4752" available="false">
+<offer id="ZB4752" available="true">
 <price>1634.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="492">Будинки та лежаки для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/386177bf89b6e93c.jpg</picture>
 <name lang="ua">Лежак ЗооБаза Денді 66х89х16 см</name>
