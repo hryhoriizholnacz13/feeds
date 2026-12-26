@@ -120241,9 +120241,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT35447" available="true">
+<offer id="HT35447" available="false">
 <price>4737.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="112">Грилі електричні</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000174421.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000174422.jpg</picture>
@@ -126178,9 +126178,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT36490" available="true">
+<offer id="HT36490" available="false">
 <price>14706.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="79">Морозильні камери та скрині</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000191132.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000191133.jpg</picture>
