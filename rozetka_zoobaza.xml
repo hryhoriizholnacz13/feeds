@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-27 06:51">
+<yml_catalog date="2026-12-27 08:06">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -11426,8 +11426,8 @@
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
 <picture>https://www.zoobaza.com.ua/content/images/42/1024x768l80mc0/49123070083729.jpg</picture>
-<picture>https://www.zoobaza.com.ua/content/images/42/1000x1000l80mc0/92213968622855.jpg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/42/1024x768l80mc0/38549262509899.jpg</picture>
+<picture>https://www.zoobaza.com.ua/content/images/42/1000x1000l80mc0/92213968622855.jpg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/42/1024x768l80mc0/80791225785000.jpg</picture>
 <vendor>Fitmin</vendor>
 <article>532114035</article>
@@ -11449,8 +11449,8 @@
 <currencyId>UAH</currencyId>
 <categoryId>1461212</categoryId>
 <picture>https://www.zoobaza.com.ua/content/images/43/1024x768l80mc0/62604725917209.jpg</picture>
-<picture>https://www.zoobaza.com.ua/content/images/43/1000x1000l80mc0/96349523077627.jpg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/43/1024x768l80mc0/49977784307351.jpg</picture>
+<picture>https://www.zoobaza.com.ua/content/images/43/1000x1000l80mc0/96349523077627.jpg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/43/1024x768l80mc0/19434362884753.jpg</picture>
 <vendor>Fitmin</vendor>
 <article>532114036</article>
@@ -98798,7 +98798,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35273" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>3223.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80155</categoryId>
@@ -104743,7 +104743,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35854" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>1231.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80145</categoryId>
