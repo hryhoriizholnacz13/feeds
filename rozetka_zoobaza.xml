@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-27 12:50">
+<yml_catalog date="2026-12-27 16:06">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -77628,7 +77628,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT13882" available="true">
-<stock_quantity>77</stock_quantity>
+<stock_quantity>76</stock_quantity>
 <price>596.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81229</categoryId>
@@ -81752,7 +81752,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT28803" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>30438.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80125</categoryId>
@@ -84906,7 +84906,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT30835" available="true">
-<stock_quantity>12</stock_quantity>
+<stock_quantity>11</stock_quantity>
 <price>58500.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80125</categoryId>
@@ -85331,7 +85331,7 @@
 <param name="Джерело живлення">Батарейки</param>
 </offer>
 <offer id="HT31158" available="true">
-<stock_quantity>13</stock_quantity>
+<stock_quantity>12</stock_quantity>
 <price>22375.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -86053,7 +86053,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT31662" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>4295.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80161</categoryId>
@@ -86579,7 +86579,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT31967" available="true">
-<stock_quantity>9</stock_quantity>
+<stock_quantity>8</stock_quantity>
 <price>821.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4626754</categoryId>
@@ -87005,7 +87005,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT32015" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>10119.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80140</categoryId>
@@ -94303,35 +94303,6 @@
 <param name="Розмір">43.6 x 32.4 x 30.3см</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
-<offer id="HT34240" available="true">
-<stock_quantity>1</stock_quantity>
-<price>3600.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>81089</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000157051.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000157053.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000157054.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000157055.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000157056.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000157057.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000157058.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000157059.jpg</picture>
-<vendor>Rotex</vendor>
-<article>ROM770-XL UP&amp;DownFry</article>
-<name>Мультипечь-фритюрница Rotex ROM770-XL UP&amp;DownFry (ROM770-XL UP&amp;DownFry)</name>
-<name_ua>Мультипіч-фритюрниця Rotex ROM770-XL UP&amp;DownFry (ROM770-XL UP&amp;DownFry)</name_ua>
-<description><![CDATA[<p>Мощность 2000Вт, Объем чаши: 7.5л. Верхний/нижний нагрев. 8 автоматических программ: Овощи, Рыба, Пицца, Картофель фри, Стейк, Курица, Креветки, Маффины. Объем корзины 6.5л, Тип управления: сенсорный.</p>]]></description>
-<description_ua><![CDATA[<p>Потужність 2000Вт, Об'єм чаші: 7.5л. Верхній/нижній нагрів. 8 автоматичних програм: Овочі, Риба, Піца, Картопля фрі, Стейк, Курка, Креветки, Мафіни. Об'єм кошика 6.5л, Тип управління: сенсорний.</p>]]></description_ua>
-<param name="Тип">Мультипіч-фритюрниця</param>
-<param name="Колір">Чорний-Хром</param>
-<param name="Об`єм">7,5 л</param>
-<param name="Покриття чаші">Антипригарне</param>
-<param name="Кількість програм приготування">8</param>
-<param name="Потужність">2000 Вт</param>
-<param name="Комплектація">Чаша 7.5 л;Кошик 6.5 л;Інструкція</param>
-<param name="Розмір">30 x 39 x 35 см</param>
-<param name="Гарантія">24 місяці</param>
-</offer>
 <offer id="HT34241" available="true">
 <stock_quantity>2</stock_quantity>
 <price>4262.00</price>
@@ -94969,7 +94940,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT34399" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>2429.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80155</categoryId>
@@ -95899,7 +95870,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT34715" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>1853.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -103000,7 +102971,7 @@
 <param name="Гарантія">25 місяців</param>
 </offer>
 <offer id="HT35682" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>3601.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80140</categoryId>
@@ -103473,7 +103444,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35745" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>8150.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4631242</categoryId>
@@ -104495,7 +104466,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT35826" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>28969.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80125</categoryId>
@@ -113521,7 +113492,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT6403" available="true">
-<stock_quantity>7</stock_quantity>
+<stock_quantity>6</stock_quantity>
 <price>221.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>85432</categoryId>
