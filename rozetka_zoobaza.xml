@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-27 08:06">
+<yml_catalog date="2026-12-27 12:06">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -82007,7 +82007,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT29453" available="true">
-<stock_quantity>11</stock_quantity>
+<stock_quantity>10</stock_quantity>
 <price>499.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80071</categoryId>
@@ -85475,7 +85475,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT31300" available="true">
-<stock_quantity>8</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>4037.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80162</categoryId>
@@ -88118,7 +88118,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT32358" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>34313.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80125</categoryId>
@@ -93846,7 +93846,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT34146" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>24363.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80123</categoryId>
@@ -101783,7 +101783,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35549" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>34313.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80125</categoryId>
@@ -118963,7 +118963,7 @@
 <param name="EAN">8031398127668</param>
 </offer>
 <offer id="DB00007295" available="true">
-<stock_quantity>39</stock_quantity>
+<stock_quantity>38</stock_quantity>
 <price>177.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -119819,7 +119819,7 @@
 <param name="EAN">4820266800925</param>
 </offer>
 <offer id="DB00007613" available="true">
-<stock_quantity>82</stock_quantity>
+<stock_quantity>81</stock_quantity>
 <price>267.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675022</categoryId>
