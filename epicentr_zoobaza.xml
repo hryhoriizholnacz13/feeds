@@ -100691,9 +100691,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[9003579050095]]></param>
 </offer>
-<offer id="HT10000" available="true">
+<offer id="HT10000" available="false">
 <price>736.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="98">Електрочайники</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/96c0be5e36610a92.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/4f40060d4c7577e4.jpg</picture>
@@ -108606,9 +108606,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT31926" available="true">
+<offer id="HT31926" available="false">
 <price>1052.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="98">Електрочайники</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000013364_RKT79-B%20Smart.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000013364_RKT79-B-Smart-2.jpg</picture>
@@ -110179,9 +110179,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT32138" available="true">
+<offer id="HT32138" available="false">
 <price>2255.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="112">Грилі електричні</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000013575_FA-5344-1.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000013575_FA-5344-1.jpg</picture>
