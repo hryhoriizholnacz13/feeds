@@ -104586,9 +104586,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT28041" available="true">
+<offer id="HT28041" available="false">
 <price>1925.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="98">Електрочайники</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/42d60c1411c74374.jpg</picture>
 <name lang="ua">Термопот Rotex RTP352-S</name>
@@ -105040,9 +105040,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT29536" available="true">
+<offer id="HT29536" available="false">
 <price>13675.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="81">Кухонні плити</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000010970_plita-castle-cpg-50b-3-768x768.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000010970_plita-castle-cpg-50b-4-768x768.jpg</picture>
@@ -114559,9 +114559,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT33537" available="true">
+<offer id="HT33537" available="false">
 <price>2744.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="107">Тостери</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000014975_429905501.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000014975_zts7990-pst1-1.jpg</picture>
@@ -116139,9 +116139,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT34241" available="true">
+<offer id="HT34241" available="false">
 <price>4359.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="8750">Мультипечі</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000157061.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000157062.jpg</picture>
@@ -116196,9 +116196,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT34255" available="true">
+<offer id="HT34255" available="false">
 <price>2290.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="355">Кріплення для ТВ</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000157271.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000157274.jpg</picture>
@@ -120083,9 +120083,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT35334" available="true">
+<offer id="HT35334" available="false">
 <price>4435.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="8750">Мультипечі</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171873.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171874.jpg</picture>
@@ -121088,9 +121088,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT35654" available="true">
+<offer id="HT35654" available="false">
 <price>4352.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="8750">Мультипечі</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000177001.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000177002.jpg</picture>
@@ -124036,9 +124036,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT36195" available="true">
+<offer id="HT36195" available="false">
 <price>5445.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="1619">Бойлери</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000188654.jpg</picture>
 <name lang="ua">Водонагрівач Midea Comfee UP50</name>
@@ -126823,9 +126823,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT6932" available="true">
+<offer id="HT6932" available="false">
 <price>3541.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="101">Мультиварки</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_257e1a72-6375-11e8-a892-8c89a59571bd.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000000964_4658239.jpg</picture>
