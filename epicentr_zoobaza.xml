@@ -114525,9 +114525,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT33534" available="true">
+<offer id="HT33534" available="false">
 <price>2881.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="120">Міксери</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000014972_zhm2459b-pss1.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000014972_zhm2459b-pss2.jpg</picture>
@@ -117256,9 +117256,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT34841" available="true">
+<offer id="HT34841" available="false">
 <price>7762.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="111">Електричні печі</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000163641.jpg</picture>
 <name lang="ua">Духовка Rotex ROT855-B2G EUROSTANDART</name>
@@ -117819,9 +117819,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT35017" available="true">
+<offer id="HT35017" available="false">
 <price>317.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="91">Машинки для видалення катишків</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000167032.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000167034.jpg</picture>
