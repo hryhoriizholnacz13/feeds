@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-28 08:06">
+<yml_catalog date="2026-12-28 12:06">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -78818,7 +78818,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT22395" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>2303.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80155</categoryId>
@@ -80233,6 +80233,34 @@
 <param name="Розмір">38.8 х 59.5 х 40.1 см</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
+<offer id="HT25562" available="true">
+<stock_quantity>6</stock_quantity>
+<price>5658.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>80162</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_7c4a544e-1c49-11ec-89e5-dc4a3e701323.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_7c4a544e-1c49-11ec-89e5-dc4a3e701323.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_7c4a544e-1c49-11ec-89e5-dc4a3e701323.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000006815_6568485-1583323326.jpg</picture>
+<vendor>Whirlpool</vendor>
+<article>MWP251SB</article>
+<name>Микроволновая печь Whirlpool MWP 251 SB (MWP251SB)</name>
+<name_ua>Мікрохвильова піч Whirlpool MWP 251 SB (MWP251SB)</name_ua>
+<description><![CDATA[<ul><li>Функции приготовления Перечень доступных функций приготовления Подъём теста Идеальные настройки для приготовления теста Технологии / Функции Инновационные технологии, специальные функции и автоматические настройки помогут Вам приготовить вкусные блюда и сэкономить время Функция JET START Чрезвычайно быстрый нагрев.</li><li>Функция JetStart ускоряет нагрев до максимума за 30 секунд, обеспечивая идеальный температурный режим для разогрева еды с высоким содержанием воды, такой как бульоны или напитки.</li></ul><p>Приготовление здоровой еды Опции или программы для приготовления на пару Объём Объём микроволновой печи указан в литрах Дизайн Аутентичные элементы дизайна, простой в использовании интерфейс, эргономичные элементы управления и множество других привлекательных дизайнерских решений.</p>]]></description>
+<description_ua><![CDATA[<ul><li>Функції приготування Перелік доступних функцій приготування Підйом тіста Ідеальні налаштування для приготування тіста Технології / Функції Інноваційні технології, спеціальні функції та автоматичні налаштування допоможуть Вам приготувати смачні страви та заощадити час Функція JET START Надзвичайно швидкий нагрів.</li><li>Функція JetStart прискорює нагрів до максимуму за 30 секунд, забезпечуючи ідеальний температурний режим для розігірву їжі з високим вмістом води, таку як бульйони або напої.</li></ul><p>Приготування здорової їжі Опції або програми для приготування на парі Об'єм Об'єм мікрохвильової печі зазначено у літрах Дизайн Аутентичні елементи дизайну, простий у користуванні інтерфейс, ергономічні елементи управління та багато інших привабливих дизайнерських рішень.</p>]]></description_ua>
+<param name="Тип">Мікрохвильова піч</param>
+<param name="Колір">Чорний</param>
+<param name="Об`єм">25 л</param>
+<param name="Споживана потужність">900 Вт</param>
+<param name="Тип управління">Електронне</param>
+<param name="Ширина">48,3 см</param>
+<param name="Кількість рівнів">7</param>
+<param name="Тип НВЧ">Соло (Звичайний)</param>
+<param name="Вага">13,9 кг</param>
+<param name="Висота">28,1 см</param>
+<param name="Глибина">41,4 см</param>
+<param name="Гарантія">12 місяців</param>
+</offer>
 <offer id="HT25625" available="true">
 <stock_quantity>1</stock_quantity>
 <price>11275.00</price>
@@ -80335,7 +80363,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT26360" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>23132.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80123</categoryId>
@@ -80536,7 +80564,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT26638" available="true">
-<stock_quantity>32</stock_quantity>
+<stock_quantity>31</stock_quantity>
 <price>22688.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -80810,7 +80838,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT26926" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>4994.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -81227,7 +81255,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT27519" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>2707.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80697</categoryId>
@@ -81443,36 +81471,12 @@
 <param name="Тип обігрівача">Тепловентилятор</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
-<offer id="HT28041" available="true">
-<stock_quantity>1</stock_quantity>
-<price>1919.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80160</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000007743_2341325.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000007743_RTP352-S-4.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000007743_RTP352-S-6.jpg</picture>
-<vendor>Rotex</vendor>
-<article>RTP352-S</article>
-<name>Термопот Rotex RTP352-S (RTP352-S)</name>
-<name_ua>Термопот Rotex RTP352-S (RTP352-S)</name_ua>
-<description><![CDATA[<p>Термопот Rotex RTP352-S станет отличным помощником как в хозяйстве для любой семьи, так и для рабочего коллектива в офисе. Ведь постоянный подогрев воды на плите или с помощью электрочайника выходит недешево, а термопот способен не только нагреть большое количество воды с минимальной затратой электричества, но и так долго сохранить воду горячей. Также уменьшению расходов в этой модели способствует функция автоотключения: сразу после нагрева необходимого количества воды он не использует электричество. Термопот имеет стильный корпус из нержавеющей стали, на котором видно индикатор воды. Имеет три способа подачи воды: автоматический, механический, прямой (нажатие клавиши чашкой под носиком подачи воды) Термопот Rotex RTP352-S— электронагревательный бытовой прибор, который имеет трубчатые электронагревательные элементы (ТЭНы). Предназначен для кипячения воды и поддержания ее температуры на заданном уровне с помощью периодического нагрева.</p>]]></description>
-<description_ua><![CDATA[<p>Термопот Rotex RTP352-S стане відмінним помічником як в господарстві для будь-якої родини, так і для робочого колективу в офісі. Адже постійний підігрів води на плиті або з допомогою електрочайника виходить не дешево, а термопот здатний не тільки нагріти велику кількість води з мінімальною затратою електрики, але і так довго зберегти воду гарячою. Також зменшенню витрат у цій моделі сприяє функція автовідключення: відразу після нагріву необхідної кількості води він не використовує електрику. Термопот має стильний корпус з нержавіючої сталі, на якому видно індикатор води. Має три способи подачі води: автоматичний, механічний, прямий (натискання клавіші чашкою за носиком подачі води) Термопот Rotex RTP352-S— електронагрівальний побутовий прилад, який має трубчасті електронагрівальні елементи (Тени). Призначений для кип'ятіння води і підтримки її температури на заданому рівні, за допомогою періодичного нагрівання.</p>]]></description_ua>
-<param name="Тип">Термопот</param>
-<param name="Колір">Нержавіюча сталь</param>
-<param name="Призначення">Побутове</param>
-<param name="Споживана потужність">800 Вт</param>
-<param name="Матеріал корпусу">Нержавіюча сталь</param>
-<param name="Нагрівальний елемент">Дисковий</param>
-<param name="Об&apos;єм чайника">3,5 л</param>
-<param name="Вага">2.4 кг</param>
-<param name="Розмір">28 х 21 х 32 см</param>
-<param name="Гарантія">12 місяців</param>
-</offer>
 <offer id="HT28043" available="true">
 <stock_quantity>2</stock_quantity>
 <price>1847.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000007744_256221347.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000007744_256054968.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000007744_256054966.jpg</picture>
 <vendor>Rotex</vendor>
@@ -81545,7 +81549,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT28110" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>2575.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80145</categoryId>
@@ -82018,38 +82022,6 @@
 <param name="Глибина">60 см</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
-<offer id="HT29536" available="true">
-<stock_quantity>1</stock_quantity>
-<price>12432.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80122</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000010970_plita-castle-cpg-50b-3-768x768.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000010970_plita-castle-cpg-50b-4-768x768.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000010970_plita-castle-cpg-50b-5-768x768.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_00010970_7251267_5.jpeg</picture>
-<vendor>CASTLE</vendor>
-<article>CPG-50B</article>
-<name>Плита комбинированная CASTLE CPG-50B (CPG-50B)</name>
-<name_ua>Плита комбінована CASTLE CPG-50B (CPG-50B)</name_ua>
-<description><![CDATA[<p>Плита комбинированная Castle CPG-50B - это многофункциональная плита с поворотными переключателями, которая предлагает удобство и эффективность при готовке. Она имеет 4 газовые конфорки с автоподжигом, что позволяет легко и быстро разжечь огонь.</p><ul><li>В комплект к плите входит металлическая эмалированная решетка, которая обеспечивает надежную поддержку посуды во время готовки.</li><li>Эта плита оснащена электрической духовкой с двойным стеклом, которое обеспечивает лучшую изоляцию и сохранение тепла.</li></ul><ul><li>Дополнительным преимуществом является конвекционная функция, которая распределяет тепло равномерно внутри духовки, обеспечивая равномерное приготовление пищи.</li><li>Плита также имеет подсветку, которая позволяет удобно наблюдать за процессом готовки.</li></ul><ul><li>Два ТЭНа позволяют контролировать и настраивать температуру в духовке в зависимости от ваших потребностей.</li><li>Металлическая крышка плиты служит защитным элементом, добавляя стиль и функциональность.</li></ul><ul><li>Размеры плиты составляют 50x60x86.5 см, что делает ее удобной и компактной для установки на кухне.</li><li>Castle CPG-50B - это надежная и функциональная плита, которая поможет вам наслаждаться приготовлением пищи с комфортом и удовольствием.</li></ul>]]></description>
-<description_ua><![CDATA[<p>Плита комбінована Castle CPG-50B - це багатофункціональна плита з поворотними перемикачами, яка пропонує зручність та ефективність при готуванні. Вона має 4 газові конфорки з автопідпалом, що дозволяє легко і швидко розпалити вогонь.</p><ul><li>У комплекті до плити входить металева емальована решітка, яка забезпечує надійну підтримку посуду під час готування.</li><li>Ця плита оснащена електричною духовкою з подвійним склом, що забезпечує кращу ізоляцію і збереження тепла.</li></ul><ul><li>Додатковою перевагою є конвекційна функція, яка розподіляє тепло рівномірно всередині духовки, забезпечуючи рівномірне приготування їжі.</li><li>Плита також має підсвітку, що дозволяє зручно спостерігати за процесом готування.</li></ul><ul><li>Два тени дозволяють контролювати і налаштовувати температуру в духовці залежно від ваших потреб.</li><li>Металева кришка плити служить як захисний елемент, додаючи стиль і функціональність.</li></ul><ul><li>Розміри плити становлять 50x60x86.5 см, що робить її зручною і компактною для встановлення в кухні.</li><li>Castle CPG-50B - це надійна та функціональна плита, яка допоможе вам насолодитися приготуванням їжі з комфортом та задоволенням.</li></ul>]]></description_ua>
-<param name="Тип">Плита комбінована</param>
-<param name="Колір">Сірий</param>
-<param name="Об`єм">58 л</param>
-<param name="Тип управління">Механічне</param>
-<param name="Ширина">50 см</param>
-<param name="Тип духової шафи">Електрична</param>
-<param name="Тип варильної панелі">Газова</param>
-<param name="Газ-контроль конфорок">Так</param>
-<param name="Електропідпал">В ручці</param>
-<param name="Гриль">Ні</param>
-<param name="Кількість конфорок">4</param>
-<param name="Матеріал решіток">Емальована сталь</param>
-<param name="Вага">30,9 кг</param>
-<param name="Висота">86.5 см</param>
-<param name="Глибина">60 см</param>
-<param name="Гарантія">24 місяці</param>
-</offer>
 <offer id="HT29537" available="true">
 <stock_quantity>3</stock_quantity>
 <price>13844.00</price>
@@ -82332,7 +82304,7 @@
 <param name="Гарантія">25 місяців</param>
 </offer>
 <offer id="HT29737" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>3501.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>112986</categoryId>
@@ -82759,7 +82731,7 @@
 <param name="Гарантія">14 днів</param>
 </offer>
 <offer id="HT29997" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>2482.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -83643,7 +83615,7 @@
 <param name="Вага">0.1 кг</param>
 </offer>
 <offer id="HT30479" available="true">
-<stock_quantity>51</stock_quantity>
+<stock_quantity>50</stock_quantity>
 <price>312.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4626138</categoryId>
@@ -84541,7 +84513,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT30786" available="true">
-<stock_quantity>36</stock_quantity>
+<stock_quantity>33</stock_quantity>
 <price>346.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4674121</categoryId>
@@ -84562,7 +84534,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT30787" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>346.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4674121</categoryId>
@@ -84945,7 +84917,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT30912" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>682.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -84999,7 +84971,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT30915" available="true">
-<stock_quantity>8</stock_quantity>
+<stock_quantity>7</stock_quantity>
 <price>29963.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -85720,7 +85692,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT31433" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>702.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80145</categoryId>
@@ -86213,7 +86185,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT31860" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>1701.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4626754</categoryId>
@@ -86253,7 +86225,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT31897" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>1364.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80155</categoryId>
@@ -87919,7 +87891,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT32358" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>34313.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80125</categoryId>
@@ -89003,7 +88975,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT32713" available="true">
-<stock_quantity>38</stock_quantity>
+<stock_quantity>27</stock_quantity>
 <price>9694.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80162</categoryId>
@@ -90238,7 +90210,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT33199" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>2905.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81667</categoryId>
@@ -91442,35 +91414,6 @@
 <param name="Вага">2,2 кг</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
-<offer id="HT33537" available="true">
-<stock_quantity>1</stock_quantity>
-<price>2707.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80145</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000014975_429905501.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000014975_zts7990-pst1-1.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000014975_zts7990-pss4.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000014975_zts7990-pss2.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000014975_zts7990-pss3.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000014975_429905502.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/7_000014975_429905503.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/8_000014975_429905504.jpg</picture>
-<vendor>Zelmer</vendor>
-<article>ZTS7990</article>
-<name>Тостер Zelmer ZTS7990 (ZTS7990)</name>
-<name_ua>Тостер Zelmer ZTS7990 (ZTS7990)</name_ua>
-<description><![CDATA[<p>7-УРОВНЕВАЯ СИСТЕМА ПОДРУМЯНИВАНИЯ Хотите нежно подрумяненный или хорошо поджаренный тост? Выбирайте сами! Благодаря 7-уровневой регулировке поджаривания вы всегда получите хлеб именно такой золотистой корочки, какую любите. ФУНКЦИЯ РАЗМОРОЗКИ Замороженный хлеб — больше не проблема! Функция разморозки позволяет поджарить хлеб прямо из морозилки. Это идеальное решение для тех, кто ценит своё время и не хочет ждать. ДИСПЛЕЙ С ФУНКЦИЕЙ ОБРАТНОГО ОТСЧЁТА Контролируйте процесс до секунды! Обратный отсчёт на дисплее покажет, сколько времени осталось до готовности — вы всегда будете знать, когда именно ваш тост будет идеально поджарен. ЭЛЕГАНТНОЕ МАТОВОЕ ПОКРЫТИЕ Стиль и практичность в одном корпусе! Тостер ZTS7990 имеет изысканную матовую отделку, которая гармонично дополнит современный интерьер и придаст вашей кухне особый шарм. СЪЁМНЫЙ ПОДДОН ДЛЯ КРОШЕК Чистота без лишних усилий! Съёмный лоток для крошек позволяет быстро избавиться от остатков хлеба после использования тостера — поддерживайте порядок легко и удобно.</p>]]></description>
-<description_ua><![CDATA[<p>7-РІВНЕВА СИСТЕМА ПІДСМАЖУВАННЯ Хочете ніжно підрум’янений або добре підсмажений тост? Обирайте самі! Завдяки 7-рівневому регулюванню підсмажування, ви завжди отримаєте хліб саме такої золотистої скоринки, як полюбляєте. ФУНКЦІЯ РОЗМОРОЗКИ Заморожений хліб — більше не проблема! Функція розморожування дозволяє підсмажити хліб прямо з морозилки. Це ідеальне рішення для тих, хто цінує свій час і не хоче чекати. ДИСПЛЕЙ ІЗ ФУНКЦІЄЮ ЗВОРОТНОГО ВІДЛІКУ Контролюйте процес до секунди! Зворотний відлік на дисплеї покаже, скільки часу залишилось до готовності — ви завжди знатимете, коли саме ваш тост буде ідеально підсмажений. ЕЛЕГАНТНЕ МАТОВЕ ПОКРИТТЯ Стиль і практичність в одному корпусі! Тостер ZTS7990 має вишукане матове оздоблення, що гармонійно доповнить сучасний інтер’єр та додасть вашій кухні особливого шарму. ЗНІМНИЙ ПІДДОН ДЛЯ КРИХТ Чистота без зайвих зусиль! Знімний лоток для крихт дозволяє швидко позбутися залишків хліба після використання тостера — підтримуйте порядок легко та зручно.</p>]]></description_ua>
-<param name="Тип">Тостер</param>
-<param name="Колір">Чорний</param>
-<param name="Призначення">Побутове</param>
-<param name="Споживана потужність">870 Вт</param>
-<param name="Матеріал корпусу">Пластик</param>
-<param name="Кількість порцій за одне завантаження">2</param>
-<param name="Кількість температурних режимів">7</param>
-<param name="Вага">1.15 кг</param>
-<param name="Гарантія">24 місяці</param>
-</offer>
 <offer id="HT33542" available="true">
 <stock_quantity>1</stock_quantity>
 <price>1986.00</price>
@@ -91902,7 +91845,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT33649" available="true">
-<stock_quantity>30</stock_quantity>
+<stock_quantity>29</stock_quantity>
 <price>3216.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81089</categoryId>
@@ -92233,7 +92176,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT33746" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>35688.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80125</categoryId>
@@ -92879,7 +92822,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT33927" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>2912.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81233</categoryId>
@@ -93952,7 +93895,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT34223" available="true">
-<stock_quantity>8</stock_quantity>
+<stock_quantity>7</stock_quantity>
 <price>24794.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80122</categoryId>
@@ -94104,35 +94047,6 @@
 <param name="Розмір">43.6 x 32.4 x 30.3см</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
-<offer id="HT34241" available="true">
-<stock_quantity>2</stock_quantity>
-<price>4262.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>81089</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000157061.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000157062.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000157063.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000157064.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000157065.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000157066.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000157068.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000157069.jpg</picture>
-<vendor>Rotex</vendor>
-<article>ROM970-XXL UP&amp;DownFry</article>
-<name>Мультипечь-фритюрница Rotex ROM970-XXL UP&amp;DownFry (ROM970-XXL UP&amp;DownFry)</name>
-<name_ua>Мультипіч-фритюрниця Rotex ROM970-XXL UP&amp;DownFry (ROM970-XXL UP&amp;DownFry)</name_ua>
-<description><![CDATA[<ul><li>Мультипечь Rotex ROM970-XXL Up&amp;DownFry электрическая аэрофритюрница гриль 9.5л 2000Вт Черный/Серебристый - Автопрограммы 8шт Аэрофритюрница ROM970-XXL Up&amp;DownFry – использует инновационную технологию циркуляции горячего воздуха, чтобы готовить ваши любимые блюда без капли растительного масла.</li><li>Благодаря этому вы можете наслаждаться хрустящими чипсами, нежными куриными крылышками, сочными стейками и другими блюдами без лишнего жира и калорий.</li><li>Характеристики: Модель: Rotex ROM970-XXL Up&amp;DownFry Тип: мультипечь / аэрогриль (аэрофритюрница)Мощность: 2000 Вт Объем: чаши - 9,5 л; корзины - 8,5 л Нагрев: верхний и нижний (Up &amp; Down) + 3D циркуляция воздуха Автоматические программы (8): овощи, рыба, пицца, картофель фри, стейк, курица (голень), креветки, маффины Управление: сенсорное с LED-дисплеем, звуковой сигнал, автоменю Функциональность: таймер, отложенный старт, автоматическое отключение, защита от перегрева, поддержание температуры Покрытие: чаша с антипригарным покрытием Корпус: металл + термостойкий пластик, цвет - черный/хром Комплектация: чаша 9,5 л, корзина 8,5 л, инструкция Размеры (В×Ш×Г): 33×39×35 см Вес: 6,5 кг Длина шнура: 0,8 м Преимущества: Большой объем 9,5 л – готовьте на всю семью за один раз Интеллектуальные технологии — верхний/нижний нагрев + 3D циркуляция для идеально прожаренных и сочных блюд Удобное управление - сенсорная панель с LED-дисплеем, 8 автоматических программ, автоподдержка и звуковые сигналы Безопасность и комфорт - таймер, защита от перегрева и автоматическое отключение Простота ухода – антипригарная чаша и корзина – легко мыть</li></ul>]]></description>
-<description_ua><![CDATA[<ul><li>Мультипіч Rotex ROM970-XXL Up&amp;DownFry електрична аерофрітюрниця гриль 9.5л 2000Вт Чорний/Сріблястий - Автопрограми 8шт Аерофрітюрниця ROM970-XXL Up&amp;DownFry – використовує інноваційну технологію циркуляції гарячого повітря, щоб готувати ваші улюблені страви без краплі рослинної олії.</li><li>Завдяки цьому ви можете насолоджуватися хрусткими чіпсами, ніжними курячими крильцями, соковитими стейками та іншими стравами без зайвого жиру та калорій.</li><li>Характеристики: Модель: Rotex ROM970-XXL Up&amp;DownFry Тип: мультипіч / аерогриль (аерофритюрниця)Потужність: 2000 Вт Об'єм: чаші - 9,5 л; кошики - 8,5 л Нагрів: верхній та нижній (Up &amp; Down) + 3D циркуляція повітря Автоматичні програми (8): овочі, риба, піца, картопля фрі, стейк, курка (гомілка), креветки, мафіни Управління: сенсорне з LED-дисплеєм, звуковий сигнал, автоменю Функціональність: таймер, відкладений старт, автоматичне відключення, захист від перегріву, підтримка температури Покриття: чаша з антипригарним покриттям Корпус: метал + термостійкий пластик, колір - чорний/хром Комплектація: чаша 9,5 л, кошик 8,5 л, інструкція Розміри (В×Ш×Г): 33×39×35 см Вага: 6,5 кг Довжина шнура: 0,8 м Переваги: Великий об'єм 9,5 л – готуйте на всю родину за один раз Інтелектуальні технології — верхнє/нижнє нагрівання + 3D циркуляція для ідеально просмажених та соковитих страв Зручне керування - сенсорна панель з LED-дисплеєм, 8 автоматичних програм, автопідтримка та звукові сигнали Безпека та комфорт - таймер, захист від перегріву та автоматичне відключення Простота догляду – антипригарна чаша та кошик – легко мити</li></ul>]]></description_ua>
-<param name="Тип">Мультипіч-фритюрниця</param>
-<param name="Колір">Чорний з сріблястим</param>
-<param name="Об`єм">9 л</param>
-<param name="Покриття чаші">Антипригарне</param>
-<param name="Керування">Сенсорне</param>
-<param name="Температура нагріву">80 - 200°C</param>
-<param name="Потужність">2000 Вт</param>
-<param name="Вага">6.4 кг</param>
-<param name="Гарантія">24 місяці</param>
-</offer>
 <offer id="HT34242" available="true">
 <stock_quantity>4</stock_quantity>
 <price>45919.00</price>
@@ -94165,28 +94079,6 @@
 <param name="Потужність заморожування">10 кг/добу</param>
 <param name="Розмір">192 х 70 х 74,5 см</param>
 <param name="Гарантія">10 років</param>
-</offer>
-<offer id="HT34255" available="true">
-<stock_quantity>1</stock_quantity>
-<price>2177.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80071</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000157271.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000157272.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000157273.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000157274.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000157275.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000157276.jpg</picture>
-<vendor>ATG</vendor>
-<article>W50100LB</article>
-<name>Кронштейн ATG W50100LB (W50100LB)</name>
-<name_ua>Кронштейн ATG W50100LB (W50100LB)</name_ua>
-<description><![CDATA[<p>Наклонно-поворотное крепление со сменой положений Диагональ: 50"-100"Нагрузка: до 100 кг Угол наклона: -10°~+5°Поворот: 180°Расстояние от стены: 65-390 мм VESA: от 100х100 до 600х400 мм Цвет: черный. Необходимые крепления для установки в комплекте.</p>]]></description>
-<description_ua><![CDATA[<p>Похило-поворотне кріплення із зміною положень Діагональ: 50"-100"Навантаження: до 100 кг Кут нахилу: -10°~+5°Поворот: 180°Відстань від стіни: 65-390 мм VESA: від 100х100 до 600х400 мм Колір: чорний. Необхідні кріплення для встановлення в комплекті.</p>]]></description_ua>
-<param name="Тип">Кронштейн</param>
-<param name="Колір">Чорний</param>
-<param name="Матеріал корпусу">Метал</param>
-<param name="Гарантія">5 років</param>
 </offer>
 <offer id="HT34256" available="true">
 <stock_quantity>2</stock_quantity>
@@ -96565,7 +96457,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT34972" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>16163.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -96618,7 +96510,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT34979" available="true">
-<stock_quantity>49</stock_quantity>
+<stock_quantity>48</stock_quantity>
 <price>20688.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -97215,7 +97107,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT35059" available="true">
-<stock_quantity>17</stock_quantity>
+<stock_quantity>16</stock_quantity>
 <price>32550.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80222</categoryId>
@@ -97240,7 +97132,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT35071" available="true">
-<stock_quantity>18</stock_quantity>
+<stock_quantity>17</stock_quantity>
 <price>34375.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80222</categoryId>
@@ -97646,7 +97538,7 @@
 <param name="Матеріал корпусу">Пластик</param>
 </offer>
 <offer id="HT35151" available="true">
-<stock_quantity>23</stock_quantity>
+<stock_quantity>22</stock_quantity>
 <price>2072.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81227</categoryId>
@@ -98322,7 +98214,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35242" available="true">
-<stock_quantity>17</stock_quantity>
+<stock_quantity>16</stock_quantity>
 <price>6869.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -99142,32 +99034,6 @@
 <param name="Потужність">350 Вт</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
-<offer id="HT35334" available="true">
-<stock_quantity>3</stock_quantity>
-<price>4335.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>81089</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171871.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171872.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171873.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171875.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000171876.jpg</picture>
-<vendor>Rotex</vendor>
-<article>ROM980-XXL</article>
-<name>Мультипечь-фритюрница Rotex ROM980-XXL UP&amp;DownFry (ROM980-XXL)</name>
-<name_ua>Мультипіч-фритюрниця Rotex ROM980-XXL UP&amp;DownFry (ROM980-XXL)</name_ua>
-<description><![CDATA[<ul><li>Rotex — украинский бренд с международными стандартами качества, миссия которого: делать доступной современную, надежную и функциональную бытовую технику.</li><li>Гарантия качества и надежности, сервисное обслуживание европейского уровня – важные составляющие работы компании.</li><li>Мощность 2000Вт, Объем чаши: 9.5л.</li></ul><p>Верхний/нижний нагрев. 8 автоматических программ: Овощи, Рыба, Пицца, Картофель фри, Стейк, Курица, Креветки, Маффины.</p><ul><li>Объем корзины 8.5л, Тип управления: сенсорный.</li><li>Характеристики: Мощность, Вт: 2000Цвет корпуса: Черный Особенности: LED дисплей; Звуковой сигнал; 3D нагрев; Защита от перегрева; Автовыключение после завершения процесса приготовления; Автоменю; Таймер; Съемная чаша; Съемная корзина; Автоматические программы: стейк; Количество автоматических программ (режимов): 8Покрытие чаши: Антипригарное Объем чаши, л: 9.5Длина шнура, м: 0,8Комплектация: Чаша 9.5 л; Корзина 8.5 л; Инструкция Вес товара, кг: 6.50</li></ul>]]></description>
-<description_ua><![CDATA[<ul><li>Rotex — український бренд із міжнародними стандартами якості, місія якого: робити доступною сучасну, надійну та функціональну побутову техніку.</li><li>Гарантія якості та надійності, сервісне обслуговування європейського рівня – важливі складові роботи компанії.</li><li>Потужність 2000Вт, Об'єм чаші: 9.5л.</li></ul><p>Верхнє/нижнє нагрівання. 8 автоматичних програм: Овочі, Риба, Піца, Картопля фрі, Стейк, Курка, Креветки, Мафіни.</p><ul><li>Об'єм кошика 8.5л, Тип керування: сенсорний.</li><li>Характеристики: Потужність, Вт: 2000Колір корпусу: Чорний Особливості: LED дисплей; Звуковий сигнал; 3D нагрівання; Захист від перегріву; Автовимкнення після завершення процесу приготування; Автоменю; Таймер; Знімна чаша; Знімний кошик; Автоматичні програми: стейк; Кількість автоматичних програм (режимів): 8Покриття чаші: Антипригарне Об'єм чаші, л: 9.5Довжина шнура, м: 0,8Комплектація: Чаша 9.5 л; Кошик 8.5 л; Інструкція Вага товару, кг: 6.50</li></ul>]]></description_ua>
-<param name="Тип">Мультипіч-фритюрниця</param>
-<param name="Колір">Чорний</param>
-<param name="Об`єм">9 л</param>
-<param name="Покриття чаші">Антипригарне</param>
-<param name="Керування">Сенсорне</param>
-<param name="Матеріал корпусу">Пластик + метал</param>
-<param name="Температура нагріву">40 - 200 *С</param>
-<param name="Потужність">2000 Вт</param>
-<param name="Гарантія">24 місяці</param>
-</offer>
 <offer id="HT35337" available="true">
 <stock_quantity>2</stock_quantity>
 <price>735.00</price>
@@ -99312,7 +99178,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35342" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>1423.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80180</categoryId>
@@ -100311,35 +100177,6 @@
 <param name="Автоматичне відключення">Так</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
-<offer id="HT35408" available="true">
-<stock_quantity>2</stock_quantity>
-<price>934.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80163</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000173821.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000173822.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000173823.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000173824.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000173825.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000173826.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000173827.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000173828.jpg</picture>
-<vendor>Saturn</vendor>
-<article>ST-MC9192</article>
-<name>Рисоварка Saturn ST-MC9192 (ST-MC9192)</name>
-<name_ua>Рисоварка Saturn ST-MC9192 (ST-MC9192)</name_ua>
-<description><![CDATA[<ul><li>Рисоварка SATURN ST-MC9192 — идеальный рис без лишних усилий Рисоварка SATURN ST-MC9192 — это удобный и практичный помощник на кухне, который позволяет легко приготовить рассыпчатый рис, гарниры и другие блюда без постоянного контроля процесса.</li><li>Благодаря мощности 400 Вт и оптимальному объему 1,0 л устройство идеально подходит для приготовления порций на 2–4 человека.</li></ul><ul><li>Рисоварка запускается одним нажатием кнопки, что делает ее максимально простой в использовании — без сложных настроек.</li><li>Продуманная конструкция для удобства Металлический корпус — прочный и долговечный Внутренняя чаша с антипригарным покрытием — рис не пригорает и легко очищается Крышка из закаленного стекла — позволяет контролировать процесс приготовления Функция поддержания тепла — автоматически сохраняет блюдо теплым после завершения приготовления В комплекте предусмотрены мерный стакан и лопатка, что позволяет сразу приступить к использованию.</li></ul><ul><li>Длина кабеля питания 1,2 м обеспечивает комфортное размещение устройства на кухне.</li><li>Преимущества SATURN ST-MC9192:Простое управление одним нажатием Автоматическое поддержание тепла Антипригарная чаша для легкой очистки Компактный размер — идеально для небольшой кухни SATURN ST-MC9192 — это простое решение для вкусного и правильно приготовленного риса каждый день.</li></ul>]]></description>
-<description_ua><![CDATA[<ul><li>Рисоварка SATURN ST-MC9192 — ідеальний рис без зайвих зусиль Рисоварка SATURN ST-MC9192 — це зручний та практичний помічник на кухні, який дозволяє легко приготувати розсипчастий рис, гарніри та інші страви без постійного контролю процесу.</li><li>Завдяки потужності 400 Вт та оптимальному об’єму 1,0 л, пристрій ідеально підходить для приготування порцій на 2–4 особи.</li></ul><ul><li>Рисоварка запускається одним натисканням кнопки, що робить її максимально простою у використанні — без складних налаштувань.</li><li>Продумана конструкція для зручностя Металевий корпус — міцний та довговічний Внутрішня чаша з антипригарним покриттям — рис не пригорає та легко очищується Кришка із загартованого скла — дозволяє контролювати процес приготування Функція підтримування тепла — автоматично зберігає страву теплою після завершення приготування У комплекті передбачені мірний стакан та лопатка, що дозволяє одразу приступити до використання.</li></ul><ul><li>Довжина кабелю живлення 1,2 м забезпечує комфортне розміщення пристрою на кухні.</li><li>Переваги SATURN ST-MC9192:Просте керування одним натисканням Автоматичне підтримування тепла Антипригарна чаша для легкого очищення Компактний розмір — ідеально для невеликої кухні SATURN ST-MC9192 — це просте рішення для смачного та правильно приготованого рису щодня.</li></ul>]]></description_ua>
-<param name="Тип">Рисоварка</param>
-<param name="Колір">Білий</param>
-<param name="Кількість швидкостей">2</param>
-<param name="Керування">Механічне</param>
-<param name="Матеріал корпусу">Метал та пластик</param>
-<param name="Ємність чаші">1 л</param>
-<param name="Потужність">400 Вт</param>
-<param name="Вага">1.7 кг</param>
-<param name="Гарантія">36 місяців</param>
-</offer>
 <offer id="HT35409" available="true">
 <stock_quantity>3</stock_quantity>
 <price>1463.00</price>
@@ -101268,7 +101105,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT35496" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>709.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81226</categoryId>
@@ -101439,7 +101276,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35543" available="true">
-<stock_quantity>32</stock_quantity>
+<stock_quantity>31</stock_quantity>
 <price>25000.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -102432,33 +102269,6 @@
 <param name="Місткість контейнера для зерен">50 г</param>
 <param name="Потужність">170 Вт</param>
 <param name="Гарантія">12 місяців</param>
-</offer>
-<offer id="HT35654" available="true">
-<stock_quantity>3</stock_quantity>
-<price>4255.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>81089</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000177001.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000177002.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000177003.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000177004.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000177006.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000177007.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000177008.jpg</picture>
-<vendor>Rotex</vendor>
-<article>ROM960-XXL</article>
-<name>Мультипечь-фритюрница Rotex ROM960-XXL UP&amp;DownFry (ROM960-XXL)</name>
-<name_ua>Мультипіч-фритюрниця Rotex ROM960-XXL UP&amp;DownFry (ROM960-XXL)</name_ua>
-<description><![CDATA[<p>Аэрогриль-мультипечь Rotex ROM960-XXL Up&amp;DownFry с цифровой панелью управления, большая чаша XXL, безмасляное приготовление Мультипечь Rotex ROM960-XXL Up&amp;DownFry — это современный кухонный прибор, который позволяет готовить любимые блюда быстрее, полезнее и удобнее.</p><ul><li>Благодаря технологии циркуляции горячего воздуха устройство обеспечивает равномерное пропекание и аппетитную хрустящую корочку практически без использования масла.</li><li>Модель формата XXL идеально подходит для семьи или приготовления больших порций.</li></ul><ul><li>Просторная корзина позволяет готовить мясо, рыбу, овощи, картофель фри, выпечку и даже десерты, не занимая много места на кухне.</li><li>Система нагрева Up&amp;DownFry обеспечивает равномерное распределение температуры сверху и снизу, благодаря чему блюда готовятся быстрее и сохраняют сочность внутри.</li></ul><ul><li>Это делает прибор универсальным решением для ежедневного приготовления.</li><li>Интуитивная сенсорная панель с дисплеем позволяет легко выбирать режимы и контролировать процесс.</li></ul><ul><li>Вы можете регулировать температуру и время, подстраивая настройки под конкретный рецепт.</li><li>Стильный современный дизайн и компактный корпус гармонично впишутся в любой интерьер кухни, а антипригарное покрытие чаши значительно упрощает уход за прибором.</li><li>Rotex ROM960-XXL — это удобная альтернатива духовке и фритюрнице, которая экономит время и помогает готовить более здоровую еду без лишнего жира.</li><li>Основные преимущества; Технология Up&amp;DownFry — равномерный нагрев сверху и снизу; Большой объем XXL — подходит для семьи; Приготовление без масла — более полезные блюда; Сенсорное управление и дисплей — простота использования; Регулировка температуры и таймер — точный контроль; Хрустящая корочка и сочная текстура; Антипригарная корзина — легкая очистка; Универсальность — жарка, запекание, выпечка; Компактный корпус — экономия места на кухне</li></ul>]]></description>
-<description_ua><![CDATA[<p>Аерогриль-мультипіч Rotex ROM960-XXL Up&amp;DownFry з цифровою панеллю керування, велика чаша XXL, безмасляне приготування Мультипіч Rotex ROM960-XXL Up&amp;DownFry — це сучасний кухонний прилад, який дозволяє готувати улюблені страви швидше, корисніше та зручніше.</p><ul><li>Завдяки технології циркуляції гарячого повітря пристрій забезпечує рівномірне пропікання та апетитну хрустку скоринку практично без використання олії.</li><li>Модель формату XXL ідеально підходить для родини або приготування великих порцій.</li></ul><ul><li>Просторий кошик дозволяє готувати м’ясо, рибу, овочі, картоплю фрі, випічку і навіть десерти, не займаючи багато місця на кухні.</li><li>Система нагріву Up&amp;DownFry забезпечує рівномірний розподіл температури зверху і знизу, завдяки чому страви готуються швидше та зберігають соковитість всередині.</li></ul><ul><li>Це робить прилад універсальним рішенням для щоденного приготування.</li><li>Інтуїтивна сенсорна панель із дисплеєм дозволяє легко обирати режими та контролювати процес.</li></ul><ul><li>Ви можете регулювати температуру і час, підлаштовуючи налаштування під конкретний рецепт.</li><li>Стильний сучасний дизайн і компактний корпус гармонійно впишуться в будь-який інтер’єр кухні, а антипригарне покриття чаші значно спрощує догляд за приладом.</li><li>Rotex ROM960-XXL — це зручна альтернатива духовці та фритюрниці, яка економить час і допомагає готувати більш здорову їжу без зайвого жиру.</li><li>Основні переваги; Технологія Up&amp;DownFry — рівномірний нагрів зверху та знизу; Великий об’єм XXL — підходить для родини; Приготування без олії — більш корисні страви; Сенсорне керування та дисплей — простота використання; Регулювання температури та таймер — точний контроль; Хрустка скоринка та соковита текстура; Антипригарний кошик — легке очищення; Універсальність — смаження, запікання, випічка; Компактний корпус — економія місця на кухні</li></ul>]]></description_ua>
-<param name="Тип">Мультипіч-фритюрниця</param>
-<param name="Колір">Чорний</param>
-<param name="Об`єм">9.5 л</param>
-<param name="Покриття чаші">Антипригарне</param>
-<param name="Керування">Сенсорне</param>
-<param name="Матеріал корпусу">Пластик + метал</param>
-<param name="Потужність">2000 Вт</param>
-<param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35655" available="true">
 <stock_quantity>1</stock_quantity>
@@ -105075,7 +104885,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT35921" available="true">
-<stock_quantity>8</stock_quantity>
+<stock_quantity>6</stock_quantity>
 <price>3408.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80155</categoryId>
@@ -105507,7 +105317,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35970" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>980.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -106287,7 +106097,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT36046" available="true">
-<stock_quantity>33</stock_quantity>
+<stock_quantity>32</stock_quantity>
 <price>1291.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4634449</categoryId>
@@ -107690,34 +107500,6 @@
 <param name="Вага">44 кг</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
-<offer id="HT36195" available="true">
-<stock_quantity>1</stock_quantity>
-<price>4950.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80131</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000188651.jpg</picture>
-<vendor>Midea</vendor>
-<article>UP50</article>
-<name>Водонагреватель Midea Comfee UP50 (UP50)</name>
-<name_ua>Водонагрівач Midea Comfee UP50 (UP50)</name_ua>
-<description><![CDATA[<p>Это современный накопительный водонагреватель, который обеспечит ваш дом или квартиру горячей водой круглый год. Устройство создано для комфорта и экономии, а его продуманная конструкция гарантирует долговечность и безопасность эксплуатации. Устройство оборудовано мокрым ТЭНом, который обеспечивает быстрый нагрев воды и равномерное распределение температуры. Мощность 1500 Вт обеспечивает быстрый и равномерный нагрев воды до 75 °C. Благодаря компактным размерам и простому монтажу этот водонагреватель легко впишется в любое пространство.</p><ul><li>Особенности бойлера Comfee UP50 мокрый тэн 50 л (UP50) Внутренний бак с покрытием Ti+ эмалью: трехслойная защита от коррозии и накипи, которая продлевает срок эксплуатации устройства и сохраняет чистоту воды.</li><li>Нагревательный элемент из нержавеющей стали SUS316L.</li></ul><ul><li>Обладает высокой стойкостью к коррозии и накипи, обеспечивает быстрый и эффективный нагрев.</li><li>Антибактериальная защита.</li></ul><ul><li>Встроенный латунный клапан с антибактериальным эффектом и трубка входа воды с ионами серебра предотвращают развитие бактерий.</li><li>Высокий уровень безопасности.</li></ul><ul><li>Предохранительный клапан, защита от перегрева, 100% тестирование на герметичность.</li><li>Компактные размеры и стильный дизайн.</li></ul><p>Вертикальный монтаж, белая нижняя крышка.</p>]]></description>
-<description_ua><![CDATA[<p>Це сучасний накопичувальний водонагрівач, який забезпечить ваш будинок або квартиру гарячою водою цілий рік. Пристрій створений для комфорту та економії, а його продумана конструкція гарантує довговічність і безпеку експлуатації. Пристрій обладнаний мокрим ТЕНом, який забезпечує швидке нагрівання води та рівномірний розподіл температури. Потужність 1500 Вт забезпечує швидке та рівномірне нагрівання води до 75 °C. Завдяки компактним розмірам і простому монтажу цей водонагрівач легко впишеться в будь-який простір.</p><ul><li>Особливості бойлера Comfee UP50 мокрий тен 50 л (UP50) Внутрішній бак із покриттям Ti+ емаллю: тришаровий захист від корозії та накипу, що продовжує термін експлуатації пристрою та зберігає чистоту води.</li><li>Нагрівальний елемент із неіржавкої сталі SUS316L.</li></ul><ul><li>Має високу стійкість до корозії та накипу, забезпечує швидке й ефективне нагрівання.</li><li>Антибактеріальний захист.</li></ul><ul><li>Вбудований латунний клапан з антибактеріальним ефектом і трубка входу води з іонами срібла запобігають розвитку бактерій.</li><li>Високий рівень безпеки.</li></ul><ul><li>Запобіжний клапан, захист від перегрівання, 100% тестування на герметичність.</li><li>Компактні розміри та стильний дизайн.</li></ul><p>Вертикальний монтаж, біла нижня кришка.</p>]]></description_ua>
-<param name="Тип">Водонагрівач</param>
-<param name="Колір">Білий</param>
-<param name="Регулятор температури">Так</param>
-<param name="Керування">Механічне</param>
-<param name="Встановлення">Настінний</param>
-<param name="Матеріал корпусу">Метал</param>
-<param name="Кількість ТЕНів">1</param>
-<param name="Об&apos;єм баку">50 л</param>
-<param name="Тип нагрівального елемента">Мокрий ТЕН</param>
-<param name="Потужність">1500 Вт</param>
-<param name="Внутрішнє покриття">Емальована сталь</param>
-<param name="Тип водонагрівача">Накопичувальний</param>
-<param name="Висота">75 см</param>
-<param name="Глибина">41 см</param>
-<param name="Гарантія">60 міс</param>
-</offer>
 <offer id="HT36196" available="true">
 <stock_quantity>1</stock_quantity>
 <price>6419.00</price>
@@ -108018,7 +107800,6 @@
 <price>5241.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80162</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000189171.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000189172.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000189173.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000189174.jpg</picture>
@@ -108141,7 +107922,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT36233" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>3918.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80143</categoryId>
@@ -108343,7 +108124,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT36254" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>29625.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -108440,6 +108221,7 @@
 <currencyId>UAH</currencyId>
 <categoryId>80125</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000183635.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000183636.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000183637.jpg</picture>
 <vendor>Gorenje</vendor>
 <article>NRS917E41BXWD</article>
@@ -108546,7 +108328,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT36276" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>40988.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -108965,7 +108747,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT36321" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>18775.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80123</categoryId>
@@ -109961,7 +109743,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT36371" available="true">
-<stock_quantity>9</stock_quantity>
+<stock_quantity>8</stock_quantity>
 <price>21550.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -110642,7 +110424,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT36404" available="true">
-<stock_quantity>63</stock_quantity>
+<stock_quantity>62</stock_quantity>
 <price>411.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -110934,36 +110716,6 @@
 <param name="Вага">82 кг</param>
 <param name="Висота">194 см</param>
 <param name="Глибина">55 см</param>
-<param name="Гарантія">24 місяці</param>
-</offer>
-<offer id="HT36419" available="true">
-<stock_quantity>1</stock_quantity>
-<price>43144.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80125</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000175812.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000175814.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000175816.jpg</picture>
-<vendor>Gorenje</vendor>
-<article>NRS917E41BX</article>
-<name>Холодильник Gorenje NRS917E41BX (NRS917E41BX)</name>
-<name_ua>Холодильник Gorenje NRS917E41BX (NRS917E41BX)</name_ua>
-<description><![CDATA[<p>Холодильник GORENJE NRS917E41BX: инновации в вашем доме Холодильник GORENJE NRS917E41BX (HZF55082) является идеальным сочетанием передовых технологий и стильного дизайна. Этот холодильник SIDE-BY-SIDE с инверторным компрессором обеспечивает надёжную и тихую работу, минимизируя потребление электроэнергии.</p><ul><li>С чёрным цветом корпуса он станет элегантным дополнением любого интерьера.</li><li>Благодаря системе No Frost в обеих камерах вы забудете о необходимости разморозки.</li></ul><p>Морозильная камера сбоку обеспечивает удобный доступ к замороженным продуктам.</p><ul><li>Сенсорное управление позволяет легко настраивать температуру и активировать различные режимы, такие как суперохлаждение или быстрая заморозка.</li><li>Энергоэффективность и вместительность С классом энергопотребления A+ и потреблением всего 0.868 кВт в сутки холодильник GORENJE NRS917E41BX является экономичным решением для вашего дома.</li></ul><p>Общий объём 544 литра, из которых 347 литров приходится на холодильную камеру и 197 литров на морозильную, позволяет хранить большое количество продуктов.</p><ul><li>Пять стеклянных полок и три дверных кармана в холодильной камере обеспечивают удобную организацию пространства.</li><li>Морозильная камера с шестью отделениями и шестью дверными карманами предлагает достаточно места для хранения замороженных продуктов.</li></ul><ul><li>Функция быстрой заморозки позволяет замораживать до 9 кг продуктов в сутки, что особенно полезно при покупке большого количества свежих продуктов.</li><li>Умные технологии и комфорт Холодильник GORENJE NRS917E41BX оснащён множеством технических особенностей, таких как зона свежести для продления срока хранения продуктов, режим "Отпуск" для экономии энергии при вашем отсутствии и блокировка от детей для безопасности.</li></ul><ul><li>MultiFlow 360° обеспечивает равномерное распределение воздуха внутри камеры, поддерживая оптимальную температуру для каждого продукта.</li><li>Светодиодное освещение обеспечивает яркий и энергоэффективный свет, а скрытые ручки придают холодильнику минималистичный вид.</li></ul><ul><li>Уровень шума всего 39 дБ делает его практически бесшумным в работе, что особенно важно для небольших помещений.</li><li>Высота холодильника составляет 178.6 см, ширина 91.1 см, а глубина 61.5 см, что делает его компактным и вместительным одновременно.</li></ul><ul><li>С гарантией на 24 месяца вы можете быть уверены в его надёжности и долговечности.</li><li>Холодильник GORENJE NRS917E41BX - это выбор тех, кто ценит качество, функциональность и современный дизайн.</li></ul><p>Отличная энергоэффективность и продуманные технологии делают его идеальным решением для вашего дома.</p>]]></description>
-<description_ua><![CDATA[<p>Холодильник GORENJE NRS917E41BX: інновації у вашому будинку Холодильник GORENJE NRS917E41BX (HZF55082) є ідеальним поєднанням передових технологій і стильного дизайну. Цей холодильник SIDE-BY-SIDE з інверторним компресором забезпечує надійну і тиху роботу, мінімізуючи споживання електроенергії.</p><ul><li>З чорним кольором корпусу він стане елегантним доповненням будь-якого інтер'єру.</li><li>Завдяки системі No Frost в обох камерах ви забудете про необхідність розморожування.</li></ul><p>Морозильна камера збоку забезпечує зручний доступ до заморожених продуктів.</p><ul><li>Сенсорне керування дозволяє легко налаштовувати температуру та активувати різні режими, такі як суперохолодження або швидке заморожування.</li><li>Енергоефективність та місткість З класом енергоспоживання A+ та споживанням всього 0.868 кВт на добу, холодильник GORENJE NRS917E41BX є економічним рішенням для вашого будинку.</li></ul><p>Загальний об'єм 544 літри, з яких 347 літрів припадає на холодильну камеру і 197 літрів на морозильну, дозволяє зберігати велику кількість продуктів.</p><ul><li>П'ять скляних полиць та три дверні кишені в холодильній камері забезпечують зручну організацію простору.</li><li>Морозильна камера із шістьма відділеннями та шістьма дверними кишенями пропонує достатньо місця для зберігання заморожених продуктів.</li></ul><ul><li>Функція швидкого заморожування дозволяє заморожувати до 9 кг продуктів на добу, що є особливо корисним при покупці великої кількості свіжих продуктів.</li><li>Розумні технології та комфорт Холодильник GORENJE NRS917E41BX оснащений безліччю технічних особливостей, таких як зона свіжості для продовження терміну зберігання продуктів, режим "Відпустка" для економії енергії за вашої відсутності, та блокування від дітей для безпеки.</li></ul><ul><li>MultiFlow 360° забезпечує рівномірне розподілення повітря всередині камери, підтримуючи оптимальну температуру для кожного продукту.</li><li>Світлодіодне освітлення забезпечує яскраве та енергоефективне світло, а приховані ручки надають холодильнику мінімалістичного вигляду.</li></ul><ul><li>Рівень шуму всього 39 дБ робить його практично безшумним у роботі, що особливо важливо для невеликих приміщень.</li><li>Висота холодильника становить 178.6 см, ширина 91.1 см, а глибина 61.5 см, що робить його компактним та містким одночасно.</li></ul><ul><li>З гарантією на 24 місяці, ви можете бути впевнені у його надійності та довговічності.</li><li>Холодильник GORENJE NRS917E41BX - це вибір тих, хто цінує якість, функціональність та сучасний дизайн.</li></ul><p>Чудова енергоефективність та продумані технології роблять його ідеальним рішенням для вашого будинку.</p>]]></description_ua>
-<param name="Тип">Холодильник</param>
-<param name="Колір">Сірий</param>
-<param name="Ширина">91 см</param>
-<param name="Керування">Інверторне</param>
-<param name="Клас енергоспоживання">А+</param>
-<param name="Об&apos;єм морозильної камери">186 л</param>
-<param name="Система охолодження">NoFrost</param>
-<param name="Тип компресора">Інверторний</param>
-<param name="Об&apos;єм холодильної камери">345 л</param>
-<param name="Автономне збереження холоду">6 год</param>
-<param name="Загальний об&apos;єм">530 л</param>
-<param name="Вага">81 кг</param>
-<param name="Висота">178,6 см</param>
-<param name="Глибина">61,5 см</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT36420" available="true">
@@ -112417,7 +112169,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT36497" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>16050.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81227</categoryId>
@@ -113152,6 +112904,179 @@
 <param name="Глибина">54,5 см</param>
 <param name="Гарантія">36 місяців</param>
 </offer>
+<offer id="HT36542" available="true">
+<stock_quantity>6</stock_quantity>
+<price>589.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>4626836</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000193991.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000193992.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000193993.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000193994.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000193995.jpg</picture>
+<vendor>Maxmark</vendor>
+<article>MK-T5016 MODULE</article>
+<name>Ланч-бокс набор Maxmark MK-T5016 MODULE (MK-T5016 MODULE)</name>
+<name_ua>Ланч-бокс набір Maxmark MK-T5016 MODULE (MK-T5016 MODULE)</name_ua>
+<description><![CDATA[<p>Набор термоланч-боксов Maxmark MK-T5016 MODULE (440 мл + 600 мл + термосумка)Удобный и практичный набор для тех, кто берёт домашние обеды с собой на работу, учёбу или в дорогу.</p><ul><li>Комплект Maxmark MK-T5016 MODULE позволяет комфортно транспортировать полноценный обед из двух блюд, сохраняя их температуру и свежесть.</li><li>Преимущества набора:• Два оптимальных объёма.</li></ul><p>Контейнер на 440 мл идеально подходит для супа, соуса или салата, а ёмкость на 600 мл — для горячего гарнира и основного блюда.• Качественные материалы. Контейнеры изготовлены из безопасной пищевой нержавеющей стали. Она не впитывает запахи пищи, не влияет на ее вкус, легко моется и устойчива к повреждениям.• Дополнительное сохранение тепла. Комплектная термосумка с изоляционным слоем продлевает время удержания температуры блюд, а также защищает ёмкости от царапин и случайного протекания в рюкзаке или сумке.• Лаконичный дизайн. Стильный бежевый цвет и компактная цилиндрическая форма делают набор универсальным как для взрослых, так и для школьников.</p>]]></description>
+<description_ua><![CDATA[<p>Набір термоланч-боксів Maxmark MK-T5016 MODULE (440 мл + 600 мл + термосумка)Зручний та практичний набір для тих, хто бере домашні обіди з собою на роботу, навчання чи в дорогу.</p><ul><li>Комплект Maxmark MK-T5016 MODULE дозволяє комфортно транспортувати повноцінний обід із двох страв, зберігаючи їхню температуру та свіжість.</li><li>Переваги набору:• Два оптимальні об'єми.</li></ul><p>Контейнер на 440 мл ідеально підходить для супу, соусу чи салату, а ємність на 600 мл — для гарячого гарніру та основної страви.• Якісні матеріали. Контейнери виготовлені з безпечної харчової нержавіючої сталі. Вона не вбирає запахи їжі, не впливає на її смак, легко миється та стійка до пошкоджень.• Додаткове збереження тепла. Комплектна термосумка з ізоляційним шаром подовжує час утримання температури страв, а також захищає ємності від подряпин і випадкового протікання у рюкзаку чи сумці.• Лаконічний дизайн. Стильний бежевий колір та компактна циліндрична форма роблять набір універсальним як для дорослих, так і для школярів.</p>]]></description_ua>
+<param name="Тип">Ланч-бокс набір</param>
+<param name="Колір">Бежевий</param>
+<param name="Об`єм">4400 мл + 600 мл</param>
+<param name="Матеріал корпусу">Нержавіюча сталь</param>
+</offer>
+<offer id="HT36543" available="true">
+<stock_quantity>19</stock_quantity>
+<price>3733.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>80162</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000194011.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000194012.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000194013.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000194014.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000194015.jpg</picture>
+<vendor>Gorenje</vendor>
+<article>MO17E1B</article>
+<name>Микроволновая печь Gorenje MO17E1B (MO17E1B)</name>
+<name_ua>Мікрохвильова піч Gorenje MO17E1B (MO17E1B)</name_ua>
+<description><![CDATA[<p>Готовьте так, как удобно Установите уровень мощности 100 %, 70 %, 50 %, 30 % или 10 %, чтобы отрегулировать процесс приготовления в соответствии с вашими потребностями. Высокая мощность пригодится, когда нужно как можно быстрее что-то нагреть, например при кипячении воды или приготовлении не кремового супа. Средняя мощность позволяет жарить или готовить на пару, а низкая подходит для приготовления крем-супа или для использования прибора в режиме сушилки. Емкость 20 л Эта микроволновая печь объемом 20 л позволяет легко готовить всё, от быстрых закусок до полноценного семейного ужина. Его просторный интерьер вмещает более крупные блюда, что дает вам возможность готовить что угодно: от попкорна до сытного жаркого. Независимо от того, разогреваете ли вы остатки пищи или готовите свежую, эта универсальная микроволновая печь станет вашим универсальным спутником на кухне! Быстро и безопасно Микроволновая печь размораживает продукты, используя короткие интервалы нагрева при невысокой температуре. Между этими интервалами тепло с нагретых участков продуктов передаётся более холодным, что обеспечивает более равномерное размораживание. Специальная предустановленная программа быстрого размораживания равномерно и быстро размораживает любой глубокозамороженный продукт. Всегда готовьте продукты сразу после размораживания. Равномерное приготовление и разогрев пищи Пища готовится или разогревается до идеального состояния, так как тепло достигает каждой частички. Благодаря постоянному вращению тарелки микроволны эффективно и равномерно нагревают то, что вы готовите. Вращение также способствует оптимальной разморозке. Влажная очистка Чтобы очистить внутреннюю поверхность печи, наполните чашку из термостойкого стекла или керамики водой, поставьте ее в печь и включите программу AutoClean. Образованный пар смягчит грязь на стенках печи. После завершения программы просто протрите печь влажной тканью.</p>]]></description>
+<description_ua><![CDATA[<p>Готуйте так, як зручно Установіть рівень потужності 100 %, 70 %, 50 %, 30 % або 10 %, щоб відрегулювати процес приготування відповідно до своїх потреб. Висока потужність стане в пригоді, коли потрібно якнайшвидше щось нагріти, як-от під час кип’ятіння води або приготування не кремового супу. Середня потужність дає змогу смажити чи готувати на парі, а низька підходить для приготування крем-супу або для використання приладу в режимі сушарки. Ємність 20 л Ця мікрохвильова піч об’ємом 20 л дозволяє з легкістю готувати все, від швидких закусок до повноцінної сімейної вечері. Його просторий інтер’єр вміщує більші страви, що дає вам можливість готувати будь-що: від попкорну до ситної печені. Незалежно від того, розігріваєте ви залишки їжі чи готуєте свіжу їжу, ця універсальна мікрохвильова піч стане вашим універсальним супутником на кухні! Швидко та безпечно Мікрохвильова піч розморожує продукти, використовуючи короткі інтервали нагрівання при невисокій температурі. Між цими інтервалами тепло з нагрітих ділянок продуктів передається холоднішим, що забезпечує рівномірніше розморожування. Спеціальне попередньо встановлене налаштування швидкого розморожування рівномірно й швидко розморожує будь-який глибоко заморожений продукт. Завжди готуйте продукти відразу після розморожування. Рівномірне приготування і розігрівання їжі Їжа готується або розігрівається до ідеального стану, оскільки тепло сягає кожної часточки. Через постійне обертання тарілки мікрохвилі ефективно й рівномірно нагрівають те, що ви готуєте. Обертання також сприяє оптимальному розморожуванню. Вологе очищення Щоб очистити внутрішню поверхню печі, наповніть чашку з термостійкого скла або кераміки водою, поставте її в піч і ввімкніть програму AutoClean. Утворена пара пом’якшить бруд на стінках печі. Після завершення програми просто очистьте піч вологою тканиною.</p>]]></description_ua>
+<param name="Тип">Мікрохвильова піч</param>
+<param name="Колір">Чорний</param>
+<param name="Ширина">45,1 см</param>
+<param name="Керування">Механічне</param>
+<param name="Кількість рівнів">5</param>
+<param name="Тип НВЧ">Соло (Звичайний)</param>
+<param name="Внутрішнє покриття">Емаль</param>
+<param name="Потужність">700 Вт</param>
+<param name="Діаметр поворотного столу">27 см</param>
+<param name="Вага">10,9 кг</param>
+<param name="Висота">27,5 см</param>
+<param name="Глибина">34,3 см</param>
+<param name="Гарантія">24 місяці</param>
+</offer>
+<offer id="HT36544" available="true">
+<stock_quantity>10</stock_quantity>
+<price>5453.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>80162</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000194023.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000194024.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000194025.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000194026.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000194027.jpg</picture>
+<vendor>Gorenje</vendor>
+<article>MO20AE2B5</article>
+<name>Микроволновая печь Gorenje MO20AE2B5 inverter (MO20AE2B5)</name>
+<name_ua>Мікрохвильова піч Gorenje MO20AE2B5 inverter (MO20AE2B5)</name_ua>
+<description><![CDATA[<p>Gorenje MO20AE2B5 — современная микроволновая печь с грилем объемом 20 литров, созданная для ежедневного использования дома. Компактные размеры позволяют легко разместить её даже на небольшой кухне, а чёрный корпус со стеклянными дверцами гармонично сочетается с современным интерьером.</p><ul><li>Дверца открывается влево с помощью кнопки, обеспечивая быстрый и удобный доступ к камере.</li><li>Инверторная технология генерации микроволн обеспечивает более плавное и равномерное распределение энергии, благодаря чему блюда прогреваются равномернее, а продукты деликатнее размораживаются.</li></ul><p>Мощность микроволн 800 Вт с 5 уровнями регулировки позволяет легко подобрать оптимальный режим для разогрева, приготовления или размораживания разных продуктов.</p><ul><li>Для приготовления блюд с хрустящей корочкой предусмотрен гриль мощностью 1000 Вт, а также 3 комбинированных режима работы микроволн и гриля и 4 автоматические программы с использованием гриля.</li><li>Электронное управление сочетает кнопки, поворотные ручки и поворотный переключатель, обеспечивая простую и понятную настройку всех функций.</li></ul><ul><li>Дисплей помогает контролировать выбранные параметры, а 20 автоматических программ, таймер до 60 минут и функции размораживания по весу или времени делают ежедневное использование максимально удобным.</li><li>Внутренняя камера имеет эмалированное покрытие, которое легко очищается, а функция AquaClean помогает быстро удалять загрязнения с помощью пара без использования агрессивных моющих средств.</li></ul><ul><li>Стеклянный поворотный поддон диаметром 25,5 см обеспечивает равномерный нагрев блюд, а решётка для гриля расширяет возможности приготовления.</li><li>Для безопасной эксплуатации предусмотрена система блокировки работы при открытой дверце, которая предотвращает случайное включение прибора.</li></ul><p>Сочетание инверторной технологии, гриля, автоматических программ и простого управления делает Gorenje MO20AE2B5 практичным решением для быстрого разогрева, размораживания и ежедневного приготовления различных блюд.</p>]]></description>
+<description_ua><![CDATA[<p>Gorenje MO20AE2B5 — сучасна мікрохвильова піч із грилем об'ємом 20 літрів, створена для щоденного використання вдома. Компактні розміри дозволяють легко розмістити її навіть на невеликій кухні, а чорний корпус зі скляними дверцятами гармонійно поєднується із сучасним інтер'єром.</p><ul><li>Дверцята відчиняються вліво за допомогою кнопки, забезпечуючи швидкий і зручний доступ до камери.</li><li>Інверторна технологія генерації мікрохвиль забезпечує більш плавний і рівномірний розподіл енергії, завдяки чому страви прогріваються рівномірніше, а продукти делікатніше розморожуються.</li></ul><p>Потужність мікрохвиль 800 Вт із 5 рівнями регулювання дозволяє легко підібрати оптимальний режим для розігрівання, приготування або розморожування різних продуктів.</p><ul><li>Для приготування страв із хрусткою скоринкою передбачений гриль потужністю 1000 Вт, а також 3 комбіновані режими роботи мікрохвиль і гриля та 4 автоматичні програми з використанням гриля.</li><li>Електронне керування поєднує кнопки, поворотні ручки та поворотний перемикач, що забезпечує просте й зрозуміле налаштування всіх функцій.</li></ul><ul><li>Дисплей допомагає контролювати обрані параметри, а 20 автоматичних програм, таймер до 60 хвилин і функції розморожування за вагою або часом роблять щоденне використання максимально зручним.</li><li>Внутрішня камера має емальоване покриття, яке легко очищується, а функція AquaClean допомагає швидко видаляти забруднення за допомогою пари без використання агресивних мийних засобів.</li></ul><ul><li>Скляна поворотна тарілка діаметром 25,5 см забезпечує рівномірне нагрівання страв, а решітка для гриля розширює можливості приготування.</li><li>Для безпечної експлуатації передбачена система блокування роботи при відкритих дверцятах, що запобігає випадковому ввімкненню приладу.</li></ul><p>Поєднання інверторної технології, гриля, автоматичних програм і простого керування робить Gorenje MO20AE2B5 практичним рішенням для швидкого розігрівання, розморожування та щоденного приготування різноманітних страв.</p>]]></description_ua>
+<param name="Тип">Мікрохвильова піч</param>
+<param name="Колір">Чорний</param>
+<param name="Об`єм">20 л</param>
+<param name="Ширина">45.6 см</param>
+<param name="Керування">Механічне</param>
+<param name="Гриль">Так</param>
+<param name="Кількість рівнів">5</param>
+<param name="Тип НВЧ">Гриль</param>
+<param name="Внутрішнє покриття">Емаль</param>
+<param name="Потужність">1000 Вт</param>
+<param name="Діаметр поворотного столу">25,5 см</param>
+<param name="Висота">26,2 см</param>
+<param name="Глибина">35,3 см</param>
+<param name="Гарантія">24 місяці</param>
+</offer>
+<offer id="HT36545" available="true">
+<stock_quantity>3</stock_quantity>
+<price>6000.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>80162</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000194031.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000194032.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000194033.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000194034.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000194035.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000194036.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000194037.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000194038.jpg</picture>
+<vendor>Gorenje</vendor>
+<article>MO23A3W5</article>
+<name>Микроволновая печь Gorenje MO23A3W5 inverter (MO23A3W5)</name>
+<name_ua>Мікрохвильова піч Gorenje MO23A3W5 inverter (MO23A3W5)</name_ua>
+<description><![CDATA[<p>Gorenje MO23A3W5 — микроволновая печь объемом 23 л с электронным управлением и инверторной технологией генерации микроволн. Мощность микроволн составляет 800 Вт, предусмотрено 5 уровней мощности и 20 встроенных программ. Модель поддерживает AUTO меню и размораживание по времени или весу.</p><ul><li>Для очистки внутренней эмалированной камеры предусмотрена функция AquaClean.</li><li>Характеристики Тип: обычная (соло)Способ установки: отдельная Объём: 23 л Тип внутреннего покрытия: эмаль Мощность СВЧ: 800 Вт Тип управления: электронный Дисплей: есть Тип открывания дверцы: ручка Функции и специальные программы: Aquaclean Количество уровней мощности: 5Оснащение: подставка под поворотный стол Особенности: AUTO меню Поворотный стол: есть Диаметр поворотного поддона: 285 мм Дополнительно: защита от детей Ширина: 48 см Глубина: 36.4 см Высота: 29.3 см Вес: 8.9 кг</li></ul>]]></description>
+<description_ua><![CDATA[<p>Gorenje MO23A3W5 є мікрохвильовою піччю об’ємом 23 л з електронним керуванням та інверторною технологією генерації мікрохвиль. Потужність мікрохвиль становить 800 Вт, передбачено 5 рівнів потужності та 20 встановлених програм. Модель підтримує AUTO меню та розморожування за часом або вагою.</p><ul><li>Для очищення внутрішньої емальованої камери передбачено функцію AquaClean.</li><li>Характеристики Тип: звичайна (соло)Спосіб установки: окрема Об'єм: 23 л Тип внутрішнього покриття: емаль Потужність НВЧ: 800 Вт Тип керування: електронний Дисплей: так Тип відкриття дверцят: ручка Функції та спеціальні програми: Aquaclean Кількість рівнів потужності: 5Оснащення: підставка під поворотний стіл Особливості: AUTO меню Поворотний стіл: так Діаметр поворотного піддону: 285 мм Додатково: захист від дітей Ширина: 48 см Глибина: 36.4 см Висота: 29.3 см Вага: 8.9 кг</li></ul>]]></description_ua>
+<param name="Тип">Мікрохвильова піч</param>
+<param name="Колір">Білий</param>
+<param name="Об`єм">23 л</param>
+<param name="Ширина">48 см</param>
+<param name="Керування">Механічне</param>
+<param name="Кількість рівнів">5</param>
+<param name="Тип НВЧ">Соло (Звичайний)</param>
+<param name="Внутрішнє покриття">Емаль</param>
+<param name="Потужність">800 Вт</param>
+<param name="Діаметр поворотного столу">28.5</param>
+<param name="Вага">9 кг</param>
+<param name="Висота">29.3 см</param>
+<param name="Глибина">36,4 см</param>
+<param name="Гарантія">24 місяці</param>
+</offer>
+<offer id="HT36546" available="true">
+<stock_quantity>1</stock_quantity>
+<price>9494.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>4631256</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000193801.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000193802.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000193803.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000193804.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000193805.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000193806.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000193807.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000193808.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000193809.jpg</picture>
+<vendor>Dreame</vendor>
+<article>G10 Pro HHR20A</article>
+<name>Пылесос Dreame G10 Pro (G10 Pro HHR20A)</name>
+<name_ua>Порохотяг Dreame G10 Pro (G10 Pro HHR20A)</name_ua>
+<description><![CDATA[<p>Мощный моющий пылесос для идеальной чистоты Dreame Wet and Dry Vacuum Cleaner G10 PRO — это современный беспроводной пылесос, сочетающий функции сухой и влажной уборки. Благодаря производительному двигателю и аккумулятору большой емкости он легко справляется даже со сложными загрязнениями, обеспечивая чистоту в доме без лишних усилий. Стильный дизайн делает его удобным в использовании, а продуманная конструкция позволяет быстро убирать даже в труднодоступных местах. Это надёжный помощник, который сочетает современные технологии с практичностью. Компактный и современный дизайн Удобный LED-дисплей с отображением работы Встроенная система самоочистки щетки Высокая сила всасывания для различных поверхностей До 35 минут автономной работы Гибкая конструкция для уборки в труднодоступных зонах.</p>]]></description>
+<description_ua><![CDATA[<p>Потужний миючий пилосос для ідеальної чистоти Dreame Wet and Dry Vacuum Cleaner G10 PRO — це сучасний бездротовий пилосос, що поєднує функції сухого та вологого прибирання. Завдяки продуктивному двигуну та акумулятору великої місткості він легко справляється навіть зі складними забрудненнями, забезпечуючи чистоту в домі без зайвих зусиль. Стильний дизайн робить його зручним у використанні, а продумана конструкція дозволяє швидко прибирати навіть у важкодоступних місцях. Це надійний помічник, який поєднує сучасні технології з практичністю. Компактний та сучасний дизайн Зручний LED-дисплей із відображенням роботи Вбудована система самоочищення щітки Висока сила всмоктування для різних поверхонь До 35 хвилин автономної роботи Гнучка конструкція для прибирання у важкодоступних зонах.</p>]]></description_ua>
+<param name="Тип">Порохотяг</param>
+<param name="Колір">Чорний</param>
+<param name="Живлення">Акумулятор</param>
+<param name="Керування">Електронно-механічне</param>
+<param name="Об&apos;єм резервуару для води">900 мл</param>
+<param name="Тип пилососа">Миючий пилосос</param>
+<param name="Вид прибирання">Вологе, Сухе, Збирання рідини</param>
+<param name="Об`єм пилозбірника">0,7 л</param>
+<param name="Потужність">200 Вт</param>
+<param name="Вага">4.8 кг</param>
+<param name="Гарантія">24 місяці</param>
+</offer>
+<offer id="HT36547" available="true">
+<stock_quantity>1</stock_quantity>
+<price>12307.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>4631256</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000193791.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000193792.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000193793.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000193794.jpg</picture>
+<vendor>Dreame</vendor>
+<article>H12 Pro Ultra</article>
+<name>Пылесос Dreame H12 Pro Ultra (H12 Pro Ultra)</name>
+<name_ua>Порохотяг Dreame H12 Pro Ultra (H12 Pro Ultra)</name_ua>
+<description><![CDATA[<p>Безупречная чистота вашего пола Dreame H12 Pro Ultra сочетает силу всасывания до 16 000 Па с продуманной системой ухода за роликовой щеткой. После уборки щётка промывается горячей водой температурой 60°C, что помогает эффективнее удалять загрязнения, после чего выполняется 30-минутная сушка горячим воздухом. Специальный упругий скребок способствует тщательной очистке ролика, а система Dual Edge Cleaning позволяет убирать вдоль краёв и плинтусов.</p><ul><li>Вместительный резервуар для чистой воды объёмом 900 мл позволяет дольше работать без частой доливки.</li><li>Горячая вода против сложных пятен Dreame H12 Pro Ultra автоматически промывает роликовую щетку горячей водой температурой 60°C после завершения уборки.</li></ul><p>Это помогает эффективнее удалять жир, грязь и другие загрязнения без необходимости очищать ролик вручную.</p><ul><li>Достаточно нажать кнопку, чтобы система подготовила щетку к следующему использованию и поддерживала ее в чистом состоянии.</li><li>Полное удаление остаточной влаги После промывания щётка высушивается горячим воздухом в течение 30 минут.</li></ul><p>Такой процесс помогает быстро удалить остаточную влагу, уменьшая риск появления неприятного запаха и накопления влаги внутри ролика.</p><ul><li>Система особенно удобна в холодное время года или при повышенной влажности, когда естественное высыхание занимает больше времени.</li><li>Глубокая очистка без запутывания Ролик Dreame H12 Pro Ultra вращается как по часовой стрелке, так и в обратном направлении для более эффективной самоочистки.</li></ul><p>Во время прямого вращения упругий скребок плотно контактирует со щёткой, отжимая воду и удаляя загрязнения.</p><ul><li>Обратное движение помогает освобождать ролик от волос и направлять их к резервуару для использованной воды.</li><li>Бескомпромиссная мощность уборки Высокоскоростной двигатель с частотой вращения более 104 000 об/мин обеспечивает силу всасывания до 16 000 Па.</li></ul><p>Такая производительность позволяет эффективно собирать пыль, крошки, волосы, разлитые жидкости и другие типичные загрязнения с пола.</p><ul><li>Сочетание мытья и мощного всасывания помогает выполнять комплексную уборку за один проход.</li><li>Всегда чистый ролик Специальный гребенчатый скребок постоянно контактирует с роликовой щеткой во время работы, помогая отжимать грязную воду и снимать загрязнения.</li></ul><p>Его конструкция также способствует разделению и удалению волос, снижая риск запутывания вокруг ролика.</p><ul><li>Это поддерживает стабильную эффективность очистки и сокращает необходимость в ручном уходе за щёткой.</li><li>Умное определение уровня загрязнения Dreame H12 Pro Ultra оснащён интеллектуальным датчиком, который определяет степень загрязнения пола и автоматически регулирует силу всасывания.</li></ul><p>Это помогает эффективнее использовать заряд аккумулятора и одновременно поддерживать нужную интенсивность очистки для каждого участка.</p><ul><li>Цветовая индикация упрощает контроль процесса: красный цвет означает сильное загрязнение, оранжевый — среднее, а зеленый — легкое.</li><li>Удобный контроль уборки в реальном времени Большой LED-дисплей Dreame H12 Pro Ultra позволяет быстро проверять уровень заряда аккумулятора, степень чистоты пола и текущий статус работы.</li></ul><p>Интеллектуальные голосовые подсказки дополнительно сообщают о состоянии устройства и помогают своевременно реагировать на изменения во время уборки.</p><ul><li>Такой формат делает управление понятным и позволяет контролировать основные параметры без лишних действий.</li><li>Три режима для разных сценариев H12 Pro Ultra поддерживает три режима работы, которые позволяют адаптировать уборку к конкретному типу загрязнения.</li></ul><p>Auto подходит для повседневной очистки, Ultra обеспечивает более интенсивную работу для более сложных участков, а Suction предназначен для сбора большего количества жидкости.</p><ul><li>Быстрое переключение между режимами помогает эффективнее работать с разными поверхностями и в различных ситуациях в течение одной уборки.</li><li>Большой резервуар и продолжительная автономность Резервуар для чистой воды объемом 900 мл позволяет дольше убирать без частого долива, охватывая большую площадь за один цикл.</li></ul><p>Аккумуляторный блок из шести элементов емкостью 4000 мА·ч обеспечивает до 35 минут непрерывной работы.</p><ul><li>За это время Dreame H12 Pro Ultra способен очистить площадь до 200 м², уменьшая количество перерывов на зарядку и обслуживание.</li><li>Уборка без лишних усилий Роликовая щётка использует энергию двигателя для создания тяги вперёд, помогая H12 Pro Ultra плавно двигаться во время работы.</li></ul><p>Благодаря этому пользователю нужно прилагать меньше усилий для перемещения устройства по полу, даже во время продолжительной уборки.</p><ul><li>Такая конструкция повышает комфорт управления и делает уборку больших помещений менее утомительной.</li><li>Удобное хранение и комфортное управление Dreame H12 Pro Ultra комплектуется практичной базой, которая позволяет хранить и заряжать устройство в одном месте, поддерживая порядок и готовность к следующей уборке.</li></ul><p>Лёгкая конструкция и продуманная эргономика упрощают ежедневное использование, а удобная ручка расположена на оптимальной высоте для уверенного хвата.</p><ul><li>Это помогает снизить нагрузку на руки и делает уборку комфортнее даже во время длительной работы.</li><li>Мощная уборка с меньшим уровнем шума Dreame H12 Pro Ultra создан для эффективной очистки пола без лишней шумовой нагрузки на окружающих.</li></ul><p>Бесщеточный двигатель, оптимизированная конструкция воздушного канала и мягкий ролик помогают снизить уровень шума во время работы, сохраняя высокую эффективность уборки. Этим устройством удобно пользоваться дома, не создавая излишнего дискомфорта для детей, домашних животных и других членов семьи.</p>]]></description>
+<description_ua><![CDATA[<p>Бездоганна чистота вашої підлоги Dreame H12 Pro Ultra поєднує силу всмоктування до 16 000 Па з продуманою системою догляду за роликовою щіткою. Після прибирання щітка промивається гарячою водою температурою 60°C, що допомагає ефективніше видаляти забруднення, після чого виконується 30-хвилинне сушіння гарячим повітрям. Спеціальний пружний скребок сприяє ретельному очищенню ролика, а система Dual Edge Cleaning дозволяє прибирати вздовж країв і плінтусів.</p><ul><li>Місткий резервуар для чистої води об’ємом 900 мл дає змогу довше працювати без частого доливання.</li><li>Гаряча вода проти складних плям Dreame H12 Pro Ultra автоматично промиває роликову щітку гарячою водою температурою 60°C після завершення прибирання.</li></ul><p>Це допомагає ефективніше видаляти жир, бруд та інші забруднення без необхідності очищувати ролик вручну.</p><ul><li>Достатньо натиснути кнопку, щоб система підготувала щітку до наступного використання та підтримувала її у чистому стані.</li><li>Повне видалення залишкової вологи Після промивання щітка висушується гарячим повітрям протягом 30 хвилин.</li></ul><p>Такий процес допомагає швидко видалити залишкову вологу, зменшуючи ризик появи неприємного запаху та накопичення вологи всередині ролика.</p><ul><li>Система особливо зручна у холодну пору року або під час підвищеної вологості, коли природне висихання займає більше часу.</li><li>Глибоке очищення без заплутування Ролик Dreame H12 Pro Ultra обертається як за годинниковою стрілкою, так і у зворотному напрямку для більш ефективного самоочищення.</li></ul><p>Під час прямого обертання пружний скребок щільно контактує зі щіткою, відтискаючи воду та видаляючи забруднення.</p><ul><li>Зворотний рух допомагає звільняти ролик від волосся та спрямовувати його до резервуара для використаної води.</li><li>Безкомпромісна потужність прибирання Високошвидкісний двигун із частотою обертання понад 104 000 об/хв забезпечує силу всмоктування до 16 000 Па.</li></ul><p>Така продуктивність дозволяє ефективно збирати пил, крихти, волосся, розлиті рідини та інші типові забруднення з підлоги.</p><ul><li>Поєднання миття та потужного всмоктування допомагає виконувати комплексне прибирання за один прохід.</li><li>Завжди чистий ролик Спеціальний гребінчастий скребок постійно контактує з роликовою щіткою під час роботи, допомагаючи відтискати брудну воду та знімати забруднення.</li></ul><p>Його конструкція також сприяє розділенню та видаленню волосся, зменшуючи ризик заплутування навколо ролика.</p><ul><li>Це підтримує стабільну ефективність очищення та скорочує потребу у ручному догляді за щіткою.</li><li>Розумне визначення рівня забруднення Dreame H12 Pro Ultra оснащений інтелектуальним датчиком, який визначає ступінь забруднення підлоги та автоматично регулює силу всмоктування.</li></ul><p>Це допомагає ефективніше використовувати заряд акумулятора й водночас підтримувати потрібну інтенсивність очищення для кожної ділянки.</p><ul><li>Кольорова індикація спрощує контроль процесу: червоний колір означає сильне забруднення, помаранчевий — середнє, а зелений — легке.</li><li>Зручний контроль прибирання в реальному часі Великий LED-дисплей Dreame H12 Pro Ultra дозволяє швидко перевіряти рівень заряду акумулятора, ступінь чистоти підлоги та поточний статус роботи.</li></ul><p>Інтелектуальні голосові підказки додатково повідомляють про стан пристрою та допомагають своєчасно реагувати на зміни під час прибирання.</p><ul><li>Такий формат робить керування зрозумілим і дозволяє контролювати основні параметри без зайвих дій.</li><li>Три режими для різних сценаріїв H12 Pro Ultra підтримує три режими роботи, які дозволяють адаптувати прибирання до конкретного типу забруднення.</li></ul><p>Auto підходить для повсякденного очищення, Ultra забезпечує більш інтенсивну роботу для складніших ділянок, а Suction призначений для збору більшої кількості рідини.</p><ul><li>Швидке перемикання між режимами допомагає ефективніше працювати з різними поверхнями та ситуаціями протягом одного прибирання.</li><li>Великий резервуар і тривала автономність Резервуар для чистої води об’ємом 900 мл дозволяє довше прибирати без частого доливання, охоплюючи більшу площу за один цикл.</li></ul><p>Акумуляторний блок із шести елементів ємністю 4000 мА·год забезпечує до 35 хвилин безперервної роботи.</p><ul><li>За цей час Dreame H12 Pro Ultra здатний очистити площу до 200 м², зменшуючи кількість перерв на заряджання та обслуговування.</li><li>Прибирання без зайвих зусиль Роликова щітка використовує енергію двигуна для створення тяги вперед, допомагаючи H12 Pro Ultra плавно рухатися під час роботи.</li></ul><p>Завдяки цьому користувачеві потрібно докладати менше зусиль для переміщення пристрою по підлозі, навіть під час тривалого прибирання.</p><ul><li>Така конструкція підвищує комфорт керування та робить очищення великих приміщень менш втомливим.</li><li>Зручне зберігання та комфортне керування Dreame H12 Pro Ultra комплектується практичною базою, яка дозволяє зберігати та заряджати пристрій в одному місці, підтримуючи порядок і готовність до наступного прибирання.</li></ul><p>Легка конструкція та продумана ергономіка спрощують щоденне використання, а зручна ручка розташована на оптимальній висоті для впевненого хвату.</p><ul><li>Це допомагає зменшити навантаження на руки та робить прибирання комфортнішим навіть під час тривалої роботи.</li><li>Потужне прибирання з меншим рівнем шуму Dreame H12 Pro Ultra створений для ефективного очищення підлоги без зайвого шумового навантаження на оточення.</li></ul><p>Безщітковий двигун, оптимізована конструкція повітряного каналу та м’який ролик допомагають знизити рівень шуму під час роботи, зберігаючи високу ефективність прибирання. Завдяки цьому пристроєм зручно користуватися вдома, не створюючи надмірного дискомфорту для дітей, домашніх тварин та інших членів родини.</p>]]></description_ua>
+<param name="Тип">Порохотяг</param>
+<param name="Колір">Чорний</param>
+<param name="Живлення">Акумулятор</param>
+<param name="Керування">Електронне</param>
+<param name="Вид прибирання">Сухе, вологе</param>
+<param name="Об`єм пилозбірника">0.77 л</param>
+<param name="Потужність">300 Вт</param>
+<param name="Вага">11 кг</param>
+<param name="Гарантія">24 місяці</param>
+</offer>
 <offer id="HT4817" available="true">
 <stock_quantity>2</stock_quantity>
 <price>821.00</price>
@@ -113352,7 +113277,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT6403" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>221.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>85432</categoryId>
@@ -113466,7 +113391,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT6885" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>2548.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>112986</categoryId>
@@ -113561,40 +113486,12 @@
 <param name="Вага">5,7 кг</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
-<offer id="HT6932" available="true">
-<stock_quantity>1</stock_quantity>
-<price>3475.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>112986</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_257e1a72-6375-11e8-a892-8c89a59571bd.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000000964_4658239.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000000964_4658240.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000000964_REPC73-B-4.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000000964_REPC73-B-5.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/7_000000964_REPC73-B-6.jpg</picture>
-<vendor>Rotex</vendor>
-<article>REPC73-B</article>
-<name>Мультиварка-скороварка Rotex REPC73-B (REPC73-B)</name>
-<name_ua>Мультиварка-скороварка Rotex REPC73-B (REPC73-B)</name_ua>
-<description><![CDATA[<p>Мультиварка Rotex REPC73-B поможет не просто приготовить вкусную и полезную пищу для вашей семьи, но и насладиться процессом ежедневного приготовления. Современная техника мощностью 900 Вт поможет вам готовить вкусно и разнообразно, при этом сэкономит время на кухне и избавит от горы немытой посуды. Эта замечательная мультиварка в чёрно-серебристом стильном корпусе имеет современный дизайн, а значит, отлично дополнит и украсит интерьер любой кухни. Вместительная чаша с двойным керамическим покрытием объемом 5 литров никого не оставит голодным. Наличие прочного антипригарного покрытия гарантирует качество ваших блюд, долговечность и надежность устройства. 17 автоматических программ предлагают широкий выбор способов термической обработки продуктов: это и тушение, варка, запекание, выпечка и блюда на пару. Функция поддержания блюда горячим и таймер отсрочки позволяют готовить к нужному времени и подавать на стол свежую и горячую пищу. Алюминиевая пароварка, мерная чашка, ложка, половник и книга рецептов идут дополнительно в комплекте с устройством. Стильная мультиварка Rotex REPC73-B станет отличным подарком для каждой хозяйки. С ней приготовление пищи станет приятным и простым занятием.</p>]]></description>
-<description_ua><![CDATA[<p>Мультиварка Rotex REPC73-B допоможе не просто приготувати смачну і корисну їжу для вашої родини, але і насолодитися процедурою щоденного приготування. Сучасна техніка потужністю 900 Вт допоможе вам готувати смачно і різноманітно, і при цьому зекономить час проводження на кухні і позбавить від гори немитого посуду. Ця чудова мультиварка в чорно-сріблястому стильному корпусі має сучасний дизайн, а значить відмінно доповнить і прикрасить інтер'єр будь-якої кухні. Містка чаша з подвійним керамічним покриттям ємністю 5 літрів нікого не залишить голодним. Наявність міцного антипригарного покриття гарантує якість ваших страв, довговічність і надійність пристрою. 17 автоматичних програм пропонують широкий вибір способів термічної обробки продуктів: це і тушкування, варіння, запікання, випічка і страви на пару. Опція підтримки страви гарячою і таймер відстрочки дозволяє готувати до потрібного часу і подавати на стіл свіжу і гарячу їжу. Алюмінієва пароварка, мірна чашка, ложка, ополоник і книга рецептів йдуть додатково в комплекті з пристроєм. Стильна мультиварка Rotex REPC73-B стане чудовим подарунком для кожної господині. З нею приготування їжі стане приємним і простим заняттям.</p>]]></description_ua>
-<param name="Тип">Мультиварка-скороварка</param>
-<param name="Колір">Чорний з сріблястим</param>
-<param name="Споживана потужність">900 Вт</param>
-<param name="Тип управління">Електронне</param>
-<param name="Покриття чаші">Подвійне керамічне</param>
-<param name="Матеріал корпусу">Нержавіюча сталь + пластик</param>
-<param name="Кількість програм приготування">17</param>
-<param name="Відстрочка старту">Так</param>
-<param name="Об&apos;єм чаші">5 л</param>
-<param name="Вага">5,7 кг</param>
-<param name="Гарантія">24 місяці</param>
-</offer>
 <offer id="HT6934" available="true">
 <stock_quantity>8</stock_quantity>
 <price>3733.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>112986</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000001358_4660693.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000001358_4660694.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000001358_4660668.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000001358_4660671.jpg</picture>
@@ -116565,7 +116462,7 @@
 <param name="EAN">690100044402</param>
 </offer>
 <offer id="DB00006436" available="true">
-<stock_quantity>46</stock_quantity>
+<stock_quantity>45</stock_quantity>
 <price>1672.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -116597,7 +116494,7 @@
 <param name="EAN">690100041203</param>
 </offer>
 <offer id="DB00006438" available="true">
-<stock_quantity>22</stock_quantity>
+<stock_quantity>21</stock_quantity>
 <price>968.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -116694,7 +116591,7 @@
 <param name="EAN">690100044808</param>
 </offer>
 <offer id="DB00006444" available="true">
-<stock_quantity>83</stock_quantity>
+<stock_quantity>82</stock_quantity>
 <price>1320.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -116776,7 +116673,7 @@
 <param name="EAN">7898928491696</param>
 </offer>
 <offer id="DB00006584" available="true">
-<stock_quantity>45</stock_quantity>
+<stock_quantity>44</stock_quantity>
 <price>1378.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -116984,7 +116881,7 @@
 <param name="EAN">4894512022935</param>
 </offer>
 <offer id="DB00007135" available="true">
-<stock_quantity>50</stock_quantity>
+<stock_quantity>49</stock_quantity>
 <price>1025.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -117449,7 +117346,7 @@
 <param name="Вид тварин">Собаки/Коти</param>
 </offer>
 <offer id="DB00007171" available="true">
-<stock_quantity>60</stock_quantity>
+<stock_quantity>59</stock_quantity>
 <price>1394.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -117532,7 +117429,7 @@
 <param name="EAN">7898574024101</param>
 </offer>
 <offer id="DB00007177" available="true">
-<stock_quantity>19</stock_quantity>
+<stock_quantity>18</stock_quantity>
 <price>1391.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -117548,7 +117445,7 @@
 <param name="EAN">7898574024071</param>
 </offer>
 <offer id="DB00007178" available="true">
-<stock_quantity>22</stock_quantity>
+<stock_quantity>21</stock_quantity>
 <price>1418.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -117581,7 +117478,7 @@
 <param name="EAN">7898574024378</param>
 </offer>
 <offer id="DB00007180" available="true">
-<stock_quantity>59</stock_quantity>
+<stock_quantity>58</stock_quantity>
 <price>5040.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -118030,7 +117927,7 @@
 <param name="EAN">7898574027010</param>
 </offer>
 <offer id="DB00007214" available="true">
-<stock_quantity>11</stock_quantity>
+<stock_quantity>10</stock_quantity>
 <price>617.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -118142,7 +118039,7 @@
 <param name="EAN">7898574026044</param>
 </offer>
 <offer id="DB00007221" available="true">
-<stock_quantity>15</stock_quantity>
+<stock_quantity>14</stock_quantity>
 <price>1921.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -118158,7 +118055,7 @@
 <param name="EAN">7898574026457</param>
 </offer>
 <offer id="DB00007222" available="true">
-<stock_quantity>19</stock_quantity>
+<stock_quantity>18</stock_quantity>
 <price>1921.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -118270,7 +118167,7 @@
 <param name="EAN">7898574026204</param>
 </offer>
 <offer id="DB00007231" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>1739.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -118597,7 +118494,7 @@
 <param name="EAN">8031398128078</param>
 </offer>
 <offer id="DB00007282" available="true">
-<stock_quantity>9</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>617.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -118614,7 +118511,7 @@
 <param name="EAN">8031398253954</param>
 </offer>
 <offer id="DB00007283" available="true">
-<stock_quantity>81</stock_quantity>
+<stock_quantity>73</stock_quantity>
 <price>341.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -118665,7 +118562,7 @@
 <param name="EAN">8031398123233</param>
 </offer>
 <offer id="DB00007288" available="true">
-<stock_quantity>100</stock_quantity>
+<stock_quantity>88</stock_quantity>
 <price>453.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -118908,7 +118805,7 @@
 <param name="EAN">8031398252759</param>
 </offer>
 <offer id="DB00007308" available="true">
-<stock_quantity>93</stock_quantity>
+<stock_quantity>90</stock_quantity>
 <price>358.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -118988,7 +118885,7 @@
 <param name="EAN">8031398253695</param>
 </offer>
 <offer id="DB00007319" available="true">
-<stock_quantity>18</stock_quantity>
+<stock_quantity>17</stock_quantity>
 <price>573.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4632096</categoryId>
@@ -119020,7 +118917,7 @@
 <param name="EAN">8031398252087</param>
 </offer>
 <offer id="DB00007321" available="true">
-<stock_quantity>43</stock_quantity>
+<stock_quantity>42</stock_quantity>
 <price>573.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4632096</categoryId>
@@ -119294,7 +119191,7 @@
 <param name="EAN">8031398123967</param>
 </offer>
 <offer id="DB00007359" available="true">
-<stock_quantity>28</stock_quantity>
+<stock_quantity>27</stock_quantity>
 <price>623.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -119620,7 +119517,7 @@
 <param name="EAN">4820266800925</param>
 </offer>
 <offer id="DB00007613" available="true">
-<stock_quantity>81</stock_quantity>
+<stock_quantity>79</stock_quantity>
 <price>267.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675022</categoryId>
@@ -122719,7 +122616,7 @@
 <param name="EAN">4894512017566</param>
 </offer>
 <offer id="DB00009494" available="true">
-<stock_quantity>28</stock_quantity>
+<stock_quantity>27</stock_quantity>
 <price>6353.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
