@@ -103250,9 +103250,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT24024" available="true">
+<offer id="HT24024" available="false">
 <price>1045.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="130">Електричні зубні щітки</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000010537_pss1.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000010537_life1-600x600-1.jpg</picture>
