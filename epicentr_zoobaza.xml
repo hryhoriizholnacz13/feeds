@@ -104117,9 +104117,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT27294" available="true">
+<offer id="HT27294" available="false">
 <price>2888.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="116">М&apos;ясорубки</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000010526_80761b-1000x1000.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000010526_80761c-1000x1000.jpg</picture>
@@ -110205,9 +110205,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT32155" available="true">
+<offer id="HT32155" available="false">
 <price>839.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="105">Млинниці</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000013587_2411004.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000013587_hcaakpqkqk1.jpg</picture>
@@ -122599,9 +122599,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT35861" available="true">
+<offer id="HT35861" available="false">
 <price>9007.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="82">Духові шафи</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000180281.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000180282.jpg</picture>
