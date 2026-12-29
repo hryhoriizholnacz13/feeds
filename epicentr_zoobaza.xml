@@ -101281,9 +101281,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT14152" available="true">
+<offer id="HT14152" available="false">
 <price>1980.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="101">Мультиварки</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_66c42803-acfb-11e8-a85c-8c89a59571bd.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000001295_rotex_rmc508-w_3.jpg</picture>
@@ -115484,9 +115484,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT33927" available="true">
+<offer id="HT33927" available="false">
 <price>2957.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="134">Електромасажери</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000153651.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000153652.jpg</picture>
@@ -136832,9 +136832,9 @@
 <param paramcode="2563" name="Тип установки" valuecode="e297d88ff1fb00050ed765ebfe3c52a1">вертикальний</param>
 <param paramcode="4283" name="Вид бойлера" valuecode="c8fc116478ca745c0f5a8e465009d4a5">бойлер для великої родини</param>
 </offer>
-<offer id="HT5831" available="false">
+<offer id="HT5831" available="true">
 <price>729.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="2559">Бутербродниці</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/27ac391c1d330dfd.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/bf4cf6fd13ec0f1f.jpg</picture>
@@ -146886,9 +146886,9 @@
 <param paramcode="17829" name="Ширина" valuecode="15a85fb57c13475751390b3d208a0d3a">понад 60 см</param>
 <param paramcode="13486" name="Тип розміщення" valuecode="98b369fcfe13af601a10e6f0ad7103ef">окремо стоячий</param>
 </offer>
-<offer id="HT35816" available="false">
-<price>14025.00</price>
-<availability>out_of_stock</availability>
+<offer id="HT35816" available="true">
+<price>16982.00</price>
+<availability>in_stock</availability>
 <category code="161">Телевізори</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000180142.jpg</picture>
 <name lang="ua">Телевізор Hisense 40A4S Smart TV</name>
@@ -148507,9 +148507,9 @@
 <param paramcode="4360" name="Діапазон потужностей" valuecode="b360a1f2181f4c19b55ebc57ea74d2c4">2000 – 2499</param>
 <param paramcode="6077" name="Потужність">2000</param>
 </offer>
-<offer id="HT21146" available="false">
-<price>935.00</price>
-<availability>out_of_stock</availability>
+<offer id="HT21146" available="true">
+<price>942.00</price>
+<availability>in_stock</availability>
 <category code="8699">Ретранслятори Wi-Fi</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/010553241bdac70d.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/bb7cc52d65ea3888.jpg</picture>
