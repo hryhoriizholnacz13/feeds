@@ -101069,9 +101069,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT12896" available="true">
+<offer id="HT12896" available="false">
 <price>3404.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="84">Витяжки</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/12_d6845759-869d-11eb-89dc-dc4a3e701323.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_d6845759-869d-11eb-89dc-dc4a3e701323.jpg</picture>
@@ -105988,9 +105988,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT30209" available="true">
+<offer id="HT30209" available="false">
 <price>15600.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="81">Кухонні плити</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000011644_417852146.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000011644_9147873.jpg</picture>
@@ -120103,9 +120103,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT35478" available="true">
+<offer id="HT35478" available="false">
 <price>1362.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="2788">Фени</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000175236.jpg</picture>
 <name lang="ua">Фен Rotex RFS1060-ion TurboShine</name>
@@ -120579,9 +120579,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT35593" available="true">
+<offer id="HT35593" available="false">
 <price>330.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="3099">Пральний порошок</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/7e50bcb2662d0ec4.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/f1939a30f80e2c6f.jpg</picture>
@@ -121858,9 +121858,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT35815" available="true">
+<offer id="HT35815" available="false">
 <price>14569.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="161">Телевізори</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000180134.jpg</picture>
 <name lang="ua">Телевізор Hisense 32A5S</name>
@@ -136766,9 +136766,9 @@
 <param paramcode="17281" name="Тип керування" valuecode="460b750ef8b3902478cee1c471b51839">кнопкове</param>
 <param paramcode="17282" name="Тип замка" valuecode="6223892e956d4b8b471362df77a9fe22">механічний фіксатор</param>
 </offer>
-<offer id="HT4832" available="false">
+<offer id="HT4832" available="true">
 <price>1272.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="131">Ваги підлогові</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000002037_754830.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000002037_7845934-1653386007.jpg</picture>
@@ -138131,9 +138131,9 @@
 <param paramcode="9479" name="Кількість швидкостей" valuecode="f90587fc9e3d2350b010f70f207c18d5">більш ніж 6</param>
 <param paramcode="4987" name="Сфера застосування" valuecode="8f2ccdec6cd2a1eaa88ff048af5ad730">для дому</param>
 </offer>
-<offer id="HT36207" available="false">
+<offer id="HT36207" available="true">
 <price>5088.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="83">Варильні поверхні</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/00001888612.jpg</picture>
 <name lang="ua">Варильна поверхня KUMTEL C6-40BF BLACK</name>
