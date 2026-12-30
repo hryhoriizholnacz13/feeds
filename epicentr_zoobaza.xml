@@ -109015,9 +109015,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT32078" available="true">
+<offer id="HT32078" available="false">
 <price>1891.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="9754">Плойки для волосся</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000013514_436511184.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000013514_436511187.jpg</picture>
@@ -112823,9 +112823,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT33252" available="true">
+<offer id="HT33252" available="false">
 <price>1245.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="109">Настільні плити</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000014688_52259365.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000014688_160412543.jpg</picture>
@@ -116379,9 +116379,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT34890" available="true">
+<offer id="HT34890" available="false">
 <price>434.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="98">Електрочайники</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/tehnikaua/debc347d11f20001.jpg</picture>
 <name lang="ua">Чайник Rotex RKT13-SG</name>
