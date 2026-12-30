@@ -102313,9 +102313,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT23603" available="true">
+<offer id="HT23603" available="false">
 <price>1953.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="2791">Відпарювачі</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000004540_178247578.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000004540_178247580.jpg</picture>
@@ -117032,9 +117032,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT35045" available="true">
+<offer id="HT35045" available="false">
 <price>1788.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="2791">Відпарювачі</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000167412.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000167413.jpg</picture>
@@ -122567,9 +122567,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT36050" available="true">
+<offer id="HT36050" available="false">
 <price>599.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="107">Тостери</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000184931.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000184933.jpg</picture>
@@ -124242,9 +124242,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT36455" available="true">
+<offer id="HT36455" available="false">
 <price>784.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="107">Тостери</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000186802.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000186803.jpg</picture>
