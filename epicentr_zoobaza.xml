@@ -101833,9 +101833,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT22571" available="true">
+<offer id="HT22571" available="false">
 <price>1699.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="2559">Бутербродниці</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000007103_237232945.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000007103_237232943.jpg</picture>
@@ -110637,9 +110637,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT32745" available="true">
+<offer id="HT32745" available="false">
 <price>736.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="8809">Гейзерні кавоварки</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000014183_img_0_22395_260_0_1_k0E40j.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000014183_img_0_22395_260_0_1_O5VXYw.jpg</picture>
@@ -123434,9 +123434,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT36406" available="true">
+<offer id="HT36406" available="false">
 <price>2881.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="116">М&apos;ясорубки</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000192001.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000192002.jpg</picture>
