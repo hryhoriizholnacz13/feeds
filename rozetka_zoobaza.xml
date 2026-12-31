@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-31 08:06">
+<yml_catalog date="2026-12-31 12:06">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -120,7 +120,7 @@
 <category id="80163" rz_id="80163">Кухонні комбайни</category>
 <category id="80164" rz_id="80164">Кавоварки</category>
 <category id="80176" rz_id="80176">М&apos;ясорубки</category>
-<category id="80180" rz_id="80180">Грилі, бутербродниці</category>
+<category id="80180" rz_id="80180">Блінниці, вафельниці</category>
 <category id="80186" rz_id="80186">Кліматична техніка</category>
 <category id="80203" rz_id="80203">Морозильні камери</category>
 <category id="80222" rz_id="80222">Сушильні машини</category>
@@ -78663,37 +78663,6 @@
 <param name="Розмір">20,8 x 30,5 x 25,2 см</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
-<offer id="HT22571" available="true">
-<stock_quantity>1</stock_quantity>
-<price>1701.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80180</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000007103_237232945.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000007103_237232943.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000007103_237232946.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000007103_237232947.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/9_000007103_RSM222-B-14.jpg</picture>
-<vendor>Rotex</vendor>
-<article>RSM222-B</article>
-<name>Бутербродница Rotex RSM222-B (RSM222-B)</name>
-<name_ua>Бутербродниця Rotex RSM222-B (RSM222-B)</name_ua>
-<description><![CDATA[<p>Теперь о компактном устройстве с разными функциями можно не только мечтать, ведь мультимейкер ROTEX RSM222-B вполне соответствует этим характеристикам! В приборе предусмотрено 4 комплекта съемных пластин с антипригарным покрытием, которые помогут вам приготовить не только нежнейшие вафли, бутерброды с хрустящей корочкой, но и блюда на гриле, а также испечь основу для любимых «орешков» со сгущенным молоком. Специальные индикаторы сообщат о включении вафельницы и ее готовности к работе. А для особой безопасности вафельница оборудована зажимом-блокировкой.</p>]]></description>
-<description_ua><![CDATA[<p>Тепер про компактний пристрій з різними функціями можна не тільки мріяти, адже мультимейкер ROTEX RSM222-B цілком відповідає цим характеристикам! У приладі передбачено 4 комплекти знімних пластин з антипригарним покриттям, які допоможуть вам приготувати не тільки найніжніші вафлі, бутерброди з хрусткою скоринкою, але і страви на грилі, а також спекти основу для улюблених «горішків» зі згущеним молоком. Спеціальні індикатори повідомлять про включення вафельниці і її готовності до роботи. А для особливої безпеки вафельниця обладнана затискач-блокуванням.</p>]]></description_ua>
-<param name="Тип">Бутербродниця</param>
-<param name="Колір">Чорний</param>
-<param name="Призначення">Побутове</param>
-<param name="Споживана потужність">800 Вт</param>
-<param name="Номінальна напруга">220-240 В</param>
-<param name="Пластини для приготування">Вафель, Гриля, Горішків, Сендвічів</param>
-<param name="Покриття пластин">Антипригарне</param>
-<param name="Тип пристрою">Мультимейкер</param>
-<param name="Регулятор температури">Ні</param>
-<param name="Кількість відділень">4</param>
-<param name="Матеріал корпусу">Пластик</param>
-<param name="Вага">2,1 кг</param>
-<param name="Розмір">9 х 22.5 х 23 см</param>
-<param name="Гарантія">24 місяці</param>
-</offer>
 <offer id="HT22582" available="true">
 <stock_quantity>4</stock_quantity>
 <price>312.00</price>
@@ -81351,7 +81320,7 @@
 <param name="Гарантія">14 днів</param>
 </offer>
 <offer id="HT29319" available="true">
-<stock_quantity>29</stock_quantity>
+<stock_quantity>28</stock_quantity>
 <price>1137.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80071</categoryId>
@@ -85572,7 +85541,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT31803" available="true">
-<stock_quantity>17</stock_quantity>
+<stock_quantity>16</stock_quantity>
 <price>437.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80160</categoryId>
@@ -86651,7 +86620,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT32092" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>464.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81227</categoryId>
@@ -87148,6 +87117,37 @@
 <param name="Вага">0,6 кг</param>
 <param name="Розмір">27 х 22.5 х 10 см</param>
 <param name="Гарантія">12 місяців</param>
+</offer>
+<offer id="HT32183" available="true">
+<stock_quantity>5</stock_quantity>
+<price>35688.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>80125</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/7_000013619_444966022.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/8_000013619_444966023.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/9_000013619_444966024.jpg</picture>
+<vendor>Samsung</vendor>
+<article>RB38C676EB1/UA</article>
+<name>Холодильник Samsung RB38C676EB1/UA (RB38C676EB1/UA)</name>
+<name_ua>Холодильник Samsung RB38C676EB1/UA (RB38C676EB1/UA)</name_ua>
+<description><![CDATA[<p>Разумно экономьте энергию Режим SmartThings AI Energy - до 10%Уменьшайте потребление электроэнергии до 10%* с помощью режима AI Energy**. Если ваш средний счет за электричество превышает установленную вами норму, этот режим поможет вам сэкономить***. Режим AI Energy оптимизирует скорость компрессора и цикл размораживания в зависимости от способа использования и окружающей среды. Больше пространства внутри Технология SpaceMax Храните больше продуктов в большом холодильнике объемом 385 литров* с глубиной 600 мм. Уникальная технология SpaceMax использует специальную высокоуретановую изоляцию, которая позволяет сделать стенки намного тоньше, не ухудшая при этом энергоэффективности. Таким образом, внутри становится больше пространства. SmartThings дома SmartThings Energy Управляйте потреблением энергии, чтобы сократить выбросы углекислого газа в атмосферу и сэкономить деньги. SmartThings Energy* дает советы по энергоэффективности. Он также отслеживает энергопотребление приборов** в режиме реального времени и сравнивает его с предыдущим месяцем. SmartThings Home Care Умное обслуживание.</p><ul><li>Легкий уход.</li><li>Организовывайте, готовьте и покупайте еду эффективнее.</li></ul><p>SmartThings Food* позволяет создавать список продуктов в вашем холодильнике и управлять сроками их годности, чтобы вы могли проверить, что у вас есть. Он также рекомендует персонализированные рецепты на основе ваших предпочтений. Равномерно охлаждает от угла до угла Всестороннее охлаждение Гарантирует, что вся ваша еда надлежащим образом охлаждена. Система всестороннего охлаждения равномерно охлаждает каждое отделение от угла до угла. Она постоянно проверяет температуру и обеспечивает циркуляцию холодного воздуха через оптимально расположенные вентиляционные отверстия. Долговечная свежесть продуктов без образования льда Система No Frost с автоматическим размораживанием Не тратьте время и энергию на размораживание холодильника. Технология No Frost улучшает циркуляцию воздуха для поддержания постоянной температуры, что предотвращает образование льда. Благодаря ей необходимая температура достигается намного быстрее, и система охлаждения работает с меньшей нагрузкой. Идеальное сохранение свежести мяса и рыбы Optimal Fresh +Optimal Fresh + - это отдельный отсек для хранения, который идеально подходит для хранения мяса и рыбы. Температура там ниже, чем в холодильнике, чтобы они оставались свежими и сохраняли свой вкус. Оптимальная влажность для длительной свежести Контроль влажности Humidity Fresh +Сохраните оригинальную текстуру продуктов, вкус и запах в течение более длительного периода. Ящик с контролем влажности включается простым поворотом ручки. Внутри создаются идеальные условия для хранения фруктов и овощей, поэтому они остаются свежими и сочными. Быстрое охлаждение и замораживание по необходимости Power Cool + Power Freeze Наслаждайтесь быстрым охлаждением. Одним нажатием кнопки Power Cool интенсивно вдувает холодный воздух в холодильник, чтобы быстро охладить ваши продукты или любимые напитки. Power Freeze обеспечивает быструю подачу холодного воздуха в морозильную камеру. Чистота, надежность и защита Легкая очистка Очистить заднюю стенку вашего холодильника намного проще. Защитный короб защищает кабели и легко очищается, так что можно не переживать за комплектующие холодильника. Открываются на 90° даже возле стены Удобное открывание дверей Разместите холодильник в удобном для вас месте, не обращая внимания на стены. Конструкция реверсивных дверей позволяет открывать их на 90°, не задевая ни одной стены*. Таким образом, вы можете разместить холодильник в самом удобном месте, а дверцы будут полностью открываться до уровня боковой стены.</p>]]></description>
+<description_ua><![CDATA[<p>Розумно заощаджуйте енергію Режим SmartThings AI Energy - до 10%Зменшуйте споживання електроенергії до 10%* за допомогою режиму AI Energy**. Якщо ваш середній рахунок за електрику перевищує встановлену вами норму, цей режим допоможе вам заощадити***. Режим AI Energy оптимізує швидкість компресора та цикл розморожування залежно від способу використання та навколишнього середовища. Більше простору всередині Технологія SpaceMax Зберігайте більше продуктів у великому холодильнику об'ємом 385 літрів* з глибиною 600 мм. Унікальна технологія SpaceMax використовує спеціальну високоуретанову ізоляцію, яка дає змогу зробити стінки набагато тоншими, не погіршуючи водночас енергоефективності. Таким чином, всередині стає більше простору. SmartThings вдома SmartThings Energy Керуйте споживанням енергії, щоб скоротити викиди вуглекислого газу в атмосферу і заощадити гроші. SmartThings Energy* дає поради щодо енергоефективності. Він також відстежує енергоспоживання приладів** у режимі реального часу та порівнює його з попереднім місяцем. SmartThings Home Care Розумне обслуговування.</p><ul><li>Легкий догляд.</li><li>Організовуйте, готуйте та купуйте їжу ефективніше.</li></ul><p>SmartThings Food* дає змогу створювати список продуктів у вашому холодильнику та керувати термінами їх придатності, щоб ви могли перевірити, що у вас є. Він також рекомендує персоналізовані рецепти на основі ваших уподобань. Рівномірно охолоджує від кута до кута Всебічне охолодження Гарантує, що вся ваша їжа належним чином охолоджена. Система всебічного охолодження рівномірно охолоджує кожне відділення від кута до кута. Вона постійно перевіряє температуру і забезпечує циркуляцію холодного повітря через оптимально розташовані вентиляційні отвори. Довговічна свіжість продуктів без утворення льоду Система No Frost з автоматичним розморожуванням Не витрачайте час та енергію на розморожування холодильника. Технологія No Frost покращує циркуляцію повітря для підтримання постійної температури, що запобігає утворенню льоду. Завдяки їй необхідна температура досягається набагато швидше, і система охолодження працює з меншим навантаженням. Ідеальне зберігання свіжості м'яса та риби Optimal Fresh +Optimal Fresh + - це окремий відсік для зберігання, який ідеально підходить для зберігання м'яса та риби. Температура там нижча, ніж у холодильнику, щоб вони залишалися свіжими та зберігали свій смак. Оптимальна вологість для тривалої свіжості Контроль вологості Humidity Fresh +Збережіть оригінальну текстуру продуктів, смак і запах протягом більш тривалого періоду. Ящик із контролем вологості вмикається простим поворотом ручки. Усередині створюються ідеальні умови для зберігання фруктів і овочів, тож вони залишаються свіжими та соковитими. Швидке охолодження та заморожування за потребою Power Cool + Power Freeze Насолоджуйтеся швидким охолодженням. Одним натисканням кнопки Power Cool інтенсивно вдуває холодне повітря в холодильник, щоб швидко охолодити ваші продукти або улюблені напої. Power Freeze забезпечує швидке подавання холодного повітря в морозильну камеру. Чистота, надійність і захист Легке очищення Очистити задню стінку вашого холодильника набагато простіше. Захисний короб захищає кабелі та легко очищається, тож можна не переживати за комплектуючі холодильника. Відкриваються на 90° навіть біля стіни Зручне відкриття дверей Розмістіть холодильник у зручному для вас місці, не звертаючи уваги на стіни. Конструкція реверсивних дверей дає змогу відчиняти їх на 90°, не зачіпаючи жодної стіни*. Таким чином, ви можете розмістити холодильник у найзручнішому місці, а дверцята повністю відкриватимуться до рівня бічної стіни.</p>]]></description_ua>
+<param name="Тип">Холодильник</param>
+<param name="Колір">Чорний</param>
+<param name="Споживана потужність">320 кВт/рік</param>
+<param name="Тип управління">Сенсорне</param>
+<param name="Ширина">59.5 см</param>
+<param name="Клас енергоспоживання">А+</param>
+<param name="Об&apos;єм морозильної камери">112 л</param>
+<param name="Система охолодження">NoFrost</param>
+<param name="Тип компресора">Інверторний</param>
+<param name="Об&apos;єм холодильної камери">273 л</param>
+<param name="Автономне збереження холоду">18 год</param>
+<param name="Загальний об&apos;єм">385 л</param>
+<param name="Вага">70 кг</param>
+<param name="Висота">203 cм</param>
+<param name="Глибина">65.8 см</param>
+<param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT32235" available="true">
 <stock_quantity>2</stock_quantity>
@@ -88338,7 +88338,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT32713" available="true">
-<stock_quantity>24</stock_quantity>
+<stock_quantity>23</stock_quantity>
 <price>9694.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80162</categoryId>
@@ -88471,35 +88471,6 @@
 <param name="Призначення">Побутове</param>
 <param name="Матеріал корпусу">Нержавіюча сталь, скло</param>
 <param name="Розмір">19 х 9.5 см</param>
-<param name="Гарантія">12 місяців</param>
-</offer>
-<offer id="HT32745" available="true">
-<stock_quantity>1</stock_quantity>
-<price>775.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>4627129</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000014183_img_0_22395_260_0_1_vnaX2j.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000014183_img_0_22395_260_0_1_k0E40j.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000014183_img_0_22395_260_0_1_O5VXYw.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000014183_img_0_22395_260_0_1_TescVG.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000014183_img_0_22395_260_0_1_33n9E2.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000014183_img_0_22395_260_0_1_2THOZk.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/7_000014183_img_0_22395_260_0_1_jPVrde.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/8_000014183_img_0_22395_260_0_1_BRIUh5.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/9_000014183_img_0_22395_260_0_1_Shh4Hb.jpg</picture>
-<vendor>Maxmark</vendor>
-<article>MK-SV5106</article>
-<name>Кофеварка гейзерная Maxmark MK-SV5106 для индукции (MK-SV5106)</name>
-<name_ua>Кавоварка гейзерна Maxmark MK-SV5106 для індукції (MK-SV5106)</name_ua>
-<description><![CDATA[<p>Гейзерная кофеварка MAXMARK MK-SV5106 (300 мл) — это стильная и практичная модель, позволяющая приготовить до 6 чашек ароматного кофе. Её корпус изготовлен из высококачественной нержавеющей стали, что не только придает кофеварке элегантный вид, но и обеспечивает высокую прочность и долговечность. Благодаря специальной конструкции, гейзерная кофеварка позволяет равномерно распределять тепло, что обеспечивает насыщенный вкус кофе и полное раскрытие аромата. Ручка кофеварки выполнена из бакелита — материала, который не нагревается, что обеспечивает комфортное и безопасное использование. Она удобна в удержании и обеспечивает дополнительный уровень защиты от ожогов. Кофеварка MAXMARK MK-SV5106 имеет объем 300 мл, что позволяет приготовить до 6 порций кофе одновременно, что делает ее идеальным выбором для небольшой семьи или компании. Это устройство подходит для использования на индукционных плитах, а также на газовых и электрических кухонных поверхностях. Гейзерная система приготовления кофе позволяет наслаждаться напитком, который имеет интенсивный вкус и кремовую пену, образующуюся благодаря особой конструкции кофеварки. Эта модель станет отличным дополнением любой кухни, сочетая функциональность, стильный дизайн и простоту в использовании.</p>]]></description>
-<description_ua><![CDATA[<p>Гейзерна кавоварка MAXMARK MK-SV5106 (300 мл) — це стильна та практична модель, що дозволяє приготувати до 6 чашок ароматної кави. Її корпус виготовлений з високоякісної нержавіючої сталі, що не тільки надає кавоварці елегантного вигляду, але й забезпечує високу міцність та довговічність. Завдяки спеціальній конструкції, гейзерна кавоварка дозволяє рівномірно розподіляти тепло, що забезпечує насичений смак кави та повне розкриття аромату. Ручка кавоварки виконана з бакеліту — матеріалу, який не нагрівається, що забезпечує комфортне і безпечне використання. Вона зручна для тримання та надає додатковий рівень захисту від опіків. Кавоварка MAXMARK MK-SV5106 має об'єм 300 мл, що дозволяє приготувати до 6 порцій кави одночасно, що робить її ідеальним вибором для невеликої родини або компанії. Цей пристрій підходить для використання на індукційних плитах, а також на газових та електричних кухонних поверхнях. Гейзерна система приготування кави дозволяє насолоджуватися напоєм, що має інтенсивний смак та кремову піну, яка утворюється завдяки особливій конструкції кавоварки. Ця модель стане чудовим доповненням будь-якої кухні, поєднуючи функціональність, стильний дизайн та простоту в користуванні.</p>]]></description_ua>
-<param name="Тип">Кавоварка гейзерна</param>
-<param name="Колір">Нержавіюча сталь</param>
-<param name="Об`єм">300 мл</param>
-<param name="Призначення">Побутове</param>
-<param name="Матеріал корпусу">Нержавіюча сталь</param>
-<param name="Вага">0,55 кг</param>
-<param name="Розмір">18 х 10 см</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT32747" available="true">
@@ -89321,7 +89292,7 @@
 <param name="Гарантія">6 місяців</param>
 </offer>
 <offer id="HT33169" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>695.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4626760</categoryId>
@@ -90282,7 +90253,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT33387" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>1125.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3495687</categoryId>
@@ -93256,7 +93227,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT34257" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>27938.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -95635,7 +95606,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT34996" available="true">
-<stock_quantity>13</stock_quantity>
+<stock_quantity>12</stock_quantity>
 <price>18213.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80125</categoryId>
@@ -107144,7 +107115,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT36254" available="true">
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <price>29625.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -109369,32 +109340,6 @@
 <param name="Потужність">1500 Вт</param>
 <param name="Гарантія">24 місяці</param>
 </offer>
-<offer id="HT36406" available="true">
-<stock_quantity>1</stock_quantity>
-<price>2839.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>80176</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000192001.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000192002.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000192003.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000192004.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000192005.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000192006.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/0000192007.jpg</picture>
-<vendor>Zelmer</vendor>
-<article>ZFS1016</article>
-<name>Ломтерезка Zelmer ZFS1016 (ZFS1016)</name>
-<name_ua>Скиборізка Zelmer ZFS1016 (ZFS1016)</name_ua>
-<description><![CDATA[<ul><li>Ломтерезка Zelmer ZFS1016 Jola Представляем вашему вниманию надёжную и функциональную ломтерезку Zelmer ZFS1016 Jola - идеальный помощник для нарезки продуктов!</li><li>Основные преимущества Zelmer ZFS1016 Jola: Тип: Полуавтоматический слайсер - надёжный и удобный в использовании.</li><li>Подача продукта: Ручная горизонтальная - обеспечивает точность и контроль во время нарезки.</li><li>Номинальная мощность: 150 Вт - эффективная и экономичная энергия.</li><li>Диапазон толщины нарезки: 1-15 мм — возможность нарезать продукты нужной толщины.</li><li>Размер лезвия: 170 мм - позволяет быстро и равномерно нарезать различные продукты.</li><li>Материал ножа: Нержавеющая сталь - обеспечивает долговечность и надёжность использования.</li><li>Особенности: Блокировка лезвия - для безопасной эксплуатации.</li><li>Съёмное лезвие - для удобства при чистке и обслуживании.</li><li>Плавная регулировка толщины нарезки - для точного контроля над процессом.</li><li>Защита от случайного запуска - для безопасности пользователя.</li><li>Нескользящие ножки - для стабильности во время работы.</li><li>Место для хранения кабеля - обеспечивает организованность на вашей кухне.</li><li>С овощерезкой Zelmer ZFS1016 Jola вы сможете быстро и легко нарезать различные продукты с точностью и безопасностью!</li><li>Основные параметры Zelmer ZFS1016 Jola: Тип Полуавтоматический слайсер Подача продукта Ручная горизонтальная Номинальная мощность 150 Вт Диапазон толщины нарезки 1-15 мм Размер лезвия 170 мм Материал ножа нержавеющая сталь Особенности: Блокировка лезвия Съёмное лезвие Плавная регулировка толщины нарезки Защита от случайного запуска Нескользящие ножки Место для хранения кабеля Габариты (Вх Шх Г) 21.6 х 10.6 х 36.0 см Страна регистрации бренда Польша Страна-производитель товара Китай Гарантия 24 месяца официальной гарантии от производителя</li></ul>]]></description>
-<description_ua><![CDATA[<ul><li>Скиборізка Zelmer ZFS1016 Jola Представляємо вашій увазі надійну та функціональну скиборізку Zelmer ZFS1016 Jola - ідеальний помічник для нарізки продуктів!</li><li>Основні переваги Zelmer ZFS1016 Jola: Тип: Напівавтоматичний слайсер - надійний та зручний в користуванні.</li><li>Подача продукту: Ручна горизонтальна - забезпечує точність та контроль під час нарізки.</li><li>Номінальна потужність: 150 Вт - ефективна та економічна енергія.</li><li>Діапазон товщини нарізки: 1-15 мм - можливість нарізати продукти з потрібною товщиною.</li><li>Розмір леза: 170 мм - дозволяє швидко та рівномірно нарізати різні продукти.</li><li>Матеріал ножа: Нержавіюча сталь - забезпечує довговічність та надійність використання.</li><li>Особливості: Блокування леза - для безпечної експлуатації.</li><li>Знімне лезо - для зручності при чищенні та обслуговуванні.</li><li>Плавне регулювання товщини нарізки - для точного контролю над процесом.</li><li>Захист від випадкового запуску - для безпеки користувача.</li><li>Нековзаючі ніжки - для стабільності під час роботи.</li><li>Місце для зберігання кабелю - забезпечує організованість на вашій кухні.</li><li>З скиборізкою Zelmer ZFS1016 Jola ви зможете швидко та легко нарізати різні продукти з точністю та безпекою!</li><li>Основні параметри Zelmer ZFS1016 Jola: Тип Напівавтоматичний слайсер Подача продукту Ручна горизонтальна Номінальна потужність 150 Вт Діапазон товщини нарізки 1-15 мм Розмір леза 170 мм Матеріал ножа нержавіюча сталь Особливості: Блокування леза Знімне лезо Плавне регулювання товщини нарізки Захист від випадкового запуску Нековзаючі ніжки Місце для зберігання кабелю Габарити (Вх Шх Г) 21.6 х 10.6 х 36.0 см Країна реєстрації бренду Польща Країна-виробник товару Китай Гарантія 24 місяці офіційної гарантії від виробника</li></ul>]]></description_ua>
-<param name="Тип">Скиборізка</param>
-<param name="Колір">Білий</param>
-<param name="Керування">Механічне</param>
-<param name="Матеріал корпусу">Пластик + метал</param>
-<param name="Товщина нарізки">0-15 мм</param>
-<param name="Потужність">150 Вт</param>
-<param name="Гарантія">12 місяців</param>
-</offer>
 <offer id="HT36407" available="true">
 <stock_quantity>21</stock_quantity>
 <price>570.00</price>
@@ -109801,7 +109746,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT36427" available="true">
-<stock_quantity>8</stock_quantity>
+<stock_quantity>7</stock_quantity>
 <price>17244.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80124</categoryId>
@@ -111238,7 +111183,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT36512" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>5559.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80162</categoryId>
@@ -111653,7 +111598,7 @@
 <param name="Гарантія">36 місяців</param>
 </offer>
 <offer id="HT36542" available="true">
-<stock_quantity>5</stock_quantity>
+<stock_quantity>4</stock_quantity>
 <price>589.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4626836</categoryId>
@@ -112739,7 +112684,7 @@
 <param name="EAN">5055037403374</param>
 </offer>
 <offer id="DB00004949" available="true">
-<stock_quantity>72</stock_quantity>
+<stock_quantity>70</stock_quantity>
 <price>506.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3439219</categoryId>
@@ -115399,7 +115344,7 @@
 <param name="EAN">690100041203</param>
 </offer>
 <offer id="DB00006438" available="true">
-<stock_quantity>21</stock_quantity>
+<stock_quantity>20</stock_quantity>
 <price>968.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -115496,7 +115441,7 @@
 <param name="EAN">690100044808</param>
 </offer>
 <offer id="DB00006444" available="true">
-<stock_quantity>80</stock_quantity>
+<stock_quantity>78</stock_quantity>
 <price>1320.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -115965,7 +115910,7 @@
 <param name="EAN">7898574024422</param>
 </offer>
 <offer id="DB00007150" available="true">
-<stock_quantity>96</stock_quantity>
+<stock_quantity>95</stock_quantity>
 <price>855.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -116251,7 +116196,7 @@
 <param name="Вид тварин">Собаки/Коти</param>
 </offer>
 <offer id="DB00007171" available="true">
-<stock_quantity>59</stock_quantity>
+<stock_quantity>58</stock_quantity>
 <price>1394.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -116383,7 +116328,7 @@
 <param name="EAN">7898574024378</param>
 </offer>
 <offer id="DB00007180" available="true">
-<stock_quantity>54</stock_quantity>
+<stock_quantity>53</stock_quantity>
 <price>5040.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -116569,7 +116514,7 @@
 <param name="EAN">7898574027140</param>
 </offer>
 <offer id="DB00007191" available="true">
-<stock_quantity>65</stock_quantity>
+<stock_quantity>64</stock_quantity>
 <price>1509.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -117170,7 +117115,7 @@
 <param name="EAN">7898945056809</param>
 </offer>
 <offer id="DB00007241" available="true">
-<stock_quantity>19</stock_quantity>
+<stock_quantity>18</stock_quantity>
 <price>845.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -117416,7 +117361,7 @@
 <param name="EAN">8031398253954</param>
 </offer>
 <offer id="DB00007283" available="true">
-<stock_quantity>63</stock_quantity>
+<stock_quantity>62</stock_quantity>
 <price>341.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -117467,7 +117412,7 @@
 <param name="EAN">8031398123233</param>
 </offer>
 <offer id="DB00007288" available="true">
-<stock_quantity>86</stock_quantity>
+<stock_quantity>85</stock_quantity>
 <price>453.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -117710,7 +117655,7 @@
 <param name="EAN">8031398252759</param>
 </offer>
 <offer id="DB00007308" available="true">
-<stock_quantity>90</stock_quantity>
+<stock_quantity>87</stock_quantity>
 <price>358.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -117790,7 +117735,7 @@
 <param name="EAN">8031398253695</param>
 </offer>
 <offer id="DB00007319" available="true">
-<stock_quantity>16</stock_quantity>
+<stock_quantity>15</stock_quantity>
 <price>573.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4632096</categoryId>
@@ -117936,7 +117881,7 @@
 <param name="EAN">8031398125244</param>
 </offer>
 <offer id="DB00007338" available="true">
-<stock_quantity>99</stock_quantity>
+<stock_quantity>98</stock_quantity>
 <price>618.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -118128,7 +118073,7 @@
 <param name="EAN">8031398123455</param>
 </offer>
 <offer id="DB00007362" available="true">
-<stock_quantity>55</stock_quantity>
+<stock_quantity>53</stock_quantity>
 <price>549.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>196466</categoryId>
@@ -118144,7 +118089,7 @@
 <param name="EAN">8031398253893</param>
 </offer>
 <offer id="DB00007364" available="true">
-<stock_quantity>7</stock_quantity>
+<stock_quantity>6</stock_quantity>
 <price>545.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4626409</categoryId>
@@ -118160,7 +118105,7 @@
 <param name="EAN">8031398125558</param>
 </offer>
 <offer id="DB00007365" available="true">
-<stock_quantity>21</stock_quantity>
+<stock_quantity>20</stock_quantity>
 <price>554.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4626409</categoryId>
@@ -118176,7 +118121,7 @@
 <param name="EAN">8031398125503</param>
 </offer>
 <offer id="DB00007366" available="true">
-<stock_quantity>41</stock_quantity>
+<stock_quantity>39</stock_quantity>
 <price>561.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4626409</categoryId>
@@ -118422,7 +118367,7 @@
 <param name="EAN">4820266800925</param>
 </offer>
 <offer id="DB00007613" available="true">
-<stock_quantity>72</stock_quantity>
+<stock_quantity>71</stock_quantity>
 <price>267.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675022</categoryId>
@@ -121538,7 +121483,7 @@
 <param name="EAN">7898574025375</param>
 </offer>
 <offer id="DB00009529" available="true">
-<stock_quantity>11</stock_quantity>
+<stock_quantity>10</stock_quantity>
 <price>500.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -121554,7 +121499,7 @@
 <param name="EAN">8031398149912</param>
 </offer>
 <offer id="DB00009865" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>415.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -121718,7 +121663,7 @@
 <param name="EAN">5942357000270</param>
 </offer>
 <offer id="DB00010108" available="true">
-<stock_quantity>10</stock_quantity>
+<stock_quantity>9</stock_quantity>
 <price>424.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
@@ -121734,7 +121679,7 @@
 <param name="Фасовка">200 мл</param>
 </offer>
 <offer id="DB00010112" available="true">
-<stock_quantity>23</stock_quantity>
+<stock_quantity>20</stock_quantity>
 <price>435.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3504864</categoryId>
