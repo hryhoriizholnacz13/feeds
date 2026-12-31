@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-31 16:06">
+<yml_catalog date="2026-12-31 18:50">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -42353,30 +42353,6 @@
 <param name="Серія">LIFE</param>
 <param name="EAN">9345719073343</param>
 </offer>
-<offer id="TX31118" available="false">
-<stock_quantity>0</stock_quantity>
-<price>341.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>3439219</categoryId>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX31118-1.jpg</picture>
-<vendor>FuzzYard</vendor>
-<article>31118</article>
-<name>Мягкая игрушка для котов FuzzYard Котик Серый (31118)</name>
-<name_ua>М&apos;яка іграшка для котів FuzzYard Котик Сірий (31118)</name_ua>
-<description><![CDATA[<p>Ищете игрушку, которая очарует вашего кота? Тогда вам нужна FuzzYard Life Cotton Cat!</p><p><strong>Преимущества FuzzYard Life Cotton Cat:</strong></p><p>Стильный дизайн: игрушка имеет элегантный и современный дизайн, который станет отличным дополнением к любому интерьеру.</p><p>Изготовлен из хлопка: мягкий и приятный на ощупь хлопчатобумажный материал делает эту игрушку безопасной и удобной для вашего кота.</p><p>Наполнена кошачьей мятой: внутри игрушки спрятана кошачья мята премиум-класса, которая непременно заинтересует вашего кота и подарит ему часы восторга.</p><p>Складчатая текстура: текстура делает игрушку еще более привлекательной для кота, стимулируя его к игре.</p><p>Идеальный размер: небольшой размер игрушки делает ее удобной для игр даже для котят.</p><p><strong>Размеры:</strong></p><p>12 см x 4 см.</p>]]></description>
-<description_ua><![CDATA[<p>Шукаєте іграшку, яка зачарує вашого кота? Тоді вам точно потрібна FuzzYard Life Cotton Cat!</p><p><strong>Переваги FuzzYard Life Cotton Cat:</strong></p><p>Стильний дизайн: іграшка має елегантний та сучасний дизайн, який стане чудовим доповненням до будь-якого інтер'єру.</p><p>Виготовлена з бавовни: м'який та приємний на дотик бавовняний матеріал робить цю іграшку безпечною та зручною для вашого кота.</p><p>Наповнена котячою м'ятою: всередині іграшки захована котяча м'ята преміум-класу, яка неодмінно зацікавить вашого кота та подарує йому години захоплення.</p><p>Складчаста текстура: текстура робить іграшку ще більш привабливою для вашого кота, стимулюючи його до гри.</p><p>Ідеальний розмір: невеликий розмір іграшки робить її зручною для ігор навіть для кошенят.</p><p><strong>Розміри:</strong></p><p>12 см x 4 см.</p>]]></description_ua>
-<param name="Тип">М&apos;яка іграшка для котів</param>
-<param name="Колір">Сірий</param>
-<param name="Розмір">12 см х 4.1 см</param>
-<param name="Вік">Взрослые</param>
-<param name="Тварина">Кішка</param>
-<param name="Кількість в упаковці, шт">1</param>
-<param name="Особливості">С кошачьей мятой</param>
-<param name="Матеріал">Бавовна</param>
-<param name="Вид">М&apos;які іграшки</param>
-<param name="Серія">LIFE</param>
-<param name="EAN">9345719073305</param>
-</offer>
 <offer id="TX31119" available="false">
 <stock_quantity>0</stock_quantity>
 <price>341.00</price>
@@ -77335,7 +77311,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT13882" available="true">
-<stock_quantity>76</stock_quantity>
+<stock_quantity>75</stock_quantity>
 <price>596.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81229</categoryId>
