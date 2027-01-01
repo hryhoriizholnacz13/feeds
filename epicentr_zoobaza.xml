@@ -126296,9 +126296,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823118703115]]></param>
 </offer>
-<offer id="ZB3807" available="false">
+<offer id="ZB3807" available="true">
 <price>1758.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="493">Сумки, клітки та переноски для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3807-1.jpg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/8/1208x800l80mc0/20006316593668.jpeg</picture>
@@ -126332,9 +126332,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823118703030]]></param>
 </offer>
-<offer id="ZB3808" available="false">
+<offer id="ZB3808" available="true">
 <price>1626.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="493">Сумки, клітки та переноски для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3808-1.jpg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/9/1208x800l80mc0/32265936873718.jpeg</picture>
