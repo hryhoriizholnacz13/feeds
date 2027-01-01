@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2027-01-01 18:51">
+<yml_catalog date="2027-01-01 20:06">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -9857,8 +9857,8 @@
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB4029-1.jpg</picture>
 <vendor>ZooBaza</vendor>
 <article>305761</article>
-<name>Жилет ZooBaza Орнамент размер 1 (29х46 см) розовый (305761)</name>
-<name_ua>Жилет ZooBaza Орнамент розмір 1 (29х46 см) рожевий (305761)</name_ua>
+<name>Жилет ZooBaza Орнамент размер 1 (№1, 29х46 см) розовый (305761)</name>
+<name_ua>Жилет ZooBaza Орнамент розмір 1 (№1, 29х46 см) рожевий (305761)</name_ua>
 <description><![CDATA[<ul><li>Многие собаки не терпят, когда лапы в рукавах,</li><li>и в комбинезоне отказываются идти.</li></ul><p>Жилет снимает этот вопрос: он накрывает корпус, а лапы оставляет как есть. Размер берите по длине спины — от холки до основания хвоста — и обхвату груди за передними лапами.</p><p><strong>Преимущества</strong></p><ul><li>Без химического запаха — ткань без пропитки, животное не отказывается надевать.</li><li>Можно стирать — не садится и держит форму.</li><li>Продуманные застёжки — надевать одному человеку.</li><li>Аккуратные швы — не натирают под лапами, где кожа самая тонкая.</li></ul>]]></description>
 <description_ua><![CDATA[<ul><li>Багато собак не терплять, коли лапи в рукавах,</li><li>і в комбінезоні відмовляються йти.</li></ul><p>Жилет знімає це питання: він накриває корпус, а лапи лишає як є. Розмір беріть за довжиною спини — від холки до основи хвоста — і обхватом грудей за передніми лапами.</p><p><strong>Переваги</strong></p><ul><li>Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати.</li><li>Можна прати — не сідає й тримає форму.</li><li>Продумані застібки — вдягати одній людині.</li><li>Акуратні шви — не тре під лапами, де шкіра найтонша.</li></ul>]]></description_ua>
 <param name="Вага, кг">0.3</param>
@@ -9940,8 +9940,8 @@
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB4033-1.jpg</picture>
 <vendor>ZooBaza</vendor>
 <article>305757</article>
-<name>Жилет ZooBaza Орнамент размер 1 (29х46 см) васильковый (305757)</name>
-<name_ua>Жилет ZooBaza Орнамент розмір 1 (29х46 см) волошковий (305757)</name_ua>
+<name>Жилет ZooBaza Орнамент размер 1 (№1, 29х46 см) васильковый (305757)</name>
+<name_ua>Жилет ZooBaza Орнамент розмір 1 (№1, 29х46 см) волошковий (305757)</name_ua>
 <description><![CDATA[<ul><li>Многие собаки не терпят, когда лапы в рукавах,</li><li>и в комбинезоне отказываются идти.</li></ul><p>Жилет снимает этот вопрос: он накрывает корпус, а лапы оставляет как есть. Размер берите по длине спины — от холки до основания хвоста — и обхвату груди за передними лапами.</p><p><strong>Преимущества</strong></p><ul><li>Без химического запаха — ткань без пропитки, животное не отказывается надевать.</li><li>Можно стирать — не садится и держит форму.</li><li>Продуманные застёжки — надевать одному человеку.</li><li>Аккуратные швы — не натирают под лапами, где кожа самая тонкая.</li></ul>]]></description>
 <description_ua><![CDATA[<ul><li>Багато собак не терплять, коли лапи в рукавах,</li><li>і в комбінезоні відмовляються йти.</li></ul><p>Жилет знімає це питання: він накриває корпус, а лапи лишає як є. Розмір беріть за довжиною спини — від холки до основи хвоста — і обхватом грудей за передніми лапами.</p><p><strong>Переваги</strong></p><ul><li>Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати.</li><li>Можна прати — не сідає й тримає форму.</li><li>Продумані застібки — вдягати одній людині.</li><li>Акуратні шви — не тре під лапами, де шкіра найтонша.</li></ul>]]></description_ua>
 <param name="Вага, кг">0.3</param>
@@ -17324,7 +17324,6 @@
 <param name="Обхват грудної клітки">34 см</param>
 <param name="Колір">Червоний</param>
 <param name="Розмір">XS</param>
-<param name="EAN">4820177256095</param>
 </offer>
 <offer id="ZB4680" available="false">
 <stock_quantity>0</stock_quantity>
@@ -18427,7 +18426,7 @@
 </offer>
 <offer id="ZB4776" available="true">
 <stock_quantity>2</stock_quantity>
-<price>3546.00</price>
+<price>3799.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675999</categoryId>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/zoobaza/940ba9a55da9912f.jpg</picture>
@@ -19512,7 +19511,7 @@
 </offer>
 <offer id="ZB4851" available="true">
 <stock_quantity>2</stock_quantity>
-<price>2007.00</price>
+<price>2150.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675999</categoryId>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/zoobaza/c8844c38d130259b.jpg</picture>
@@ -19529,7 +19528,7 @@
 </offer>
 <offer id="ZB4852" available="true">
 <stock_quantity>2</stock_quantity>
-<price>2565.00</price>
+<price>2748.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675999</categoryId>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/zoobaza/c8844c38d130259b.jpg</picture>
