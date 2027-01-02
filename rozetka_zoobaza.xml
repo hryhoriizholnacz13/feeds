@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2027-01-01 20:06">
+<yml_catalog date="2027-01-02 06:51">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -5845,9 +5845,9 @@
 <param name="Матеріал">Інший</param>
 <param name="EAN">4823118705782</param>
 </offer>
-<offer id="ZB3784" available="false">
-<stock_quantity>0</stock_quantity>
-<price>3335.00</price>
+<offer id="ZB3784" available="true">
+<stock_quantity>2</stock_quantity>
+<price>3996.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675996</categoryId>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3784-1.jpg</picture>
@@ -5870,9 +5870,9 @@
 <param name="Матеріал">Оксфорд</param>
 <param name="EAN">4823118706086</param>
 </offer>
-<offer id="ZB3785" available="false">
-<stock_quantity>0</stock_quantity>
-<price>2799.00</price>
+<offer id="ZB3785" available="true">
+<stock_quantity>2</stock_quantity>
+<price>3339.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675996</categoryId>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3785-1.jpg</picture>
@@ -5895,9 +5895,9 @@
 <param name="Матеріал">Оксфорд</param>
 <param name="EAN">4823118705706</param>
 </offer>
-<offer id="ZB3786" available="false">
-<stock_quantity>0</stock_quantity>
-<price>2475.00</price>
+<offer id="ZB3786" available="true">
+<stock_quantity>2</stock_quantity>
+<price>2916.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675996</categoryId>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3786-1.jpg</picture>
@@ -5920,19 +5920,19 @@
 <param name="Матеріал">Оксфорд</param>
 <param name="EAN">4823118706093</param>
 </offer>
-<offer id="ZB3787" available="false">
-<stock_quantity>0</stock_quantity>
-<price>2421.00</price>
+<offer id="ZB3787" available="true">
+<stock_quantity>2</stock_quantity>
+<price>2831.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675996</categoryId>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3787-1.jpg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/38/1208x800l80mc0/43088906833392.png</picture>
+<picture>https://www.zoobaza.com.ua/content/images/38/700x700l80mc0/36299118680478.jpeg</picture>
+<picture>https://www.zoobaza.com.ua/content/images/38/700x700l80mc0/85483453121167.jpeg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/38/1208x776l80mc0/73768681963778.png</picture>
 <picture>https://www.zoobaza.com.ua/content/images/38/700x700l80mc0/70155753419302.jpeg</picture>
-<picture>https://www.zoobaza.com.ua/content/images/38/700x700l80mc0/36299118680478.jpeg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/38/700x700l80mc0/53312826215166.jpeg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/38/700x700l80mc0/54363864612700.jpeg</picture>
-<picture>https://www.zoobaza.com.ua/content/images/38/700x700l80mc0/85483453121167.jpeg</picture>
 <vendor>ZooBaza</vendor>
 <article>304262</article>
 <name>Рюкзак-переноска ZooBaza Лоренс 25х35х40 см зеленый (304262)</name>
@@ -5944,19 +5944,19 @@
 <param name="Колір">Зелений</param>
 <param name="EAN">4823118706116</param>
 </offer>
-<offer id="ZB3788" available="false">
-<stock_quantity>0</stock_quantity>
-<price>2079.00</price>
+<offer id="ZB3788" available="true">
+<stock_quantity>2</stock_quantity>
+<price>2412.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675996</categoryId>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3788-1.jpg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/39/1208x800l80mc0/63816829020144.png</picture>
-<picture>https://www.zoobaza.com.ua/content/images/39/1208x776l80mc0/77848668802473.png</picture>
 <picture>https://www.zoobaza.com.ua/content/images/39/1208x800l80mc0/99206625715290.jpeg</picture>
-<picture>https://www.zoobaza.com.ua/content/images/39/700x700l80mc0/95017348411505.jpeg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/39/700x700l80mc0/80515144627572.jpeg</picture>
-<picture>https://www.zoobaza.com.ua/content/images/39/700x700l80mc0/97670964709123.jpeg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/39/700x700l80mc0/52630837381953.jpeg</picture>
+<picture>https://www.zoobaza.com.ua/content/images/39/1208x776l80mc0/77848668802473.png</picture>
+<picture>https://www.zoobaza.com.ua/content/images/39/700x700l80mc0/95017348411505.jpeg</picture>
+<picture>https://www.zoobaza.com.ua/content/images/39/700x700l80mc0/97670964709123.jpeg</picture>
 <vendor>ZooBaza</vendor>
 <article>304263</article>
 <name>Рюкзак-переноска ZooBaza Лоренс 20х30х33 см зеленый (304263)</name>
@@ -5968,19 +5968,19 @@
 <param name="Колір">Зелений</param>
 <param name="EAN">4823118706109</param>
 </offer>
-<offer id="ZB3789" available="false">
-<stock_quantity>0</stock_quantity>
-<price>1935.00</price>
+<offer id="ZB3789" available="true">
+<stock_quantity>2</stock_quantity>
+<price>2241.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675996</categoryId>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3789-1.jpg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/40/1208x800l80mc0/98858314314144.png</picture>
-<picture>https://www.zoobaza.com.ua/content/images/40/1208x776l80mc0/52079368611351.png</picture>
 <picture>https://www.zoobaza.com.ua/content/images/40/1208x800l80mc0/73125396917173.jpeg</picture>
-<picture>https://www.zoobaza.com.ua/content/images/40/700x700l80mc0/83156903469075.jpeg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/40/700x700l80mc0/53184167247407.jpeg</picture>
-<picture>https://www.zoobaza.com.ua/content/images/40/700x700l80mc0/53149782851680.jpeg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/40/700x700l80mc0/40102059138565.jpeg</picture>
+<picture>https://www.zoobaza.com.ua/content/images/40/1208x776l80mc0/52079368611351.png</picture>
+<picture>https://www.zoobaza.com.ua/content/images/40/700x700l80mc0/83156903469075.jpeg</picture>
+<picture>https://www.zoobaza.com.ua/content/images/40/700x700l80mc0/53149782851680.jpeg</picture>
 <vendor>ZooBaza</vendor>
 <article>304264</article>
 <name>Рюкзак-переноска ZooBaza Лоренс 16х26х30 см зеленый (304264)</name>
@@ -5998,12 +5998,12 @@
 <currencyId>UAH</currencyId>
 <categoryId>4675996</categoryId>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3790-1.jpg</picture>
-<picture>https://www.zoobaza.com.ua/content/images/41/1208x776l80mc0/65838767129633.png</picture>
-<picture>https://www.zoobaza.com.ua/content/images/41/1208x800l80mc0/23352640687581.jpeg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/41/1208x800l80mc0/83395149436483.jpeg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/41/1208x800l80mc0/95842900635526.jpeg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/41/1208x800l80mc0/12644502235016.jpeg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/41/1208x800l80mc0/69624205465056.jpeg</picture>
+<picture>https://www.zoobaza.com.ua/content/images/41/1208x776l80mc0/65838767129633.png</picture>
+<picture>https://www.zoobaza.com.ua/content/images/41/1208x800l80mc0/23352640687581.jpeg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/41/1208x800l80mc0/39758497767822.jpeg</picture>
 <vendor>ZooBaza</vendor>
 <article>304265</article>
@@ -6022,10 +6022,10 @@
 <currencyId>UAH</currencyId>
 <categoryId>4675996</categoryId>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3791-1.jpg</picture>
-<picture>https://www.zoobaza.com.ua/content/images/42/1208x800l80mc0/73839568601780.jpeg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/42/1208x800l80mc0/53517235307266.jpeg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/42/1208x800l80mc0/42954021000898.jpeg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/42/1208x800l80mc0/21919824247373.jpeg</picture>
+<picture>https://www.zoobaza.com.ua/content/images/42/1208x800l80mc0/73839568601780.jpeg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/42/1208x800l80mc0/27278882589494.jpeg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/42/700x700l80mc0/41793555130618.jpeg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/42/700x700l80mc0/39687412049651.jpeg</picture>
@@ -6046,12 +6046,12 @@
 <currencyId>UAH</currencyId>
 <categoryId>4675996</categoryId>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3792-1.jpg</picture>
-<picture>https://www.zoobaza.com.ua/content/images/43/1208x800l80mc0/78188831380061.jpeg</picture>
-<picture>https://www.zoobaza.com.ua/content/images/43/1208x800l80mc0/32084757384930.jpeg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/43/1208x800l80mc0/11184285878709.jpeg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/43/1208x800l80mc0/19933657449400.jpeg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/43/1208x800l80mc0/30977273116738.jpeg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/43/1208x800l80mc0/30848618600230.jpeg</picture>
+<picture>https://www.zoobaza.com.ua/content/images/43/1208x800l80mc0/78188831380061.jpeg</picture>
+<picture>https://www.zoobaza.com.ua/content/images/43/1208x800l80mc0/32084757384930.jpeg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/43/1208x800l80mc0/30952382951353.jpeg</picture>
 <vendor>ZooBaza</vendor>
 <article>304267</article>
@@ -6064,16 +6064,16 @@
 <param name="Колір">Сірий</param>
 <param name="EAN">4823118706123</param>
 </offer>
-<offer id="ZB3793" available="false">
-<stock_quantity>0</stock_quantity>
-<price>2421.00</price>
+<offer id="ZB3793" available="true">
+<stock_quantity>2</stock_quantity>
+<price>2831.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675996</categoryId>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3793-1.jpg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/44/1208x800l80mc0/52226242042340.jpeg</picture>
+<picture>https://www.zoobaza.com.ua/content/images/44/1208x800l80mc0/51811678259345.jpeg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3793-1.jpg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/44/1208x800l80mc0/11646757267539.jpeg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/44/1208x800l80mc0/29382448099933.jpeg</picture>
-<picture>https://www.zoobaza.com.ua/content/images/44/1208x800l80mc0/51811678259345.jpeg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/44/700x700l80mc0/65319630089390.jpeg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/44/700x700l80mc0/11424195713132.jpeg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/44/700x700l80mc0/46281100116445.jpeg</picture>
@@ -6088,16 +6088,16 @@
 <param name="Колір">Чорний</param>
 <param name="EAN">4823118706116</param>
 </offer>
-<offer id="ZB3794" available="false">
-<stock_quantity>0</stock_quantity>
-<price>2079.00</price>
+<offer id="ZB3794" available="true">
+<stock_quantity>2</stock_quantity>
+<price>2412.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675996</categoryId>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3794-1.jpg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/45/1208x800l80mc0/21219277693739.jpeg</picture>
+<picture>https://www.zoobaza.com.ua/content/images/45/1208x800l80mc0/16496336963129.jpeg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3794-1.jpg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/45/1208x800l80mc0/98808861611502.jpeg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/45/1208x800l80mc0/83534403295254.jpeg</picture>
-<picture>https://www.zoobaza.com.ua/content/images/45/1208x800l80mc0/16496336963129.jpeg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/45/700x700l80mc0/91286566671499.jpeg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/45/700x700l80mc0/79414150563995.jpeg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/45/700x700l80mc0/55727436725422.jpeg</picture>
@@ -6112,15 +6112,15 @@
 <param name="Колір">Чорний</param>
 <param name="EAN">4823118706109</param>
 </offer>
-<offer id="ZB3795" available="false">
-<stock_quantity>0</stock_quantity>
-<price>1935.00</price>
+<offer id="ZB3795" available="true">
+<stock_quantity>2</stock_quantity>
+<price>2241.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675996</categoryId>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3795-1.jpg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/46/1208x800l80mc0/17077519807883.jpeg</picture>
-<picture>https://www.zoobaza.com.ua/content/images/46/1208x800l80mc0/23973142032405.jpeg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/46/1208x800l80mc0/37633510145510.jpeg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3795-1.jpg</picture>
+<picture>https://www.zoobaza.com.ua/content/images/46/1208x800l80mc0/23973142032405.jpeg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/46/1208x800l80mc0/23665629671158.jpeg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/46/700x700l80mc0/98770482204605.jpeg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/46/700x700l80mc0/38627018643436.jpeg</picture>
@@ -6136,9 +6136,9 @@
 <param name="Колір">Чорний</param>
 <param name="EAN">4823118706123</param>
 </offer>
-<offer id="ZB3796" available="false">
-<stock_quantity>0</stock_quantity>
-<price>3051.00</price>
+<offer id="ZB3796" available="true">
+<stock_quantity>2</stock_quantity>
+<price>3618.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675996</categoryId>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3796-1.jpg</picture>
@@ -6157,9 +6157,9 @@
 <param name="Колір">Різнокольоровий</param>
 <param name="EAN">4823118703139</param>
 </offer>
-<offer id="ZB3797" available="false">
-<stock_quantity>0</stock_quantity>
-<price>2813.00</price>
+<offer id="ZB3797" available="true">
+<stock_quantity>2</stock_quantity>
+<price>3312.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675996</categoryId>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3797-1.jpg</picture>
@@ -6178,9 +6178,9 @@
 <param name="Колір">Різнокольоровий</param>
 <param name="EAN">4823118703122</param>
 </offer>
-<offer id="ZB3798" available="false">
-<stock_quantity>0</stock_quantity>
-<price>2561.00</price>
+<offer id="ZB3798" available="true">
+<stock_quantity>2</stock_quantity>
+<price>2993.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675996</categoryId>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3798-1.jpg</picture>
@@ -6390,6 +6390,60 @@
 <param name="Колір">Сірий</param>
 <param name="Матеріал">Оксфорд</param>
 <param name="EAN">4823118703047</param>
+</offer>
+<offer id="ZB3807" available="true">
+<stock_quantity>2</stock_quantity>
+<price>1917.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>4675996</categoryId>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3807-1.jpg</picture>
+<picture>https://www.zoobaza.com.ua/content/images/8/1208x800l80mc0/20006316593668.jpeg</picture>
+<picture>https://www.zoobaza.com.ua/content/images/8/1208x800l80mc0/11860741092186.jpeg</picture>
+<picture>https://www.zoobaza.com.ua/content/images/8/1208x800l80mc0/74264213425453.jpeg</picture>
+<picture>https://www.zoobaza.com.ua/content/images/8/1208x800l80mc0/99449833228229.jpeg</picture>
+<picture>https://www.zoobaza.com.ua/content/images/8/1208x800l80mc0/36467778876349.jpeg</picture>
+<picture>https://www.zoobaza.com.ua/content/images/8/1208x800l80mc0/67553168215404.jpeg</picture>
+<picture>https://www.zoobaza.com.ua/content/images/8/1208x800l80mc0/37423980798407.jpeg</picture>
+<vendor>ZooBaza</vendor>
+<article>304361</article>
+<name>Сумка-переноска ZooBaza Брюс 23х40х34 см синий (304361)</name>
+<name_ua>Сумка-переноска ZooBaza Брюс 23х40х34 см синій (304361)</name_ua>
+<description><![CDATA[<p>Сумка-переноска Брюс — изделие в стиле большой сумки с двумя длинными текстильными ручками, которые удобно закинуть на плечо.</p><ul><li>Ткань с меланжевой фактурой, по низу проходит светлая окантовка, а спереди есть накладной карман.</li><li>Ткань — плащевка оксфорд, вшитый поводок и съемная подушка.</li><li>Сетчатое окно сбоку обеспечивает вентиляцию, а молния открывает верх сумки.</li><li>Надежные молнии, несколько застежек и плотное дно.</li></ul><p>Выбирайте по длине животного и весу, который вам удобно нести: оно должно сидеть или лежать в сумке свободно.</p>]]></description>
+<description_ua><![CDATA[<p>Сумка-переноска Брюс — виріб у стилі великої сумки з двома довгими текстильними ручками, які зручно закинути на плече.</p><ul><li>Тканина з меланжевою фактурою, по низу проходить світла окантовка, а спереду є накладна кишеня.</li><li>Тканина — плащівка оксфорд, вшитий повідок і знімна подушка.</li><li>Сітчасте вікно збоку забезпечує вентиляцію, а блискавка відкриває верх сумки.</li><li>Надійні блискавки, кілька застібок і щільне дно.</li></ul><p>Обирайте за довжиною тварини і вагою, яку вам зручно нести: вона має сидіти або лежати в сумці вільно.</p>]]></description_ua>
+<param name="Розмір">23х40х34 см</param>
+<param name="Ширина, см">23</param>
+<param name="Тип">Сумка-переноска</param>
+<param name="Особливості">З відділенням для аксесуарів</param>
+<param name="Колір">Синій</param>
+<param name="Матеріал">Оксфорд</param>
+<param name="EAN">4823118703030</param>
+</offer>
+<offer id="ZB3808" available="true">
+<stock_quantity>2</stock_quantity>
+<price>1773.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>4675996</categoryId>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3808-1.jpg</picture>
+<picture>https://www.zoobaza.com.ua/content/images/9/1208x800l80mc0/32265936873718.jpeg</picture>
+<picture>https://www.zoobaza.com.ua/content/images/9/1208x800l80mc0/98284560990225.jpeg</picture>
+<picture>https://www.zoobaza.com.ua/content/images/9/1208x800l80mc0/45683422359636.jpeg</picture>
+<picture>https://www.zoobaza.com.ua/content/images/9/1208x800l80mc0/96266365677812.jpeg</picture>
+<picture>https://www.zoobaza.com.ua/content/images/9/1208x800l80mc0/89150956058771.jpeg</picture>
+<picture>https://www.zoobaza.com.ua/content/images/9/1208x800l80mc0/67560581629003.jpeg</picture>
+<picture>https://www.zoobaza.com.ua/content/images/9/1208x800l80mc0/53222237076909.jpeg</picture>
+<vendor>ZooBaza</vendor>
+<article>304362</article>
+<name>Сумка-переноска ZooBaza Брюс 23х35х31 см синий (304362)</name>
+<name_ua>Сумка-переноска ZooBaza Брюс 23х35х31 см синій (304362)</name_ua>
+<description><![CDATA[<p>Сумка-переноска Брюс — изделие в стиле большой сумки с двумя длинными текстильными ручками, которые удобно закинуть на плечо.</p><ul><li>Ткань с меланжевой фактурой, по низу проходит светлая окантовка, а спереди есть накладной карман.</li><li>Ткань — плащевка оксфорд, вшитый поводок и съемная подушка.</li><li>Сетчатое окно сбоку обеспечивает вентиляцию, а молния открывает верх сумки.</li><li>Надежные молнии, несколько застежек и плотное дно.</li></ul><p>Выбирайте по длине животного и весу, который вам удобно нести: оно должно сидеть или лежать в сумке свободно.</p>]]></description>
+<description_ua><![CDATA[<p>Сумка-переноска Брюс — виріб у стилі великої сумки з двома довгими текстильними ручками, які зручно закинути на плече.</p><ul><li>Тканина з меланжевою фактурою, по низу проходить світла окантовка, а спереду є накладна кишеня.</li><li>Тканина — плащівка оксфорд, вшитий повідок і знімна подушка.</li><li>Сітчасте вікно збоку забезпечує вентиляцію, а блискавка відкриває верх сумки.</li><li>Надійні блискавки, кілька застібок і щільне дно.</li></ul><p>Обирайте за довжиною тварини і вагою, яку вам зручно нести: вона має сидіти або лежати в сумці вільно.</p>]]></description_ua>
+<param name="Розмір">23х35х31 см</param>
+<param name="Ширина, см">23</param>
+<param name="Тип">Сумка-переноска</param>
+<param name="Особливості">З відділенням для аксесуарів</param>
+<param name="Колір">Синій</param>
+<param name="Матеріал">Оксфорд</param>
+<param name="EAN">4823118703023</param>
 </offer>
 <offer id="ZB3811" available="true">
 <stock_quantity>2</stock_quantity>
@@ -7374,118 +7428,6 @@
 <param name="Колір">Бірюзовий</param>
 <param name="EAN">4823118703429</param>
 </offer>
-<offer id="ZB3869" available="false">
-<stock_quantity>0</stock_quantity>
-<price>1161.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>3935762</categoryId>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3869-1.jpg</picture>
-<vendor>ZooBaza</vendor>
-<article>305554</article>
-<name>Комбинезон ZooBaza размер 2 (№2, 35х54 см) фуксия (305554)</name>
-<name_ua>Комбінезон ZooBaza розмір 2 (№2, 35х54 см) фуксія (305554)</name_ua>
-<description><![CDATA[<p>Комбинезон закрывает спину, живот и лапы — это самый тёплый вариант из всей одежды для животных. Нужен там, где жилет уже не спасает: мороз, мокрый снег, долгая прогулка с короткошёрстной собакой. Размер берите по длине спины — от холки до основания хвоста.</p><p><strong>Преимущества</strong></p><ul><li>Без химического запаха — ткань без пропитки, животное не отказывается надевать.</li><li>Можно стирать — не садится и держит форму.</li><li>Продуманные застёжки — надевать одному человеку.</li></ul>]]></description>
-<description_ua><![CDATA[<p>Комбінезон закриває спину, живіт і лапи — це найтепліший варіант з усього одягу для тварин. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка з короткошерстою собакою. Розмір беріть за довжиною спини — від холки до основи хвоста.</p><p><strong>Переваги</strong></p><ul><li>Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати.</li><li>Можна прати — не сідає й тримає форму.</li><li>Продумані застібки — вдягати одній людині.</li></ul>]]></description_ua>
-<param name="Вага, кг">0.3</param>
-<param name="Тип">Комбінезони</param>
-<param name="Тварина">Собака</param>
-<param name="Розмір">2</param>
-<param name="Довжина спини">35 см</param>
-<param name="Обхват грудної клітки">54 см</param>
-<param name="Сезон">Зима</param>
-<param name="Колір">Фуксія</param>
-<param name="EAN">4823118703238</param>
-</offer>
-<offer id="ZB3871" available="false">
-<stock_quantity>0</stock_quantity>
-<price>1094.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>3935762</categoryId>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3871-1.jpg</picture>
-<vendor>ZooBaza</vendor>
-<article>305556</article>
-<name>Комбинезон ZooBaza размер 1 (№1, 29х46 см) фуксия (305556)</name>
-<name_ua>Комбінезон ZooBaza розмір 1 (№1, 29х46 см) фуксія (305556)</name_ua>
-<description><![CDATA[<p>Комбинезон закрывает спину, живот и лапы — это самый тёплый вариант из всей одежды для животных. Нужен там, где жилет уже не спасает: мороз, мокрый снег, долгая прогулка с короткошёрстной собакой. Размер берите по длине спины — от холки до основания хвоста.</p><p><strong>Преимущества</strong></p><ul><li>Без химического запаха — ткань без пропитки, животное не отказывается надевать.</li><li>Можно стирать — не садится и держит форму.</li><li>Продуманные застёжки — надевать одному человеку.</li></ul>]]></description>
-<description_ua><![CDATA[<p>Комбінезон закриває спину, живіт і лапи — це найтепліший варіант з усього одягу для тварин. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка з короткошерстою собакою. Розмір беріть за довжиною спини — від холки до основи хвоста.</p><p><strong>Переваги</strong></p><ul><li>Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати.</li><li>Можна прати — не сідає й тримає форму.</li><li>Продумані застібки — вдягати одній людині.</li></ul>]]></description_ua>
-<param name="Вага, кг">0.3</param>
-<param name="Тип">Комбінезони</param>
-<param name="Тварина">Собака</param>
-<param name="Розмір">1</param>
-<param name="Довжина спини">29 см</param>
-<param name="Обхват грудної клітки">46 см</param>
-<param name="Сезон">Зима</param>
-<param name="Колір">Фуксія</param>
-<param name="EAN">4823118703221</param>
-</offer>
-<offer id="ZB3872" available="false">
-<stock_quantity>0</stock_quantity>
-<price>1094.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>3935762</categoryId>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3872-1.jpg</picture>
-<vendor>ZooBaza</vendor>
-<article>305557</article>
-<name>Комбинезон ZooBaza размер S (№1 йорк, 28х40 см) фуксия (305557)</name>
-<name_ua>Комбінезон ZooBaza розмір S (№1 йорк, 28х40 см) фуксія (305557)</name_ua>
-<description><![CDATA[<p>Комбинезон закрывает спину, живот и лапы — это самый тёплый вариант из всей одежды для животных. Нужен там, где жилет уже не спасает: мороз, мокрый снег, долгая прогулка с короткошёрстной собакой. Размер берите по длине спины — от холки до основания хвоста.</p><p><strong>Преимущества</strong></p><ul><li>Без химического запаха — ткань без пропитки, животное не отказывается надевать.</li><li>Можно стирать — не садится и держит форму.</li><li>Продуманные застёжки — надевать одному человеку.</li></ul>]]></description>
-<description_ua><![CDATA[<p>Комбінезон закриває спину, живіт і лапи — це найтепліший варіант з усього одягу для тварин. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка з короткошерстою собакою. Розмір беріть за довжиною спини — від холки до основи хвоста.</p><p><strong>Переваги</strong></p><ul><li>Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати.</li><li>Можна прати — не сідає й тримає форму.</li><li>Продумані застібки — вдягати одній людині.</li></ul>]]></description_ua>
-<param name="Вага, кг">0.3</param>
-<param name="Тип">Комбінезони</param>
-<param name="Тварина">Собака</param>
-<param name="Розмір">S</param>
-<param name="Довжина спини">28 см</param>
-<param name="Обхват грудної клітки">40 см</param>
-<param name="Розмір тварини">Маленькі</param>
-<param name="Сезон">Зима</param>
-<param name="Колір">Фуксія</param>
-<param name="EAN">4823118703191</param>
-</offer>
-<offer id="ZB3873" available="false">
-<stock_quantity>0</stock_quantity>
-<price>1026.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>3935762</categoryId>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3873-1.jpg</picture>
-<vendor>ZooBaza</vendor>
-<article>305558</article>
-<name>Комбинезон ZooBaza размер 0 (№0, 25х40 см) фуксия (305558)</name>
-<name_ua>Комбінезон ZooBaza розмір 0 (№0, 25х40 см) фуксія (305558)</name_ua>
-<description><![CDATA[<p>Комбинезон закрывает спину, живот и лапы — это самый тёплый вариант из всей одежды для животных. Нужен там, где жилет уже не спасает: мороз, мокрый снег, долгая прогулка с короткошёрстной собакой. Размер берите по длине спины — от холки до основания хвоста.</p><p><strong>Преимущества</strong></p><ul><li>Без химического запаха — ткань без пропитки, животное не отказывается надевать.</li><li>Можно стирать — не садится и держит форму.</li><li>Продуманные застёжки — надевать одному человеку.</li></ul>]]></description>
-<description_ua><![CDATA[<p>Комбінезон закриває спину, живіт і лапи — це найтепліший варіант з усього одягу для тварин. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка з короткошерстою собакою. Розмір беріть за довжиною спини — від холки до основи хвоста.</p><p><strong>Переваги</strong></p><ul><li>Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати.</li><li>Можна прати — не сідає й тримає форму.</li><li>Продумані застібки — вдягати одній людині.</li></ul>]]></description_ua>
-<param name="Вага, кг">0.3</param>
-<param name="Тип">Комбінезони</param>
-<param name="Тварина">Собака</param>
-<param name="Розмір">0</param>
-<param name="Довжина спини">25 см</param>
-<param name="Обхват грудної клітки">40 см</param>
-<param name="Сезон">Зима</param>
-<param name="Колір">Фуксія</param>
-<param name="EAN">4823118703214</param>
-</offer>
-<offer id="ZB3874" available="false">
-<stock_quantity>0</stock_quantity>
-<price>864.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>3935762</categoryId>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3874-1.jpg</picture>
-<vendor>ZooBaza</vendor>
-<article>305559</article>
-<name>Комбинезон ZooBaza размер XS (той терьер, 25х34 см) фуксия (305559)</name>
-<name_ua>Комбінезон ZooBaza розмір XS (той терьер, 25х34 см) фуксія (305559)</name_ua>
-<description><![CDATA[<p>Комбинезон закрывает спину, живот и лапы — это самый тёплый вариант из всей одежды для животных. Нужен там, где жилет уже не спасает: мороз, мокрый снег, долгая прогулка с короткошёрстной собакой. Размер берите по длине спины — от холки до основания хвоста.</p><p><strong>Преимущества</strong></p><ul><li>Без химического запаха — ткань без пропитки, животное не отказывается надевать.</li><li>Можно стирать — не садится и держит форму.</li><li>Продуманные застёжки — надевать одному человеку.</li></ul>]]></description>
-<description_ua><![CDATA[<p>Комбінезон закриває спину, живіт і лапи — це найтепліший варіант з усього одягу для тварин. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка з короткошерстою собакою. Розмір беріть за довжиною спини — від холки до основи хвоста.</p><p><strong>Переваги</strong></p><ul><li>Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати.</li><li>Можна прати — не сідає й тримає форму.</li><li>Продумані застібки — вдягати одній людині.</li></ul>]]></description_ua>
-<param name="Вага, кг">0.3</param>
-<param name="Тип">Комбінезони</param>
-<param name="Тварина">Собака</param>
-<param name="Розмір">XS</param>
-<param name="Довжина спини">25 см</param>
-<param name="Обхват грудної клітки">34 см</param>
-<param name="Розмір тварини">Маленькі</param>
-<param name="Сезон">Зима</param>
-<param name="Колір">Фуксія</param>
-<param name="EAN">4823118703429</param>
-</offer>
 <offer id="ZB3876" available="true">
 <stock_quantity>2</stock_quantity>
 <price>1445.00</price>
@@ -7951,28 +7893,6 @@
 <param name="Розмір">21 см</param>
 <param name="EAN">4823118706031</param>
 </offer>
-<offer id="ZB3899" available="false">
-<stock_quantity>0</stock_quantity>
-<price>702.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>3935762</categoryId>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3899-1.jpg</picture>
-<vendor>ZooBaza</vendor>
-<article>305512</article>
-<name>Ветровка ZooBaza Симба размер 0 (№0, 25х40 см) красный (305512)</name>
-<name_ua>Вітровка ZooBaza Сімба розмір 0 (№0, 25х40 см) червоний (305512)</name_ua>
-<description><![CDATA[<p>Для межсезонья ветровка часто полезнее тёплой одежды: в куртке собака перегревается, а без ничего — мёрзнет на ветру. Размер берите по длине спины — от холки до основания хвоста — и обхвату груди за передними лапами.</p><p><strong>Преимущества</strong></p><ul><li>Без химического запаха — ткань без пропитки, животное не отказывается надевать.</li><li>Можно стирать — не садится и держит форму.</li><li>Продуманные застёжки — надевать одному человеку.</li><li>Аккуратные швы — не натирают под лапами, где кожа самая тонкая.</li></ul>]]></description>
-<description_ua><![CDATA[<p>Для міжсезоння вітровка часто корисніша за теплий одяг: у куртці собака перегрівається, а без нічого — мерзне на вітрі. Розмір беріть за довжиною спини — від холки до основи хвоста — і обхватом грудей за передніми лапами.</p><p><strong>Переваги</strong></p><ul><li>Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати.</li><li>Можна прати — не сідає й тримає форму.</li><li>Продумані застібки — вдягати одній людині.</li><li>Акуратні шви — не тре під лапами, де шкіра найтонша.</li></ul>]]></description_ua>
-<param name="Вага, кг">0.3</param>
-<param name="Тип">Вітровки</param>
-<param name="Тварина">Собака</param>
-<param name="Колір">Червоний</param>
-<param name="Розмір">0</param>
-<param name="Довжина спини">25 см</param>
-<param name="Обхват грудної клітки">40 см</param>
-<param name="Сезон">Демісезон</param>
-<param name="EAN">4823118706048</param>
-</offer>
 <offer id="ZB3900" available="true">
 <stock_quantity>2</stock_quantity>
 <price>1017.00</price>
@@ -8104,28 +8024,6 @@
 <param name="Сезон">Демісезон</param>
 <param name="Розмір">1</param>
 <param name="EAN">4823118706000</param>
-</offer>
-<offer id="ZB3906" available="false">
-<stock_quantity>0</stock_quantity>
-<price>702.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>3935762</categoryId>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3906-1.jpg</picture>
-<vendor>ZooBaza</vendor>
-<article>305519</article>
-<name>Ветровка ZooBaza Симба размер 0 (№0, 25х40 см) серый (305519)</name>
-<name_ua>Вітровка ZooBaza Сімба розмір 0 (№0, 25х40 см) сірий (305519)</name_ua>
-<description><![CDATA[<p>Для межсезонья ветровка часто полезнее тёплой одежды: в куртке собака перегревается, а без ничего — мёрзнет на ветру. Размер берите по длине спины — от холки до основания хвоста — и обхвату груди за передними лапами.</p><p><strong>Преимущества</strong></p><ul><li>Без химического запаха — ткань без пропитки, животное не отказывается надевать.</li><li>Можно стирать — не садится и держит форму.</li><li>Продуманные застёжки — надевать одному человеку.</li><li>Аккуратные швы — не натирают под лапами, где кожа самая тонкая.</li></ul>]]></description>
-<description_ua><![CDATA[<p>Для міжсезоння вітровка часто корисніша за теплий одяг: у куртці собака перегрівається, а без нічого — мерзне на вітрі. Розмір беріть за довжиною спини — від холки до основи хвоста — і обхватом грудей за передніми лапами.</p><p><strong>Переваги</strong></p><ul><li>Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати.</li><li>Можна прати — не сідає й тримає форму.</li><li>Продумані застібки — вдягати одній людині.</li><li>Акуратні шви — не тре під лапами, де шкіра найтонша.</li></ul>]]></description_ua>
-<param name="Вага, кг">0.3</param>
-<param name="Тип">Вітровки</param>
-<param name="Тварина">Собака</param>
-<param name="Колір">Сірий</param>
-<param name="Розмір">0</param>
-<param name="Довжина спини">25 см</param>
-<param name="Обхват грудної клітки">40 см</param>
-<param name="Сезон">Демісезон</param>
-<param name="EAN">4823118705997</param>
 </offer>
 <offer id="ZB3907" available="true">
 <stock_quantity>2</stock_quantity>
@@ -15088,54 +14986,6 @@
 <param name="Сезон">Зима</param>
 <param name="Розмір">38 см</param>
 </offer>
-<offer id="ZB4465" available="true">
-<stock_quantity>2</stock_quantity>
-<price>1728.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>4675996</categoryId>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB4465-1.jpg</picture>
-<vendor>ZooBaza</vendor>
-<name>Сумка ZooBaza Клеточка 22х32х27 см малиновый</name>
-<name_ua>Сумка ZooBaza Клітинка 22х32х27 см малиновий</name_ua>
-<description><![CDATA[<p><strong>Сумка-переноска Клеточка</strong></p><p>Мягкая переноска с двумя ручками-лямками, которые можно взять в руку или перекинуть через плечо. Сверху есть сетчатое окно на молнии, поэтому животное видит, что вокруг, и ему хватает воздуха.</p><ul><li>Снаружи есть карман на молнии для мелочей.</li><li>Внешняя ткань — водоотталкивающая плащевка в клетку, соединенная с однотонной.</li></ul><p>Внутри поролон, который держит форму. Молнии надежные, застежек несколько, дно плотное.</p><ul><li>Бежевый с бежевым есть только в размере 27х47х35 см.</li><li>Выбирайте по длине животного и по весу, который вам удобно нести.</li></ul><p>Оно должно помещаться лежа и иметь возможность сменить позу.</p>]]></description>
-<description_ua><![CDATA[<p><strong>Сумка-переноска Клітинка</strong></p><p>М'яка переноска з двома ручками-лямками, які можна взяти в руку або перекинути через плече. Зверху є сітчасте вікно на блискавці, тож тварина бачить, що навколо, і їй вистачає повітря.</p><ul><li>Ззовні є кишеня на блискавці для дрібниць.</li><li>Зовнішня тканина — водовідштовхувальна плащівка в клітинку, поєднана з однотонною.</li></ul><p>Усередині поролон, який тримає форму. Блискавки надійні, застібок кілька, дно щільне.</p><ul><li>Бежевий з бежевим є лише в розмірі 27х47х35 см.</li><li>Обирайте за довжиною тварини і за вагою, яку вам зручно нести.</li></ul><p>Вона має вміститися лежачи і мати змогу змінити позу.</p>]]></description_ua>
-<param name="Розмір">22х32х27 см</param>
-<param name="Тип">Сумка-переноска</param>
-<param name="Особливості">З відділенням для аксесуарів</param>
-<param name="EAN">4823118701906</param>
-</offer>
-<offer id="ZB4466" available="true">
-<stock_quantity>2</stock_quantity>
-<price>1881.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>4675996</categoryId>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB4466-1.jpg</picture>
-<vendor>ZooBaza</vendor>
-<name>Сумка ZooBaza Клеточка 22х42х31 см малиновый</name>
-<name_ua>Сумка ZooBaza Клітинка 22х42х31 см малиновий</name_ua>
-<description><![CDATA[<p><strong>Сумка-переноска Клеточка</strong></p><p>Мягкая переноска с двумя ручками-лямками, которые можно взять в руку или перекинуть через плечо. Сверху есть сетчатое окно на молнии, поэтому животное видит, что вокруг, и ему хватает воздуха.</p><ul><li>Снаружи есть карман на молнии для мелочей.</li><li>Внешняя ткань — водоотталкивающая плащевка в клетку, соединенная с однотонной.</li></ul><p>Внутри поролон, который держит форму. Молнии надежные, застежек несколько, дно плотное.</p><ul><li>Бежевый с бежевым есть только в размере 27х47х35 см.</li><li>Выбирайте по длине животного и по весу, который вам удобно нести.</li></ul><p>Оно должно помещаться лежа и иметь возможность сменить позу.</p>]]></description>
-<description_ua><![CDATA[<p><strong>Сумка-переноска Клітинка</strong></p><p>М'яка переноска з двома ручками-лямками, які можна взяти в руку або перекинути через плече. Зверху є сітчасте вікно на блискавці, тож тварина бачить, що навколо, і їй вистачає повітря.</p><ul><li>Ззовні є кишеня на блискавці для дрібниць.</li><li>Зовнішня тканина — водовідштовхувальна плащівка в клітинку, поєднана з однотонною.</li></ul><p>Усередині поролон, який тримає форму. Блискавки надійні, застібок кілька, дно щільне.</p><ul><li>Бежевий з бежевим є лише в розмірі 27х47х35 см.</li><li>Обирайте за довжиною тварини і за вагою, яку вам зручно нести.</li></ul><p>Вона має вміститися лежачи і мати змогу змінити позу.</p>]]></description_ua>
-<param name="Розмір">22х42х31 см</param>
-<param name="Тип">Сумка-переноска</param>
-<param name="Особливості">З відділенням для аксесуарів</param>
-<param name="EAN">4823118701913</param>
-</offer>
-<offer id="ZB4467" available="true">
-<stock_quantity>2</stock_quantity>
-<price>2115.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>4675996</categoryId>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB4467-1.jpg</picture>
-<vendor>ZooBaza</vendor>
-<name>Сумка ZooBaza Клеточка 27х47х35 см малиновый</name>
-<name_ua>Сумка ZooBaza Клітинка 27х47х35 см малиновий</name_ua>
-<description><![CDATA[<p><strong>Сумка-переноска Клеточка</strong></p><p>Мягкая переноска с двумя ручками-лямками, которые можно взять в руку или перекинуть через плечо. Сверху есть сетчатое окно на молнии, поэтому животное видит, что вокруг, и ему хватает воздуха.</p><ul><li>Снаружи есть карман на молнии для мелочей.</li><li>Внешняя ткань — водоотталкивающая плащевка в клетку, соединенная с однотонной.</li></ul><p>Внутри поролон, который держит форму. Молнии надежные, застежек несколько, дно плотное.</p><ul><li>Бежевый с бежевым есть только в размере 27х47х35 см.</li><li>Выбирайте по длине животного и по весу, который вам удобно нести.</li></ul><p>Оно должно помещаться лежа и иметь возможность сменить позу.</p>]]></description>
-<description_ua><![CDATA[<p><strong>Сумка-переноска Клітинка</strong></p><p>М'яка переноска з двома ручками-лямками, які можна взяти в руку або перекинути через плече. Зверху є сітчасте вікно на блискавці, тож тварина бачить, що навколо, і їй вистачає повітря.</p><ul><li>Ззовні є кишеня на блискавці для дрібниць.</li><li>Зовнішня тканина — водовідштовхувальна плащівка в клітинку, поєднана з однотонною.</li></ul><p>Усередині поролон, який тримає форму. Блискавки надійні, застібок кілька, дно щільне.</p><ul><li>Бежевий з бежевим є лише в розмірі 27х47х35 см.</li><li>Обирайте за довжиною тварини і за вагою, яку вам зручно нести.</li></ul><p>Вона має вміститися лежачи і мати змогу змінити позу.</p>]]></description_ua>
-<param name="Розмір">27х47х35 см</param>
-<param name="Тип">Сумка-переноска</param>
-<param name="Особливості">З відділенням для аксесуарів</param>
-<param name="EAN">4823118701920</param>
-</offer>
 <offer id="ZB4468" available="true">
 <stock_quantity>2</stock_quantity>
 <price>1728.00</price>
@@ -15290,93 +15140,6 @@
 <param name="Особливості">З відділенням для аксесуарів</param>
 <param name="Колір">Фіолетовий</param>
 <param name="EAN">4823118702019</param>
-</offer>
-<offer id="ZB4479" available="false">
-<stock_quantity>0</stock_quantity>
-<price>1476.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>3935762</categoryId>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/zoobaza/41a6ec5562fb6277.jpg</picture>
-<vendor>ZooBaza</vendor>
-<name>Костюм ZooBaza Актив размер S (№1 йорк, 28х40 см)</name>
-<name_ua>Костюм ZooBaza Актив розмір S (№1 йорк, 28х40 см)</name_ua>
-<description><![CDATA[<p>Костюм — полный комплект для холодной погоды: закрывает корпус и лапы, держит тепло на долгой прогулке. Размер берите по длине спины — от холки до основания хвоста.</p><p><strong>Преимущества</strong></p><ul><li>Без химического запаха — ткань без пропитки, животное не отказывается надевать.</li><li>Можно стирать — не садится и держит форму.</li><li>Продуманные застёжки — надевать одному человеку.</li></ul>]]></description>
-<description_ua><![CDATA[<p>Костюм — повний комплект для холодної погоди: закриває корпус і лапи, тримає тепло на довгій прогулянці. Розмір беріть за довжиною спини — від холки до основи хвоста.</p><p><strong>Переваги</strong></p><ul><li>Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати.</li><li>Можна прати — не сідає й тримає форму.</li><li>Продумані застібки — вдягати одній людині.</li></ul>]]></description_ua>
-<param name="Тип">Костюми</param>
-<param name="Тварина">Собака</param>
-<param name="Розмір">S</param>
-<param name="Довжина спини">28 см</param>
-<param name="Обхват грудної клітки">40 см</param>
-<param name="Розмір тварини">Маленькі</param>
-<param name="Колір">Чорний</param>
-</offer>
-<offer id="ZB4481" available="false">
-<stock_quantity>0</stock_quantity>
-<price>1386.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>3935762</categoryId>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/zoobaza/41a6ec5562fb6277.jpg</picture>
-<vendor>ZooBaza</vendor>
-<name>Костюм ZooBaza Актив размер 0 (№0, 25х40 см)</name>
-<name_ua>Костюм ZooBaza Актив розмір 0 (№0, 25х40 см)</name_ua>
-<description><![CDATA[<p>Костюм — полный комплект для холодной погоды: закрывает корпус и лапы, держит тепло на долгой прогулке. Размер берите по длине спины — от холки до основания хвоста.</p><p><strong>Преимущества</strong></p><ul><li>Без химического запаха — ткань без пропитки, животное не отказывается надевать.</li><li>Можно стирать — не садится и держит форму.</li><li>Продуманные застёжки — надевать одному человеку.</li></ul>]]></description>
-<description_ua><![CDATA[<p>Костюм — повний комплект для холодної погоди: закриває корпус і лапи, тримає тепло на довгій прогулянці. Розмір беріть за довжиною спини — від холки до основи хвоста.</p><p><strong>Переваги</strong></p><ul><li>Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати.</li><li>Можна прати — не сідає й тримає форму.</li><li>Продумані застібки — вдягати одній людині.</li></ul>]]></description_ua>
-<param name="Тип">Костюми</param>
-<param name="Розмір">0</param>
-<param name="Довжина спини">25 см</param>
-<param name="Обхват грудної клітки">40 см</param>
-<param name="Колір">Чорний</param>
-</offer>
-<offer id="ZB4482" available="false">
-<stock_quantity>0</stock_quantity>
-<price>1476.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>3935762</categoryId>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/zoobaza/41a6ec5562fb6277.jpg</picture>
-<vendor>ZooBaza</vendor>
-<name>Костюм ZooBaza Актив размер 1 (№1, 29х46 см)</name>
-<name_ua>Костюм ZooBaza Актив розмір 1 (№1, 29х46 см)</name_ua>
-<description><![CDATA[<p>Костюм — полный комплект для холодной погоды: закрывает корпус и лапы, держит тепло на долгой прогулке. Размер берите по длине спины — от холки до основания хвоста.</p><p><strong>Преимущества</strong></p><ul><li>Без химического запаха — ткань без пропитки, животное не отказывается надевать.</li><li>Можно стирать — не садится и держит форму.</li><li>Продуманные застёжки — надевать одному человеку.</li></ul>]]></description>
-<description_ua><![CDATA[<p>Костюм — повний комплект для холодної погоди: закриває корпус і лапи, тримає тепло на довгій прогулянці. Розмір беріть за довжиною спини — від холки до основи хвоста.</p><p><strong>Переваги</strong></p><ul><li>Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати.</li><li>Можна прати — не сідає й тримає форму.</li><li>Продумані застібки — вдягати одній людині.</li></ul>]]></description_ua>
-<param name="Тип">Костюми</param>
-<param name="Розмір">1</param>
-<param name="Довжина спини">29 см</param>
-<param name="Обхват грудної клітки">46 см</param>
-<param name="Колір">Чорний</param>
-</offer>
-<offer id="ZB4483" available="false">
-<stock_quantity>0</stock_quantity>
-<price>1616.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>3935762</categoryId>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/zoobaza/41a6ec5562fb6277.jpg</picture>
-<vendor>ZooBaza</vendor>
-<name>Костюм ZooBaza Актив размер 2 (№2, 35х54 см)</name>
-<name_ua>Костюм ZooBaza Актив розмір 2 (№2, 35х54 см)</name_ua>
-<description><![CDATA[<p>Костюм — полный комплект для холодной погоды: закрывает корпус и лапы, держит тепло на долгой прогулке. Размер берите по длине спины — от холки до основания хвоста.</p><p><strong>Преимущества</strong></p><ul><li>Без химического запаха — ткань без пропитки, животное не отказывается надевать.</li><li>Можно стирать — не садится и держит форму.</li><li>Продуманные застёжки — надевать одному человеку.</li></ul>]]></description>
-<description_ua><![CDATA[<p>Костюм — повний комплект для холодної погоди: закриває корпус і лапи, тримає тепло на довгій прогулянці. Розмір беріть за довжиною спини — від холки до основи хвоста.</p><p><strong>Переваги</strong></p><ul><li>Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати.</li><li>Можна прати — не сідає й тримає форму.</li><li>Продумані застібки — вдягати одній людині.</li></ul>]]></description_ua>
-<param name="Тип">Костюми</param>
-<param name="Розмір">2</param>
-<param name="Довжина спини">35 см</param>
-<param name="Обхват грудної клітки">54 см</param>
-<param name="Колір">Чорний</param>
-</offer>
-<offer id="ZB4484" available="false">
-<stock_quantity>0</stock_quantity>
-<price>1773.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>3935762</categoryId>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/zoobaza/41a6ec5562fb6277.jpg</picture>
-<vendor>ZooBaza</vendor>
-<name>Костюм ZooBaza Актив размер 3 (№3, 43х64 см)</name>
-<name_ua>Костюм ZooBaza Актив розмір 3 (№3, 43х64 см)</name_ua>
-<description><![CDATA[<p>Костюм — полный комплект для холодной погоды: закрывает корпус и лапы, держит тепло на долгой прогулке. Размер берите по длине спины — от холки до основания хвоста.</p><p><strong>Преимущества</strong></p><ul><li>Без химического запаха — ткань без пропитки, животное не отказывается надевать.</li><li>Можно стирать — не садится и держит форму.</li><li>Продуманные застёжки — надевать одному человеку.</li></ul>]]></description>
-<description_ua><![CDATA[<p>Костюм — повний комплект для холодної погоди: закриває корпус і лапи, тримає тепло на довгій прогулянці. Розмір беріть за довжиною спини — від холки до основи хвоста.</p><p><strong>Переваги</strong></p><ul><li>Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати.</li><li>Можна прати — не сідає й тримає форму.</li><li>Продумані застібки — вдягати одній людині.</li></ul>]]></description_ua>
-<param name="Тип">Костюми</param>
-<param name="Розмір">3</param>
-<param name="Довжина спини">43 см</param>
-<param name="Обхват грудної клітки">64 см</param>
-<param name="Колір">Чорний</param>
 </offer>
 <offer id="ZB4518" available="true">
 <stock_quantity>2</stock_quantity>
@@ -15702,132 +15465,6 @@
 <param name="Сезон">Зима</param>
 <param name="Розмір">2.5</param>
 <param name="EAN">4823094309103</param>
-</offer>
-<offer id="ZB4544" available="false">
-<stock_quantity>0</stock_quantity>
-<price>702.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>3935762</categoryId>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/zoobaza/3a19069012df42b5.jpg</picture>
-<vendor>ZooBaza</vendor>
-<name>Ботиночки ZooBaza Флис размер 0 (№0, 3,5х5х9 см)</name>
-<name_ua>Черевички ZooBaza Фліс розмір 0 (№0, 3,5х5х9 см)</name_ua>
-<description><![CDATA[<p>Этот размер №0: ширина 3,5 см, длина 5 см, высота 9 см. Все размеры этой модели (ширина × длина × высота, см): мини 3×4×7,5; №0 3,5×5×9; №0,5 4×5,5×9; №1 4,5×6,5×11; №1,5 5×7×11; №2 5,5×8×13; №2,5 6×8,5×13; №3 6,5×9×14,5. Ботиночки защищают подушечки лап: зимой от соли и реагентов, которые разъедают кожу, летом — от раскаленного асфальта. Размер выбирайте по ширине подушечки лапы, а не по длине. Измерьте переднюю лапу — она больше задней.</p><p><strong>Преимущества</strong></p><ul><li>Без химического запаха — ткань без пропитки, животное не отказывается надевать.</li><li>Можно стирать — не садится и держит форму.</li><li>Продуманные застёжки — надевать одному человеку.</li><li>Аккуратные швы — не натирают под лапами, где кожа самая тонкая.</li></ul>]]></description>
-<description_ua><![CDATA[<p>Цей розмір №0: ширина 3,5 см, довжина 5 см, висота 9 см. Усі розміри цієї моделі (ширина × довжина × висота, см): міні 3×4×7,5; №0 3,5×5×9; №0,5 4×5,5×9; №1 4,5×6,5×11; №1,5 5×7×11; №2 5,5×8×13; №2,5 6×8,5×13; №3 6,5×9×14,5. Черевички захищають подушечки лап: узимку від солі й реагентів, які роз'їдають шкіру, влітку — від розпеченого асфальту. Розмір беріть за шириною подушечки лапи, а не за довжиною. Виміряйте передню лапу — вона більша за задню.</p><p><strong>Переваги</strong></p><ul><li>Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати.</li><li>Можна прати — не сідає й тримає форму.</li><li>Продумані застібки — вдягати одній людині.</li><li>Акуратні шви — не тре під лапами, де шкіра найтонша.</li></ul>]]></description_ua>
-<param name="Вага, кг">0.15</param>
-<param name="Тип">Взуття</param>
-<param name="Розмір">0</param>
-<param name="Колір">Чорний</param>
-<param name="Сезон">Зима, Літо</param>
-<param name="EAN">4820177255371</param>
-</offer>
-<offer id="ZB4545" available="false">
-<stock_quantity>0</stock_quantity>
-<price>765.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>3935762</categoryId>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/zoobaza/3a19069012df42b5.jpg</picture>
-<vendor>ZooBaza</vendor>
-<name>Ботиночки ZooBaza Флис размер 1 (№1, 4,5х6,5х11 см)</name>
-<name_ua>Черевички ZooBaza Фліс розмір 1 (№1, 4,5х6,5х11 см)</name_ua>
-<description><![CDATA[<p>Этот размер №1: ширина 4,5 см, длина 6,5 см, высота 11 см. Все размеры этой модели (ширина × длина × высота, см): мини 3×4×7,5; №0 3,5×5×9; №0,5 4×5,5×9; №1 4,5×6,5×11; №1,5 5×7×11; №2 5,5×8×13; №2,5 6×8,5×13; №3 6,5×9×14,5. Ботиночки защищают подушечки лап: зимой от соли и реагентов, которые разъедают кожу, летом — от раскаленного асфальта. Размер выбирайте по ширине подушечки лапы, а не по длине. Измерьте переднюю лапу — она больше задней.</p><p><strong>Преимущества</strong></p><ul><li>Без химического запаха — ткань без пропитки, животное не отказывается надевать.</li><li>Можно стирать — не садится и держит форму.</li><li>Продуманные застёжки — надевать одному человеку.</li><li>Аккуратные швы — не натирают под лапами, где кожа самая тонкая.</li></ul>]]></description>
-<description_ua><![CDATA[<p>Цей розмір №1: ширина 4,5 см, довжина 6,5 см, висота 11 см. Усі розміри цієї моделі (ширина × довжина × висота, см): міні 3×4×7,5; №0 3,5×5×9; №0,5 4×5,5×9; №1 4,5×6,5×11; №1,5 5×7×11; №2 5,5×8×13; №2,5 6×8,5×13; №3 6,5×9×14,5. Черевички захищають подушечки лап: узимку від солі й реагентів, які роз'їдають шкіру, влітку — від розпеченого асфальту. Розмір беріть за шириною подушечки лапи, а не за довжиною. Виміряйте передню лапу — вона більша за задню.</p><p><strong>Переваги</strong></p><ul><li>Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати.</li><li>Можна прати — не сідає й тримає форму.</li><li>Продумані застібки — вдягати одній людині.</li><li>Акуратні шви — не тре під лапами, де шкіра найтонша.</li></ul>]]></description_ua>
-<param name="Вага, кг">0.15</param>
-<param name="Тип">Взуття</param>
-<param name="Розмір">1</param>
-<param name="Колір">Чорний</param>
-<param name="Сезон">Зима, Літо</param>
-<param name="EAN">4820177255388</param>
-</offer>
-<offer id="ZB4546" available="false">
-<stock_quantity>0</stock_quantity>
-<price>846.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>3935762</categoryId>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/zoobaza/3a19069012df42b5.jpg</picture>
-<vendor>ZooBaza</vendor>
-<name>Ботиночки ZooBaza Флис размер 2 (№2, 5,5х8х13 см)</name>
-<name_ua>Черевички ZooBaza Фліс розмір 2 (№2, 5,5х8х13 см)</name_ua>
-<description><![CDATA[<p>Этот размер №2: ширина 5,5 см, длина 8 см, высота 13 см. Все размеры этой модели (ширина × длина × высота, см): мини 3×4×7,5; №0 3,5×5×9; №0,5 4×5,5×9; №1 4,5×6,5×11; №1,5 5×7×11; №2 5,5×8×13; №2,5 6×8,5×13; №3 6,5×9×14,5. Ботиночки защищают подушечки лап: зимой от соли и реагентов, которые разъедают кожу, летом — от раскаленного асфальта. Размер выбирайте по ширине подушечки лапы, а не по длине. Измерьте переднюю лапу — она больше задней.</p><p><strong>Преимущества</strong></p><ul><li>Без химического запаха — ткань без пропитки, животное не отказывается надевать.</li><li>Можно стирать — не садится и держит форму.</li><li>Продуманные застёжки — надевать одному человеку.</li><li>Аккуратные швы — не натирают под лапами, где кожа самая тонкая.</li></ul>]]></description>
-<description_ua><![CDATA[<p>Цей розмір №2: ширина 5,5 см, довжина 8 см, висота 13 см. Усі розміри цієї моделі (ширина × довжина × висота, см): міні 3×4×7,5; №0 3,5×5×9; №0,5 4×5,5×9; №1 4,5×6,5×11; №1,5 5×7×11; №2 5,5×8×13; №2,5 6×8,5×13; №3 6,5×9×14,5. Черевички захищають подушечки лап: узимку від солі й реагентів, які роз'їдають шкіру, влітку — від розпеченого асфальту. Розмір беріть за шириною подушечки лапи, а не за довжиною. Виміряйте передню лапу — вона більша за задню.</p><p><strong>Переваги</strong></p><ul><li>Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати.</li><li>Можна прати — не сідає й тримає форму.</li><li>Продумані застібки — вдягати одній людині.</li><li>Акуратні шви — не тре під лапами, де шкіра найтонша.</li></ul>]]></description_ua>
-<param name="Вага, кг">0.15</param>
-<param name="Тип">Взуття</param>
-<param name="Розмір">2</param>
-<param name="Колір">Чорний</param>
-<param name="Сезон">Зима, Літо</param>
-<param name="EAN">4820177255395</param>
-</offer>
-<offer id="ZB4547" available="false">
-<stock_quantity>0</stock_quantity>
-<price>923.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>3935762</categoryId>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/zoobaza/3a19069012df42b5.jpg</picture>
-<vendor>ZooBaza</vendor>
-<name>Ботиночки ZooBaza Флис размер 3 (№3, 6,5х9х14,5 см)</name>
-<name_ua>Черевички ZooBaza Фліс розмір 3 (№3, 6,5х9х14,5 см)</name_ua>
-<description><![CDATA[<p>Этот размер №3: ширина 6,5 см, длина 9 см, высота 14,5 см. Все размеры этой модели (ширина × длина × высота, см): мини 3×4×7,5; №0 3,5×5×9; №0,5 4×5,5×9; №1 4,5×6,5×11; №1,5 5×7×11; №2 5,5×8×13; №2,5 6×8,5×13; №3 6,5×9×14,5. Ботиночки защищают подушечки лап: зимой от соли и реагентов, которые разъедают кожу, летом — от раскаленного асфальта. Размер выбирайте по ширине подушечки лапы, а не по длине. Измерьте переднюю лапу — она больше задней.</p><p><strong>Преимущества</strong></p><ul><li>Без химического запаха — ткань без пропитки, животное не отказывается надевать.</li><li>Можно стирать — не садится и держит форму.</li><li>Продуманные застёжки — надевать одному человеку.</li><li>Аккуратные швы — не натирают под лапами, где кожа самая тонкая.</li></ul>]]></description>
-<description_ua><![CDATA[<p>Цей розмір №3: ширина 6,5 см, довжина 9 см, висота 14,5 см. Усі розміри цієї моделі (ширина × довжина × висота, см): міні 3×4×7,5; №0 3,5×5×9; №0,5 4×5,5×9; №1 4,5×6,5×11; №1,5 5×7×11; №2 5,5×8×13; №2,5 6×8,5×13; №3 6,5×9×14,5. Черевички захищають подушечки лап: узимку від солі й реагентів, які роз'їдають шкіру, влітку — від розпеченого асфальту. Розмір беріть за шириною подушечки лапи, а не за довжиною. Виміряйте передню лапу — вона більша за задню.</p><p><strong>Переваги</strong></p><ul><li>Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати.</li><li>Можна прати — не сідає й тримає форму.</li><li>Продумані застібки — вдягати одній людині.</li><li>Акуратні шви — не тре під лапами, де шкіра найтонша.</li></ul>]]></description_ua>
-<param name="Вага, кг">0.15</param>
-<param name="Тип">Взуття</param>
-<param name="Розмір">3</param>
-<param name="Колір">Чорний</param>
-<param name="Сезон">Зима, Літо</param>
-<param name="EAN">4820177255401</param>
-</offer>
-<offer id="ZB4548" available="false">
-<stock_quantity>0</stock_quantity>
-<price>729.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>3935762</categoryId>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/zoobaza/3a19069012df42b5.jpg</picture>
-<vendor>ZooBaza</vendor>
-<name>Ботиночки ZooBaza Флис размер 0.5 (№0,5, 4х5,5х9 см)</name>
-<name_ua>Черевички ZooBaza Фліс розмір 0.5 (№0,5, 4х5,5х9 см)</name_ua>
-<description><![CDATA[<p>Этот размер №0,5: ширина 4 см, длина 5,5 см, высота 9 см. Все размеры этой модели (ширина × длина × высота, см): мини 3×4×7,5; №0 3,5×5×9; №0,5 4×5,5×9; №1 4,5×6,5×11; №1,5 5×7×11; №2 5,5×8×13; №2,5 6×8,5×13; №3 6,5×9×14,5. Ботиночки защищают подушечки лап: зимой от соли и реагентов, которые разъедают кожу, летом — от раскаленного асфальта. Размер выбирайте по ширине подушечки лапы, а не по длине. Измерьте переднюю лапу — она больше задней.</p><p><strong>Преимущества</strong></p><ul><li>Без химического запаха — ткань без пропитки, животное не отказывается надевать.</li><li>Можно стирать — не садится и держит форму.</li><li>Продуманные застёжки — надевать одному человеку.</li><li>Аккуратные швы — не натирают под лапами, где кожа самая тонкая.</li></ul>]]></description>
-<description_ua><![CDATA[<p>Цей розмір №0,5: ширина 4 см, довжина 5,5 см, висота 9 см. Усі розміри цієї моделі (ширина × довжина × висота, см): міні 3×4×7,5; №0 3,5×5×9; №0,5 4×5,5×9; №1 4,5×6,5×11; №1,5 5×7×11; №2 5,5×8×13; №2,5 6×8,5×13; №3 6,5×9×14,5. Черевички захищають подушечки лап: узимку від солі й реагентів, які роз'їдають шкіру, влітку — від розпеченого асфальту. Розмір беріть за шириною подушечки лапи, а не за довжиною. Виміряйте передню лапу — вона більша за задню.</p><p><strong>Переваги</strong></p><ul><li>Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати.</li><li>Можна прати — не сідає й тримає форму.</li><li>Продумані застібки — вдягати одній людині.</li><li>Акуратні шви — не тре під лапами, де шкіра найтонша.</li></ul>]]></description_ua>
-<param name="Вага, кг">0.15</param>
-<param name="Тип">Взуття</param>
-<param name="Розмір">0.5</param>
-<param name="Колір">Чорний</param>
-<param name="Сезон">Зима, Літо</param>
-<param name="EAN">4823094309646</param>
-</offer>
-<offer id="ZB4549" available="false">
-<stock_quantity>0</stock_quantity>
-<price>792.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>3935762</categoryId>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/zoobaza/3a19069012df42b5.jpg</picture>
-<vendor>ZooBaza</vendor>
-<name>Ботиночки ZooBaza Флис размер 1.5 (№1,5, 5х7х11 см)</name>
-<name_ua>Черевички ZooBaza Фліс розмір 1.5 (№1,5, 5х7х11 см)</name_ua>
-<description><![CDATA[<p>Этот размер №1,5: ширина 5 см, длина 7 см, высота 11 см. Все размеры этой модели (ширина × длина × высота, см): мини 3×4×7,5; №0 3,5×5×9; №0,5 4×5,5×9; №1 4,5×6,5×11; №1,5 5×7×11; №2 5,5×8×13; №2,5 6×8,5×13; №3 6,5×9×14,5. Ботиночки защищают подушечки лап: зимой от соли и реагентов, которые разъедают кожу, летом — от раскаленного асфальта. Размер выбирайте по ширине подушечки лапы, а не по длине. Измерьте переднюю лапу — она больше задней.</p><p><strong>Преимущества</strong></p><ul><li>Без химического запаха — ткань без пропитки, животное не отказывается надевать.</li><li>Можно стирать — не садится и держит форму.</li><li>Продуманные застёжки — надевать одному человеку.</li><li>Аккуратные швы — не натирают под лапами, где кожа самая тонкая.</li></ul>]]></description>
-<description_ua><![CDATA[<p>Цей розмір №1,5: ширина 5 см, довжина 7 см, висота 11 см. Усі розміри цієї моделі (ширина × довжина × висота, см): міні 3×4×7,5; №0 3,5×5×9; №0,5 4×5,5×9; №1 4,5×6,5×11; №1,5 5×7×11; №2 5,5×8×13; №2,5 6×8,5×13; №3 6,5×9×14,5. Черевички захищають подушечки лап: узимку від солі й реагентів, які роз'їдають шкіру, влітку — від розпеченого асфальту. Розмір беріть за шириною подушечки лапи, а не за довжиною. Виміряйте передню лапу — вона більша за задню.</p><p><strong>Переваги</strong></p><ul><li>Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати.</li><li>Можна прати — не сідає й тримає форму.</li><li>Продумані застібки — вдягати одній людині.</li><li>Акуратні шви — не тре під лапами, де шкіра найтонша.</li></ul>]]></description_ua>
-<param name="Вага, кг">0.15</param>
-<param name="Тип">Взуття</param>
-<param name="Розмір">1.5</param>
-<param name="Колір">Чорний</param>
-<param name="Сезон">Зима, Літо</param>
-<param name="EAN">4823094309097</param>
-</offer>
-<offer id="ZB4550" available="false">
-<stock_quantity>0</stock_quantity>
-<price>878.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>3935762</categoryId>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/zoobaza/3a19069012df42b5.jpg</picture>
-<vendor>ZooBaza</vendor>
-<name>Ботиночки ZooBaza Флис размер 2.5 (№2,5, 6х8,5х13 см)</name>
-<name_ua>Черевички ZooBaza Фліс розмір 2.5 (№2,5, 6х8,5х13 см)</name_ua>
-<description><![CDATA[<p>Этот размер №2,5: ширина 6 см, длина 8,5 см, высота 13 см. Все размеры этой модели (ширина × длина × высота, см): мини 3×4×7,5; №0 3,5×5×9; №0,5 4×5,5×9; №1 4,5×6,5×11; №1,5 5×7×11; №2 5,5×8×13; №2,5 6×8,5×13; №3 6,5×9×14,5. Ботиночки защищают подушечки лап: зимой от соли и реагентов, которые разъедают кожу, летом — от раскаленного асфальта. Размер выбирайте по ширине подушечки лапы, а не по длине. Измерьте переднюю лапу — она больше задней.</p><p><strong>Преимущества</strong></p><ul><li>Без химического запаха — ткань без пропитки, животное не отказывается надевать.</li><li>Можно стирать — не садится и держит форму.</li><li>Продуманные застёжки — надевать одному человеку.</li><li>Аккуратные швы — не натирают под лапами, где кожа самая тонкая.</li></ul>]]></description>
-<description_ua><![CDATA[<p>Цей розмір №2,5: ширина 6 см, довжина 8,5 см, висота 13 см. Усі розміри цієї моделі (ширина × довжина × висота, см): міні 3×4×7,5; №0 3,5×5×9; №0,5 4×5,5×9; №1 4,5×6,5×11; №1,5 5×7×11; №2 5,5×8×13; №2,5 6×8,5×13; №3 6,5×9×14,5. Черевички захищають подушечки лап: узимку від солі й реагентів, які роз'їдають шкіру, влітку — від розпеченого асфальту. Розмір беріть за шириною подушечки лапи, а не за довжиною. Виміряйте передню лапу — вона більша за задню.</p><p><strong>Переваги</strong></p><ul><li>Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати.</li><li>Можна прати — не сідає й тримає форму.</li><li>Продумані застібки — вдягати одній людині.</li><li>Акуратні шви — не тре під лапами, де шкіра найтонша.</li></ul>]]></description_ua>
-<param name="Вага, кг">0.15</param>
-<param name="Тип">Взуття</param>
-<param name="Розмір">2.5</param>
-<param name="Колір">Чорний</param>
-<param name="Сезон">Зима, Літо</param>
-<param name="EAN">4823094309110</param>
 </offer>
 <offer id="ZB4551" available="true">
 <stock_quantity>2</stock_quantity>
@@ -16554,9 +16191,9 @@
 <param name="Розмір">3</param>
 <param name="EAN">4823118707854</param>
 </offer>
-<offer id="ZB4619" available="false">
-<stock_quantity>0</stock_quantity>
-<price>2475.00</price>
+<offer id="ZB4619" available="true">
+<stock_quantity>2</stock_quantity>
+<price>2916.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675996</categoryId>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/zoobaza/154b75f3c42e9363.jpg</picture>
@@ -16570,9 +16207,9 @@
 <param name="Матеріал">Оксфорд</param>
 <param name="EAN">4823118706093</param>
 </offer>
-<offer id="ZB4620" available="false">
-<stock_quantity>0</stock_quantity>
-<price>2799.00</price>
+<offer id="ZB4620" available="true">
+<stock_quantity>2</stock_quantity>
+<price>3339.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675996</categoryId>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/zoobaza/154b75f3c42e9363.jpg</picture>
@@ -16586,9 +16223,9 @@
 <param name="Матеріал">Оксфорд</param>
 <param name="EAN">4823118705706</param>
 </offer>
-<offer id="ZB4621" available="false">
-<stock_quantity>0</stock_quantity>
-<price>3335.00</price>
+<offer id="ZB4621" available="true">
+<stock_quantity>2</stock_quantity>
+<price>3996.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675996</categoryId>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/zoobaza/154b75f3c42e9363.jpg</picture>
@@ -16602,9 +16239,9 @@
 <param name="Матеріал">Оксфорд</param>
 <param name="EAN">4823118706086</param>
 </offer>
-<offer id="ZB4622" available="false">
-<stock_quantity>0</stock_quantity>
-<price>3713.00</price>
+<offer id="ZB4622" available="true">
+<stock_quantity>2</stock_quantity>
+<price>4559.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675996</categoryId>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/zoobaza/154b75f3c42e9363.jpg</picture>
@@ -17306,8 +16943,8 @@
 <param name="Вага, кг">0.3</param>
 <param name="Габарити, см">33х20х12</param>
 </offer>
-<offer id="ZB4678" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="ZB4678" available="false">
+<stock_quantity>0</stock_quantity>
 <price>914.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
@@ -17320,10 +16957,10 @@
 <param name="Вага, кг">0.3</param>
 <param name="Габарити, см">25х34</param>
 <param name="Тип">Дощовики</param>
+<param name="Розмір">XS</param>
 <param name="Довжина спини">25 см</param>
 <param name="Обхват грудної клітки">34 см</param>
 <param name="Колір">Червоний</param>
-<param name="Розмір">XS</param>
 </offer>
 <offer id="ZB4680" available="false">
 <stock_quantity>0</stock_quantity>
@@ -18424,8 +18061,8 @@
 <param name="Тип">Лежак</param>
 <param name="Колір">Різнокольоровий</param>
 </offer>
-<offer id="ZB4776" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="ZB4776" available="false">
+<stock_quantity>0</stock_quantity>
 <price>3799.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675999</categoryId>
@@ -19509,8 +19146,8 @@
 <param name="Призначення">Для котів, Для собак</param>
 <param name="EAN">4823118707137</param>
 </offer>
-<offer id="ZB4851" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="ZB4851" available="false">
+<stock_quantity>0</stock_quantity>
 <price>2150.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675999</categoryId>
@@ -19526,8 +19163,8 @@
 <param name="Тип">Будиночок</param>
 <param name="Призначення">Для котів, Для собак</param>
 </offer>
-<offer id="ZB4852" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="ZB4852" available="false">
+<stock_quantity>0</stock_quantity>
 <price>2748.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675999</categoryId>
@@ -19816,7 +19453,7 @@
 </offer>
 <offer id="ZB4869" available="false">
 <stock_quantity>0</stock_quantity>
-<price>1062.00</price>
+<price>1112.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675999</categoryId>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/zoobaza/43a6bdaf13d24381.jpg</picture>
@@ -19829,9 +19466,9 @@
 <param name="Тип">Лежак</param>
 <param name="Колір">Рожевий</param>
 </offer>
-<offer id="ZB4870" available="false">
-<stock_quantity>0</stock_quantity>
-<price>1296.00</price>
+<offer id="ZB4870" available="true">
+<stock_quantity>2</stock_quantity>
+<price>1395.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675999</categoryId>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/zoobaza/43a6bdaf13d24381.jpg</picture>
@@ -19846,7 +19483,7 @@
 </offer>
 <offer id="ZB4871" available="false">
 <stock_quantity>0</stock_quantity>
-<price>1719.00</price>
+<price>1949.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675999</categoryId>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/zoobaza/43a6bdaf13d24381.jpg</picture>
@@ -19859,9 +19496,9 @@
 <param name="Тип">Лежак</param>
 <param name="Колір">Рожевий</param>
 </offer>
-<offer id="ZB4872" available="false">
-<stock_quantity>0</stock_quantity>
-<price>2250.00</price>
+<offer id="ZB4872" available="true">
+<stock_quantity>2</stock_quantity>
+<price>2660.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675999</categoryId>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/zoobaza/43a6bdaf13d24381.jpg</picture>
@@ -21530,9 +21167,9 @@
 <param name="Тип">Лежак</param>
 <param name="Матеріал">Оксфорд</param>
 </offer>
-<offer id="ZB4971" available="false">
-<stock_quantity>0</stock_quantity>
-<price>1328.00</price>
+<offer id="ZB4971" available="true">
+<stock_quantity>2</stock_quantity>
+<price>1611.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675999</categoryId>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB4971-1.jpg</picture>
@@ -21545,9 +21182,9 @@
 <param name="Тип">Лежак</param>
 <param name="Колір">Різнокольоровий</param>
 </offer>
-<offer id="ZB4972" available="false">
-<stock_quantity>0</stock_quantity>
-<price>1571.00</price>
+<offer id="ZB4972" available="true">
+<stock_quantity>2</stock_quantity>
+<price>1940.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675999</categoryId>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB4972-1.jpg</picture>
@@ -21560,9 +21197,9 @@
 <param name="Тип">Лежак</param>
 <param name="Колір">Різнокольоровий</param>
 </offer>
-<offer id="ZB4973" available="false">
-<stock_quantity>0</stock_quantity>
-<price>1814.00</price>
+<offer id="ZB4973" available="true">
+<stock_quantity>2</stock_quantity>
+<price>2264.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675999</categoryId>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB4973-1.jpg</picture>
@@ -21575,9 +21212,9 @@
 <param name="Тип">Лежак</param>
 <param name="Колір">Різнокольоровий</param>
 </offer>
-<offer id="ZB4974" available="false">
-<stock_quantity>0</stock_quantity>
-<price>1917.00</price>
+<offer id="ZB4974" available="true">
+<stock_quantity>2</stock_quantity>
+<price>2619.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675999</categoryId>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB4974-1.jpg</picture>
@@ -21590,9 +21227,9 @@
 <param name="Тип">Лежак</param>
 <param name="Колір">Різнокольоровий</param>
 </offer>
-<offer id="ZB4975" available="false">
-<stock_quantity>0</stock_quantity>
-<price>2345.00</price>
+<offer id="ZB4975" available="true">
+<stock_quantity>2</stock_quantity>
+<price>2970.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675999</categoryId>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB4975-1.jpg</picture>
@@ -25216,9 +24853,9 @@
 <param name="Обхват грудної клітки">84-92 см</param>
 <param name="Розмір">5</param>
 </offer>
-<offer id="ZBxo4820033206226c1" available="false">
-<stock_quantity>0</stock_quantity>
-<price>612.00</price>
+<offer id="ZBxo4820033206226c1" available="true">
+<stock_quantity>2</stock_quantity>
+<price>621.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
@@ -25230,14 +24867,14 @@
 <param name="Вага, кг">0.3</param>
 <param name="Тип">Дощовики</param>
 <param name="Колір">Сірий з синім</param>
-<param name="Розмір">0</param>
 <param name="Довжина спини">25 см</param>
 <param name="Обхват грудної клітки">40 см</param>
+<param name="Розмір">0</param>
 <param name="EAN">4820033206226</param>
 </offer>
-<offer id="ZBxo4820033206226c2" available="false">
-<stock_quantity>0</stock_quantity>
-<price>612.00</price>
+<offer id="ZBxo4820033206226c2" available="true">
+<stock_quantity>2</stock_quantity>
+<price>621.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
@@ -25249,14 +24886,14 @@
 <param name="Вага, кг">0.3</param>
 <param name="Тип">Дощовики</param>
 <param name="Колір">Різнобарвний</param>
-<param name="Розмір">0</param>
 <param name="Довжина спини">25 см</param>
 <param name="Обхват грудної клітки">40 см</param>
+<param name="Розмір">0</param>
 <param name="EAN">4820033206226</param>
 </offer>
-<offer id="ZBxo4820033206226c3" available="false">
-<stock_quantity>0</stock_quantity>
-<price>612.00</price>
+<offer id="ZBxo4820033206226c3" available="true">
+<stock_quantity>2</stock_quantity>
+<price>621.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
@@ -25268,14 +24905,14 @@
 <param name="Вага, кг">0.3</param>
 <param name="Тип">Дощовики</param>
 <param name="Колір">Сірий з червоним</param>
-<param name="Розмір">0</param>
 <param name="Довжина спини">25 см</param>
 <param name="Обхват грудної клітки">40 см</param>
+<param name="Розмір">0</param>
 <param name="EAN">4820033206226</param>
 </offer>
-<offer id="ZBxo4820033206233c1" available="false">
-<stock_quantity>0</stock_quantity>
-<price>662.00</price>
+<offer id="ZBxo4820033206233c1" available="true">
+<stock_quantity>2</stock_quantity>
+<price>689.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
@@ -25287,14 +24924,14 @@
 <param name="Вага, кг">0.3</param>
 <param name="Тип">Дощовики</param>
 <param name="Колір">Сірий з синім</param>
-<param name="Розмір">1</param>
 <param name="Довжина спини">29 см</param>
 <param name="Обхват грудної клітки">46 см</param>
+<param name="Розмір">1</param>
 <param name="EAN">4820033206233</param>
 </offer>
-<offer id="ZBxo4820033206233c2" available="false">
-<stock_quantity>0</stock_quantity>
-<price>662.00</price>
+<offer id="ZBxo4820033206233c2" available="true">
+<stock_quantity>2</stock_quantity>
+<price>689.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
@@ -25306,14 +24943,14 @@
 <param name="Вага, кг">0.3</param>
 <param name="Тип">Дощовики</param>
 <param name="Колір">Різнобарвний</param>
-<param name="Розмір">1</param>
 <param name="Довжина спини">29 см</param>
 <param name="Обхват грудної клітки">46 см</param>
+<param name="Розмір">1</param>
 <param name="EAN">4820033206233</param>
 </offer>
-<offer id="ZBxo4820033206233c3" available="false">
-<stock_quantity>0</stock_quantity>
-<price>662.00</price>
+<offer id="ZBxo4820033206233c3" available="true">
+<stock_quantity>2</stock_quantity>
+<price>689.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
@@ -25325,14 +24962,14 @@
 <param name="Вага, кг">0.3</param>
 <param name="Тип">Дощовики</param>
 <param name="Колір">Сірий з червоним</param>
-<param name="Розмір">1</param>
 <param name="Довжина спини">29 см</param>
 <param name="Обхват грудної клітки">46 см</param>
+<param name="Розмір">1</param>
 <param name="EAN">4820033206233</param>
 </offer>
-<offer id="ZBxo4820033206240c1" available="false">
-<stock_quantity>0</stock_quantity>
-<price>734.00</price>
+<offer id="ZBxo4820033206240c1" available="true">
+<stock_quantity>2</stock_quantity>
+<price>783.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
@@ -25344,14 +24981,14 @@
 <param name="Вага, кг">0.3</param>
 <param name="Тип">Дощовики</param>
 <param name="Колір">Сірий з синім</param>
-<param name="Розмір">2</param>
 <param name="Довжина спини">35 см</param>
 <param name="Обхват грудної клітки">54 см</param>
+<param name="Розмір">2</param>
 <param name="EAN">4820033206240</param>
 </offer>
 <offer id="ZBxo4820033206240c2" available="false">
 <stock_quantity>0</stock_quantity>
-<price>734.00</price>
+<price>783.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
@@ -25363,14 +25000,14 @@
 <param name="Вага, кг">0.3</param>
 <param name="Тип">Дощовики</param>
 <param name="Колір">Різнобарвний</param>
-<param name="Розмір">2</param>
 <param name="Довжина спини">35 см</param>
 <param name="Обхват грудної клітки">54 см</param>
+<param name="Розмір">2</param>
 <param name="EAN">4820033206240</param>
 </offer>
-<offer id="ZBxo4820033206240c3" available="false">
-<stock_quantity>0</stock_quantity>
-<price>734.00</price>
+<offer id="ZBxo4820033206240c3" available="true">
+<stock_quantity>2</stock_quantity>
+<price>783.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
@@ -25382,14 +25019,14 @@
 <param name="Вага, кг">0.3</param>
 <param name="Тип">Дощовики</param>
 <param name="Колір">Сірий з червоним</param>
-<param name="Розмір">2</param>
 <param name="Довжина спини">35 см</param>
 <param name="Обхват грудної клітки">54 см</param>
+<param name="Розмір">2</param>
 <param name="EAN">4820033206240</param>
 </offer>
-<offer id="ZBxo4820033206257c1" available="false">
-<stock_quantity>0</stock_quantity>
-<price>806.00</price>
+<offer id="ZBxo4820033206257c1" available="true">
+<stock_quantity>2</stock_quantity>
+<price>869.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
@@ -25401,14 +25038,14 @@
 <param name="Вага, кг">0.3</param>
 <param name="Тип">Дощовики</param>
 <param name="Колір">Сірий з синім</param>
-<param name="Розмір">3</param>
 <param name="Довжина спини">43 см</param>
 <param name="Обхват грудної клітки">64 см</param>
+<param name="Розмір">3</param>
 <param name="EAN">4820033206257</param>
 </offer>
 <offer id="ZBxo4820033206257c2" available="false">
 <stock_quantity>0</stock_quantity>
-<price>806.00</price>
+<price>869.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
@@ -25420,14 +25057,14 @@
 <param name="Вага, кг">0.3</param>
 <param name="Тип">Дощовики</param>
 <param name="Колір">Різнобарвний</param>
-<param name="Розмір">3</param>
 <param name="Довжина спини">43 см</param>
 <param name="Обхват грудної клітки">64 см</param>
+<param name="Розмір">3</param>
 <param name="EAN">4820033206257</param>
 </offer>
-<offer id="ZBxo4820033206257c3" available="false">
-<stock_quantity>0</stock_quantity>
-<price>806.00</price>
+<offer id="ZBxo4820033206257c3" available="true">
+<stock_quantity>2</stock_quantity>
+<price>869.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
@@ -25439,14 +25076,14 @@
 <param name="Вага, кг">0.3</param>
 <param name="Тип">Дощовики</param>
 <param name="Колір">Сірий з червоним</param>
-<param name="Розмір">3</param>
 <param name="Довжина спини">43 см</param>
 <param name="Обхват грудної клітки">64 см</param>
+<param name="Розмір">3</param>
 <param name="EAN">4820033206257</param>
 </offer>
-<offer id="ZBxo4820033206264c1" available="false">
-<stock_quantity>0</stock_quantity>
-<price>878.00</price>
+<offer id="ZBxo4820033206264c1" available="true">
+<stock_quantity>2</stock_quantity>
+<price>968.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
@@ -25458,14 +25095,14 @@
 <param name="Вага, кг">0.3</param>
 <param name="Тип">Дощовики</param>
 <param name="Колір">Сірий з синім</param>
-<param name="Розмір">4</param>
 <param name="Довжина спини">51 см</param>
 <param name="Обхват грудної клітки">78 см</param>
+<param name="Розмір">4</param>
 <param name="EAN">4820033206264</param>
 </offer>
 <offer id="ZBxo4820033206264c2" available="false">
 <stock_quantity>0</stock_quantity>
-<price>878.00</price>
+<price>968.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
@@ -25477,14 +25114,14 @@
 <param name="Вага, кг">0.3</param>
 <param name="Тип">Дощовики</param>
 <param name="Колір">Різнобарвний</param>
-<param name="Розмір">4</param>
 <param name="Довжина спини">51 см</param>
 <param name="Обхват грудної клітки">78 см</param>
+<param name="Розмір">4</param>
 <param name="EAN">4820033206264</param>
 </offer>
-<offer id="ZBxo4820033206264c3" available="false">
-<stock_quantity>0</stock_quantity>
-<price>878.00</price>
+<offer id="ZBxo4820033206264c3" available="true">
+<stock_quantity>2</stock_quantity>
+<price>968.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
@@ -25496,14 +25133,14 @@
 <param name="Вага, кг">0.3</param>
 <param name="Тип">Дощовики</param>
 <param name="Колір">Сірий з червоним</param>
-<param name="Розмір">4</param>
 <param name="Довжина спини">51 см</param>
 <param name="Обхват грудної клітки">78 см</param>
+<param name="Розмір">4</param>
 <param name="EAN">4820033206264</param>
 </offer>
-<offer id="ZBxo4820033206271c1" available="false">
-<stock_quantity>0</stock_quantity>
-<price>963.00</price>
+<offer id="ZBxo4820033206271c1" available="true">
+<stock_quantity>2</stock_quantity>
+<price>1071.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
@@ -25515,14 +25152,14 @@
 <param name="Вага, кг">0.3</param>
 <param name="Тип">Дощовики</param>
 <param name="Колір">Сірий з синім</param>
-<param name="Розмір">5</param>
 <param name="Довжина спини">58 см</param>
 <param name="Обхват грудної клітки">86 см</param>
+<param name="Розмір">5</param>
 <param name="EAN">4820033206271</param>
 </offer>
-<offer id="ZBxo4820033206271c2" available="false">
-<stock_quantity>0</stock_quantity>
-<price>963.00</price>
+<offer id="ZBxo4820033206271c2" available="true">
+<stock_quantity>2</stock_quantity>
+<price>1071.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
@@ -25534,14 +25171,14 @@
 <param name="Вага, кг">0.3</param>
 <param name="Тип">Дощовики</param>
 <param name="Колір">Різнобарвний</param>
-<param name="Розмір">5</param>
 <param name="Довжина спини">58 см</param>
 <param name="Обхват грудної клітки">86 см</param>
+<param name="Розмір">5</param>
 <param name="EAN">4820033206271</param>
 </offer>
-<offer id="ZBxo4820033206271c3" available="false">
-<stock_quantity>0</stock_quantity>
-<price>963.00</price>
+<offer id="ZBxo4820033206271c3" available="true">
+<stock_quantity>2</stock_quantity>
+<price>1071.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
@@ -25553,9 +25190,9 @@
 <param name="Вага, кг">0.3</param>
 <param name="Тип">Дощовики</param>
 <param name="Колір">Сірий з червоним</param>
-<param name="Розмір">5</param>
 <param name="Довжина спини">58 см</param>
 <param name="Обхват грудної клітки">86 см</param>
+<param name="Розмір">5</param>
 <param name="EAN">4820033206271</param>
 </offer>
 <offer id="ZBxo4820033206288" available="true">
@@ -25932,9 +25569,69 @@
 <param name="Розмір">7</param>
 <param name="EAN">4820177255210</param>
 </offer>
-<offer id="ZBxo4820177256101c1" available="false">
-<stock_quantity>0</stock_quantity>
-<price>1044.00</price>
+<offer id="ZBxo4820177256088c1" available="true">
+<stock_quantity>2</stock_quantity>
+<price>585.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
+<vendor>ZooBaza</vendor>
+<name>Дождевик ZooBaza размер 21 см (мини, 21х32 см) сине-серый</name>
+<name_ua>Дощовик ZooBaza розмір 21 см (міні, 21х32 см) синьо-сірий</name_ua>
+<description><![CDATA[<p>Дождевик из водоотталкивающей ткани: вода не впитывается, после прогулки достаточно стряхнуть и повесить. Главное — животное приходит домой сухим, и не нужно мыть и сушить его каждый раз. Сине-серый, коричнево-серый, красно-серый, без подкладки). Размер: мини 21х32.</p>]]></description>
+<description_ua><![CDATA[<p>Дощовик із водовідштовхувальної тканини: вода не вбирається, після прогулянки достатньо струсити й повісити. Головне — тварина приходить додому суха, і не треба мити й сушити її щоразу. Синьо-сірий, коричнево-сірий, червоно-сірий, без підкладки). Розмір: міні 21х32.</p>]]></description_ua>
+<param name="Вага, кг">0.3</param>
+<param name="Тип">Дощовики</param>
+<param name="Колір">Сірий з синім</param>
+<param name="Довжина спини">21 см</param>
+<param name="Обхват грудної клітки">32 см</param>
+<param name="Розмір тварини">Маленькі</param>
+<param name="Розмір">21 см</param>
+<param name="EAN">4820177256088</param>
+</offer>
+<offer id="ZBxo4820177256088c2" available="true">
+<stock_quantity>2</stock_quantity>
+<price>585.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
+<vendor>ZooBaza</vendor>
+<name>Дождевик ZooBaza размер 21 см (мини, 21х32 см) коричнево-серый</name>
+<name_ua>Дощовик ZooBaza розмір 21 см (міні, 21х32 см) коричнево-сірий</name_ua>
+<description><![CDATA[<p>Дождевик из водоотталкивающей ткани: вода не впитывается, после прогулки достаточно стряхнуть и повесить. Главное — животное приходит домой сухим, и не нужно мыть и сушить его каждый раз. Сине-серый, коричнево-серый, красно-серый, без подкладки). Размер: мини 21х32.</p>]]></description>
+<description_ua><![CDATA[<p>Дощовик із водовідштовхувальної тканини: вода не вбирається, після прогулянки достатньо струсити й повісити. Головне — тварина приходить додому суха, і не треба мити й сушити її щоразу. Синьо-сірий, коричнево-сірий, червоно-сірий, без підкладки). Розмір: міні 21х32.</p>]]></description_ua>
+<param name="Вага, кг">0.3</param>
+<param name="Тип">Дощовики</param>
+<param name="Колір">Різнобарвний</param>
+<param name="Довжина спини">21 см</param>
+<param name="Обхват грудної клітки">32 см</param>
+<param name="Розмір тварини">Маленькі</param>
+<param name="Розмір">21 см</param>
+<param name="EAN">4820177256088</param>
+</offer>
+<offer id="ZBxo4820177256088c3" available="true">
+<stock_quantity>2</stock_quantity>
+<price>585.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
+<vendor>ZooBaza</vendor>
+<name>Дождевик ZooBaza размер 21 см (мини, 21х32 см) красно-серый</name>
+<name_ua>Дощовик ZooBaza розмір 21 см (міні, 21х32 см) червоно-сірий</name_ua>
+<description><![CDATA[<p>Дождевик из водоотталкивающей ткани: вода не впитывается, после прогулки достаточно стряхнуть и повесить. Главное — животное приходит домой сухим, и не нужно мыть и сушить его каждый раз. Сине-серый, коричнево-серый, красно-серый, без подкладки). Размер: мини 21х32.</p>]]></description>
+<description_ua><![CDATA[<p>Дощовик із водовідштовхувальної тканини: вода не вбирається, після прогулянки достатньо струсити й повісити. Головне — тварина приходить додому суха, і не треба мити й сушити її щоразу. Синьо-сірий, коричнево-сірий, червоно-сірий, без підкладки). Розмір: міні 21х32.</p>]]></description_ua>
+<param name="Вага, кг">0.3</param>
+<param name="Тип">Дощовики</param>
+<param name="Колір">Сірий з червоним</param>
+<param name="Довжина спини">21 см</param>
+<param name="Обхват грудної клітки">32 см</param>
+<param name="Розмір тварини">Маленькі</param>
+<param name="Розмір">21 см</param>
+<param name="EAN">4820177256088</param>
+</offer>
+<offer id="ZBxo4820177256101c1" available="true">
+<stock_quantity>2</stock_quantity>
+<price>1170.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
@@ -25946,14 +25643,14 @@
 <param name="Вага, кг">0.3</param>
 <param name="Тип">Дощовики</param>
 <param name="Колір">Сірий з синім</param>
-<param name="Розмір">6</param>
 <param name="Довжина спини">66 см</param>
 <param name="Обхват грудної клітки">98 см</param>
+<param name="Розмір">6</param>
 <param name="EAN">4820177256101</param>
 </offer>
-<offer id="ZBxo4820177256101c2" available="false">
-<stock_quantity>0</stock_quantity>
-<price>1044.00</price>
+<offer id="ZBxo4820177256101c2" available="true">
+<stock_quantity>2</stock_quantity>
+<price>1170.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
@@ -25965,14 +25662,14 @@
 <param name="Вага, кг">0.3</param>
 <param name="Тип">Дощовики</param>
 <param name="Колір">Різнобарвний</param>
-<param name="Розмір">6</param>
 <param name="Довжина спини">66 см</param>
 <param name="Обхват грудної клітки">98 см</param>
+<param name="Розмір">6</param>
 <param name="EAN">4820177256101</param>
 </offer>
-<offer id="ZBxo4820177256101c3" available="false">
-<stock_quantity>0</stock_quantity>
-<price>1044.00</price>
+<offer id="ZBxo4820177256101c3" available="true">
+<stock_quantity>2</stock_quantity>
+<price>1170.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
@@ -25984,14 +25681,14 @@
 <param name="Вага, кг">0.3</param>
 <param name="Тип">Дощовики</param>
 <param name="Колір">Сірий з червоним</param>
-<param name="Розмір">6</param>
 <param name="Довжина спини">66 см</param>
 <param name="Обхват грудної клітки">98 см</param>
+<param name="Розмір">6</param>
 <param name="EAN">4820177256101</param>
 </offer>
-<offer id="ZBxo4820177256118c1" available="false">
-<stock_quantity>0</stock_quantity>
-<price>1119.00</price>
+<offer id="ZBxo4820177256118c1" available="true">
+<stock_quantity>2</stock_quantity>
+<price>1260.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
@@ -26003,14 +25700,14 @@
 <param name="Вага, кг">0.3</param>
 <param name="Тип">Дощовики</param>
 <param name="Колір">Сірий з синім</param>
-<param name="Розмір">7</param>
 <param name="Довжина спини">72 см</param>
 <param name="Обхват грудної клітки">116 см</param>
+<param name="Розмір">7</param>
 <param name="EAN">4820177256118</param>
 </offer>
-<offer id="ZBxo4820177256118c2" available="false">
-<stock_quantity>0</stock_quantity>
-<price>1119.00</price>
+<offer id="ZBxo4820177256118c2" available="true">
+<stock_quantity>2</stock_quantity>
+<price>1260.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
@@ -26022,14 +25719,14 @@
 <param name="Вага, кг">0.3</param>
 <param name="Тип">Дощовики</param>
 <param name="Колір">Різнобарвний</param>
-<param name="Розмір">7</param>
 <param name="Довжина спини">72 см</param>
 <param name="Обхват грудної клітки">116 см</param>
+<param name="Розмір">7</param>
 <param name="EAN">4820177256118</param>
 </offer>
-<offer id="ZBxo4820177256118c3" available="false">
-<stock_quantity>0</stock_quantity>
-<price>1119.00</price>
+<offer id="ZBxo4820177256118c3" available="true">
+<stock_quantity>2</stock_quantity>
+<price>1260.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
@@ -26041,10 +25738,310 @@
 <param name="Вага, кг">0.3</param>
 <param name="Тип">Дощовики</param>
 <param name="Колір">Сірий з червоним</param>
-<param name="Розмір">7</param>
 <param name="Довжина спини">72 см</param>
 <param name="Обхват грудної клітки">116 см</param>
+<param name="Розмір">7</param>
 <param name="EAN">4820177256118</param>
+</offer>
+<offer id="ZBxo4820177256125c1" available="true">
+<stock_quantity>2</stock_quantity>
+<price>803.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
+<vendor>ZooBaza</vendor>
+<name>Дождевик ZooBaza размер 36 см (такса малая, 36х47 см) сине-серый</name>
+<name_ua>Дощовик ZooBaza розмір 36 см (такса мала, 36х47 см) синьо-сірий</name_ua>
+<description><![CDATA[<p>Дождевик из водоотталкивающей ткани: вода не впитывается, после прогулки достаточно стряхнуть и повесить. Главное — животное приходит домой сухим, и не нужно мыть и сушить его каждый раз. Сине-серый, коричнево-серый, красно-серый, без подкладки). Размер: такса малая 36х47.</p>]]></description>
+<description_ua><![CDATA[<p>Дощовик із водовідштовхувальної тканини: вода не вбирається, після прогулянки достатньо струсити й повісити. Головне — тварина приходить додому суха, і не треба мити й сушити її щоразу. Синьо-сірий, коричнево-сірий, червоно-сірий, без підкладки). Розмір: такса мала 36х47.</p>]]></description_ua>
+<param name="Вага, кг">0.3</param>
+<param name="Тип">Дощовики</param>
+<param name="Тварина">Собака</param>
+<param name="Колір">Сірий з синім</param>
+<param name="Довжина спини">36 см</param>
+<param name="Обхват грудної клітки">47 см</param>
+<param name="Розмір">36 см</param>
+<param name="EAN">4820177256125</param>
+</offer>
+<offer id="ZBxo4820177256125c2" available="false">
+<stock_quantity>0</stock_quantity>
+<price>803.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
+<vendor>ZooBaza</vendor>
+<name>Дождевик ZooBaza размер 36 см (такса малая, 36х47 см) коричнево-серый</name>
+<name_ua>Дощовик ZooBaza розмір 36 см (такса мала, 36х47 см) коричнево-сірий</name_ua>
+<description><![CDATA[<p>Дождевик из водоотталкивающей ткани: вода не впитывается, после прогулки достаточно стряхнуть и повесить. Главное — животное приходит домой сухим, и не нужно мыть и сушить его каждый раз. Сине-серый, коричнево-серый, красно-серый, без подкладки). Размер: такса малая 36х47.</p>]]></description>
+<description_ua><![CDATA[<p>Дощовик із водовідштовхувальної тканини: вода не вбирається, після прогулянки достатньо струсити й повісити. Головне — тварина приходить додому суха, і не треба мити й сушити її щоразу. Синьо-сірий, коричнево-сірий, червоно-сірий, без підкладки). Розмір: такса мала 36х47.</p>]]></description_ua>
+<param name="Вага, кг">0.3</param>
+<param name="Тип">Дощовики</param>
+<param name="Тварина">Собака</param>
+<param name="Колір">Різнобарвний</param>
+<param name="Довжина спини">36 см</param>
+<param name="Обхват грудної клітки">47 см</param>
+<param name="Розмір">36 см</param>
+<param name="EAN">4820177256125</param>
+</offer>
+<offer id="ZBxo4820177256125c3" available="true">
+<stock_quantity>2</stock_quantity>
+<price>803.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
+<vendor>ZooBaza</vendor>
+<name>Дождевик ZooBaza размер 36 см (такса малая, 36х47 см) красно-серый</name>
+<name_ua>Дощовик ZooBaza розмір 36 см (такса мала, 36х47 см) червоно-сірий</name_ua>
+<description><![CDATA[<p>Дождевик из водоотталкивающей ткани: вода не впитывается, после прогулки достаточно стряхнуть и повесить. Главное — животное приходит домой сухим, и не нужно мыть и сушить его каждый раз. Сине-серый, коричнево-серый, красно-серый, без подкладки). Размер: такса малая 36х47.</p>]]></description>
+<description_ua><![CDATA[<p>Дощовик із водовідштовхувальної тканини: вода не вбирається, після прогулянки достатньо струсити й повісити. Головне — тварина приходить додому суха, і не треба мити й сушити її щоразу. Синьо-сірий, коричнево-сірий, червоно-сірий, без підкладки). Розмір: такса мала 36х47.</p>]]></description_ua>
+<param name="Вага, кг">0.3</param>
+<param name="Тип">Дощовики</param>
+<param name="Тварина">Собака</param>
+<param name="Колір">Сірий з червоним</param>
+<param name="Довжина спини">36 см</param>
+<param name="Обхват грудної клітки">47 см</param>
+<param name="Розмір">36 см</param>
+<param name="EAN">4820177256125</param>
+</offer>
+<offer id="ZBxo4820177256132c1" available="true">
+<stock_quantity>2</stock_quantity>
+<price>846.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
+<vendor>ZooBaza</vendor>
+<name>Дождевик ZooBaza размер 40 см (такса средняя, 41х50 см) сине-серый</name>
+<name_ua>Дощовик ZooBaza розмір 40 см (такса середня, 41х50 см) синьо-сірий</name_ua>
+<description><![CDATA[<p>Дождевик из водоотталкивающей ткани: вода не впитывается, после прогулки достаточно стряхнуть и повесить. Главное — животное приходит домой сухим, и не нужно мыть и сушить его каждый раз. Сине-серый, коричнево-серый, красно-серый, без подкладки). Размер: такса средняя 41х50.</p>]]></description>
+<description_ua><![CDATA[<p>Дощовик із водовідштовхувальної тканини: вода не вбирається, після прогулянки достатньо струсити й повісити. Головне — тварина приходить додому суха, і не треба мити й сушити її щоразу. Синьо-сірий, коричнево-сірий, червоно-сірий, без підкладки). Розмір: такса середня 41х50.</p>]]></description_ua>
+<param name="Вага, кг">0.3</param>
+<param name="Тип">Дощовики</param>
+<param name="Тварина">Собака</param>
+<param name="Колір">Сірий з синім</param>
+<param name="Довжина спини">41 см</param>
+<param name="Обхват грудної клітки">50 см</param>
+<param name="Розмір">40 см</param>
+<param name="EAN">4820177256132</param>
+</offer>
+<offer id="ZBxo4820177256132c2" available="true">
+<stock_quantity>2</stock_quantity>
+<price>846.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
+<vendor>ZooBaza</vendor>
+<name>Дождевик ZooBaza размер 40 см (такса средняя, 41х50 см) коричнево-серый</name>
+<name_ua>Дощовик ZooBaza розмір 40 см (такса середня, 41х50 см) коричнево-сірий</name_ua>
+<description><![CDATA[<p>Дождевик из водоотталкивающей ткани: вода не впитывается, после прогулки достаточно стряхнуть и повесить. Главное — животное приходит домой сухим, и не нужно мыть и сушить его каждый раз. Сине-серый, коричнево-серый, красно-серый, без подкладки). Размер: такса средняя 41х50.</p>]]></description>
+<description_ua><![CDATA[<p>Дощовик із водовідштовхувальної тканини: вода не вбирається, після прогулянки достатньо струсити й повісити. Головне — тварина приходить додому суха, і не треба мити й сушити її щоразу. Синьо-сірий, коричнево-сірий, червоно-сірий, без підкладки). Розмір: такса середня 41х50.</p>]]></description_ua>
+<param name="Вага, кг">0.3</param>
+<param name="Тип">Дощовики</param>
+<param name="Тварина">Собака</param>
+<param name="Колір">Різнобарвний</param>
+<param name="Довжина спини">41 см</param>
+<param name="Обхват грудної клітки">50 см</param>
+<param name="Розмір">40 см</param>
+<param name="EAN">4820177256132</param>
+</offer>
+<offer id="ZBxo4820177256132c3" available="true">
+<stock_quantity>2</stock_quantity>
+<price>846.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
+<vendor>ZooBaza</vendor>
+<name>Дождевик ZooBaza размер 40 см (такса средняя, 41х50 см) красно-серый</name>
+<name_ua>Дощовик ZooBaza розмір 40 см (такса середня, 41х50 см) червоно-сірий</name_ua>
+<description><![CDATA[<p>Дождевик из водоотталкивающей ткани: вода не впитывается, после прогулки достаточно стряхнуть и повесить. Главное — животное приходит домой сухим, и не нужно мыть и сушить его каждый раз. Сине-серый, коричнево-серый, красно-серый, без подкладки). Размер: такса средняя 41х50.</p>]]></description>
+<description_ua><![CDATA[<p>Дощовик із водовідштовхувальної тканини: вода не вбирається, після прогулянки достатньо струсити й повісити. Головне — тварина приходить додому суха, і не треба мити й сушити її щоразу. Синьо-сірий, коричнево-сірий, червоно-сірий, без підкладки). Розмір: такса середня 41х50.</p>]]></description_ua>
+<param name="Вага, кг">0.3</param>
+<param name="Тип">Дощовики</param>
+<param name="Тварина">Собака</param>
+<param name="Колір">Сірий з червоним</param>
+<param name="Довжина спини">41 см</param>
+<param name="Обхват грудної клітки">50 см</param>
+<param name="Розмір">40 см</param>
+<param name="EAN">4820177256132</param>
+</offer>
+<offer id="ZBxo4820177256149c1" available="true">
+<stock_quantity>2</stock_quantity>
+<price>887.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
+<vendor>ZooBaza</vendor>
+<name>Дождевик ZooBaza размер 46 см (такса, 47х56 см) сине-серый</name>
+<name_ua>Дощовик ZooBaza розмір 46 см (такса, 47х56 см) синьо-сірий</name_ua>
+<description><![CDATA[<p>Дождевик из водоотталкивающей ткани: вода не впитывается, после прогулки достаточно стряхнуть и повесить. Главное — животное приходит домой сухим, и не нужно мыть и сушить его каждый раз. Сине-серый, коричнево-серый, красно-серый, без подкладки). Размер: такса 47х56.</p>]]></description>
+<description_ua><![CDATA[<p>Дощовик із водовідштовхувальної тканини: вода не вбирається, після прогулянки достатньо струсити й повісити. Головне — тварина приходить додому суха, і не треба мити й сушити її щоразу. Синьо-сірий, коричнево-сірий, червоно-сірий, без підкладки). Розмір: такса 47х56.</p>]]></description_ua>
+<param name="Вага, кг">0.3</param>
+<param name="Тип">Дощовики</param>
+<param name="Тварина">Собака</param>
+<param name="Колір">Сірий з синім</param>
+<param name="Довжина спини">47 см</param>
+<param name="Обхват грудної клітки">56 см</param>
+<param name="Розмір">46 см</param>
+<param name="EAN">4820177256149</param>
+</offer>
+<offer id="ZBxo4820177256149c2" available="true">
+<stock_quantity>2</stock_quantity>
+<price>887.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
+<vendor>ZooBaza</vendor>
+<name>Дождевик ZooBaza размер 46 см (такса, 47х56 см) коричнево-серый</name>
+<name_ua>Дощовик ZooBaza розмір 46 см (такса, 47х56 см) коричнево-сірий</name_ua>
+<description><![CDATA[<p>Дождевик из водоотталкивающей ткани: вода не впитывается, после прогулки достаточно стряхнуть и повесить. Главное — животное приходит домой сухим, и не нужно мыть и сушить его каждый раз. Сине-серый, коричнево-серый, красно-серый, без подкладки). Размер: такса 47х56.</p>]]></description>
+<description_ua><![CDATA[<p>Дощовик із водовідштовхувальної тканини: вода не вбирається, після прогулянки достатньо струсити й повісити. Головне — тварина приходить додому суха, і не треба мити й сушити її щоразу. Синьо-сірий, коричнево-сірий, червоно-сірий, без підкладки). Розмір: такса 47х56.</p>]]></description_ua>
+<param name="Вага, кг">0.3</param>
+<param name="Тип">Дощовики</param>
+<param name="Тварина">Собака</param>
+<param name="Колір">Різнобарвний</param>
+<param name="Довжина спини">47 см</param>
+<param name="Обхват грудної клітки">56 см</param>
+<param name="Розмір">46 см</param>
+<param name="EAN">4820177256149</param>
+</offer>
+<offer id="ZBxo4820177256149c3" available="true">
+<stock_quantity>2</stock_quantity>
+<price>887.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
+<vendor>ZooBaza</vendor>
+<name>Дождевик ZooBaza размер 46 см (такса, 47х56 см) красно-серый</name>
+<name_ua>Дощовик ZooBaza розмір 46 см (такса, 47х56 см) червоно-сірий</name_ua>
+<description><![CDATA[<p>Дождевик из водоотталкивающей ткани: вода не впитывается, после прогулки достаточно стряхнуть и повесить. Главное — животное приходит домой сухим, и не нужно мыть и сушить его каждый раз. Сине-серый, коричнево-серый, красно-серый, без подкладки). Размер: такса 47х56.</p>]]></description>
+<description_ua><![CDATA[<p>Дощовик із водовідштовхувальної тканини: вода не вбирається, після прогулянки достатньо струсити й повісити. Головне — тварина приходить додому суха, і не треба мити й сушити її щоразу. Синьо-сірий, коричнево-сірий, червоно-сірий, без підкладки). Розмір: такса 47х56.</p>]]></description_ua>
+<param name="Вага, кг">0.3</param>
+<param name="Тип">Дощовики</param>
+<param name="Тварина">Собака</param>
+<param name="Колір">Сірий з червоним</param>
+<param name="Довжина спини">47 см</param>
+<param name="Обхват грудної клітки">56 см</param>
+<param name="Розмір">46 см</param>
+<param name="EAN">4820177256149</param>
+</offer>
+<offer id="ZBxo4820177256156c1" available="true">
+<stock_quantity>2</stock_quantity>
+<price>936.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
+<vendor>ZooBaza</vendor>
+<name>Дождевик ZooBaza размер XXS (такса большая, 47х60 см) сине-серый</name>
+<name_ua>Дощовик ZooBaza розмір XXS (такса велика, 47х60 см) синьо-сірий</name_ua>
+<description><![CDATA[<p>Дождевик из водоотталкивающей ткани: вода не впитывается, после прогулки достаточно стряхнуть и повесить. Главное — животное приходит домой сухим, и не нужно мыть и сушить его каждый раз. Сине-серый, коричнево-серый, красно-серый, без подкладки). Размер: такса большая 47х60.</p>]]></description>
+<description_ua><![CDATA[<p>Дощовик із водовідштовхувальної тканини: вода не вбирається, після прогулянки достатньо струсити й повісити. Головне — тварина приходить додому суха, і не треба мити й сушити її щоразу. Синьо-сірий, коричнево-сірий, червоно-сірий, без підкладки). Розмір: такса велика 47х60.</p>]]></description_ua>
+<param name="Вага, кг">0.3</param>
+<param name="Тип">Дощовики</param>
+<param name="Тварина">Собака</param>
+<param name="Колір">Сірий з синім</param>
+<param name="Довжина спини">47 см</param>
+<param name="Обхват грудної клітки">60 см</param>
+<param name="Розмір">XXS</param>
+<param name="EAN">4820177256156</param>
+</offer>
+<offer id="ZBxo4820177256156c2" available="false">
+<stock_quantity>0</stock_quantity>
+<price>936.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
+<vendor>ZooBaza</vendor>
+<name>Дождевик ZooBaza размер XXS (такса большая, 47х60 см) коричнево-серый</name>
+<name_ua>Дощовик ZooBaza розмір XXS (такса велика, 47х60 см) коричнево-сірий</name_ua>
+<description><![CDATA[<p>Дождевик из водоотталкивающей ткани: вода не впитывается, после прогулки достаточно стряхнуть и повесить. Главное — животное приходит домой сухим, и не нужно мыть и сушить его каждый раз. Сине-серый, коричнево-серый, красно-серый, без подкладки). Размер: такса большая 47х60.</p>]]></description>
+<description_ua><![CDATA[<p>Дощовик із водовідштовхувальної тканини: вода не вбирається, після прогулянки достатньо струсити й повісити. Головне — тварина приходить додому суха, і не треба мити й сушити її щоразу. Синьо-сірий, коричнево-сірий, червоно-сірий, без підкладки). Розмір: такса велика 47х60.</p>]]></description_ua>
+<param name="Вага, кг">0.3</param>
+<param name="Тип">Дощовики</param>
+<param name="Тварина">Собака</param>
+<param name="Колір">Різнобарвний</param>
+<param name="Довжина спини">47 см</param>
+<param name="Обхват грудної клітки">60 см</param>
+<param name="Розмір">XXS</param>
+<param name="EAN">4820177256156</param>
+</offer>
+<offer id="ZBxo4820177256156c3" available="true">
+<stock_quantity>2</stock_quantity>
+<price>936.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
+<vendor>ZooBaza</vendor>
+<name>Дождевик ZooBaza размер XXS (такса большая, 47х60 см) красно-серый</name>
+<name_ua>Дощовик ZooBaza розмір XXS (такса велика, 47х60 см) червоно-сірий</name_ua>
+<description><![CDATA[<p>Дождевик из водоотталкивающей ткани: вода не впитывается, после прогулки достаточно стряхнуть и повесить. Главное — животное приходит домой сухим, и не нужно мыть и сушить его каждый раз. Сине-серый, коричнево-серый, красно-серый, без подкладки). Размер: такса большая 47х60.</p>]]></description>
+<description_ua><![CDATA[<p>Дощовик із водовідштовхувальної тканини: вода не вбирається, після прогулянки достатньо струсити й повісити. Головне — тварина приходить додому суха, і не треба мити й сушити її щоразу. Синьо-сірий, коричнево-сірий, червоно-сірий, без підкладки). Розмір: такса велика 47х60.</p>]]></description_ua>
+<param name="Вага, кг">0.3</param>
+<param name="Тип">Дощовики</param>
+<param name="Тварина">Собака</param>
+<param name="Колір">Сірий з червоним</param>
+<param name="Довжина спини">47 см</param>
+<param name="Обхват грудної клітки">60 см</param>
+<param name="Розмір">XXS</param>
+<param name="EAN">4820177256156</param>
+</offer>
+<offer id="ZBxo4820177256163c1" available="true">
+<stock_quantity>2</stock_quantity>
+<price>936.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
+<vendor>ZooBaza</vendor>
+<name>Дождевик ZooBaza размер 28 см (мопс, 28х60 см) сине-серый</name>
+<name_ua>Дощовик ZooBaza розмір 28 см (мопс, 28х60 см) синьо-сірий</name_ua>
+<description><![CDATA[<p>Дождевик из водоотталкивающей ткани: вода не впитывается, после прогулки достаточно стряхнуть и повесить. Главное — животное приходит домой сухим, и не нужно мыть и сушить его каждый раз. Сине-серый, коричнево-серый, красно-серый, без подкладки). Размер: мопс 28х60.</p>]]></description>
+<description_ua><![CDATA[<p>Дощовик із водовідштовхувальної тканини: вода не вбирається, після прогулянки достатньо струсити й повісити. Головне — тварина приходить додому суха, і не треба мити й сушити її щоразу. Синьо-сірий, коричнево-сірий, червоно-сірий, без підкладки). Розмір: мопс 28х60.</p>]]></description_ua>
+<param name="Вага, кг">0.3</param>
+<param name="Тип">Дощовики</param>
+<param name="Тварина">Собака</param>
+<param name="Колір">Сірий з синім</param>
+<param name="Довжина спини">28 см</param>
+<param name="Обхват грудної клітки">60 см</param>
+<param name="Розмір">28 см</param>
+<param name="EAN">4820177256163</param>
+</offer>
+<offer id="ZBxo4820177256163c2" available="false">
+<stock_quantity>0</stock_quantity>
+<price>936.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
+<vendor>ZooBaza</vendor>
+<name>Дождевик ZooBaza размер 28 см (мопс, 28х60 см) коричнево-серый</name>
+<name_ua>Дощовик ZooBaza розмір 28 см (мопс, 28х60 см) коричнево-сірий</name_ua>
+<description><![CDATA[<p>Дождевик из водоотталкивающей ткани: вода не впитывается, после прогулки достаточно стряхнуть и повесить. Главное — животное приходит домой сухим, и не нужно мыть и сушить его каждый раз. Сине-серый, коричнево-серый, красно-серый, без подкладки). Размер: мопс 28х60.</p>]]></description>
+<description_ua><![CDATA[<p>Дощовик із водовідштовхувальної тканини: вода не вбирається, після прогулянки достатньо струсити й повісити. Головне — тварина приходить додому суха, і не треба мити й сушити її щоразу. Синьо-сірий, коричнево-сірий, червоно-сірий, без підкладки). Розмір: мопс 28х60.</p>]]></description_ua>
+<param name="Вага, кг">0.3</param>
+<param name="Тип">Дощовики</param>
+<param name="Тварина">Собака</param>
+<param name="Колір">Різнобарвний</param>
+<param name="Довжина спини">28 см</param>
+<param name="Обхват грудної клітки">60 см</param>
+<param name="Розмір">28 см</param>
+<param name="EAN">4820177256163</param>
+</offer>
+<offer id="ZBxo4820177256163c3" available="true">
+<stock_quantity>2</stock_quantity>
+<price>936.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
+<vendor>ZooBaza</vendor>
+<name>Дождевик ZooBaza размер 28 см (мопс, 28х60 см) красно-серый</name>
+<name_ua>Дощовик ZooBaza розмір 28 см (мопс, 28х60 см) червоно-сірий</name_ua>
+<description><![CDATA[<p>Дождевик из водоотталкивающей ткани: вода не впитывается, после прогулки достаточно стряхнуть и повесить. Главное — животное приходит домой сухим, и не нужно мыть и сушить его каждый раз. Сине-серый, коричнево-серый, красно-серый, без подкладки). Размер: мопс 28х60.</p>]]></description>
+<description_ua><![CDATA[<p>Дощовик із водовідштовхувальної тканини: вода не вбирається, після прогулянки достатньо струсити й повісити. Головне — тварина приходить додому суха, і не треба мити й сушити її щоразу. Синьо-сірий, коричнево-сірий, червоно-сірий, без підкладки). Розмір: мопс 28х60.</p>]]></description_ua>
+<param name="Вага, кг">0.3</param>
+<param name="Тип">Дощовики</param>
+<param name="Тварина">Собака</param>
+<param name="Колір">Сірий з червоним</param>
+<param name="Довжина спини">28 см</param>
+<param name="Обхват грудної клітки">60 см</param>
+<param name="Розмір">28 см</param>
+<param name="EAN">4820177256163</param>
 </offer>
 <offer id="ZBxo4820177256187" available="true">
 <stock_quantity>2</stock_quantity>
@@ -26301,9 +26298,9 @@
 <param name="Розмір">2</param>
 <param name="EAN">4820177259607</param>
 </offer>
-<offer id="ZBxo4823094300209c1" available="false">
-<stock_quantity>0</stock_quantity>
-<price>662.00</price>
+<offer id="ZBxo4823094300209c1" available="true">
+<stock_quantity>2</stock_quantity>
+<price>689.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
@@ -26316,15 +26313,15 @@
 <param name="Тип">Дощовики</param>
 <param name="Тварина">Собака</param>
 <param name="Колір">Сірий з синім</param>
-<param name="Розмір">S</param>
 <param name="Довжина спини">28 см</param>
 <param name="Обхват грудної клітки">40 см</param>
 <param name="Розмір тварини">Маленькі</param>
+<param name="Розмір">S</param>
 <param name="EAN">4823094300209</param>
 </offer>
-<offer id="ZBxo4823094300209c2" available="false">
-<stock_quantity>0</stock_quantity>
-<price>662.00</price>
+<offer id="ZBxo4823094300209c2" available="true">
+<stock_quantity>2</stock_quantity>
+<price>689.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
@@ -26337,15 +26334,15 @@
 <param name="Тип">Дощовики</param>
 <param name="Тварина">Собака</param>
 <param name="Колір">Різнобарвний</param>
-<param name="Розмір">S</param>
 <param name="Довжина спини">28 см</param>
 <param name="Обхват грудної клітки">40 см</param>
 <param name="Розмір тварини">Маленькі</param>
+<param name="Розмір">S</param>
 <param name="EAN">4823094300209</param>
 </offer>
-<offer id="ZBxo4823094300209c3" available="false">
-<stock_quantity>0</stock_quantity>
-<price>662.00</price>
+<offer id="ZBxo4823094300209c3" available="true">
+<stock_quantity>2</stock_quantity>
+<price>689.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
@@ -26358,11 +26355,74 @@
 <param name="Тип">Дощовики</param>
 <param name="Тварина">Собака</param>
 <param name="Колір">Сірий з червоним</param>
-<param name="Розмір">S</param>
 <param name="Довжина спини">28 см</param>
 <param name="Обхват грудної клітки">40 см</param>
 <param name="Розмір тварини">Маленькі</param>
+<param name="Розмір">S</param>
 <param name="EAN">4823094300209</param>
+</offer>
+<offer id="ZBxo4823094300216c1" available="true">
+<stock_quantity>2</stock_quantity>
+<price>783.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
+<vendor>ZooBaza</vendor>
+<name>Дождевик ZooBaza размер 34 см (йорк №2, 34х46 см) сине-серый</name>
+<name_ua>Дощовик ZooBaza розмір 34 см (йорк №2, 34х46 см) синьо-сірий</name_ua>
+<description><![CDATA[<p>Дождевик из водоотталкивающей ткани: вода не впитывается, после прогулки достаточно стряхнуть и повесить. Главное — животное приходит домой сухим, и не нужно мыть и сушить его каждый раз. Сине-серый, коричнево-серый, красно-серый, без подкладки). Размер: йорк №2 34х46.</p>]]></description>
+<description_ua><![CDATA[<p>Дощовик із водовідштовхувальної тканини: вода не вбирається, після прогулянки достатньо струсити й повісити. Головне — тварина приходить додому суха, і не треба мити й сушити її щоразу. Синьо-сірий, коричнево-сірий, червоно-сірий, без підкладки). Розмір: йорк №2 34х46.</p>]]></description_ua>
+<param name="Вага, кг">0.3</param>
+<param name="Тип">Дощовики</param>
+<param name="Тварина">Собака</param>
+<param name="Колір">Сірий з синім</param>
+<param name="Довжина спини">34 см</param>
+<param name="Обхват грудної клітки">46 см</param>
+<param name="Розмір тварини">Маленькі</param>
+<param name="Розмір">34 см</param>
+<param name="EAN">4823094300216</param>
+</offer>
+<offer id="ZBxo4823094300216c2" available="false">
+<stock_quantity>0</stock_quantity>
+<price>783.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
+<vendor>ZooBaza</vendor>
+<name>Дождевик ZooBaza размер 34 см (йорк №2, 34х46 см) коричнево-серый</name>
+<name_ua>Дощовик ZooBaza розмір 34 см (йорк №2, 34х46 см) коричнево-сірий</name_ua>
+<description><![CDATA[<p>Дождевик из водоотталкивающей ткани: вода не впитывается, после прогулки достаточно стряхнуть и повесить. Главное — животное приходит домой сухим, и не нужно мыть и сушить его каждый раз. Сине-серый, коричнево-серый, красно-серый, без подкладки). Размер: йорк №2 34х46.</p>]]></description>
+<description_ua><![CDATA[<p>Дощовик із водовідштовхувальної тканини: вода не вбирається, після прогулянки достатньо струсити й повісити. Головне — тварина приходить додому суха, і не треба мити й сушити її щоразу. Синьо-сірий, коричнево-сірий, червоно-сірий, без підкладки). Розмір: йорк №2 34х46.</p>]]></description_ua>
+<param name="Вага, кг">0.3</param>
+<param name="Тип">Дощовики</param>
+<param name="Тварина">Собака</param>
+<param name="Колір">Різнобарвний</param>
+<param name="Довжина спини">34 см</param>
+<param name="Обхват грудної клітки">46 см</param>
+<param name="Розмір тварини">Маленькі</param>
+<param name="Розмір">34 см</param>
+<param name="EAN">4823094300216</param>
+</offer>
+<offer id="ZBxo4823094300216c3" available="true">
+<stock_quantity>2</stock_quantity>
+<price>783.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
+<vendor>ZooBaza</vendor>
+<name>Дождевик ZooBaza размер 34 см (йорк №2, 34х46 см) красно-серый</name>
+<name_ua>Дощовик ZooBaza розмір 34 см (йорк №2, 34х46 см) червоно-сірий</name_ua>
+<description><![CDATA[<p>Дождевик из водоотталкивающей ткани: вода не впитывается, после прогулки достаточно стряхнуть и повесить. Главное — животное приходит домой сухим, и не нужно мыть и сушить его каждый раз. Сине-серый, коричнево-серый, красно-серый, без подкладки). Размер: йорк №2 34х46.</p>]]></description>
+<description_ua><![CDATA[<p>Дощовик із водовідштовхувальної тканини: вода не вбирається, після прогулянки достатньо струсити й повісити. Головне — тварина приходить додому суха, і не треба мити й сушити її щоразу. Синьо-сірий, коричнево-сірий, червоно-сірий, без підкладки). Розмір: йорк №2 34х46.</p>]]></description_ua>
+<param name="Вага, кг">0.3</param>
+<param name="Тип">Дощовики</param>
+<param name="Тварина">Собака</param>
+<param name="Колір">Сірий з червоним</param>
+<param name="Довжина спини">34 см</param>
+<param name="Обхват грудної клітки">46 см</param>
+<param name="Розмір тварини">Маленькі</param>
+<param name="Розмір">34 см</param>
+<param name="EAN">4823094300216</param>
 </offer>
 <offer id="ZBxo4823094300223" available="false">
 <stock_quantity>0</stock_quantity>
@@ -26525,9 +26585,9 @@
 <param name="Розмір">25 см</param>
 <param name="EAN">4823094305815</param>
 </offer>
-<offer id="ZBxo4823094308540c1" available="false">
-<stock_quantity>0</stock_quantity>
-<price>720.00</price>
+<offer id="ZBxo4823094308540c1" available="true">
+<stock_quantity>2</stock_quantity>
+<price>743.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
@@ -26539,14 +26599,14 @@
 <param name="Вага, кг">0.3</param>
 <param name="Тип">Дощовики</param>
 <param name="Колір">Сірий з синім</param>
-<param name="Розмір">1.5</param>
 <param name="Довжина спини">29 см</param>
 <param name="Обхват грудної клітки">52 см</param>
+<param name="Розмір">1.5</param>
 <param name="EAN">4823094308540</param>
 </offer>
 <offer id="ZBxo4823094308540c2" available="false">
 <stock_quantity>0</stock_quantity>
-<price>720.00</price>
+<price>743.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
@@ -26558,14 +26618,14 @@
 <param name="Вага, кг">0.3</param>
 <param name="Тип">Дощовики</param>
 <param name="Колір">Різнобарвний</param>
-<param name="Розмір">1.5</param>
 <param name="Довжина спини">29 см</param>
 <param name="Обхват грудної клітки">52 см</param>
+<param name="Розмір">1.5</param>
 <param name="EAN">4823094308540</param>
 </offer>
-<offer id="ZBxo4823094308540c3" available="false">
-<stock_quantity>0</stock_quantity>
-<price>720.00</price>
+<offer id="ZBxo4823094308540c3" available="true">
+<stock_quantity>2</stock_quantity>
+<price>743.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
@@ -26577,14 +26637,14 @@
 <param name="Вага, кг">0.3</param>
 <param name="Тип">Дощовики</param>
 <param name="Колір">Сірий з червоним</param>
-<param name="Розмір">1.5</param>
 <param name="Довжина спини">29 см</param>
 <param name="Обхват грудної клітки">52 см</param>
+<param name="Розмір">1.5</param>
 <param name="EAN">4823094308540</param>
 </offer>
-<offer id="ZBxo4823094308557c1" available="false">
-<stock_quantity>0</stock_quantity>
-<price>788.00</price>
+<offer id="ZBxo4823094308557c1" available="true">
+<stock_quantity>2</stock_quantity>
+<price>828.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
@@ -26596,14 +26656,14 @@
 <param name="Вага, кг">0.3</param>
 <param name="Тип">Дощовики</param>
 <param name="Колір">Сірий з синім</param>
-<param name="Розмір">2.5</param>
 <param name="Довжина спини">35 см</param>
 <param name="Обхват грудної клітки">60 см</param>
+<param name="Розмір">2.5</param>
 <param name="EAN">4823094308557</param>
 </offer>
 <offer id="ZBxo4823094308557c2" available="false">
 <stock_quantity>0</stock_quantity>
-<price>788.00</price>
+<price>828.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
@@ -26615,14 +26675,14 @@
 <param name="Вага, кг">0.3</param>
 <param name="Тип">Дощовики</param>
 <param name="Колір">Різнобарвний</param>
-<param name="Розмір">2.5</param>
 <param name="Довжина спини">35 см</param>
 <param name="Обхват грудної клітки">60 см</param>
+<param name="Розмір">2.5</param>
 <param name="EAN">4823094308557</param>
 </offer>
 <offer id="ZBxo4823094308557c3" available="false">
 <stock_quantity>0</stock_quantity>
-<price>788.00</price>
+<price>828.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
@@ -26634,14 +26694,14 @@
 <param name="Вага, кг">0.3</param>
 <param name="Тип">Дощовики</param>
 <param name="Колір">Сірий з червоним</param>
-<param name="Розмір">2.5</param>
 <param name="Довжина спини">35 см</param>
 <param name="Обхват грудної клітки">60 см</param>
+<param name="Розмір">2.5</param>
 <param name="EAN">4823094308557</param>
 </offer>
-<offer id="ZBxo4823094308564c1" available="false">
-<stock_quantity>0</stock_quantity>
-<price>864.00</price>
+<offer id="ZBxo4823094308564c1" available="true">
+<stock_quantity>2</stock_quantity>
+<price>918.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
@@ -26653,14 +26713,14 @@
 <param name="Вага, кг">0.3</param>
 <param name="Тип">Дощовики</param>
 <param name="Колір">Сірий з синім</param>
-<param name="Розмір">3.5</param>
 <param name="Довжина спини">43 см</param>
 <param name="Обхват грудної клітки">70 см</param>
+<param name="Розмір">3.5</param>
 <param name="EAN">4823094308564</param>
 </offer>
-<offer id="ZBxo4823094308564c2" available="false">
-<stock_quantity>0</stock_quantity>
-<price>864.00</price>
+<offer id="ZBxo4823094308564c2" available="true">
+<stock_quantity>2</stock_quantity>
+<price>918.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
@@ -26672,14 +26732,14 @@
 <param name="Вага, кг">0.3</param>
 <param name="Тип">Дощовики</param>
 <param name="Колір">Різнобарвний</param>
-<param name="Розмір">3.5</param>
 <param name="Довжина спини">43 см</param>
 <param name="Обхват грудної клітки">70 см</param>
+<param name="Розмір">3.5</param>
 <param name="EAN">4823094308564</param>
 </offer>
 <offer id="ZBxo4823094308564c3" available="false">
 <stock_quantity>0</stock_quantity>
-<price>864.00</price>
+<price>918.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
@@ -26691,14 +26751,14 @@
 <param name="Вага, кг">0.3</param>
 <param name="Тип">Дощовики</param>
 <param name="Колір">Сірий з червоним</param>
-<param name="Розмір">3.5</param>
 <param name="Довжина спини">43 см</param>
 <param name="Обхват грудної клітки">70 см</param>
+<param name="Розмір">3.5</param>
 <param name="EAN">4823094308564</param>
 </offer>
-<offer id="ZBxo4823094308571c1" available="false">
-<stock_quantity>0</stock_quantity>
-<price>936.00</price>
+<offer id="ZBxo4823094308571c1" available="true">
+<stock_quantity>2</stock_quantity>
+<price>1013.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
@@ -26710,14 +26770,14 @@
 <param name="Вага, кг">0.3</param>
 <param name="Тип">Дощовики</param>
 <param name="Колір">Сірий з синім</param>
-<param name="Розмір">4.5</param>
 <param name="Довжина спини">51 см</param>
 <param name="Обхват грудної клітки">84 см</param>
+<param name="Розмір">4.5</param>
 <param name="EAN">4823094308571</param>
 </offer>
-<offer id="ZBxo4823094308571c2" available="false">
-<stock_quantity>0</stock_quantity>
-<price>936.00</price>
+<offer id="ZBxo4823094308571c2" available="true">
+<stock_quantity>2</stock_quantity>
+<price>1013.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
@@ -26729,14 +26789,14 @@
 <param name="Вага, кг">0.3</param>
 <param name="Тип">Дощовики</param>
 <param name="Колір">Різнобарвний</param>
-<param name="Розмір">4.5</param>
 <param name="Довжина спини">51 см</param>
 <param name="Обхват грудної клітки">84 см</param>
+<param name="Розмір">4.5</param>
 <param name="EAN">4823094308571</param>
 </offer>
-<offer id="ZBxo4823094308571c3" available="false">
-<stock_quantity>0</stock_quantity>
-<price>936.00</price>
+<offer id="ZBxo4823094308571c3" available="true">
+<stock_quantity>2</stock_quantity>
+<price>1013.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
@@ -26748,14 +26808,71 @@
 <param name="Вага, кг">0.3</param>
 <param name="Тип">Дощовики</param>
 <param name="Колір">Сірий з червоним</param>
-<param name="Розмір">4.5</param>
 <param name="Довжина спини">51 см</param>
 <param name="Обхват грудної клітки">84 см</param>
+<param name="Розмір">4.5</param>
 <param name="EAN">4823094308571</param>
 </offer>
-<offer id="ZBxo4823094308595c1" available="false">
+<offer id="ZBxo4823094308588c1" available="true">
+<stock_quantity>2</stock_quantity>
+<price>1106.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
+<vendor>ZooBaza</vendor>
+<name>Дождевик ZooBaza размер 56 см (№5,5, 58х92 см) сине-серый</name>
+<name_ua>Дощовик ZooBaza розмір 56 см (№5,5, 58х92 см) синьо-сірий</name_ua>
+<description><![CDATA[<p>Дождевик из водоотталкивающей ткани: вода не впитывается, после прогулки достаточно стряхнуть и повесить. Главное — животное приходит домой сухим, и не нужно мыть и сушить его каждый раз. Сине-серый, коричнево-серый, красно-серый, без подкладки). Размер: №5,5 58х92.</p>]]></description>
+<description_ua><![CDATA[<p>Дощовик із водовідштовхувальної тканини: вода не вбирається, після прогулянки достатньо струсити й повісити. Головне — тварина приходить додому суха, і не треба мити й сушити її щоразу. Синьо-сірий, коричнево-сірий, червоно-сірий, без підкладки). Розмір: №5,5 58х92.</p>]]></description_ua>
+<param name="Вага, кг">0.3</param>
+<param name="Тип">Дощовики</param>
+<param name="Колір">Сірий з синім</param>
+<param name="Довжина спини">58 см</param>
+<param name="Обхват грудної клітки">92 см</param>
+<param name="Розмір">56 см</param>
+<param name="EAN">4823094308588</param>
+</offer>
+<offer id="ZBxo4823094308588c2" available="false">
 <stock_quantity>0</stock_quantity>
-<price>1071.00</price>
+<price>1106.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
+<vendor>ZooBaza</vendor>
+<name>Дождевик ZooBaza размер 56 см (№5,5, 58х92 см) коричнево-серый</name>
+<name_ua>Дощовик ZooBaza розмір 56 см (№5,5, 58х92 см) коричнево-сірий</name_ua>
+<description><![CDATA[<p>Дождевик из водоотталкивающей ткани: вода не впитывается, после прогулки достаточно стряхнуть и повесить. Главное — животное приходит домой сухим, и не нужно мыть и сушить его каждый раз. Сине-серый, коричнево-серый, красно-серый, без подкладки). Размер: №5,5 58х92.</p>]]></description>
+<description_ua><![CDATA[<p>Дощовик із водовідштовхувальної тканини: вода не вбирається, після прогулянки достатньо струсити й повісити. Головне — тварина приходить додому суха, і не треба мити й сушити її щоразу. Синьо-сірий, коричнево-сірий, червоно-сірий, без підкладки). Розмір: №5,5 58х92.</p>]]></description_ua>
+<param name="Вага, кг">0.3</param>
+<param name="Тип">Дощовики</param>
+<param name="Колір">Різнобарвний</param>
+<param name="Довжина спини">58 см</param>
+<param name="Обхват грудної клітки">92 см</param>
+<param name="Розмір">56 см</param>
+<param name="EAN">4823094308588</param>
+</offer>
+<offer id="ZBxo4823094308588c3" available="true">
+<stock_quantity>2</stock_quantity>
+<price>1106.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
+<vendor>ZooBaza</vendor>
+<name>Дождевик ZooBaza размер 56 см (№5,5, 58х92 см) красно-серый</name>
+<name_ua>Дощовик ZooBaza розмір 56 см (№5,5, 58х92 см) червоно-сірий</name_ua>
+<description><![CDATA[<p>Дождевик из водоотталкивающей ткани: вода не впитывается, после прогулки достаточно стряхнуть и повесить. Главное — животное приходит домой сухим, и не нужно мыть и сушить его каждый раз. Сине-серый, коричнево-серый, красно-серый, без подкладки). Размер: №5,5 58х92.</p>]]></description>
+<description_ua><![CDATA[<p>Дощовик із водовідштовхувальної тканини: вода не вбирається, після прогулянки достатньо струсити й повісити. Головне — тварина приходить додому суха, і не треба мити й сушити її щоразу. Синьо-сірий, коричнево-сірий, червоно-сірий, без підкладки). Розмір: №5,5 58х92.</p>]]></description_ua>
+<param name="Вага, кг">0.3</param>
+<param name="Тип">Дощовики</param>
+<param name="Колір">Сірий з червоним</param>
+<param name="Довжина спини">58 см</param>
+<param name="Обхват грудної клітки">92 см</param>
+<param name="Розмір">56 см</param>
+<param name="EAN">4823094308588</param>
+</offer>
+<offer id="ZBxo4823094308595c1" available="true">
+<stock_quantity>2</stock_quantity>
+<price>1202.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
@@ -26767,14 +26884,14 @@
 <param name="Вага, кг">0.3</param>
 <param name="Тип">Дощовики</param>
 <param name="Колір">Сірий з синім</param>
-<param name="Розмір">6.5</param>
 <param name="Довжина спини">66 см</param>
 <param name="Обхват грудної клітки">104 см</param>
+<param name="Розмір">6.5</param>
 <param name="EAN">4823094308595</param>
 </offer>
-<offer id="ZBxo4823094308595c2" available="false">
-<stock_quantity>0</stock_quantity>
-<price>1071.00</price>
+<offer id="ZBxo4823094308595c2" available="true">
+<stock_quantity>2</stock_quantity>
+<price>1202.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
@@ -26786,14 +26903,14 @@
 <param name="Вага, кг">0.3</param>
 <param name="Тип">Дощовики</param>
 <param name="Колір">Різнобарвний</param>
-<param name="Розмір">6.5</param>
 <param name="Довжина спини">66 см</param>
 <param name="Обхват грудної клітки">104 см</param>
+<param name="Розмір">6.5</param>
 <param name="EAN">4823094308595</param>
 </offer>
-<offer id="ZBxo4823094308595c3" available="false">
-<stock_quantity>0</stock_quantity>
-<price>1071.00</price>
+<offer id="ZBxo4823094308595c3" available="true">
+<stock_quantity>2</stock_quantity>
+<price>1202.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
@@ -26805,14 +26922,14 @@
 <param name="Вага, кг">0.3</param>
 <param name="Тип">Дощовики</param>
 <param name="Колір">Сірий з червоним</param>
-<param name="Розмір">6.5</param>
 <param name="Довжина спини">66 см</param>
 <param name="Обхват грудної клітки">104 см</param>
+<param name="Розмір">6.5</param>
 <param name="EAN">4823094308595</param>
 </offer>
-<offer id="ZBxo4823094308625c1" available="false">
-<stock_quantity>0</stock_quantity>
-<price>716.00</price>
+<offer id="ZBxo4823094308625c1" available="true">
+<stock_quantity>2</stock_quantity>
+<price>806.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
 <picture>https://basmati.com.ua/extra/a7bd3fad09b6d4.jpg</picture>
@@ -26825,15 +26942,15 @@
 <param name="Тип">Вітровки</param>
 <param name="Тварина">Собака</param>
 <param name="Колір">Чорний</param>
-<param name="Розмір">3</param>
 <param name="Довжина спини">43 см</param>
 <param name="Обхват грудної клітки">64 см</param>
 <param name="Сезон">Демісезон</param>
+<param name="Розмір">3</param>
 <param name="EAN">4823094308625</param>
 </offer>
-<offer id="ZBxo4823094308625c2" available="false">
-<stock_quantity>0</stock_quantity>
-<price>716.00</price>
+<offer id="ZBxo4823094308625c2" available="true">
+<stock_quantity>2</stock_quantity>
+<price>806.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
 <picture>https://basmati.com.ua/extra/a7bd3fad09b6d4.jpg</picture>
@@ -26846,10 +26963,10 @@
 <param name="Тип">Вітровки</param>
 <param name="Тварина">Собака</param>
 <param name="Колір">Жовтий</param>
-<param name="Розмір">3</param>
 <param name="Довжина спини">43 см</param>
 <param name="Обхват грудної клітки">64 см</param>
 <param name="Сезон">Демісезон</param>
+<param name="Розмір">3</param>
 <param name="EAN">4823094308625</param>
 </offer>
 <offer id="ZBxo4823094308724" available="true">
@@ -27115,9 +27232,53 @@
 <param name="Обхват грудної клітки">34-46 см</param>
 <param name="EAN">4823094310819</param>
 </offer>
-<offer id="ZBxo4823094313827c1" available="false">
-<stock_quantity>0</stock_quantity>
-<price>608.00</price>
+<offer id="ZBxo4823094313810c1" available="true">
+<stock_quantity>2</stock_quantity>
+<price>594.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://basmati.com.ua/extra/a7bd3fad09b6d4.jpg</picture>
+<vendor>ZooBaza</vendor>
+<name>Ветровка ZooBaza прозрачная размер 21 см (мини, 21х27 см) черный</name>
+<name_ua>Вітровка ZooBaza прозора розмір 21 см (міні, 21х27 см) чорний</name_ua>
+<description><![CDATA[<p>Для межсезонья ветровка часто полезнее тёплой одежды: в куртке собака перегревается, а без ничего — мёрзнет на ветру. Комбинируется из плёнки ПВХ и плащевой ткани чёрного или жёлтого цвета. Размер: мини 21х27.</p>]]></description>
+<description_ua><![CDATA[<p>Для міжсезоння вітровка часто корисніша за теплий одяг: у куртці собака перегрівається, а без нічого — мерзне на вітрі. Комбінується з плівки ПВХ та плащової тканини чорного або жовтого кольору. Розмір: міні 21х27.</p>]]></description_ua>
+<param name="Вага, кг">0.3</param>
+<param name="Тип">Вітровки</param>
+<param name="Тварина">Собака</param>
+<param name="Колір">Чорний</param>
+<param name="Довжина спини">21 см</param>
+<param name="Обхват грудної клітки">27 см</param>
+<param name="Розмір тварини">Маленькі</param>
+<param name="Сезон">Демісезон</param>
+<param name="Розмір">21 см</param>
+<param name="EAN">4823094313810</param>
+</offer>
+<offer id="ZBxo4823094313810c2" available="true">
+<stock_quantity>2</stock_quantity>
+<price>594.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://basmati.com.ua/extra/a7bd3fad09b6d4.jpg</picture>
+<vendor>ZooBaza</vendor>
+<name>Ветровка ZooBaza прозрачная размер 21 см (мини, 21х27 см) желтый</name>
+<name_ua>Вітровка ZooBaza прозора розмір 21 см (міні, 21х27 см) жовтий</name_ua>
+<description><![CDATA[<p>Для межсезонья ветровка часто полезнее тёплой одежды: в куртке собака перегревается, а без ничего — мёрзнет на ветру. Комбинируется из плёнки ПВХ и плащевой ткани чёрного или жёлтого цвета. Размер: мини 21х27.</p>]]></description>
+<description_ua><![CDATA[<p>Для міжсезоння вітровка часто корисніша за теплий одяг: у куртці собака перегрівається, а без нічого — мерзне на вітрі. Комбінується з плівки ПВХ та плащової тканини чорного або жовтого кольору. Розмір: міні 21х27.</p>]]></description_ua>
+<param name="Вага, кг">0.3</param>
+<param name="Тип">Вітровки</param>
+<param name="Тварина">Собака</param>
+<param name="Колір">Жовтий</param>
+<param name="Довжина спини">21 см</param>
+<param name="Обхват грудної клітки">27 см</param>
+<param name="Розмір тварини">Маленькі</param>
+<param name="Сезон">Демісезон</param>
+<param name="Розмір">21 см</param>
+<param name="EAN">4823094313810</param>
+</offer>
+<offer id="ZBxo4823094313827c1" available="true">
+<stock_quantity>2</stock_quantity>
+<price>644.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
 <picture>https://basmati.com.ua/extra/a7bd3fad09b6d4.jpg</picture>
@@ -27130,16 +27291,16 @@
 <param name="Тип">Вітровки</param>
 <param name="Тварина">Собака</param>
 <param name="Колір">Чорний</param>
-<param name="Розмір">S</param>
 <param name="Довжина спини">28 см</param>
 <param name="Обхват грудної клітки">40 см</param>
 <param name="Розмір тварини">Маленькі</param>
 <param name="Сезон">Демісезон</param>
+<param name="Розмір">S</param>
 <param name="EAN">4823094313827</param>
 </offer>
-<offer id="ZBxo4823094313827c2" available="false">
-<stock_quantity>0</stock_quantity>
-<price>608.00</price>
+<offer id="ZBxo4823094313827c2" available="true">
+<stock_quantity>2</stock_quantity>
+<price>644.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
 <picture>https://basmati.com.ua/extra/a7bd3fad09b6d4.jpg</picture>
@@ -27152,16 +27313,16 @@
 <param name="Тип">Вітровки</param>
 <param name="Тварина">Собака</param>
 <param name="Колір">Жовтий</param>
-<param name="Розмір">S</param>
 <param name="Довжина спини">28 см</param>
 <param name="Обхват грудної клітки">40 см</param>
 <param name="Розмір тварини">Маленькі</param>
 <param name="Сезон">Демісезон</param>
+<param name="Розмір">S</param>
 <param name="EAN">4823094313827</param>
 </offer>
-<offer id="ZBxo4823094313834c1" available="false">
-<stock_quantity>0</stock_quantity>
-<price>576.00</price>
+<offer id="ZBxo4823094313834c1" available="true">
+<stock_quantity>2</stock_quantity>
+<price>612.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
 <picture>https://basmati.com.ua/extra/a7bd3fad09b6d4.jpg</picture>
@@ -27174,15 +27335,15 @@
 <param name="Тип">Вітровки</param>
 <param name="Тварина">Собака</param>
 <param name="Колір">Чорний</param>
-<param name="Розмір">0</param>
 <param name="Довжина спини">25 см</param>
 <param name="Обхват грудної клітки">40 см</param>
 <param name="Сезон">Демісезон</param>
+<param name="Розмір">0</param>
 <param name="EAN">4823094313834</param>
 </offer>
-<offer id="ZBxo4823094313834c2" available="false">
-<stock_quantity>0</stock_quantity>
-<price>576.00</price>
+<offer id="ZBxo4823094313834c2" available="true">
+<stock_quantity>2</stock_quantity>
+<price>612.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
 <picture>https://basmati.com.ua/extra/a7bd3fad09b6d4.jpg</picture>
@@ -27195,15 +27356,59 @@
 <param name="Тип">Вітровки</param>
 <param name="Тварина">Собака</param>
 <param name="Колір">Жовтий</param>
-<param name="Розмір">0</param>
 <param name="Довжина спини">25 см</param>
 <param name="Обхват грудної клітки">40 см</param>
 <param name="Сезон">Демісезон</param>
+<param name="Розмір">0</param>
 <param name="EAN">4823094313834</param>
 </offer>
-<offer id="ZBxo4823094313858c1" available="false">
-<stock_quantity>0</stock_quantity>
-<price>608.00</price>
+<offer id="ZBxo4823094313841c1" available="true">
+<stock_quantity>2</stock_quantity>
+<price>630.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://basmati.com.ua/extra/a7bd3fad09b6d4.jpg</picture>
+<vendor>ZooBaza</vendor>
+<name>Ветровка ZooBaza прозрачная размер 33 см (Йорк №2, 33х46 см) черный</name>
+<name_ua>Вітровка ZooBaza прозора розмір 33 см (Йорк №2, 33х46 см) чорний</name_ua>
+<description><![CDATA[<p>Для межсезонья ветровка часто полезнее тёплой одежды: в куртке собака перегревается, а без ничего — мёрзнет на ветру. Комбинируется из плёнки ПВХ и плащевой ткани чёрного или жёлтого цвета. Размер: Йорк №2 33х46.</p>]]></description>
+<description_ua><![CDATA[<p>Для міжсезоння вітровка часто корисніша за теплий одяг: у куртці собака перегрівається, а без нічого — мерзне на вітрі. Комбінується з плівки ПВХ та плащової тканини чорного або жовтого кольору. Розмір: Йорк №2 33х46.</p>]]></description_ua>
+<param name="Вага, кг">0.3</param>
+<param name="Тип">Вітровки</param>
+<param name="Тварина">Собака</param>
+<param name="Колір">Чорний</param>
+<param name="Довжина спини">33 см</param>
+<param name="Обхват грудної клітки">46 см</param>
+<param name="Розмір тварини">Маленькі</param>
+<param name="Сезон">Демісезон</param>
+<param name="Розмір">33 см</param>
+<param name="EAN">4823094313841</param>
+</offer>
+<offer id="ZBxo4823094313841c2" available="true">
+<stock_quantity>2</stock_quantity>
+<price>630.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://basmati.com.ua/extra/a7bd3fad09b6d4.jpg</picture>
+<vendor>ZooBaza</vendor>
+<name>Ветровка ZooBaza прозрачная размер 33 см (Йорк №2, 33х46 см) желтый</name>
+<name_ua>Вітровка ZooBaza прозора розмір 33 см (Йорк №2, 33х46 см) жовтий</name_ua>
+<description><![CDATA[<p>Для межсезонья ветровка часто полезнее тёплой одежды: в куртке собака перегревается, а без ничего — мёрзнет на ветру. Комбинируется из плёнки ПВХ и плащевой ткани чёрного или жёлтого цвета. Размер: Йорк №2 33х46.</p>]]></description>
+<description_ua><![CDATA[<p>Для міжсезоння вітровка часто корисніша за теплий одяг: у куртці собака перегрівається, а без нічого — мерзне на вітрі. Комбінується з плівки ПВХ та плащової тканини чорного або жовтого кольору. Розмір: Йорк №2 33х46.</p>]]></description_ua>
+<param name="Вага, кг">0.3</param>
+<param name="Тип">Вітровки</param>
+<param name="Тварина">Собака</param>
+<param name="Колір">Жовтий</param>
+<param name="Довжина спини">33 см</param>
+<param name="Обхват грудної клітки">46 см</param>
+<param name="Розмір тварини">Маленькі</param>
+<param name="Сезон">Демісезон</param>
+<param name="Розмір">33 см</param>
+<param name="EAN">4823094313841</param>
+</offer>
+<offer id="ZBxo4823094313858c1" available="true">
+<stock_quantity>2</stock_quantity>
+<price>647.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
 <picture>https://basmati.com.ua/extra/a7bd3fad09b6d4.jpg</picture>
@@ -27216,15 +27421,15 @@
 <param name="Тип">Вітровки</param>
 <param name="Тварина">Собака</param>
 <param name="Колір">Чорний</param>
-<param name="Розмір">1</param>
 <param name="Довжина спини">29 см</param>
 <param name="Обхват грудної клітки">46 см</param>
 <param name="Сезон">Демісезон</param>
+<param name="Розмір">1</param>
 <param name="EAN">4823094313858</param>
 </offer>
-<offer id="ZBxo4823094313858c2" available="false">
-<stock_quantity>0</stock_quantity>
-<price>608.00</price>
+<offer id="ZBxo4823094313858c2" available="true">
+<stock_quantity>2</stock_quantity>
+<price>647.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
 <picture>https://basmati.com.ua/extra/a7bd3fad09b6d4.jpg</picture>
@@ -27237,15 +27442,15 @@
 <param name="Тип">Вітровки</param>
 <param name="Тварина">Собака</param>
 <param name="Колір">Жовтий</param>
-<param name="Розмір">1</param>
 <param name="Довжина спини">29 см</param>
 <param name="Обхват грудної клітки">46 см</param>
 <param name="Сезон">Демісезон</param>
+<param name="Розмір">1</param>
 <param name="EAN">4823094313858</param>
 </offer>
-<offer id="ZBxo4823094313872c1" available="false">
-<stock_quantity>0</stock_quantity>
-<price>635.00</price>
+<offer id="ZBxo4823094313872c1" available="true">
+<stock_quantity>2</stock_quantity>
+<price>680.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
 <picture>https://basmati.com.ua/extra/a7bd3fad09b6d4.jpg</picture>
@@ -27258,15 +27463,15 @@
 <param name="Тип">Вітровки</param>
 <param name="Тварина">Собака</param>
 <param name="Колір">Чорний</param>
-<param name="Розмір">2</param>
 <param name="Довжина спини">35 см</param>
 <param name="Обхват грудної клітки">54 см</param>
 <param name="Сезон">Демісезон</param>
+<param name="Розмір">2</param>
 <param name="EAN">4823094313872</param>
 </offer>
-<offer id="ZBxo4823094313872c2" available="false">
-<stock_quantity>0</stock_quantity>
-<price>635.00</price>
+<offer id="ZBxo4823094313872c2" available="true">
+<stock_quantity>2</stock_quantity>
+<price>680.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
 <picture>https://basmati.com.ua/extra/a7bd3fad09b6d4.jpg</picture>
@@ -27279,10 +27484,10 @@
 <param name="Тип">Вітровки</param>
 <param name="Тварина">Собака</param>
 <param name="Колір">Жовтий</param>
-<param name="Розмір">2</param>
 <param name="Довжина спини">35 см</param>
 <param name="Обхват грудної клітки">54 см</param>
 <param name="Сезон">Демісезон</param>
+<param name="Розмір">2</param>
 <param name="EAN">4823094313872</param>
 </offer>
 <offer id="ZBxo4823118703306" available="true">
@@ -27330,7 +27535,7 @@
 <price>1602.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
-<picture>https://basmati.com.ua/extra/3482741ace3c14.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/zoobaza/f2ef5ee1f57a2599.jpg</picture>
 <vendor>ZooBaza</vendor>
 <name>Комбинезон ZooBaza Феликс размер 36 см (такса малая, 36х47 см) серый</name>
 <name_ua>Комбінезон ZooBaza Фелікс розмір 36 см (такса мала, 36х47 см) сірий</name_ua>
@@ -27351,7 +27556,7 @@
 <price>1787.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
-<picture>https://basmati.com.ua/extra/3482741ace3c14.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/zoobaza/f2ef5ee1f57a2599.jpg</picture>
 <vendor>ZooBaza</vendor>
 <name>Комбинезон ZooBaza Феликс размер 40 см (такса средняя, 41х50 см) серый</name>
 <name_ua>Комбінезон ZooBaza Фелікс розмір 40 см (такса середня, 41х50 см) сірий</name_ua>
@@ -27372,7 +27577,7 @@
 <price>1989.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
-<picture>https://basmati.com.ua/extra/3482741ace3c14.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/zoobaza/f2ef5ee1f57a2599.jpg</picture>
 <vendor>ZooBaza</vendor>
 <name>Комбинезон ZooBaza Феликс размер 46 см (такса, 47х56 см) серый</name>
 <name_ua>Комбінезон ZooBaza Фелікс розмір 46 см (такса, 47х56 см) сірий</name_ua>
@@ -27393,7 +27598,7 @@
 <price>2115.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
-<picture>https://basmati.com.ua/extra/3482741ace3c14.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/zoobaza/f2ef5ee1f57a2599.jpg</picture>
 <vendor>ZooBaza</vendor>
 <name>Комбинезон ZooBaza Феликс размер XXS (такса большая, 47х60 см) серый</name>
 <name_ua>Комбінезон ZooBaza Фелікс розмір XXS (такса велика, 47х60 см) сірий</name_ua>
@@ -27414,7 +27619,7 @@
 <price>1922.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
-<picture>https://basmati.com.ua/extra/3482741ace3c14.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/zoobaza/f2ef5ee1f57a2599.jpg</picture>
 <vendor>ZooBaza</vendor>
 <name>Комбинезон ZooBaza Феликс размер 28 см (мопс, 28х60 см) серый</name>
 <name_ua>Комбінезон ZooBaza Фелікс розмір 28 см (мопс, 28х60 см) сірий</name_ua>
@@ -27435,7 +27640,7 @@
 <price>2025.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
-<picture>https://basmati.com.ua/extra/3482741ace3c14.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/zoobaza/f2ef5ee1f57a2599.jpg</picture>
 <vendor>ZooBaza</vendor>
 <name>Комбинезон ZooBaza Феликс размер 38 см (мопс-2, 38х66 см) серый</name>
 <name_ua>Комбінезон ZooBaza Фелікс розмір 38 см (мопс-2, 38х66 см) сірий</name_ua>
@@ -27456,7 +27661,7 @@
 <price>1602.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
-<picture>https://basmati.com.ua/extra/3930a7737e684e.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/zoobaza/f2ef5ee1f57a2599.jpg</picture>
 <vendor>ZooBaza</vendor>
 <name>Комбинезон ZooBaza Феликс размер 36 см (такса малая, 36х47 см) сиреневый</name>
 <name_ua>Комбінезон ZooBaza Фелікс розмір 36 см (такса мала, 36х47 см) бузковий</name_ua>
@@ -27477,7 +27682,7 @@
 <price>1787.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
-<picture>https://basmati.com.ua/extra/3930a7737e684e.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/zoobaza/f2ef5ee1f57a2599.jpg</picture>
 <vendor>ZooBaza</vendor>
 <name>Комбинезон ZooBaza Феликс размер 40 см (такса средняя, 41х50 см) сиреневый</name>
 <name_ua>Комбінезон ZooBaza Фелікс розмір 40 см (такса середня, 41х50 см) бузковий</name_ua>
@@ -27498,7 +27703,7 @@
 <price>1989.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
-<picture>https://basmati.com.ua/extra/3930a7737e684e.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/zoobaza/f2ef5ee1f57a2599.jpg</picture>
 <vendor>ZooBaza</vendor>
 <name>Комбинезон ZooBaza Феликс размер 46 см (такса, 47х56 см) сиреневый</name>
 <name_ua>Комбінезон ZooBaza Фелікс розмір 46 см (такса, 47х56 см) бузковий</name_ua>
@@ -27519,7 +27724,7 @@
 <price>2115.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
-<picture>https://basmati.com.ua/extra/3930a7737e684e.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/zoobaza/f2ef5ee1f57a2599.jpg</picture>
 <vendor>ZooBaza</vendor>
 <name>Комбинезон ZooBaza Феликс размер XXS (такса большая, 47х60 см) сиреневый</name>
 <name_ua>Комбінезон ZooBaza Фелікс розмір XXS (такса велика, 47х60 см) бузковий</name_ua>
@@ -27540,7 +27745,7 @@
 <price>1922.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
-<picture>https://basmati.com.ua/extra/3930a7737e684e.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/zoobaza/f2ef5ee1f57a2599.jpg</picture>
 <vendor>ZooBaza</vendor>
 <name>Комбинезон ZooBaza Феликс размер 28 см (мопс, 28х60 см) сиреневый</name>
 <name_ua>Комбінезон ZooBaza Фелікс розмір 28 см (мопс, 28х60 см) бузковий</name_ua>
@@ -27561,7 +27766,7 @@
 <price>2025.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
-<picture>https://basmati.com.ua/extra/3930a7737e684e.jpg</picture>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/zoobaza/f2ef5ee1f57a2599.jpg</picture>
 <vendor>ZooBaza</vendor>
 <name>Комбинезон ZooBaza Феликс размер 38 см (мопс-2, 38х66 см) сиреневый</name>
 <name_ua>Комбінезон ZooBaza Фелікс розмір 38 см (мопс-2, 38х66 см) бузковий</name_ua>
@@ -28241,8 +28446,8 @@
 <param name="Розмір">38 см</param>
 <param name="EAN">4823118705263</param>
 </offer>
-<offer id="ZBxo4823118705997" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="ZBxo4823118705997" available="false">
+<stock_quantity>0</stock_quantity>
 <price>909.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
@@ -28255,12 +28460,12 @@
 <param name="Тип">Вітровки</param>
 <param name="Тварина">Собака</param>
 <param name="Колір">Сірий</param>
-<param name="Сезон">Демісезон</param>
 <param name="Розмір">0</param>
+<param name="Сезон">Демісезон</param>
 <param name="EAN">4823118705997</param>
 </offer>
-<offer id="ZBxo4823118706048" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="ZBxo4823118706048" available="false">
+<stock_quantity>0</stock_quantity>
 <price>909.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>3935762</categoryId>
@@ -28273,8 +28478,8 @@
 <param name="Тип">Вітровки</param>
 <param name="Тварина">Собака</param>
 <param name="Колір">Червоний</param>
-<param name="Сезон">Демісезон</param>
 <param name="Розмір">0</param>
+<param name="Сезон">Демісезон</param>
 <param name="EAN">4823118706048</param>
 </offer>
 <offer id="ZBxo4823118709698" available="true">
@@ -32433,44 +32638,8 @@
 <param name="Колір">Сірий</param>
 <param name="EAN">4823118702965</param>
 </offer>
-<offer id="ZBxs4823118703023" available="true">
-<stock_quantity>2</stock_quantity>
-<price>1773.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>4675996</categoryId>
-<picture>https://basmati.com.ua/extra/135ed56694acbc.jpg</picture>
-<vendor>ZooBaza</vendor>
-<name>Сумка-переноска ZooBaza Брюс №0 23х35х31 синий</name>
-<name_ua>Сумка-переноска ZooBaza Брюс №0 23х35х31 синій</name_ua>
-<description><![CDATA[<p>Сумка Брюс- наполнитель - поролон, плащевка оксфорд. Цвет: синий. Размер: №0 23х35х31.</p>]]></description>
-<description_ua><![CDATA[<p>Сумка Брюс- наповнювач - поролон, плащовка оксфорд. Колір: синій. Розмір: №0 23х35х31.</p>]]></description_ua>
-<param name="Розмір">№0 23х35х31</param>
-<param name="Ширина, см">23</param>
-<param name="Тип">Сумка-переноска</param>
-<param name="Колір">Синій</param>
-<param name="Матеріал">Оксфорд</param>
-<param name="EAN">4823118703023</param>
-</offer>
-<offer id="ZBxs4823118703030" available="true">
-<stock_quantity>2</stock_quantity>
-<price>1917.00</price>
-<currencyId>UAH</currencyId>
-<categoryId>4675996</categoryId>
-<picture>https://basmati.com.ua/extra/135ed56694acbc.jpg</picture>
-<vendor>ZooBaza</vendor>
-<name>Сумка-переноска ZooBaza Брюс №1 23х40х34 синий</name>
-<name_ua>Сумка-переноска ZooBaza Брюс №1 23х40х34 синій</name_ua>
-<description><![CDATA[<p>Сумка Брюс- наполнитель - поролон, плащевка оксфорд. Цвет: синий. Размер: №1 23х40х34.</p>]]></description>
-<description_ua><![CDATA[<p>Сумка Брюс- наповнювач - поролон, плащовка оксфорд. Колір: синій. Розмір: №1 23х40х34.</p>]]></description_ua>
-<param name="Розмір">№1 23х40х34</param>
-<param name="Ширина, см">23</param>
-<param name="Тип">Сумка-переноска</param>
-<param name="Колір">Синій</param>
-<param name="Матеріал">Оксфорд</param>
-<param name="EAN">4823118703030</param>
-</offer>
-<offer id="ZBxs4823118703115" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="ZBxs4823118703115" available="false">
+<stock_quantity>0</stock_quantity>
 <price>2993.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675996</categoryId>
@@ -32485,8 +32654,8 @@
 <param name="Матеріал">Оксфорд</param>
 <param name="EAN">4823118703115</param>
 </offer>
-<offer id="ZBxs4823118703122" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="ZBxs4823118703122" available="false">
+<stock_quantity>0</stock_quantity>
 <price>3312.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675996</categoryId>
@@ -32501,8 +32670,8 @@
 <param name="Матеріал">Оксфорд</param>
 <param name="EAN">4823118703122</param>
 </offer>
-<offer id="ZBxs4823118703139" available="true">
-<stock_quantity>2</stock_quantity>
+<offer id="ZBxs4823118703139" available="false">
+<stock_quantity>0</stock_quantity>
 <price>3618.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675996</categoryId>
@@ -108735,11 +108904,11 @@
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000191107.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/0000191108.jpg</picture>
 <vendor>Adler</vendor>
-<name>Машинка для стрижки Adler ADEG-2940 набор</name>
-<name_ua>Машинка для стрижки Adler ADEG-2940 набір</name_ua>
+<name>Электробритва Adler ADEG-2940 3 в 1</name>
+<name_ua>Електробритва Adler ADEG-2940 3 в 1</name_ua>
 <description><![CDATA[<p>Бритва электрическая Adler AD 2940 с насадками Описание Мужская бритва батарея 3v1 Adler ADEG 2940 (в случае) USB Бритва Adler 3-в-1 является идеальным выбором для мужчин, которые ценят качество и удобство. Бритва оснащена тремя подвижными головками и системой независимых лезвий, обеспечивающими максимальную точность бритья лица и шеи. Готов к использованию в любое время благодаря аккумуляторам и USB-зарядке. 6278695218_w640_h640_muzhskaya_britva_3.webp Встроенный аккумулятор позволяет использовать его до 180 минут. Удоб Прочный футляр для путешествий защитит вашу бритву во время деловых поездок или отпусков. 3 Аксессуары: бритва для лица, бритва для волос, триммер для носа/ушей. Регулируемая длина крепления для подравнивания бороды: 3 мм, 4 мм, 5 мм, 6 мм, 7 мм. IPX7 водонепроницаемый Влажное и сухое бритье ЖК-дисплей Зарядка через USB C Зарядное устройство в комплекте До 60 минут рабочего времени 90 минут быстрой зарядки Дорожная коробка Проводная и беспроводная работа (после 5 минут зарядки) Функция блокировки движения Тип разъема: USB Выбирая такие устройства, как дорожная бритва ADLER AD 2940 3-в-1, вы гарантированно заботитесь о бороде даже во время долгих и коротких поездок. Если вы находитесь в отпуске или путешествуете по делам, вы будете хорошо выглядеть и контролировать непослушную бороду или усы. Почему я должен выбрать эту бритву? Многофункциональная бритва для путешествий. Наибольшим преимуществом представленного оборудования является то, что оно поставляется с тремя аксессуарами: бритвой для лица, бритвой для волос и триммером для носа/уха. Также можно регулировать длину обрезки бороды от 3 до 7 мм, что сделает её элегантной, например, бородой. Благодаря этому одного оборудования вполне достаточно для ухода за волосами на лице и коже головы без использования трёх разных приспособлений.</p>]]></description>
 <description_ua><![CDATA[<p>Бритва електрична Adler AD 2940 з насадками Опис Чоловіча бритва батарея 3v1 Adler ADEG 2940 (у випадку) USB Бритва Adler 3-в-1 є ідеальним вибором для чоловіків, які цінують якість і зручність. Бритва оснащена трьома рухливими головками і системою незалежних лез, що забезпечують максимальну точність гоління обличчя і шиї. Готовий до використання в будь-який час завдяки акумуляторам і USB-зарядці. 6278695218_w640_h640_muzhskaya_britva_3.webp Вбудований акумулятор дозволяє використовувати його до 180 хвилин. Зруч Міцний футляр для подорожей захистить вашу бритву під час ділових поїздок або відпусток. 3 Аксесуари: бритва для обличчя, бритва для волосся, тример для носа/вуха. Регульована довжина кріплення для обрізки бороди: 3 мм, 4 мм, 5 мм, 6 мм, 7 мм. IPX7 водонепроникний Вологе і сухе гоління РК-дисплей Зарядка через USB C Зарядний пристрій в комплекті До 60 хвилин робочого часу 90 хвилин швидкої зарядки Дорожня коробка Дротова та бездротова робота (після 5 хвилин зарядки) Функція блокування руху Тип роз'єму: USB Вибираючи такі пристрої, як дорожня бритва ADLER AD 2940 3-в-1, ви гарантовано доглядаєте за бородою навіть під час довгих і коротких поїздок. Якщо ви перебуваєте у відпустці або подорожуєте у справах, ви будете добре виглядати і контролювати неслухняну бороду або вуса. Чому я повинен вибрати цю бритву? Багатофункціональна бритва для подорожей. Найбільшою перевагою представленого обладнання є те, що воно поставляється з трьома аксесуарами: бритвою для обличчя, бритвою для волосся та тримером для носа/вуха. Також можна регулювати довжину обрізки бороди від 3 до 7 мм, що зробить її елегантною, наприклад, бородою. Завдяки цьому одного обладнання цілком достатньо для догляду за волоссям на обличчі і шкірі голови без використання трьох різних пристосувань.</p>]]></description_ua>
-<param name="Тип">Машинка для стрижки</param>
+<param name="Тип">Електробритва</param>
 <param name="Колір">Чорний</param>
 <param name="Тип тримера">Для бороди та вусів, для голови</param>
 <param name="Час зарядки">1,5 год</param>
