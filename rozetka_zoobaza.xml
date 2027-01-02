@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2027-01-02 08:06">
+<yml_catalog date="2027-01-02 12:06">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -96960,7 +96960,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35012" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>980.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>80143</categoryId>
