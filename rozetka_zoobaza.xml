@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2027-01-02 06:51">
+<yml_catalog date="2027-01-02 08:06">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -6450,10 +6450,10 @@
 <price>1611.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4675996</categoryId>
-<picture>https://www.zoobaza.com.ua/content/images/12/1208x800l80mc0/62842377401256.jpeg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/12/1208x800l80mc0/16547370756291.jpeg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/12/1208x800l80mc0/83245939473065.jpeg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/12/1208x800l80mc0/27827741648042.jpeg</picture>
+<picture>https://www.zoobaza.com.ua/content/images/12/1208x800l80mc0/62842377401256.jpeg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3811-1.jpg</picture>
 <vendor>ZooBaza</vendor>
 <article>304562</article>
@@ -6474,9 +6474,9 @@
 <currencyId>UAH</currencyId>
 <categoryId>4675996</categoryId>
 <picture>https://www.zoobaza.com.ua/content/images/13/1208x800l80mc0/46371961653466.jpeg</picture>
+<picture>https://www.zoobaza.com.ua/content/images/13/1208x800l80mc0/23731435255975.jpeg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/13/1208x800l80mc0/47619880549042.jpeg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/13/1208x800l80mc0/27488389255505.jpeg</picture>
-<picture>https://www.zoobaza.com.ua/content/images/13/1208x800l80mc0/23731435255975.jpeg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3812-1.jpg</picture>
 <vendor>ZooBaza</vendor>
 <article>304563</article>
@@ -7428,6 +7428,153 @@
 <param name="Колір">Бірюзовий</param>
 <param name="EAN">4823118703429</param>
 </offer>
+<offer id="ZB3869" available="true">
+<stock_quantity>2</stock_quantity>
+<price>1454.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3869-1.jpg</picture>
+<vendor>ZooBaza</vendor>
+<article>305554</article>
+<name>Комбинезон ZooBaza размер 35 см (35х54 см) фуксия (305554)</name>
+<name_ua>Комбінезон ZooBaza розмір 35 см (35х54 см) фуксія (305554)</name_ua>
+<description><![CDATA[<p>Комбинезон закрывает спину, живот и лапы — это самый тёплый вариант из всей одежды для животных. Нужен там, где жилет уже не спасает: мороз, мокрый снег, долгая прогулка с короткошёрстной собакой. Размер берите по длине спины — от холки до основания хвоста.</p><p><strong>Преимущества</strong></p><ul><li>Без химического запаха — ткань без пропитки, животное не отказывается надевать.</li><li>Можно стирать — не садится и держит форму.</li><li>Продуманные застёжки — надевать одному человеку.</li></ul>]]></description>
+<description_ua><![CDATA[<p>Комбінезон закриває спину, живіт і лапи — це найтепліший варіант з усього одягу для тварин. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка з короткошерстою собакою. Розмір беріть за довжиною спини — від холки до основи хвоста.</p><p><strong>Переваги</strong></p><ul><li>Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати.</li><li>Можна прати — не сідає й тримає форму.</li><li>Продумані застібки — вдягати одній людині.</li></ul>]]></description_ua>
+<param name="Вага, кг">0.3</param>
+<param name="Тип">Комбінезони</param>
+<param name="Тварина">Собака</param>
+<param name="Довжина спини">35 см</param>
+<param name="Обхват грудної клітки">54 см</param>
+<param name="Сезон">Зима</param>
+<param name="Колір">Фуксія</param>
+<param name="Розмір">35 см</param>
+</offer>
+<offer id="ZB3870" available="true">
+<stock_quantity>2</stock_quantity>
+<price>1454.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3870-1.jpg</picture>
+<vendor>ZooBaza</vendor>
+<article>305555</article>
+<name>Комбинезон ZooBaza размер 33 см (33х46 см) фуксия (305555)</name>
+<name_ua>Комбінезон ZooBaza розмір 33 см (33х46 см) фуксія (305555)</name_ua>
+<description><![CDATA[<p>Комбинезон закрывает спину, живот и лапы — это самый тёплый вариант из всей одежды для животных. Нужен там, где жилет уже не спасает: мороз, мокрый снег, долгая прогулка с короткошёрстной собакой. Размер берите по длине спины — от холки до основания хвоста.</p><p><strong>Преимущества</strong></p><ul><li>Без химического запаха — ткань без пропитки, животное не отказывается надевать.</li><li>Можно стирать — не садится и держит форму.</li><li>Продуманные застёжки — надевать одному человеку.</li></ul>]]></description>
+<description_ua><![CDATA[<p>Комбінезон закриває спину, живіт і лапи — це найтепліший варіант з усього одягу для тварин. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка з короткошерстою собакою. Розмір беріть за довжиною спини — від холки до основи хвоста.</p><p><strong>Переваги</strong></p><ul><li>Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати.</li><li>Можна прати — не сідає й тримає форму.</li><li>Продумані застібки — вдягати одній людині.</li></ul>]]></description_ua>
+<param name="Вага, кг">0.3</param>
+<param name="Тип">Комбінезони</param>
+<param name="Тварина">Собака</param>
+<param name="Довжина спини">33 см</param>
+<param name="Обхват грудної клітки">46 см</param>
+<param name="Сезон">Зима</param>
+<param name="Колір">Фуксія</param>
+<param name="Розмір">33 см</param>
+</offer>
+<offer id="ZB3871" available="true">
+<stock_quantity>2</stock_quantity>
+<price>1350.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3871-1.jpg</picture>
+<vendor>ZooBaza</vendor>
+<article>305556</article>
+<name>Комбинезон ZooBaza размер XS (29х46 см) фуксия (305556)</name>
+<name_ua>Комбінезон ZooBaza розмір XS (29х46 см) фуксія (305556)</name_ua>
+<description><![CDATA[<p>Комбинезон закрывает спину, живот и лапы — это самый тёплый вариант из всей одежды для животных. Нужен там, где жилет уже не спасает: мороз, мокрый снег, долгая прогулка с короткошёрстной собакой. Размер берите по длине спины — от холки до основания хвоста.</p><p><strong>Преимущества</strong></p><ul><li>Без химического запаха — ткань без пропитки, животное не отказывается надевать.</li><li>Можно стирать — не садится и держит форму.</li><li>Продуманные застёжки — надевать одному человеку.</li></ul>]]></description>
+<description_ua><![CDATA[<p>Комбінезон закриває спину, живіт і лапи — це найтепліший варіант з усього одягу для тварин. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка з короткошерстою собакою. Розмір беріть за довжиною спини — від холки до основи хвоста.</p><p><strong>Переваги</strong></p><ul><li>Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати.</li><li>Можна прати — не сідає й тримає форму.</li><li>Продумані застібки — вдягати одній людині.</li></ul>]]></description_ua>
+<param name="Вага, кг">0.3</param>
+<param name="Тип">Комбінезони</param>
+<param name="Тварина">Собака</param>
+<param name="Довжина спини">29 см</param>
+<param name="Обхват грудної клітки">46 см</param>
+<param name="Сезон">Зима</param>
+<param name="Колір">Фуксія</param>
+<param name="Розмір">XS</param>
+</offer>
+<offer id="ZB3872" available="true">
+<stock_quantity>2</stock_quantity>
+<price>1350.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3872-1.jpg</picture>
+<vendor>ZooBaza</vendor>
+<article>305557</article>
+<name>Комбинезон ZooBaza размер 28 см (28х40 см) фуксия (305557)</name>
+<name_ua>Комбінезон ZooBaza розмір 28 см (28х40 см) фуксія (305557)</name_ua>
+<description><![CDATA[<p>Комбинезон закрывает спину, живот и лапы — это самый тёплый вариант из всей одежды для животных. Нужен там, где жилет уже не спасает: мороз, мокрый снег, долгая прогулка с короткошёрстной собакой. Размер берите по длине спины — от холки до основания хвоста.</p><p><strong>Преимущества</strong></p><ul><li>Без химического запаха — ткань без пропитки, животное не отказывается надевать.</li><li>Можно стирать — не садится и держит форму.</li><li>Продуманные застёжки — надевать одному человеку.</li></ul>]]></description>
+<description_ua><![CDATA[<p>Комбінезон закриває спину, живіт і лапи — це найтепліший варіант з усього одягу для тварин. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка з короткошерстою собакою. Розмір беріть за довжиною спини — від холки до основи хвоста.</p><p><strong>Переваги</strong></p><ul><li>Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати.</li><li>Можна прати — не сідає й тримає форму.</li><li>Продумані застібки — вдягати одній людині.</li></ul>]]></description_ua>
+<param name="Вага, кг">0.3</param>
+<param name="Тип">Комбінезони</param>
+<param name="Тварина">Собака</param>
+<param name="Довжина спини">28 см</param>
+<param name="Обхват грудної клітки">40 см</param>
+<param name="Сезон">Зима</param>
+<param name="Колір">Фуксія</param>
+<param name="Розмір">28 см</param>
+</offer>
+<offer id="ZB3873" available="true">
+<stock_quantity>2</stock_quantity>
+<price>1253.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3873-1.jpg</picture>
+<vendor>ZooBaza</vendor>
+<article>305558</article>
+<name>Комбинезон ZooBaza размер XXS (25х40 см) фуксия (305558)</name>
+<name_ua>Комбінезон ZooBaza розмір XXS (25х40 см) фуксія (305558)</name_ua>
+<description><![CDATA[<p>Комбинезон закрывает спину, живот и лапы — это самый тёплый вариант из всей одежды для животных. Нужен там, где жилет уже не спасает: мороз, мокрый снег, долгая прогулка с короткошёрстной собакой. Размер берите по длине спины — от холки до основания хвоста.</p><p><strong>Преимущества</strong></p><ul><li>Без химического запаха — ткань без пропитки, животное не отказывается надевать.</li><li>Можно стирать — не садится и держит форму.</li><li>Продуманные застёжки — надевать одному человеку.</li></ul>]]></description>
+<description_ua><![CDATA[<p>Комбінезон закриває спину, живіт і лапи — це найтепліший варіант з усього одягу для тварин. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка з короткошерстою собакою. Розмір беріть за довжиною спини — від холки до основи хвоста.</p><p><strong>Переваги</strong></p><ul><li>Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати.</li><li>Можна прати — не сідає й тримає форму.</li><li>Продумані застібки — вдягати одній людині.</li></ul>]]></description_ua>
+<param name="Вага, кг">0.3</param>
+<param name="Тип">Комбінезони</param>
+<param name="Тварина">Собака</param>
+<param name="Довжина спини">25 см</param>
+<param name="Обхват грудної клітки">40 см</param>
+<param name="Сезон">Зима</param>
+<param name="Колір">Фуксія</param>
+<param name="Розмір">XXS</param>
+</offer>
+<offer id="ZB3874" available="true">
+<stock_quantity>2</stock_quantity>
+<price>1253.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3874-1.jpg</picture>
+<vendor>ZooBaza</vendor>
+<article>305559</article>
+<name>Комбинезон ZooBaza размер 25 см (25х34 см) фуксия (305559)</name>
+<name_ua>Комбінезон ZooBaza розмір 25 см (25х34 см) фуксія (305559)</name_ua>
+<description><![CDATA[<p>Комбинезон закрывает спину, живот и лапы — это самый тёплый вариант из всей одежды для животных. Нужен там, где жилет уже не спасает: мороз, мокрый снег, долгая прогулка с короткошёрстной собакой. Размер берите по длине спины — от холки до основания хвоста.</p><p><strong>Преимущества</strong></p><ul><li>Без химического запаха — ткань без пропитки, животное не отказывается надевать.</li><li>Можно стирать — не садится и держит форму.</li><li>Продуманные застёжки — надевать одному человеку.</li></ul>]]></description>
+<description_ua><![CDATA[<p>Комбінезон закриває спину, живіт і лапи — це найтепліший варіант з усього одягу для тварин. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка з короткошерстою собакою. Розмір беріть за довжиною спини — від холки до основи хвоста.</p><p><strong>Переваги</strong></p><ul><li>Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати.</li><li>Можна прати — не сідає й тримає форму.</li><li>Продумані застібки — вдягати одній людині.</li></ul>]]></description_ua>
+<param name="Вага, кг">0.3</param>
+<param name="Тип">Комбінезони</param>
+<param name="Тварина">Собака</param>
+<param name="Довжина спини">25 см</param>
+<param name="Обхват грудної клітки">34 см</param>
+<param name="Сезон">Зима</param>
+<param name="Колір">Фуксія</param>
+<param name="Розмір">25 см</param>
+</offer>
+<offer id="ZB3875" available="true">
+<stock_quantity>2</stock_quantity>
+<price>1130.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3875-1.jpg</picture>
+<vendor>ZooBaza</vendor>
+<article>305560</article>
+<name>Комбинезон ZooBaza размер 21 см (21х32 см) фуксия (305560)</name>
+<name_ua>Комбінезон ZooBaza розмір 21 см (21х32 см) фуксія (305560)</name_ua>
+<description><![CDATA[<p>Комбинезон закрывает спину, живот и лапы — это самый тёплый вариант из всей одежды для животных. Нужен там, где жилет уже не спасает: мороз, мокрый снег, долгая прогулка с короткошёрстной собакой. Размер берите по длине спины — от холки до основания хвоста.</p><p><strong>Преимущества</strong></p><ul><li>Без химического запаха — ткань без пропитки, животное не отказывается надевать.</li><li>Можно стирать — не садится и держит форму.</li><li>Продуманные застёжки — надевать одному человеку.</li></ul>]]></description>
+<description_ua><![CDATA[<p>Комбінезон закриває спину, живіт і лапи — це найтепліший варіант з усього одягу для тварин. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка з короткошерстою собакою. Розмір беріть за довжиною спини — від холки до основи хвоста.</p><p><strong>Переваги</strong></p><ul><li>Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати.</li><li>Можна прати — не сідає й тримає форму.</li><li>Продумані застібки — вдягати одній людині.</li></ul>]]></description_ua>
+<param name="Вага, кг">0.3</param>
+<param name="Тип">Комбінезони</param>
+<param name="Тварина">Собака</param>
+<param name="Довжина спини">21 см</param>
+<param name="Обхват грудної клітки">32 см</param>
+<param name="Сезон">Зима</param>
+<param name="Колір">Фуксія</param>
+<param name="Розмір">21 см</param>
+</offer>
 <offer id="ZB3876" available="true">
 <stock_quantity>2</stock_quantity>
 <price>1445.00</price>
@@ -7893,6 +8040,28 @@
 <param name="Розмір">21 см</param>
 <param name="EAN">4823118706031</param>
 </offer>
+<offer id="ZB3899" available="true">
+<stock_quantity>2</stock_quantity>
+<price>909.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3899-1.jpg</picture>
+<vendor>ZooBaza</vendor>
+<article>305512</article>
+<name>Ветровка ZooBaza Симба размер 0 (№0, 25х40 см) красный (305512)</name>
+<name_ua>Вітровка ZooBaza Сімба розмір 0 (№0, 25х40 см) червоний (305512)</name_ua>
+<description><![CDATA[<p>Для межсезонья ветровка часто полезнее тёплой одежды: в куртке собака перегревается, а без ничего — мёрзнет на ветру. Размер берите по длине спины — от холки до основания хвоста — и обхвату груди за передними лапами.</p><p><strong>Преимущества</strong></p><ul><li>Без химического запаха — ткань без пропитки, животное не отказывается надевать.</li><li>Можно стирать — не садится и держит форму.</li><li>Продуманные застёжки — надевать одному человеку.</li><li>Аккуратные швы — не натирают под лапами, где кожа самая тонкая.</li></ul>]]></description>
+<description_ua><![CDATA[<p>Для міжсезоння вітровка часто корисніша за теплий одяг: у куртці собака перегрівається, а без нічого — мерзне на вітрі. Розмір беріть за довжиною спини — від холки до основи хвоста — і обхватом грудей за передніми лапами.</p><p><strong>Переваги</strong></p><ul><li>Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати.</li><li>Можна прати — не сідає й тримає форму.</li><li>Продумані застібки — вдягати одній людині.</li><li>Акуратні шви — не тре під лапами, де шкіра найтонша.</li></ul>]]></description_ua>
+<param name="Вага, кг">0.3</param>
+<param name="Тип">Вітровки</param>
+<param name="Тварина">Собака</param>
+<param name="Колір">Червоний</param>
+<param name="Довжина спини">25 см</param>
+<param name="Обхват грудної клітки">40 см</param>
+<param name="Сезон">Демісезон</param>
+<param name="Розмір">0</param>
+<param name="EAN">4823118706048</param>
+</offer>
 <offer id="ZB3900" available="true">
 <stock_quantity>2</stock_quantity>
 <price>1017.00</price>
@@ -8024,6 +8193,28 @@
 <param name="Сезон">Демісезон</param>
 <param name="Розмір">1</param>
 <param name="EAN">4823118706000</param>
+</offer>
+<offer id="ZB3906" available="true">
+<stock_quantity>2</stock_quantity>
+<price>909.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3906-1.jpg</picture>
+<vendor>ZooBaza</vendor>
+<article>305519</article>
+<name>Ветровка ZooBaza Симба размер 0 (№0, 25х40 см) серый (305519)</name>
+<name_ua>Вітровка ZooBaza Сімба розмір 0 (№0, 25х40 см) сірий (305519)</name_ua>
+<description><![CDATA[<p>Для межсезонья ветровка часто полезнее тёплой одежды: в куртке собака перегревается, а без ничего — мёрзнет на ветру. Размер берите по длине спины — от холки до основания хвоста — и обхвату груди за передними лапами.</p><p><strong>Преимущества</strong></p><ul><li>Без химического запаха — ткань без пропитки, животное не отказывается надевать.</li><li>Можно стирать — не садится и держит форму.</li><li>Продуманные застёжки — надевать одному человеку.</li><li>Аккуратные швы — не натирают под лапами, где кожа самая тонкая.</li></ul>]]></description>
+<description_ua><![CDATA[<p>Для міжсезоння вітровка часто корисніша за теплий одяг: у куртці собака перегрівається, а без нічого — мерзне на вітрі. Розмір беріть за довжиною спини — від холки до основи хвоста — і обхватом грудей за передніми лапами.</p><p><strong>Переваги</strong></p><ul><li>Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати.</li><li>Можна прати — не сідає й тримає форму.</li><li>Продумані застібки — вдягати одній людині.</li><li>Акуратні шви — не тре під лапами, де шкіра найтонша.</li></ul>]]></description_ua>
+<param name="Вага, кг">0.3</param>
+<param name="Тип">Вітровки</param>
+<param name="Тварина">Собака</param>
+<param name="Колір">Сірий</param>
+<param name="Довжина спини">25 см</param>
+<param name="Обхват грудної клітки">40 см</param>
+<param name="Сезон">Демісезон</param>
+<param name="Розмір">0</param>
+<param name="EAN">4823118705997</param>
 </offer>
 <offer id="ZB3907" available="true">
 <stock_quantity>2</stock_quantity>
@@ -9599,6 +9790,28 @@
 <param name="Матеріал">Штучне хутро</param>
 <param name="EAN">4823118710281</param>
 </offer>
+<offer id="ZB4020" available="true">
+<stock_quantity>2</stock_quantity>
+<price>1062.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB4020-1.jpg</picture>
+<vendor>ZooBaza</vendor>
+<article>305724</article>
+<name>Курточка ZooBaza Мегги размер 21 см (мини, 21х32 см) розовый (305724)</name>
+<name_ua>Курточка ZooBaza Меггі розмір 21 см (міні, 21х32 см) рожевий (305724)</name_ua>
+<description><![CDATA[<p>Курточка закрывает спину и бока и застёгивается на груди. Её берут на осень и тёплую зиму, когда комбинезон уже лишний. Размер берите по длине спины — от холки до основания хвоста — и обхвату груди за передними лапами.</p><p><strong>Преимущества</strong></p><ul><li>Без химического запаха — ткань без пропитки, животное не отказывается надевать.</li><li>Можно стирать — не садится и держит форму.</li><li>Продуманные застёжки — надевать одному человеку.</li><li>Аккуратные швы — не натирают под лапами, где кожа самая тонкая.</li></ul>]]></description>
+<description_ua><![CDATA[<p>Курточка закриває спину й боки й застібається на грудях. Її беруть на осінь і теплу зиму, коли комбінезон уже зайвий. Розмір беріть за довжиною спини — від холки до основи хвоста — і обхватом грудей за передніми лапами.</p><p><strong>Переваги</strong></p><ul><li>Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати.</li><li>Можна прати — не сідає й тримає форму.</li><li>Продумані застібки — вдягати одній людині.</li><li>Акуратні шви — не тре під лапами, де шкіра найтонша.</li></ul>]]></description_ua>
+<param name="Вага, кг">0.3</param>
+<param name="Тип">Куртки</param>
+<param name="Колір">Рожевий</param>
+<param name="Довжина спини">21 см</param>
+<param name="Обхват грудної клітки">32 см</param>
+<param name="Розмір тварини">Маленькі</param>
+<param name="Сезон">Демісезон, Зима</param>
+<param name="Розмір">21 см</param>
+<param name="EAN">4823118707502</param>
+</offer>
 <offer id="ZB4021" available="true">
 <stock_quantity>2</stock_quantity>
 <price>1134.00</price>
@@ -9682,6 +9895,28 @@
 <param name="Колір">Бірюзовий</param>
 <param name="Розмір">0</param>
 <param name="EAN">4823118707519</param>
+</offer>
+<offer id="ZB4025" available="true">
+<stock_quantity>2</stock_quantity>
+<price>1062.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB4025-1.jpg</picture>
+<vendor>ZooBaza</vendor>
+<article>305720</article>
+<name>Курточка ZooBaza Мегги размер 21 см (мини, 21х32 см) бирюзовый (305720)</name>
+<name_ua>Курточка ZooBaza Меггі розмір 21 см (міні, 21х32 см) бірюзовий (305720)</name_ua>
+<description><![CDATA[<p>Курточка закрывает спину и бока и застёгивается на груди. Её берут на осень и тёплую зиму, когда комбинезон уже лишний. Размер берите по длине спины — от холки до основания хвоста — и обхвату груди за передними лапами.</p><p><strong>Преимущества</strong></p><ul><li>Без химического запаха — ткань без пропитки, животное не отказывается надевать.</li><li>Можно стирать — не садится и держит форму.</li><li>Продуманные застёжки — надевать одному человеку.</li><li>Аккуратные швы — не натирают под лапами, где кожа самая тонкая.</li></ul>]]></description>
+<description_ua><![CDATA[<p>Курточка закриває спину й боки й застібається на грудях. Її беруть на осінь і теплу зиму, коли комбінезон уже зайвий. Розмір беріть за довжиною спини — від холки до основи хвоста — і обхватом грудей за передніми лапами.</p><p><strong>Переваги</strong></p><ul><li>Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати.</li><li>Можна прати — не сідає й тримає форму.</li><li>Продумані застібки — вдягати одній людині.</li><li>Акуратні шви — не тре під лапами, де шкіра найтонша.</li></ul>]]></description_ua>
+<param name="Вага, кг">0.3</param>
+<param name="Тип">Куртки</param>
+<param name="Довжина спини">21 см</param>
+<param name="Обхват грудної клітки">32 см</param>
+<param name="Розмір тварини">Маленькі</param>
+<param name="Сезон">Демісезон, Зима</param>
+<param name="Колір">Бірюзовий</param>
+<param name="Розмір">21 см</param>
+<param name="EAN">4823118707502</param>
 </offer>
 <offer id="ZB4026" available="true">
 <stock_quantity>2</stock_quantity>
@@ -15141,6 +15376,203 @@
 <param name="Колір">Фіолетовий</param>
 <param name="EAN">4823118702019</param>
 </offer>
+<offer id="ZB4477" available="true">
+<stock_quantity>2</stock_quantity>
+<price>1364.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/zoobaza/41a6ec5562fb6277.jpg</picture>
+<vendor>ZooBaza</vendor>
+<name>Костюм ZooBaza Актив размер 21 см (мини, 21х27 см)</name>
+<name_ua>Костюм ZooBaza Актив розмір 21 см (міні, 21х27 см)</name_ua>
+<description><![CDATA[<p>Костюм — полный комплект для холодной погоды: закрывает корпус и лапы, держит тепло на долгой прогулке. Размер берите по длине спины — от холки до основания хвоста.</p><p><strong>Преимущества</strong></p><ul><li>Без химического запаха — ткань без пропитки, животное не отказывается надевать.</li><li>Можно стирать — не садится и держит форму.</li><li>Продуманные застёжки — надевать одному человеку.</li></ul>]]></description>
+<description_ua><![CDATA[<p>Костюм — повний комплект для холодної погоди: закриває корпус і лапи, тримає тепло на довгій прогулянці. Розмір беріть за довжиною спини — від холки до основи хвоста.</p><p><strong>Переваги</strong></p><ul><li>Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати.</li><li>Можна прати — не сідає й тримає форму.</li><li>Продумані застібки — вдягати одній людині.</li></ul>]]></description_ua>
+<param name="Тип">Костюми</param>
+<param name="Довжина спини">21 см</param>
+<param name="Обхват грудної клітки">27 см</param>
+<param name="Розмір тварини">Маленькі</param>
+<param name="Колір">Чорний</param>
+<param name="Розмір">21 см</param>
+</offer>
+<offer id="ZB4478" available="true">
+<stock_quantity>2</stock_quantity>
+<price>1449.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/zoobaza/41a6ec5562fb6277.jpg</picture>
+<vendor>ZooBaza</vendor>
+<name>Костюм ZooBaza Актив размер 25 см (Той-терьер, 25х28 см)</name>
+<name_ua>Костюм ZooBaza Актив розмір 25 см (Той-тер&apos;єр, 25х28 см)</name_ua>
+<description><![CDATA[<p>Костюм — полный комплект для холодной погоды: закрывает корпус и лапы, держит тепло на долгой прогулке. Размер берите по длине спины — от холки до основания хвоста.</p><p><strong>Преимущества</strong></p><ul><li>Без химического запаха — ткань без пропитки, животное не отказывается надевать.</li><li>Можно стирать — не садится и держит форму.</li><li>Продуманные застёжки — надевать одному человеку.</li></ul>]]></description>
+<description_ua><![CDATA[<p>Костюм — повний комплект для холодної погоди: закриває корпус і лапи, тримає тепло на довгій прогулянці. Розмір беріть за довжиною спини — від холки до основи хвоста.</p><p><strong>Переваги</strong></p><ul><li>Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати.</li><li>Можна прати — не сідає й тримає форму.</li><li>Продумані застібки — вдягати одній людині.</li></ul>]]></description_ua>
+<param name="Тип">Костюми</param>
+<param name="Тварина">Собака</param>
+<param name="Довжина спини">25 см</param>
+<param name="Обхват грудної клітки">28 см</param>
+<param name="Розмір тварини">Маленькі</param>
+<param name="Колір">Чорний</param>
+<param name="Розмір">25 см</param>
+</offer>
+<offer id="ZB4479" available="true">
+<stock_quantity>2</stock_quantity>
+<price>1575.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/zoobaza/41a6ec5562fb6277.jpg</picture>
+<vendor>ZooBaza</vendor>
+<name>Костюм ZooBaza Актив размер S (№1 йорк, 28х40 см)</name>
+<name_ua>Костюм ZooBaza Актив розмір S (№1 йорк, 28х40 см)</name_ua>
+<description><![CDATA[<p>Костюм — полный комплект для холодной погоды: закрывает корпус и лапы, держит тепло на долгой прогулке. Размер берите по длине спины — от холки до основания хвоста.</p><p><strong>Преимущества</strong></p><ul><li>Без химического запаха — ткань без пропитки, животное не отказывается надевать.</li><li>Можно стирать — не садится и держит форму.</li><li>Продуманные застёжки — надевать одному человеку.</li></ul>]]></description>
+<description_ua><![CDATA[<p>Костюм — повний комплект для холодної погоди: закриває корпус і лапи, тримає тепло на довгій прогулянці. Розмір беріть за довжиною спини — від холки до основи хвоста.</p><p><strong>Переваги</strong></p><ul><li>Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати.</li><li>Можна прати — не сідає й тримає форму.</li><li>Продумані застібки — вдягати одній людині.</li></ul>]]></description_ua>
+<param name="Тип">Костюми</param>
+<param name="Тварина">Собака</param>
+<param name="Довжина спини">28 см</param>
+<param name="Обхват грудної клітки">40 см</param>
+<param name="Розмір тварини">Маленькі</param>
+<param name="Колір">Чорний</param>
+<param name="Розмір">S</param>
+</offer>
+<offer id="ZB4480" available="true">
+<stock_quantity>2</stock_quantity>
+<price>1751.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/zoobaza/41a6ec5562fb6277.jpg</picture>
+<vendor>ZooBaza</vendor>
+<name>Костюм ZooBaza Актив размер 34 см (№2 йорк, 34х46 см)</name>
+<name_ua>Костюм ZooBaza Актив розмір 34 см (№2 йорк, 34х46 см)</name_ua>
+<description><![CDATA[<p>Костюм — полный комплект для холодной погоды: закрывает корпус и лапы, держит тепло на долгой прогулке. Размер берите по длине спины — от холки до основания хвоста.</p><p><strong>Преимущества</strong></p><ul><li>Без химического запаха — ткань без пропитки, животное не отказывается надевать.</li><li>Можно стирать — не садится и держит форму.</li><li>Продуманные застёжки — надевать одному человеку.</li></ul>]]></description>
+<description_ua><![CDATA[<p>Костюм — повний комплект для холодної погоди: закриває корпус і лапи, тримає тепло на довгій прогулянці. Розмір беріть за довжиною спини — від холки до основи хвоста.</p><p><strong>Переваги</strong></p><ul><li>Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати.</li><li>Можна прати — не сідає й тримає форму.</li><li>Продумані застібки — вдягати одній людині.</li></ul>]]></description_ua>
+<param name="Тип">Костюми</param>
+<param name="Тварина">Собака</param>
+<param name="Довжина спини">34 см</param>
+<param name="Обхват грудної клітки">46 см</param>
+<param name="Розмір тварини">Маленькі</param>
+<param name="Колір">Чорний</param>
+<param name="Розмір">34 см</param>
+</offer>
+<offer id="ZB4481" available="true">
+<stock_quantity>2</stock_quantity>
+<price>1449.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/zoobaza/41a6ec5562fb6277.jpg</picture>
+<vendor>ZooBaza</vendor>
+<name>Костюм ZooBaza Актив размер 0 (№0, 25х40 см)</name>
+<name_ua>Костюм ZooBaza Актив розмір 0 (№0, 25х40 см)</name_ua>
+<description><![CDATA[<p>Костюм — полный комплект для холодной погоды: закрывает корпус и лапы, держит тепло на долгой прогулке. Размер берите по длине спины — от холки до основания хвоста.</p><p><strong>Преимущества</strong></p><ul><li>Без химического запаха — ткань без пропитки, животное не отказывается надевать.</li><li>Можно стирать — не садится и держит форму.</li><li>Продуманные застёжки — надевать одному человеку.</li></ul>]]></description>
+<description_ua><![CDATA[<p>Костюм — повний комплект для холодної погоди: закриває корпус і лапи, тримає тепло на довгій прогулянці. Розмір беріть за довжиною спини — від холки до основи хвоста.</p><p><strong>Переваги</strong></p><ul><li>Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати.</li><li>Можна прати — не сідає й тримає форму.</li><li>Продумані застібки — вдягати одній людині.</li></ul>]]></description_ua>
+<param name="Тип">Костюми</param>
+<param name="Довжина спини">25 см</param>
+<param name="Обхват грудної клітки">40 см</param>
+<param name="Колір">Чорний</param>
+<param name="Розмір">0</param>
+</offer>
+<offer id="ZB4482" available="true">
+<stock_quantity>2</stock_quantity>
+<price>1575.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/zoobaza/41a6ec5562fb6277.jpg</picture>
+<vendor>ZooBaza</vendor>
+<name>Костюм ZooBaza Актив размер 1 (№1, 29х46 см)</name>
+<name_ua>Костюм ZooBaza Актив розмір 1 (№1, 29х46 см)</name_ua>
+<description><![CDATA[<p>Костюм — полный комплект для холодной погоды: закрывает корпус и лапы, держит тепло на долгой прогулке. Размер берите по длине спины — от холки до основания хвоста.</p><p><strong>Преимущества</strong></p><ul><li>Без химического запаха — ткань без пропитки, животное не отказывается надевать.</li><li>Можно стирать — не садится и держит форму.</li><li>Продуманные застёжки — надевать одному человеку.</li></ul>]]></description>
+<description_ua><![CDATA[<p>Костюм — повний комплект для холодної погоди: закриває корпус і лапи, тримає тепло на довгій прогулянці. Розмір беріть за довжиною спини — від холки до основи хвоста.</p><p><strong>Переваги</strong></p><ul><li>Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати.</li><li>Можна прати — не сідає й тримає форму.</li><li>Продумані застібки — вдягати одній людині.</li></ul>]]></description_ua>
+<param name="Тип">Костюми</param>
+<param name="Довжина спини">29 см</param>
+<param name="Обхват грудної клітки">46 см</param>
+<param name="Колір">Чорний</param>
+<param name="Розмір">1</param>
+</offer>
+<offer id="ZB4483" available="true">
+<stock_quantity>2</stock_quantity>
+<price>1751.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/zoobaza/41a6ec5562fb6277.jpg</picture>
+<vendor>ZooBaza</vendor>
+<name>Костюм ZooBaza Актив размер 2 (№2, 35х54 см)</name>
+<name_ua>Костюм ZooBaza Актив розмір 2 (№2, 35х54 см)</name_ua>
+<description><![CDATA[<p>Костюм — полный комплект для холодной погоды: закрывает корпус и лапы, держит тепло на долгой прогулке. Размер берите по длине спины — от холки до основания хвоста.</p><p><strong>Преимущества</strong></p><ul><li>Без химического запаха — ткань без пропитки, животное не отказывается надевать.</li><li>Можно стирать — не садится и держит форму.</li><li>Продуманные застёжки — надевать одному человеку.</li></ul>]]></description>
+<description_ua><![CDATA[<p>Костюм — повний комплект для холодної погоди: закриває корпус і лапи, тримає тепло на довгій прогулянці. Розмір беріть за довжиною спини — від холки до основи хвоста.</p><p><strong>Переваги</strong></p><ul><li>Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати.</li><li>Можна прати — не сідає й тримає форму.</li><li>Продумані застібки — вдягати одній людині.</li></ul>]]></description_ua>
+<param name="Тип">Костюми</param>
+<param name="Довжина спини">35 см</param>
+<param name="Обхват грудної клітки">54 см</param>
+<param name="Колір">Чорний</param>
+<param name="Розмір">2</param>
+</offer>
+<offer id="ZB4484" available="true">
+<stock_quantity>2</stock_quantity>
+<price>1949.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/zoobaza/41a6ec5562fb6277.jpg</picture>
+<vendor>ZooBaza</vendor>
+<name>Костюм ZooBaza Актив размер 3 (№3, 43х64 см)</name>
+<name_ua>Костюм ZooBaza Актив розмір 3 (№3, 43х64 см)</name_ua>
+<description><![CDATA[<p>Костюм — полный комплект для холодной погоды: закрывает корпус и лапы, держит тепло на долгой прогулке. Размер берите по длине спины — от холки до основания хвоста.</p><p><strong>Преимущества</strong></p><ul><li>Без химического запаха — ткань без пропитки, животное не отказывается надевать.</li><li>Можно стирать — не садится и держит форму.</li><li>Продуманные застёжки — надевать одному человеку.</li></ul>]]></description>
+<description_ua><![CDATA[<p>Костюм — повний комплект для холодної погоди: закриває корпус і лапи, тримає тепло на довгій прогулянці. Розмір беріть за довжиною спини — від холки до основи хвоста.</p><p><strong>Переваги</strong></p><ul><li>Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати.</li><li>Можна прати — не сідає й тримає форму.</li><li>Продумані застібки — вдягати одній людині.</li></ul>]]></description_ua>
+<param name="Тип">Костюми</param>
+<param name="Довжина спини">43 см</param>
+<param name="Обхват грудної клітки">64 см</param>
+<param name="Колір">Чорний</param>
+<param name="Розмір">3</param>
+</offer>
+<offer id="ZB4485" available="true">
+<stock_quantity>2</stock_quantity>
+<price>1908.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/zoobaza/41a6ec5562fb6277.jpg</picture>
+<vendor>ZooBaza</vendor>
+<name>Костюм ZooBaza Актив размер 46 см (Такса, 47х56 см)</name>
+<name_ua>Костюм ZooBaza Актив розмір 46 см (Такса, 47х56 см)</name_ua>
+<description><![CDATA[<p>Костюм — полный комплект для холодной погоды: закрывает корпус и лапы, держит тепло на долгой прогулке. Размер берите по длине спины — от холки до основания хвоста.</p><p><strong>Преимущества</strong></p><ul><li>Без химического запаха — ткань без пропитки, животное не отказывается надевать.</li><li>Можно стирать — не садится и держит форму.</li><li>Продуманные застёжки — надевать одному человеку.</li></ul>]]></description>
+<description_ua><![CDATA[<p>Костюм — повний комплект для холодної погоди: закриває корпус і лапи, тримає тепло на довгій прогулянці. Розмір беріть за довжиною спини — від холки до основи хвоста.</p><p><strong>Переваги</strong></p><ul><li>Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати.</li><li>Можна прати — не сідає й тримає форму.</li><li>Продумані застібки — вдягати одній людині.</li></ul>]]></description_ua>
+<param name="Тип">Костюми</param>
+<param name="Тварина">Собака</param>
+<param name="Довжина спини">47 см</param>
+<param name="Обхват грудної клітки">56 см</param>
+<param name="Колір">Чорний</param>
+<param name="Розмір">46 см</param>
+</offer>
+<offer id="ZB4486" available="true">
+<stock_quantity>2</stock_quantity>
+<price>1890.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/zoobaza/41a6ec5562fb6277.jpg</picture>
+<vendor>ZooBaza</vendor>
+<name>Костюм ZooBaza Актив размер 28 см (Мопс-1, 28х60 см)</name>
+<name_ua>Костюм ZooBaza Актив розмір 28 см (Мопс-1, 28х60 см)</name_ua>
+<description><![CDATA[<p>Костюм — полный комплект для холодной погоды: закрывает корпус и лапы, держит тепло на долгой прогулке. Размер берите по длине спины — от холки до основания хвоста.</p><p><strong>Преимущества</strong></p><ul><li>Без химического запаха — ткань без пропитки, животное не отказывается надевать.</li><li>Можно стирать — не садится и держит форму.</li><li>Продуманные застёжки — надевать одному человеку.</li></ul>]]></description>
+<description_ua><![CDATA[<p>Костюм — повний комплект для холодної погоди: закриває корпус і лапи, тримає тепло на довгій прогулянці. Розмір беріть за довжиною спини — від холки до основи хвоста.</p><p><strong>Переваги</strong></p><ul><li>Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати.</li><li>Можна прати — не сідає й тримає форму.</li><li>Продумані застібки — вдягати одній людині.</li></ul>]]></description_ua>
+<param name="Тип">Костюми</param>
+<param name="Тварина">Собака</param>
+<param name="Довжина спини">28 см</param>
+<param name="Обхват грудної клітки">60 см</param>
+<param name="Колір">Чорний</param>
+<param name="Розмір">28 см</param>
+</offer>
+<offer id="ZB4487" available="true">
+<stock_quantity>2</stock_quantity>
+<price>1935.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/zoobaza/41a6ec5562fb6277.jpg</picture>
+<vendor>ZooBaza</vendor>
+<name>Костюм ZooBaza Актив размер 38 см (№2 мопс, 38х66 см)</name>
+<name_ua>Костюм ZooBaza Актив розмір 38 см (№2 мопс, 38х66 см)</name_ua>
+<description><![CDATA[<p>Костюм — полный комплект для холодной погоды: закрывает корпус и лапы, держит тепло на долгой прогулке. Размер берите по длине спины — от холки до основания хвоста.</p><p><strong>Преимущества</strong></p><ul><li>Без химического запаха — ткань без пропитки, животное не отказывается надевать.</li><li>Можно стирать — не садится и держит форму.</li><li>Продуманные застёжки — надевать одному человеку.</li></ul>]]></description>
+<description_ua><![CDATA[<p>Костюм — повний комплект для холодної погоди: закриває корпус і лапи, тримає тепло на довгій прогулянці. Розмір беріть за довжиною спини — від холки до основи хвоста.</p><p><strong>Переваги</strong></p><ul><li>Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати.</li><li>Можна прати — не сідає й тримає форму.</li><li>Продумані застібки — вдягати одній людині.</li></ul>]]></description_ua>
+<param name="Тип">Костюми</param>
+<param name="Тварина">Собака</param>
+<param name="Довжина спини">38 см</param>
+<param name="Обхват грудної клітки">66 см</param>
+<param name="Колір">Чорний</param>
+<param name="Розмір">38 см</param>
+</offer>
 <offer id="ZB4518" available="true">
 <stock_quantity>2</stock_quantity>
 <price>927.00</price>
@@ -15463,6 +15895,151 @@
 <param name="Тип">Взуття</param>
 <param name="Колір">Чорний із синім</param>
 <param name="Сезон">Зима</param>
+<param name="Розмір">2.5</param>
+<param name="EAN">4823094309103</param>
+</offer>
+<offer id="ZB4543" available="false">
+<stock_quantity>0</stock_quantity>
+<price>756.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/zoobaza/3a19069012df42b5.jpg</picture>
+<vendor>ZooBaza</vendor>
+<name>Ботиночки ZooBaza Флис размер XXS (мини, 3х4х7,5 см)</name>
+<name_ua>Черевички ZooBaza Фліс розмір XXS (міні, 3х4х7,5 см)</name_ua>
+<description><![CDATA[<p>Этот размер мини: ширина 3 см, длина 4 см, высота 7,5 см. Все размеры этой модели (ширина × длина × высота, см): мини 3×4×7,5; №0 3,5×5×9; №0,5 4×5,5×9; №1 4,5×6,5×11; №1,5 5×7×11; №2 5,5×8×13; №2,5 6×8,5×13; №3 6,5×9×14,5. Ботиночки защищают подушечки лап: зимой от соли и реагентов, которые разъедают кожу, летом — от раскаленного асфальта. Размер выбирайте по ширине подушечки лапы, а не по длине. Измерьте переднюю лапу — она больше задней.</p><p><strong>Преимущества</strong></p><ul><li>Без химического запаха — ткань без пропитки, животное не отказывается надевать.</li><li>Можно стирать — не садится и держит форму.</li><li>Продуманные застёжки — надевать одному человеку.</li><li>Аккуратные швы — не натирают под лапами, где кожа самая тонкая.</li></ul>]]></description>
+<description_ua><![CDATA[<p>Цей розмір міні: ширина 3 см, довжина 4 см, висота 7,5 см. Усі розміри цієї моделі (ширина × довжина × висота, см): міні 3×4×7,5; №0 3,5×5×9; №0,5 4×5,5×9; №1 4,5×6,5×11; №1,5 5×7×11; №2 5,5×8×13; №2,5 6×8,5×13; №3 6,5×9×14,5. Черевички захищають подушечки лап: узимку від солі й реагентів, які роз'їдають шкіру, влітку — від розпеченого асфальту. Розмір беріть за шириною подушечки лапи, а не за довжиною. Виміряйте передню лапу — вона більша за задню.</p><p><strong>Переваги</strong></p><ul><li>Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати.</li><li>Можна прати — не сідає й тримає форму.</li><li>Продумані застібки — вдягати одній людині.</li><li>Акуратні шви — не тре під лапами, де шкіра найтонша.</li></ul>]]></description_ua>
+<param name="Вага, кг">0.15</param>
+<param name="Тип">Взуття</param>
+<param name="Розмір тварини">Маленькі</param>
+<param name="Колір">Чорний</param>
+<param name="Сезон">Зима, Літо</param>
+<param name="Розмір">XXS</param>
+<param name="EAN">4820033207209</param>
+</offer>
+<offer id="ZB4544" available="false">
+<stock_quantity>0</stock_quantity>
+<price>792.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/zoobaza/3a19069012df42b5.jpg</picture>
+<vendor>ZooBaza</vendor>
+<name>Ботиночки ZooBaza Флис размер 0 (№0, 3,5х5х9 см)</name>
+<name_ua>Черевички ZooBaza Фліс розмір 0 (№0, 3,5х5х9 см)</name_ua>
+<description><![CDATA[<p>Этот размер №0: ширина 3,5 см, длина 5 см, высота 9 см. Все размеры этой модели (ширина × длина × высота, см): мини 3×4×7,5; №0 3,5×5×9; №0,5 4×5,5×9; №1 4,5×6,5×11; №1,5 5×7×11; №2 5,5×8×13; №2,5 6×8,5×13; №3 6,5×9×14,5. Ботиночки защищают подушечки лап: зимой от соли и реагентов, которые разъедают кожу, летом — от раскаленного асфальта. Размер выбирайте по ширине подушечки лапы, а не по длине. Измерьте переднюю лапу — она больше задней.</p><p><strong>Преимущества</strong></p><ul><li>Без химического запаха — ткань без пропитки, животное не отказывается надевать.</li><li>Можно стирать — не садится и держит форму.</li><li>Продуманные застёжки — надевать одному человеку.</li><li>Аккуратные швы — не натирают под лапами, где кожа самая тонкая.</li></ul>]]></description>
+<description_ua><![CDATA[<p>Цей розмір №0: ширина 3,5 см, довжина 5 см, висота 9 см. Усі розміри цієї моделі (ширина × довжина × висота, см): міні 3×4×7,5; №0 3,5×5×9; №0,5 4×5,5×9; №1 4,5×6,5×11; №1,5 5×7×11; №2 5,5×8×13; №2,5 6×8,5×13; №3 6,5×9×14,5. Черевички захищають подушечки лап: узимку від солі й реагентів, які роз'їдають шкіру, влітку — від розпеченого асфальту. Розмір беріть за шириною подушечки лапи, а не за довжиною. Виміряйте передню лапу — вона більша за задню.</p><p><strong>Переваги</strong></p><ul><li>Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати.</li><li>Можна прати — не сідає й тримає форму.</li><li>Продумані застібки — вдягати одній людині.</li><li>Акуратні шви — не тре під лапами, де шкіра найтонша.</li></ul>]]></description_ua>
+<param name="Вага, кг">0.15</param>
+<param name="Тип">Взуття</param>
+<param name="Колір">Чорний</param>
+<param name="Сезон">Зима, Літо</param>
+<param name="Розмір">0</param>
+<param name="EAN">4820033207094</param>
+</offer>
+<offer id="ZB4545" available="false">
+<stock_quantity>0</stock_quantity>
+<price>855.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/zoobaza/3a19069012df42b5.jpg</picture>
+<vendor>ZooBaza</vendor>
+<name>Ботиночки ZooBaza Флис размер 1 (№1, 4,5х6,5х11 см)</name>
+<name_ua>Черевички ZooBaza Фліс розмір 1 (№1, 4,5х6,5х11 см)</name_ua>
+<description><![CDATA[<p>Этот размер №1: ширина 4,5 см, длина 6,5 см, высота 11 см. Все размеры этой модели (ширина × длина × высота, см): мини 3×4×7,5; №0 3,5×5×9; №0,5 4×5,5×9; №1 4,5×6,5×11; №1,5 5×7×11; №2 5,5×8×13; №2,5 6×8,5×13; №3 6,5×9×14,5. Ботиночки защищают подушечки лап: зимой от соли и реагентов, которые разъедают кожу, летом — от раскаленного асфальта. Размер выбирайте по ширине подушечки лапы, а не по длине. Измерьте переднюю лапу — она больше задней.</p><p><strong>Преимущества</strong></p><ul><li>Без химического запаха — ткань без пропитки, животное не отказывается надевать.</li><li>Можно стирать — не садится и держит форму.</li><li>Продуманные застёжки — надевать одному человеку.</li><li>Аккуратные швы — не натирают под лапами, где кожа самая тонкая.</li></ul>]]></description>
+<description_ua><![CDATA[<p>Цей розмір №1: ширина 4,5 см, довжина 6,5 см, висота 11 см. Усі розміри цієї моделі (ширина × довжина × висота, см): міні 3×4×7,5; №0 3,5×5×9; №0,5 4×5,5×9; №1 4,5×6,5×11; №1,5 5×7×11; №2 5,5×8×13; №2,5 6×8,5×13; №3 6,5×9×14,5. Черевички захищають подушечки лап: узимку від солі й реагентів, які роз'їдають шкіру, влітку — від розпеченого асфальту. Розмір беріть за шириною подушечки лапи, а не за довжиною. Виміряйте передню лапу — вона більша за задню.</p><p><strong>Переваги</strong></p><ul><li>Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати.</li><li>Можна прати — не сідає й тримає форму.</li><li>Продумані застібки — вдягати одній людині.</li><li>Акуратні шви — не тре під лапами, де шкіра найтонша.</li></ul>]]></description_ua>
+<param name="Вага, кг">0.15</param>
+<param name="Тип">Взуття</param>
+<param name="Колір">Чорний</param>
+<param name="Сезон">Зима, Літо</param>
+<param name="Розмір">1</param>
+<param name="EAN">4820033207117</param>
+</offer>
+<offer id="ZB4546" available="false">
+<stock_quantity>0</stock_quantity>
+<price>945.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/zoobaza/3a19069012df42b5.jpg</picture>
+<vendor>ZooBaza</vendor>
+<name>Ботиночки ZooBaza Флис размер 2 (№2, 5,5х8х13 см)</name>
+<name_ua>Черевички ZooBaza Фліс розмір 2 (№2, 5,5х8х13 см)</name_ua>
+<description><![CDATA[<p>Этот размер №2: ширина 5,5 см, длина 8 см, высота 13 см. Все размеры этой модели (ширина × длина × высота, см): мини 3×4×7,5; №0 3,5×5×9; №0,5 4×5,5×9; №1 4,5×6,5×11; №1,5 5×7×11; №2 5,5×8×13; №2,5 6×8,5×13; №3 6,5×9×14,5. Ботиночки защищают подушечки лап: зимой от соли и реагентов, которые разъедают кожу, летом — от раскаленного асфальта. Размер выбирайте по ширине подушечки лапы, а не по длине. Измерьте переднюю лапу — она больше задней.</p><p><strong>Преимущества</strong></p><ul><li>Без химического запаха — ткань без пропитки, животное не отказывается надевать.</li><li>Можно стирать — не садится и держит форму.</li><li>Продуманные застёжки — надевать одному человеку.</li><li>Аккуратные швы — не натирают под лапами, где кожа самая тонкая.</li></ul>]]></description>
+<description_ua><![CDATA[<p>Цей розмір №2: ширина 5,5 см, довжина 8 см, висота 13 см. Усі розміри цієї моделі (ширина × довжина × висота, см): міні 3×4×7,5; №0 3,5×5×9; №0,5 4×5,5×9; №1 4,5×6,5×11; №1,5 5×7×11; №2 5,5×8×13; №2,5 6×8,5×13; №3 6,5×9×14,5. Черевички захищають подушечки лап: узимку від солі й реагентів, які роз'їдають шкіру, влітку — від розпеченого асфальту. Розмір беріть за шириною подушечки лапи, а не за довжиною. Виміряйте передню лапу — вона більша за задню.</p><p><strong>Переваги</strong></p><ul><li>Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати.</li><li>Можна прати — не сідає й тримає форму.</li><li>Продумані застібки — вдягати одній людині.</li><li>Акуратні шви — не тре під лапами, де шкіра найтонша.</li></ul>]]></description_ua>
+<param name="Вага, кг">0.15</param>
+<param name="Тип">Взуття</param>
+<param name="Колір">Чорний</param>
+<param name="Сезон">Зима, Літо</param>
+<param name="Розмір">2</param>
+<param name="EAN">4820033207131</param>
+</offer>
+<offer id="ZB4547" available="false">
+<stock_quantity>0</stock_quantity>
+<price>1044.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/zoobaza/3a19069012df42b5.jpg</picture>
+<vendor>ZooBaza</vendor>
+<name>Ботиночки ZooBaza Флис размер 3 (№3, 6,5х9х14,5 см)</name>
+<name_ua>Черевички ZooBaza Фліс розмір 3 (№3, 6,5х9х14,5 см)</name_ua>
+<description><![CDATA[<p>Этот размер №3: ширина 6,5 см, длина 9 см, высота 14,5 см. Все размеры этой модели (ширина × длина × высота, см): мини 3×4×7,5; №0 3,5×5×9; №0,5 4×5,5×9; №1 4,5×6,5×11; №1,5 5×7×11; №2 5,5×8×13; №2,5 6×8,5×13; №3 6,5×9×14,5. Ботиночки защищают подушечки лап: зимой от соли и реагентов, которые разъедают кожу, летом — от раскаленного асфальта. Размер выбирайте по ширине подушечки лапы, а не по длине. Измерьте переднюю лапу — она больше задней.</p><p><strong>Преимущества</strong></p><ul><li>Без химического запаха — ткань без пропитки, животное не отказывается надевать.</li><li>Можно стирать — не садится и держит форму.</li><li>Продуманные застёжки — надевать одному человеку.</li><li>Аккуратные швы — не натирают под лапами, где кожа самая тонкая.</li></ul>]]></description>
+<description_ua><![CDATA[<p>Цей розмір №3: ширина 6,5 см, довжина 9 см, висота 14,5 см. Усі розміри цієї моделі (ширина × довжина × висота, см): міні 3×4×7,5; №0 3,5×5×9; №0,5 4×5,5×9; №1 4,5×6,5×11; №1,5 5×7×11; №2 5,5×8×13; №2,5 6×8,5×13; №3 6,5×9×14,5. Черевички захищають подушечки лап: узимку від солі й реагентів, які роз'їдають шкіру, влітку — від розпеченого асфальту. Розмір беріть за шириною подушечки лапи, а не за довжиною. Виміряйте передню лапу — вона більша за задню.</p><p><strong>Переваги</strong></p><ul><li>Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати.</li><li>Можна прати — не сідає й тримає форму.</li><li>Продумані застібки — вдягати одній людині.</li><li>Акуратні шви — не тре під лапами, де шкіра найтонша.</li></ul>]]></description_ua>
+<param name="Вага, кг">0.15</param>
+<param name="Тип">Взуття</param>
+<param name="Колір">Чорний</param>
+<param name="Сезон">Зима, Літо</param>
+<param name="Розмір">3</param>
+<param name="EAN">4820033207155</param>
+</offer>
+<offer id="ZB4548" available="false">
+<stock_quantity>0</stock_quantity>
+<price>824.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/zoobaza/3a19069012df42b5.jpg</picture>
+<vendor>ZooBaza</vendor>
+<name>Ботиночки ZooBaza Флис размер 0.5 (№0,5, 4х5,5х9 см)</name>
+<name_ua>Черевички ZooBaza Фліс розмір 0.5 (№0,5, 4х5,5х9 см)</name_ua>
+<description><![CDATA[<p>Этот размер №0,5: ширина 4 см, длина 5,5 см, высота 9 см. Все размеры этой модели (ширина × длина × высота, см): мини 3×4×7,5; №0 3,5×5×9; №0,5 4×5,5×9; №1 4,5×6,5×11; №1,5 5×7×11; №2 5,5×8×13; №2,5 6×8,5×13; №3 6,5×9×14,5. Ботиночки защищают подушечки лап: зимой от соли и реагентов, которые разъедают кожу, летом — от раскаленного асфальта. Размер выбирайте по ширине подушечки лапы, а не по длине. Измерьте переднюю лапу — она больше задней.</p><p><strong>Преимущества</strong></p><ul><li>Без химического запаха — ткань без пропитки, животное не отказывается надевать.</li><li>Можно стирать — не садится и держит форму.</li><li>Продуманные застёжки — надевать одному человеку.</li><li>Аккуратные швы — не натирают под лапами, где кожа самая тонкая.</li></ul>]]></description>
+<description_ua><![CDATA[<p>Цей розмір №0,5: ширина 4 см, довжина 5,5 см, висота 9 см. Усі розміри цієї моделі (ширина × довжина × висота, см): міні 3×4×7,5; №0 3,5×5×9; №0,5 4×5,5×9; №1 4,5×6,5×11; №1,5 5×7×11; №2 5,5×8×13; №2,5 6×8,5×13; №3 6,5×9×14,5. Черевички захищають подушечки лап: узимку від солі й реагентів, які роз'їдають шкіру, влітку — від розпеченого асфальту. Розмір беріть за шириною подушечки лапи, а не за довжиною. Виміряйте передню лапу — вона більша за задню.</p><p><strong>Переваги</strong></p><ul><li>Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати.</li><li>Можна прати — не сідає й тримає форму.</li><li>Продумані застібки — вдягати одній людині.</li><li>Акуратні шви — не тре під лапами, де шкіра найтонша.</li></ul>]]></description_ua>
+<param name="Вага, кг">0.15</param>
+<param name="Тип">Взуття</param>
+<param name="Колір">Чорний</param>
+<param name="Сезон">Зима, Літо</param>
+<param name="Розмір">0.5</param>
+<param name="EAN">4823094309653</param>
+</offer>
+<offer id="ZB4549" available="false">
+<stock_quantity>0</stock_quantity>
+<price>896.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/zoobaza/3a19069012df42b5.jpg</picture>
+<vendor>ZooBaza</vendor>
+<name>Ботиночки ZooBaza Флис размер 1.5 (№1,5, 5х7х11 см)</name>
+<name_ua>Черевички ZooBaza Фліс розмір 1.5 (№1,5, 5х7х11 см)</name_ua>
+<description><![CDATA[<p>Этот размер №1,5: ширина 5 см, длина 7 см, высота 11 см. Все размеры этой модели (ширина × длина × высота, см): мини 3×4×7,5; №0 3,5×5×9; №0,5 4×5,5×9; №1 4,5×6,5×11; №1,5 5×7×11; №2 5,5×8×13; №2,5 6×8,5×13; №3 6,5×9×14,5. Ботиночки защищают подушечки лап: зимой от соли и реагентов, которые разъедают кожу, летом — от раскаленного асфальта. Размер выбирайте по ширине подушечки лапы, а не по длине. Измерьте переднюю лапу — она больше задней.</p><p><strong>Преимущества</strong></p><ul><li>Без химического запаха — ткань без пропитки, животное не отказывается надевать.</li><li>Можно стирать — не садится и держит форму.</li><li>Продуманные застёжки — надевать одному человеку.</li><li>Аккуратные швы — не натирают под лапами, где кожа самая тонкая.</li></ul>]]></description>
+<description_ua><![CDATA[<p>Цей розмір №1,5: ширина 5 см, довжина 7 см, висота 11 см. Усі розміри цієї моделі (ширина × довжина × висота, см): міні 3×4×7,5; №0 3,5×5×9; №0,5 4×5,5×9; №1 4,5×6,5×11; №1,5 5×7×11; №2 5,5×8×13; №2,5 6×8,5×13; №3 6,5×9×14,5. Черевички захищають подушечки лап: узимку від солі й реагентів, які роз'їдають шкіру, влітку — від розпеченого асфальту. Розмір беріть за шириною подушечки лапи, а не за довжиною. Виміряйте передню лапу — вона більша за задню.</p><p><strong>Переваги</strong></p><ul><li>Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати.</li><li>Можна прати — не сідає й тримає форму.</li><li>Продумані застібки — вдягати одній людині.</li><li>Акуратні шви — не тре під лапами, де шкіра найтонша.</li></ul>]]></description_ua>
+<param name="Вага, кг">0.15</param>
+<param name="Тип">Взуття</param>
+<param name="Колір">Чорний</param>
+<param name="Сезон">Зима, Літо</param>
+<param name="Розмір">1.5</param>
+<param name="EAN">4823094309080</param>
+</offer>
+<offer id="ZB4550" available="false">
+<stock_quantity>0</stock_quantity>
+<price>995.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>3935762</categoryId>
+<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled/zoobaza/3a19069012df42b5.jpg</picture>
+<vendor>ZooBaza</vendor>
+<name>Ботиночки ZooBaza Флис размер 2.5 (№2,5, 6х8,5х13 см)</name>
+<name_ua>Черевички ZooBaza Фліс розмір 2.5 (№2,5, 6х8,5х13 см)</name_ua>
+<description><![CDATA[<p>Этот размер №2,5: ширина 6 см, длина 8,5 см, высота 13 см. Все размеры этой модели (ширина × длина × высота, см): мини 3×4×7,5; №0 3,5×5×9; №0,5 4×5,5×9; №1 4,5×6,5×11; №1,5 5×7×11; №2 5,5×8×13; №2,5 6×8,5×13; №3 6,5×9×14,5. Ботиночки защищают подушечки лап: зимой от соли и реагентов, которые разъедают кожу, летом — от раскаленного асфальта. Размер выбирайте по ширине подушечки лапы, а не по длине. Измерьте переднюю лапу — она больше задней.</p><p><strong>Преимущества</strong></p><ul><li>Без химического запаха — ткань без пропитки, животное не отказывается надевать.</li><li>Можно стирать — не садится и держит форму.</li><li>Продуманные застёжки — надевать одному человеку.</li><li>Аккуратные швы — не натирают под лапами, где кожа самая тонкая.</li></ul>]]></description>
+<description_ua><![CDATA[<p>Цей розмір №2,5: ширина 6 см, довжина 8,5 см, висота 13 см. Усі розміри цієї моделі (ширина × довжина × висота, см): міні 3×4×7,5; №0 3,5×5×9; №0,5 4×5,5×9; №1 4,5×6,5×11; №1,5 5×7×11; №2 5,5×8×13; №2,5 6×8,5×13; №3 6,5×9×14,5. Черевички захищають подушечки лап: узимку від солі й реагентів, які роз'їдають шкіру, влітку — від розпеченого асфальту. Розмір беріть за шириною подушечки лапи, а не за довжиною. Виміряйте передню лапу — вона більша за задню.</p><p><strong>Переваги</strong></p><ul><li>Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати.</li><li>Можна прати — не сідає й тримає форму.</li><li>Продумані застібки — вдягати одній людині.</li><li>Акуратні шви — не тре під лапами, де шкіра найтонша.</li></ul>]]></description_ua>
+<param name="Вага, кг">0.15</param>
+<param name="Тип">Взуття</param>
+<param name="Колір">Чорний</param>
+<param name="Сезон">Зима, Літо</param>
 <param name="Розмір">2.5</param>
 <param name="EAN">4823094309103</param>
 </offer>
@@ -83541,7 +84118,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT30467" available="true">
-<stock_quantity>20</stock_quantity>
+<stock_quantity>19</stock_quantity>
 <price>312.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4626138</categoryId>
@@ -84854,6 +85431,7 @@
 <currencyId>UAH</currencyId>
 <categoryId>4626766</categoryId>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/1_000012248_7851217_2.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/2_000012248_w530_ffqopqsq9_d5c3d544.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000012248_w530_ffqoprvaa_298c325c.jpg</picture>
 <vendor>Maxmark</vendor>
 <article>MK-3712A</article>
@@ -87301,7 +87879,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT32092" available="true">
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <price>464.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81227</categoryId>
@@ -87522,7 +88100,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT32148" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>960.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4674720</categoryId>
@@ -89992,11 +90570,35 @@
 <param name="Розмір">10,5 х 16 см</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
+<offer id="HT33170" available="true">
+<stock_quantity>4</stock_quantity>
+<price>609.00</price>
+<currencyId>UAH</currencyId>
+<categoryId>4626760</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000014607_489793599.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000014607_489793600.jpg</picture>
+<vendor>Maxmark</vendor>
+<article>MK-3701</article>
+<name>Кастрюля Maxmark MK-3701 (MK-3701)</name>
+<name_ua>Каструля Maxmark MK-3701 (MK-3701)</name_ua>
+<description><![CDATA[<p>Кастрюля Maxmark MK-3701 является идеальным выбором для тех, кто ищет надежную и удобную посуду для ежедневного использования. Изготовленная из высококачественной нержавеющей стали, она отличается долговечностью и устойчивостью к коррозии. Кастрюля имеет объем 1.5 литра, что позволяет готовить блюда для небольшой семьи или для одного-двух человек. Модели диаметром 16 см обеспечивают комфортное использование, а стальная ручка гарантирует удобство во время приготовления пищи. В комплекте идет крышка с отверстием для пара, которая позволяет избежать чрезмерного испарения и обеспечивает оптимальные условия для приготовления пищи. Кастрюля Maxmark MK-3701 оснащена мерной шкалой на внутренней стороне стенки, которая позволяет точно измерять количество жидкости при приготовлении блюд. Кастрюля Maxmark MK-3701 совместима со всеми типами плит: газовыми, индукционными и электрическими, что делает ее универсальным решением для любой кухни. Посуду можно мыть в посудомоечной машине, что делает уход за ней максимально удобным и безопасным. Вес кастрюли составляет 0.88 кг, а ее габариты (высота 10 см, диаметр 16 см) позволяют хранить посуду даже в компактных кухонных шкафах. Классический цвет нержавеющей стали подходит к любому интерьеру и добавляет элегантности вашей кухне. Maxmark MK-3701 — это практичное и стильное решение для вашей кухни, которое сочетает в себе функциональность, удобство и высокое качество.</p>]]></description>
+<description_ua><![CDATA[<p>Каструля Maxmark MK-3701 є ідеальним вибором для тих, хто шукає надійний та зручний посуд для щоденного використання. Виготовлена з високоякісної нержавіючої сталі, вона відрізняється довговічністю та стійкістю до корозії. Каструля має об'єм 1.5 літра, що дозволяє готувати страви для невеликої родини або для одного-двох людей. Моделі діаметром 16 см забезпечують комфортне використання, а сталева ручка гарантує зручність під час приготування їжі. В комплекті йде кришка з отвором для пари, що дозволяє уникнути надмірного випаровування і забезпечує оптимальні умови для приготування їжі. Каструля Maxmark MK-3701 оснащена мірною шкалою на внутрішній стороні стінки, що дозволяє точно вимірювати кількість рідини при приготуванні страв. Каструля Maxmark MK-3701 сумісна з усіма типами плит: газовими, індукційними та електричними, що робить її універсальним рішенням для будь-якої кухні. Посуд можна мити в посудомийній машині, що робить догляд за ним максимально зручним та безпечним. Вага каструлі складає 0.88 кг, а її габарити (висота 10 см, діаметр 16 см) дозволяють зберігати посуд навіть у компактних кухонних шафах. Класичний колір нержавіючої сталі підходить до будь-якого інтер’єру і додає елегантності вашій кухні. Maxmark MK-3701 — це практичне і стильне рішення для вашої кухні, що поєднує в собі функціональність, зручність і високу якість.</p>]]></description_ua>
+<param name="Тип">Каструля</param>
+<param name="Колір">Нержавіюча сталь</param>
+<param name="Об`єм">1.5 л</param>
+<param name="Матеріал корпусу">Нержавіюча сталь</param>
+<param name="Діаметр">16 см</param>
+<param name="Вага">0,88 кг</param>
+<param name="Висота">10 см</param>
+<param name="Гарантія">12 місяців</param>
+</offer>
 <offer id="HT33171" available="true">
 <stock_quantity>1</stock_quantity>
 <price>722.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4626760</categoryId>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000014608_228_2813_0_1_M3S3Gh.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000014608_228_2813_0_1_Xc8jYJ.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000014608_228_2813_0_1_bWo082.jpg</picture>
 <vendor>Maxmark</vendor>
 <article>MK-3702</article>
@@ -90013,25 +90615,26 @@
 <param name="Висота">11 см</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
-<offer id="HT33174" available="true">
-<stock_quantity>1</stock_quantity>
-<price>1099.00</price>
+<offer id="HT33173" available="true">
+<stock_quantity>5</stock_quantity>
+<price>881.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>4626760</categoryId>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000014611_228_2816_0_1_R2Czmz.jpg</picture>
-<picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000014611_228_2816_0_1_lF4oda.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/3_000014610_489797141.jpg</picture>
+<picture>https://tehnikaua.com.ua/image/catalog/import_files/4_000014610_489797142.jpg</picture>
 <vendor>Maxmark</vendor>
-<article>MK-3705</article>
-<name>Кастрюля Maxmark MK-3705 (MK-3705)</name>
-<name_ua>Каструля Maxmark MK-3705 (MK-3705)</name_ua>
-<description><![CDATA[<p>Кастрюля Maxmark MK-3705 – это идеальный выбор для тех, кто ищет надежную и долговечную посуду для ежедневного использования. Изготовленная из высококачественной нержавеющей стали, эта кастрюля обеспечивает долгий срок службы и высокую устойчивость к механическим повреждениям и коррозии. Объем кастрюли составляет 5 литров, что делает ее отличным вариантом для приготовления блюд на среднее количество порций. Диаметр кастрюли – 24 см, а толщина дна достигает 5 мм, что обеспечивает равномерное распределение тепла и экономию энергии при готовке. Толщина стенок – 0,5 мм, что позволяет кастрюле быть легкой, но в то же время устойчивой к внешним воздействиям. В комплекте идет крышка, которая добавляет удобства во время приготовления. Также кастрюля оснащена мерной шкалой внутри, которая позволяет легко отмерить необходимое количество жидкости или ингредиентов. Эта кастрюля совместима со всеми типами плит: газовыми, индукционными и электрическими, что делает ее универсальным помощником на кухне. Кроме того, кастрюлю можно мыть в посудомоечной машине, что значительно упрощает уход за ней. Цвет изделия – классический металлический, который отлично вписывается в любой интерьер кухни. Ее стальные ручки обеспечивают удобство при переноске и использовании, не перегреваясь во время приготовления пищи. Maxmark MK-3705 – это стильная, функциональная и практичная кастрюля, которая станет незаменимым атрибутом вашей кухни.</p>]]></description>
-<description_ua><![CDATA[<p>Каструля Maxmark MK-3705 – це ідеальний вибір для тих, хто шукає надійний і довговічний посуд для щоденного використання. Виготовлена з високоякісної нержавіючої сталі, ця каструля забезпечує довгий термін служби та високу стійкість до механічних пошкоджень і корозії. Об’єм каструлі складає 5 літрів, що робить її чудовим варіантом для приготування страв на середню кількість порцій. Діаметр каструлі – 24 см, а товщина дна досягає 5 мм, що забезпечує рівномірний розподіл тепла і економію енергії при готуванні. Товщина стінок – 0,5 мм, що дозволяє каструлі бути легкою, але водночас стійкою до зовнішніх впливів. В комплекті йде кришка, що надає додаткову зручність під час приготування. Також каструля оснащена мірною шкалою всередині, що дозволяє легко відміряти необхідну кількість рідини чи інгредієнтів. Ця каструля сумісна з усіма типами плит: газовими, індукційними та електричними, що робить її універсальним помічником на кухні. Крім того, каструлю можна мити в посудомийній машині, що значно спрощує догляд за нею. Колір виробу – класичний металевий, що відмінно вписується в будь-який інтер’єр кухні. Її сталеві ручки забезпечують зручність при перенесенні та використанні, не перегріваючись під час приготування їжі. Maxmark MK-3705 – це стильна, функціональна та практична каструля, яка стане незамінним атрибутом вашої кухні.</p>]]></description_ua>
+<article>MK-3704</article>
+<name>Кастрюля Maxmark MK-3704 (MK-3704)</name>
+<name_ua>Каструля Maxmark MK-3704 (MK-3704)</name_ua>
+<description><![CDATA[<p>Кастрюля Maxmark MK-3704 – это классическая и надежная модель, изготовленная из нержавеющей стали. Ее объем составляет 4 литра, что делает ее идеальным выбором для приготовления блюд для семьи или гостей. Кастрюля оснащена прочными стальными ручками, которые обеспечивают удобство при использовании, и крышкой с отверстием для пара, которая позволяет контролировать процесс готовки. Мерная шкала внутри кастрюли позволяет с легкостью измерять необходимое количество жидкости или ингредиентов без дополнительных усилий. Она подходит для использования на разных типах плит, включая газовые, индукционные и электрические, что делает ее универсальным помощником на кухне. Кастрюля также легко моется в посудомоечной машине, что значительно облегчает уход за ней. Благодаря своим оптимальным размерам (диаметр 22 см и высота 13,5 см) она занимает минимум места на кухне и обеспечивает удобство в использовании. Вес кастрюли составляет 1,64 кг, что делает ее достаточно устойчивой и надежной в эксплуатации. Изготовленная из нержавеющей стали, кастрюля является долговечной и устойчивой к повреждениям. Ее стильный вид подходит к любому интерьеру кухни. Maxmark MK-3704 – это отличный выбор для тех, кто ценит качество, универсальность и простоту в использовании.</p>]]></description>
+<description_ua><![CDATA[<p>Каструля Maxmark MK-3704 – це класична та надійна модель, виготовлена з нержавіючої сталі. Її об'єм становить 4 літри, що робить її ідеальним вибором для приготування страв для сім'ї чи гостей. Каструля оснащена міцними сталевими ручками, які забезпечують зручність при використанні, та кришкою з отвором для пари, що дозволяє контролювати процес готування. Мірна шкала всередині каструлі дозволяє з легкістю вимірювати необхідну кількість рідини або інгредієнтів без додаткових зусиль. Вона підходить для використання на різних типах плит, включаючи газові, індукційні та електричні, що робить її універсальним помічником на кухні. Каструля також легко миється в посудомийній машині, що значно полегшує догляд за нею. Завдяки своїм оптимальним розмірам (діаметр 22 см і висота 13,5 см) вона займає мінімум місця на кухні і забезпечує зручність у використанні. Вага каструлі складає 1,64 кг, що робить її досить стійкою та надійною в експлуатації. Виготовлена з нержавіючої сталі, каструля є довговічною та стійкою до пошкоджень. Її стильний вигляд підходить до будь-якого інтер'єру кухні. Maxmark MK-3704 – це чудовий вибір для тих, хто цінує якість, універсальність і простоту у використанні.</p>]]></description_ua>
 <param name="Тип">Каструля</param>
 <param name="Колір">Нержавіюча сталь</param>
-<param name="Об`єм">5 л</param>
+<param name="Об`єм">4 л</param>
 <param name="Матеріал корпусу">Нержавіюча сталь</param>
-<param name="Діаметр">24 см</param>
-<param name="Висота">14,5 см</param>
+<param name="Діаметр">22 см</param>
+<param name="Вага">1,64 кг</param>
+<param name="Висота">13,5 см</param>
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT33175" available="true">
@@ -92956,7 +93559,7 @@
 <param name="Гарантія">12 місяців</param>
 </offer>
 <offer id="HT34055" available="true">
-<stock_quantity>4</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <price>4024.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>112986</categoryId>
@@ -99344,7 +99947,7 @@
 <param name="Гарантія">24 місяці</param>
 </offer>
 <offer id="HT35375" available="true">
-<stock_quantity>6</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <price>920.00</price>
 <currencyId>UAH</currencyId>
 <categoryId>81229</categoryId>
