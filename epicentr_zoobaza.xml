@@ -24073,9 +24073,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB4678" available="true">
+<offer id="ZB4678" available="false">
 <price>838.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/ea0f45406c856d9f.jpg</picture>
 <name lang="ua">Дощовик ЗооБаза Терьєр 25х34 см</name>
@@ -25323,9 +25323,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB4776" available="true">
+<offer id="ZB4776" available="false">
 <price>3483.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="492">Будинки та лежаки для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/940ba9a55da9912f-crop.jpg</picture>
 <name lang="ua">Лежак ЗооБаза Марвіл 40х50х22 см бежевий і темний</name>
@@ -27308,9 +27308,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823118707137]]></param>
 </offer>
-<offer id="ZB4851" available="true">
+<offer id="ZB4851" available="false">
 <price>1971.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="492">Будинки та лежаки для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/cutouts_epicentr/zoobaza/55d08a4d26510561-6e20c5ab.jpg</picture>
 <name lang="ua">Будка ЗооБаза Геросс 36х32х32 см коричневий</name>
@@ -27338,9 +27338,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB4852" available="true">
+<offer id="ZB4852" available="false">
 <price>2519.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="492">Будинки та лежаки для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/cutouts_epicentr/zoobaza/55d08a4d26510561-6e20c5ab.jpg</picture>
 <name lang="ua">Будка ЗооБаза Геросс 42х37х37 см коричневий</name>
@@ -33182,9 +33182,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820033206707]]></param>
 </offer>
-<offer id="ZBxo4820033206882" available="true">
+<offer id="ZBxo4820033206882" available="false">
 <price>838.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/b3e0803294212f.jpg</picture>
 <name lang="ua">Комбінезон ЗооБаза Фліс міні 21х32</name>
@@ -33206,9 +33206,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820033206882]]></param>
 </offer>
-<offer id="ZBxo4820033206905" available="true">
+<offer id="ZBxo4820033206905" available="false">
 <price>953.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/b3e0803294212f.jpg</picture>
 <name lang="ua">Комбінезон ЗооБаза Фліс Той-тер&apos;єр 25х34</name>
@@ -33500,9 +33500,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820177256309]]></param>
 </offer>
-<offer id="ZBxo4820177259027" available="true">
+<offer id="ZBxo4820177259027" available="false">
 <price>1007.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/4f6673762227b153.jpg</picture>
 <name lang="ua">Дощовик ЗооБаза Вояж №0 25х40</name>
@@ -33524,9 +33524,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820177259027]]></param>
 </offer>
-<offer id="ZBxo4820177259065" available="true">
+<offer id="ZBxo4820177259065" available="false">
 <price>1572.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/4f6673762227b153.jpg</picture>
 <name lang="ua">Дощовик ЗооБаза Вояж універсал №4</name>
@@ -33547,9 +33547,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820177259065]]></param>
 </offer>
-<offer id="ZBxo4820177259096" available="true">
+<offer id="ZBxo4820177259096" available="false">
 <price>1881.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/4f6673762227b153.jpg</picture>
 <name lang="ua">Дощовик ЗооБаза Вояж №7</name>
@@ -33570,9 +33570,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820177259096]]></param>
 </offer>
-<offer id="ZBxo4820177259119" available="true">
+<offer id="ZBxo4820177259119" available="false">
 <price>1444.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/4f6673762227b153.jpg</picture>
 <name lang="ua">Дощовик ЗооБаза Вояж універсал такса</name>
@@ -33592,9 +33592,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820177259119]]></param>
 </offer>
-<offer id="ZBxo4820177259126" available="true">
+<offer id="ZBxo4820177259126" available="false">
 <price>1572.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/4f6673762227b153.jpg</picture>
 <name lang="ua">Дощовик ЗооБаза Вояж універсал мопс</name>
@@ -33614,9 +33614,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820177259126]]></param>
 </offer>
-<offer id="ZBxo4820177259461" available="true">
+<offer id="ZBxo4820177259461" available="false">
 <price>1329.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/1328b98b9300e9.jpg</picture>
 <name lang="ua">Костюм ЗооБаза Актив Той-тер&apos;єр</name>
@@ -33637,9 +33637,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820177259461]]></param>
 </offer>
-<offer id="ZBxo4820177259478" available="true">
+<offer id="ZBxo4820177259478" available="false">
 <price>1444.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/1328b98b9300e9.jpg</picture>
 <name lang="ua">Костюм ЗооБаза Актив йорк №1</name>
@@ -33660,9 +33660,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820177259478]]></param>
 </offer>
-<offer id="ZBxo4820177259485" available="true">
+<offer id="ZBxo4820177259485" available="false">
 <price>1329.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/1328b98b9300e9.jpg</picture>
 <name lang="ua">Костюм ЗооБаза Актив №0</name>
@@ -33682,9 +33682,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820177259485]]></param>
 </offer>
-<offer id="ZBxo4820177259539" available="true">
+<offer id="ZBxo4820177259539" available="false">
 <price>1749.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/1328b98b9300e9.jpg</picture>
 <name lang="ua">Костюм ЗооБаза Актив Такса</name>
@@ -33893,9 +33893,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820177259607]]></param>
 </offer>
-<offer id="ZBxo4820177259621" available="true">
+<offer id="ZBxo4820177259621" available="false">
 <price>1250.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/1328b98b9300e9.jpg</picture>
 <name lang="ua">Костюм ЗооБаза Актив міні</name>
@@ -33916,9 +33916,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820177259621]]></param>
 </offer>
-<offer id="ZBxo4820177259669" available="true">
+<offer id="ZBxo4820177259669" available="false">
 <price>1733.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/1328b98b9300e9.jpg</picture>
 <name lang="ua">Костюм ЗооБаза Актив Мопс-1</name>
@@ -33938,9 +33938,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820177259669]]></param>
 </offer>
-<offer id="ZBxo4820177259676" available="true">
+<offer id="ZBxo4820177259676" available="false">
 <price>1774.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/1328b98b9300e9.jpg</picture>
 <name lang="ua">Костюм ЗооБаза Актив мопс №2</name>
@@ -37359,9 +37359,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823094303422]]></param>
 </offer>
-<offer id="ZBxs4823094305730" available="true">
+<offer id="ZBxs4823094305730" available="false">
 <price>764.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/63f1fb22f03f95.jpg</picture>
 <name lang="ua">Курточка ЗооБаза Берні міні 21х32</name>
@@ -37383,9 +37383,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823094305730]]></param>
 </offer>
-<offer id="ZBxs4823094305747" available="true">
+<offer id="ZBxs4823094305747" available="false">
 <price>995.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/63f1fb22f03f95.jpg</picture>
 <name lang="ua">Курточка ЗооБаза Берні йорк-1 28х40</name>
@@ -37407,9 +37407,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823094305747]]></param>
 </offer>
-<offer id="ZBxs4823094305754" available="true">
+<offer id="ZBxs4823094305754" available="false">
 <price>1098.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/63f1fb22f03f95.jpg</picture>
 <name lang="ua">Курточка ЗооБаза Берні йорк-2 34х46</name>
@@ -37430,9 +37430,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZBxs4823094305761" available="true">
+<offer id="ZBxs4823094305761" available="false">
 <price>875.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/63f1fb22f03f95.jpg</picture>
 <name lang="ua">Курточка ЗооБаза Берні №0 25х40</name>
@@ -37454,9 +37454,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823094305761]]></param>
 </offer>
-<offer id="ZBxs4823094305778" available="true">
+<offer id="ZBxs4823094305778" available="false">
 <price>995.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/63f1fb22f03f95.jpg</picture>
 <name lang="ua">Курточка ЗооБаза Берні №1 29х46</name>
@@ -37478,9 +37478,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823094305778]]></param>
 </offer>
-<offer id="ZBxs4823094305785" available="true">
+<offer id="ZBxs4823094305785" available="false">
 <price>1098.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/63f1fb22f03f95.jpg</picture>
 <name lang="ua">Курточка ЗооБаза Берні №2 35х54</name>
@@ -37905,9 +37905,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823094308502]]></param>
 </offer>
-<offer id="ZBxs4823094308694" available="true">
+<offer id="ZBxs4823094308694" available="false">
 <price>875.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/63f1fb22f03f95.jpg</picture>
 <name lang="ua">Курточка ЗооБаза Берні той-терьер 25х34</name>
@@ -42255,9 +42255,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823118707489]]></param>
 </offer>
-<offer id="ZBxs4823118707502" available="true">
+<offer id="ZBxs4823118707502" available="false">
 <price>974.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/cutouts_epicentr/zoobaza/209f8a5fa36cbbc9-8b9276fb.jpg</picture>
 <name lang="ua">Курточка ЗооБаза Меггі та міні 21х32 бірюзовий рожевий</name>
@@ -107045,9 +107045,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="HT33174" available="true">
+<offer id="HT33174" available="false">
 <price>1073.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="1708">Каструлі</category>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/5_000014611_228_2816_0_1_R2Czmz.jpg</picture>
 <picture>https://tehnikaua.com.ua/image/catalog/import_files/6_000014611_228_2816_0_1_lF4oda.jpg</picture>
@@ -125931,9 +125931,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823118705713]]></param>
 </offer>
-<offer id="ZB3784" available="false">
-<price>3057.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZB3784" available="true">
+<price>3663.00</price>
+<availability>in_stock</availability>
 <category code="493">Сумки, клітки та переноски для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3784-1.jpg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/35/1208x800l80mc0/71133332263899.jpeg</picture>
@@ -125963,9 +125963,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823118706086]]></param>
 </offer>
-<offer id="ZB3785" available="false">
-<price>2566.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZB3785" available="true">
+<price>3061.00</price>
+<availability>in_stock</availability>
 <category code="493">Сумки, клітки та переноски для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3785-1.jpg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/36/1208x800l80mc0/19504863600106.jpeg</picture>
@@ -125995,9 +125995,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823118705706]]></param>
 </offer>
-<offer id="ZB3786" available="false">
-<price>2269.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZB3786" available="true">
+<price>2673.00</price>
+<availability>in_stock</availability>
 <category code="493">Сумки, клітки та переноски для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3786-1.jpg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/37/1208x800l80mc0/91508627238105.jpeg</picture>
@@ -126027,9 +126027,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823118706093]]></param>
 </offer>
-<offer id="ZB3787" available="false">
-<price>2220.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZB3787" available="true">
+<price>2595.00</price>
+<availability>in_stock</availability>
 <category code="493">Сумки, клітки та переноски для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3787-1.jpg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/38/1208x800l80mc0/43088906833392.png</picture>
@@ -126056,9 +126056,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823118706116]]></param>
 </offer>
-<offer id="ZB3788" available="false">
-<price>1906.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZB3788" available="true">
+<price>2211.00</price>
+<availability>in_stock</availability>
 <category code="493">Сумки, клітки та переноски для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3788-1.jpg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/39/1208x800l80mc0/63816829020144.png</picture>
@@ -126086,9 +126086,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823118706109]]></param>
 </offer>
-<offer id="ZB3789" available="false">
-<price>1774.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZB3789" available="true">
+<price>2055.00</price>
+<availability>in_stock</availability>
 <category code="493">Сумки, клітки та переноски для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3789-1.jpg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/40/1208x800l80mc0/98858314314144.png</picture>
@@ -126116,9 +126116,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823118706123]]></param>
 </offer>
-<offer id="ZB3793" available="false">
-<price>2220.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZB3793" available="true">
+<price>2595.00</price>
+<availability>in_stock</availability>
 <category code="493">Сумки, клітки та переноски для тварин</category>
 <picture>https://www.zoobaza.com.ua/content/images/44/1208x800l80mc0/52226242042340.jpeg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/44/1208x800l80mc0/51811678259345.jpeg</picture>
@@ -126148,9 +126148,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823118706116]]></param>
 </offer>
-<offer id="ZB3794" available="false">
-<price>1906.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZB3794" available="true">
+<price>2211.00</price>
+<availability>in_stock</availability>
 <category code="493">Сумки, клітки та переноски для тварин</category>
 <picture>https://www.zoobaza.com.ua/content/images/45/1208x800l80mc0/21219277693739.jpeg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/45/1208x800l80mc0/16496336963129.jpeg</picture>
@@ -126180,9 +126180,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823118706109]]></param>
 </offer>
-<offer id="ZB3795" available="false">
-<price>1774.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZB3795" available="true">
+<price>2055.00</price>
+<availability>in_stock</availability>
 <category code="493">Сумки, клітки та переноски для тварин</category>
 <picture>https://www.zoobaza.com.ua/content/images/46/1208x800l80mc0/17077519807883.jpeg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/46/1208x800l80mc0/37633510145510.jpeg</picture>
@@ -126212,9 +126212,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823118706123]]></param>
 </offer>
-<offer id="ZB3796" available="false">
-<price>2797.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZB3796" available="true">
+<price>3317.00</price>
+<availability>in_stock</availability>
 <category code="493">Сумки, клітки та переноски для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3796-1.jpg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/47/700x700l80mc0/43359051856185.jpeg</picture>
@@ -126240,9 +126240,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823118703139]]></param>
 </offer>
-<offer id="ZB3797" available="false">
-<price>2579.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZB3797" available="true">
+<price>3036.00</price>
+<availability>in_stock</availability>
 <category code="493">Сумки, клітки та переноски для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3797-1.jpg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/48/700x700l80mc0/53824185514597.jpeg</picture>
@@ -126268,9 +126268,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823118703122]]></param>
 </offer>
-<offer id="ZB3798" available="false">
-<price>2348.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZB3798" available="true">
+<price>2744.00</price>
+<availability>in_stock</availability>
 <category code="493">Сумки, клітки та переноски для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3798-1.jpg</picture>
 <picture>https://www.zoobaza.com.ua/content/images/49/700x700l80mc0/88165254235909.jpeg</picture>
@@ -126501,9 +126501,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823118703214]]></param>
 </offer>
-<offer id="ZB3869" available="false">
-<price>1065.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZB3869" available="true">
+<price>1333.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3869-1.jpg</picture>
 <name lang="ua">Комбінезон ЗооБаза №2 35х54 см фуксія</name>
@@ -126528,9 +126528,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823118703238]]></param>
 </offer>
-<offer id="ZB3870" available="false">
-<price>1065.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZB3870" available="true">
+<price>1333.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3870-1.jpg</picture>
 <name lang="ua">Комбінезон ЗооБаза №2 йорк 33х46 см фуксія</name>
@@ -126555,9 +126555,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823118703207]]></param>
 </offer>
-<offer id="ZB3871" available="false">
-<price>1003.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZB3871" available="true">
+<price>1238.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3871-1.jpg</picture>
 <name lang="ua">Комбінезон ЗооБаза №1 29х46 см фуксія</name>
@@ -126582,9 +126582,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823118703221]]></param>
 </offer>
-<offer id="ZB3872" available="false">
-<price>1003.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZB3872" available="true">
+<price>1238.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3872-1.jpg</picture>
 <name lang="ua">Комбінезон ЗооБаза №1 йорк 28х40 см фуксія</name>
@@ -126609,9 +126609,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823118703191]]></param>
 </offer>
-<offer id="ZB3873" available="false">
-<price>941.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZB3873" available="true">
+<price>1149.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB3873-1.jpg</picture>
 <name lang="ua">Комбінезон ЗооБаза №0 25х40 см фуксія</name>
@@ -126668,9 +126668,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823118710359]]></param>
 </offer>
-<offer id="ZB4400" available="false">
-<price>825.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZB4400" available="true">
+<price>838.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/e9e8461edaa70cda.jpg</picture>
 <name lang="ua">Комбінезон ЗооБаза Фліс міні 21х27 см</name>
@@ -126694,9 +126694,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB4401" available="false">
-<price>924.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZB4401" available="true">
+<price>953.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/e9e8461edaa70cda.jpg</picture>
 <name lang="ua">Комбінезон ЗооБаза Фліс Той-тер&apos;єр 25х28 см</name>
@@ -126720,9 +126720,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB4426" available="false">
-<price>974.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZB4426" available="true">
+<price>1007.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/bea4bba74ea58464.jpg</picture>
 <name lang="ua">Дощовик ЗооБаза Вояж №0 25х38-46</name>
@@ -126743,9 +126743,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB4434" available="false">
-<price>1155.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZB4434" available="true">
+<price>1444.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/bea4bba74ea58464.jpg</picture>
 <name lang="ua">Дощовик ЗооБаза Вояж такса О 572</name>
@@ -126766,9 +126766,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB4435" available="false">
-<price>1155.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZB4435" available="true">
+<price>1572.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/bea4bba74ea58464.jpg</picture>
 <name lang="ua">Дощовик ЗооБаза Вояж мопс О 801</name>
@@ -126816,9 +126816,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823118711196]]></param>
 </offer>
-<offer id="ZB4477" available="false">
-<price>1188.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZB4477" available="true">
+<price>1250.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/41a6ec5562fb6277.jpg</picture>
 <name lang="ua">Костюм ЗооБаза Актив міні 21х27 см</name>
@@ -126842,9 +126842,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB4478" available="false">
-<price>1271.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZB4478" available="true">
+<price>1329.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/41a6ec5562fb6277.jpg</picture>
 <name lang="ua">Костюм ЗооБаза Актив Той-тер&apos;єр 25х28 см</name>
@@ -126868,9 +126868,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB4479" available="false">
-<price>1353.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZB4479" available="true">
+<price>1444.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/41a6ec5562fb6277.jpg</picture>
 <name lang="ua">Костюм ЗооБаза Актив №1 йорк 28х40 см</name>
@@ -126894,9 +126894,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB4480" available="false">
-<price>1481.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZB4480" available="true">
+<price>1605.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/41a6ec5562fb6277.jpg</picture>
 <name lang="ua">Костюм ЗооБаза Актив №2 йорк 34х46 см</name>
@@ -126920,9 +126920,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB4481" available="false">
-<price>1271.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZB4481" available="true">
+<price>1329.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/41a6ec5562fb6277.jpg</picture>
 <name lang="ua">Костюм ЗооБаза Актив №0 25х40 см</name>
@@ -126946,9 +126946,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB4482" available="false">
-<price>1353.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZB4482" available="true">
+<price>1444.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/41a6ec5562fb6277.jpg</picture>
 <name lang="ua">Костюм ЗооБаза Актив №1 29х46 см</name>
@@ -126972,9 +126972,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB4483" available="false">
-<price>1481.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZB4483" available="true">
+<price>1605.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/41a6ec5562fb6277.jpg</picture>
 <name lang="ua">Костюм ЗооБаза Актив №2 35х54 см</name>
@@ -126998,9 +126998,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB4484" available="false">
-<price>1626.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZB4484" available="true">
+<price>1787.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/41a6ec5562fb6277.jpg</picture>
 <name lang="ua">Костюм ЗооБаза Актив №3 43х64 см</name>
@@ -127024,9 +127024,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB4485" available="false">
-<price>1601.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZB4485" available="true">
+<price>1749.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/41a6ec5562fb6277.jpg</picture>
 <name lang="ua">Костюм ЗооБаза Актив Такса 47х56 см</name>
@@ -127050,9 +127050,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB4486" available="false">
-<price>1601.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZB4486" available="true">
+<price>1733.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/41a6ec5562fb6277.jpg</picture>
 <name lang="ua">Костюм ЗооБаза Актив Мопс-1 28х60 см</name>
@@ -127076,9 +127076,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB4487" available="false">
-<price>1638.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZB4487" available="true">
+<price>1774.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/41a6ec5562fb6277.jpg</picture>
 <name lang="ua">Костюм ЗооБаза Актив №2 мопс 38х66 см</name>
@@ -127102,9 +127102,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB4499" available="false">
-<price>722.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZB4499" available="true">
+<price>764.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/690d020e3a67c087.jpg</picture>
 <name lang="ua">Курточка ЗооБаза Берні міні 23х27 см</name>
@@ -127125,9 +127125,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB4500" available="false">
-<price>801.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZB4500" available="true">
+<price>875.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/690d020e3a67c087.jpg</picture>
 <name lang="ua">Курточка ЗооБаза Берні той терьер 27х34 см</name>
@@ -127148,9 +127148,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB4501" available="false">
-<price>887.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZB4501" available="true">
+<price>995.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/690d020e3a67c087.jpg</picture>
 <name lang="ua">Курточка ЗооБаза Берні йорк-1 30х40 см</name>
@@ -127171,9 +127171,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB4502" available="false">
-<price>974.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZB4502" available="true">
+<price>1098.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/690d020e3a67c087.jpg</picture>
 <name lang="ua">Курточка ЗооБаза Берні йорк-2 35х46 см</name>
@@ -127194,32 +127194,10 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB4503" available="false">
-<price>801.00</price>
-<availability>out_of_stock</availability>
-<category code="7366">Одяг для собак</category>
-<picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/690d020e3a67c087.jpg</picture>
-<name lang="ua">Курточка ЗооБаза Берні №0 27х40 см</name>
-<name lang="ru">Курточка ЗооБаза Берни №0 27х40 см</name>
-<description lang="ua"><![CDATA[<ul><li>Розмір: 27х40 см.</li><li>Пошито з якісних матеріалів, акуратна обробка швів.</li></ul><p>Зручно вдягати, добре тримає форму після прання.</p>]]></description>
-<description lang="ru"><![CDATA[<ul><li>Размер: 27х40 см.</li><li>Пошито из качественных материалов, аккуратная обработка швов.</li></ul><p>Удобно надевать, хорошо держит форму после стирки.</p>]]></description>
-<attribute_set code="7366">Одяг для собак</attribute_set>
-<param paramcode="brand" name="Бренд" valuecode="4d6bf879bafb46ea860438132d2abb37">Zoobaza</param>
-<param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
-<param paramcode="11357" name="Розмір" valuecode="cd016a229dc1ba3a2f97cc2400d00f8e">для малих порід</param>
-<param paramcode="12599" name="Розмір" valuecode="98161f74b9bbde8af4d60229d76c8654">S</param>
-<param paramcode="5117" name="Сезон" valuecode="ecc5aee1c13bf91c6bc37c77a8ed8065,3f12f16d16a12b55d7d076fb6a685e33">осінь,зима</param>
-<param paramcode="51" name="Вид" valuecode="59474de50c575">куртка</param>
-<param paramcode="width" name="Ширина"><![CDATA[340]]></param>
-<param paramcode="height" name="Висота"><![CDATA[98]]></param>
-<param paramcode="length" name="Глибина"><![CDATA[240]]></param>
-<param paramcode="weight" name="Вага"><![CDATA[330]]></param>
-<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
-<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
-</offer>
-<offer id="ZB4504" available="false">
-<price>887.00</price>
-<availability>out_of_stock</availability>
+
+<offer id="ZB4504" available="true">
+<price>995.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/690d020e3a67c087.jpg</picture>
 <name lang="ua">Курточка ЗооБаза Берні №1 31х46 см</name>
@@ -127240,9 +127218,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB4505" available="false">
-<price>974.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZB4505" available="true">
+<price>1098.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/690d020e3a67c087.jpg</picture>
 <name lang="ua">Курточка ЗооБаза Берні №2 37х54 см</name>
@@ -127264,7 +127242,7 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
 <offer id="ZB4543" available="false">
-<price>611.00</price>
+<price>693.00</price>
 <availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/3a19069012df42b5.jpg</picture>
@@ -127291,7 +127269,7 @@
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820177255364]]></param>
 </offer>
 <offer id="ZB4544" available="false">
-<price>644.00</price>
+<price>726.00</price>
 <availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/3a19069012df42b5.jpg</picture>
@@ -127316,7 +127294,7 @@
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820177255371]]></param>
 </offer>
 <offer id="ZB4545" available="false">
-<price>702.00</price>
+<price>784.00</price>
 <availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/3a19069012df42b5.jpg</picture>
@@ -127342,7 +127320,7 @@
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820177255388]]></param>
 </offer>
 <offer id="ZB4546" available="false">
-<price>776.00</price>
+<price>867.00</price>
 <availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/3a19069012df42b5.jpg</picture>
@@ -127368,7 +127346,7 @@
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820177255395]]></param>
 </offer>
 <offer id="ZB4547" available="false">
-<price>846.00</price>
+<price>957.00</price>
 <availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/3a19069012df42b5.jpg</picture>
@@ -127394,7 +127372,7 @@
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820177255401]]></param>
 </offer>
 <offer id="ZB4548" available="false">
-<price>669.00</price>
+<price>755.00</price>
 <availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/3a19069012df42b5.jpg</picture>
@@ -127419,7 +127397,7 @@
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823094309646]]></param>
 </offer>
 <offer id="ZB4549" available="false">
-<price>726.00</price>
+<price>821.00</price>
 <availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/3a19069012df42b5.jpg</picture>
@@ -127444,7 +127422,7 @@
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823094309097]]></param>
 </offer>
 <offer id="ZB4550" available="false">
-<price>805.00</price>
+<price>912.00</price>
 <availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/3a19069012df42b5.jpg</picture>
@@ -127603,9 +127581,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823118703238]]></param>
 </offer>
-<offer id="ZB4619" available="false">
-<price>2269.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZB4619" available="true">
+<price>2673.00</price>
+<availability>in_stock</availability>
 <category code="493">Сумки, клітки та переноски для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/154b75f3c42e9363-crop.jpg</picture>
 <name lang="ua">Сумка ЗооБаза Мозаіка 21х39х24 см</name>
@@ -127630,9 +127608,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823118706093]]></param>
 </offer>
-<offer id="ZB4620" available="false">
-<price>2566.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZB4620" available="true">
+<price>3061.00</price>
+<availability>in_stock</availability>
 <category code="493">Сумки, клітки та переноски для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/154b75f3c42e9363-crop.jpg</picture>
 <name lang="ua">Сумка ЗооБаза Мозаіка 27х46х28 см</name>
@@ -127655,9 +127633,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823118705706]]></param>
 </offer>
-<offer id="ZB4621" available="false">
-<price>3057.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZB4621" available="true">
+<price>3663.00</price>
+<availability>in_stock</availability>
 <category code="493">Сумки, клітки та переноски для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/154b75f3c42e9363-crop.jpg</picture>
 <name lang="ua">Сумка ЗооБаза Мозаіка 31х50х32 см</name>
@@ -127680,9 +127658,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823118706086]]></param>
 </offer>
-<offer id="ZB4622" available="false">
-<price>3404.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZB4622" available="true">
+<price>4179.00</price>
+<availability>in_stock</availability>
 <category code="493">Сумки, клітки та переноски для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/154b75f3c42e9363-crop.jpg</picture>
 <name lang="ua">Сумка ЗооБаза Мозаіка 36х55х35 см</name>
@@ -127705,9 +127683,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823118706130]]></param>
 </offer>
-<offer id="ZB4643" available="false">
-<price>240.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZB4643" available="true">
+<price>330.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/c02036ca503b3290-crop.jpg</picture>
 <name lang="ua">Шапка ЗооБаза Трикотаж d 22 см</name>
@@ -127731,9 +127709,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB4644" available="false">
-<price>252.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZB4644" available="true">
+<price>343.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/c02036ca503b3290-crop.jpg</picture>
 <name lang="ua">Шапка ЗооБаза Трикотаж d 28 см</name>
@@ -127756,9 +127734,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB4645" available="false">
-<price>264.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZB4645" available="true">
+<price>363.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/c02036ca503b3290-crop.jpg</picture>
 <name lang="ua">Шапка ЗооБаза Трикотаж d 33 см</name>
@@ -127781,9 +127759,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB4646" available="false">
-<price>281.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZB4646" available="true">
+<price>374.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/c02036ca503b3290-crop.jpg</picture>
 <name lang="ua">Шапка ЗооБаза Трикотаж d 38 см</name>
@@ -128071,7 +128049,7 @@
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823118711561]]></param>
 </offer>
 <offer id="ZB4869" available="false">
-<price>974.00</price>
+<price>1019.00</price>
 <availability>out_of_stock</availability>
 <category code="492">Будинки та лежаки для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/43a6bdaf13d24381-crop.jpg</picture>
@@ -128096,9 +128074,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB4870" available="false">
-<price>1188.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZB4870" available="true">
+<price>1279.00</price>
+<availability>in_stock</availability>
 <category code="492">Будинки та лежаки для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/43a6bdaf13d24381-crop.jpg</picture>
 <name lang="ua">Диван ЗооБаза Шах 40х50х10/16 рожевий</name>
@@ -128123,7 +128101,7 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
 <offer id="ZB4871" available="false">
-<price>1576.00</price>
+<price>1787.00</price>
 <availability>out_of_stock</availability>
 <category code="492">Будинки та лежаки для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/43a6bdaf13d24381-crop.jpg</picture>
@@ -128148,9 +128126,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB4872" available="false">
-<price>2063.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZB4872" available="true">
+<price>2438.00</price>
+<availability>in_stock</availability>
 <category code="492">Будинки та лежаки для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/zoobaza/43a6bdaf13d24381-crop.jpg</picture>
 <name lang="ua">Диван ЗооБаза Шах 60х80х14/20 рожевий</name>
@@ -128549,9 +128527,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB4971" available="false">
-<price>1217.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZB4971" available="true">
+<price>1477.00</price>
+<availability>in_stock</availability>
 <category code="492">Будинки та лежаки для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB4971-1.jpg</picture>
 <name lang="ua">Лежак ЗооБаза Боббі 40х50х18 см бежевий</name>
@@ -128580,9 +128558,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB4972" available="false">
-<price>1440.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZB4972" available="true">
+<price>1778.00</price>
+<availability>in_stock</availability>
 <category code="492">Будинки та лежаки для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB4972-1.jpg</picture>
 <name lang="ua">Лежак ЗооБаза Боббі 45х60х19 см бежевий</name>
@@ -128611,9 +128589,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB4973" available="false">
-<price>1663.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZB4973" available="true">
+<price>2075.00</price>
+<availability>in_stock</availability>
 <category code="492">Будинки та лежаки для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB4973-1.jpg</picture>
 <name lang="ua">Лежак ЗооБаза Боббі 50х70х20 см бежевий</name>
@@ -128642,9 +128620,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB4974" available="false">
-<price>1758.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZB4974" available="true">
+<price>2401.00</price>
+<availability>in_stock</availability>
 <category code="492">Будинки та лежаки для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB4974-1.jpg</picture>
 <name lang="ua">Лежак ЗооБаза Боббі 55х80х21 см бежевий</name>
@@ -128673,9 +128651,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZB4975" available="false">
-<price>2150.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZB4975" available="true">
+<price>2723.00</price>
+<availability>in_stock</availability>
 <category code="492">Будинки та лежаки для тварин</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/zoobaza/ZB4975-1.jpg</picture>
 <name lang="ua">Лежак ЗооБаза Боббі 60х90х22 см бежевий</name>
@@ -129191,9 +129169,9 @@
 <param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 </offer>
-<offer id="ZBxo4820033206226c1" available="false">
-<price>561.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZBxo4820033206226c1" available="true">
+<price>570.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
 <name lang="ua">Дощовик ЗооБаза №0 25х40 синьо-сірий</name>
@@ -129218,9 +129196,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820033206226]]></param>
 </offer>
-<offer id="ZBxo4820033206226c2" available="false">
-<price>561.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZBxo4820033206226c2" available="true">
+<price>570.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
 <name lang="ua">Дощовик ЗооБаза №0 25х40 коричнево-сірий</name>
@@ -129244,9 +129222,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820033206226]]></param>
 </offer>
-<offer id="ZBxo4820033206226c3" available="false">
-<price>561.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZBxo4820033206226c3" available="true">
+<price>570.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
 <name lang="ua">Дощовик ЗооБаза №0 25х40 червоно-сірий</name>
@@ -129271,9 +129249,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820033206226]]></param>
 </offer>
-<offer id="ZBxo4820033206233c1" available="false">
-<price>607.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZBxo4820033206233c1" available="true">
+<price>632.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
 <name lang="ua">Дощовик ЗооБаза №1 29х46 синьо-сірий</name>
@@ -129298,9 +129276,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820033206233]]></param>
 </offer>
-<offer id="ZBxo4820033206233c2" available="false">
-<price>607.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZBxo4820033206233c2" available="true">
+<price>632.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
 <name lang="ua">Дощовик ЗооБаза №1 29х46 коричнево-сірий</name>
@@ -129324,9 +129302,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820033206233]]></param>
 </offer>
-<offer id="ZBxo4820033206233c3" available="false">
-<price>607.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZBxo4820033206233c3" available="true">
+<price>632.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
 <name lang="ua">Дощовик ЗооБаза №1 29х46 червоно-сірий</name>
@@ -129351,9 +129329,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820033206233]]></param>
 </offer>
-<offer id="ZBxo4820033206240c1" available="false">
-<price>673.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZBxo4820033206240c1" available="true">
+<price>718.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
 <name lang="ua">Дощовик ЗооБаза №2 35х54 синьо-сірий</name>
@@ -129379,7 +129357,7 @@
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820033206240]]></param>
 </offer>
 <offer id="ZBxo4820033206240c2" available="false">
-<price>673.00</price>
+<price>718.00</price>
 <availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
@@ -129404,9 +129382,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820033206240]]></param>
 </offer>
-<offer id="ZBxo4820033206240c3" available="false">
-<price>673.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZBxo4820033206240c3" available="true">
+<price>718.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
 <name lang="ua">Дощовик ЗооБаза №2 35х54 червоно-сірий</name>
@@ -129431,9 +129409,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820033206240]]></param>
 </offer>
-<offer id="ZBxo4820033206257c1" available="false">
-<price>739.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZBxo4820033206257c1" available="true">
+<price>797.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
 <name lang="ua">Дощовик ЗооБаза №3 43х64 синьо-сірий</name>
@@ -129459,7 +129437,7 @@
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820033206257]]></param>
 </offer>
 <offer id="ZBxo4820033206257c2" available="false">
-<price>739.00</price>
+<price>797.00</price>
 <availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
@@ -129484,9 +129462,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820033206257]]></param>
 </offer>
-<offer id="ZBxo4820033206257c3" available="false">
-<price>739.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZBxo4820033206257c3" available="true">
+<price>797.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
 <name lang="ua">Дощовик ЗооБаза №3 43х64 червоно-сірий</name>
@@ -129511,9 +129489,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820033206257]]></param>
 </offer>
-<offer id="ZBxo4820033206264c1" available="false">
-<price>805.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZBxo4820033206264c1" available="true">
+<price>887.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
 <name lang="ua">Дощовик ЗооБаза №4 51х78 синьо-сірий</name>
@@ -129539,7 +129517,7 @@
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820033206264]]></param>
 </offer>
 <offer id="ZBxo4820033206264c2" available="false">
-<price>805.00</price>
+<price>887.00</price>
 <availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
@@ -129564,9 +129542,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820033206264]]></param>
 </offer>
-<offer id="ZBxo4820033206264c3" available="false">
-<price>805.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZBxo4820033206264c3" available="true">
+<price>887.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
 <name lang="ua">Дощовик ЗооБаза №4 51х78 червоно-сірий</name>
@@ -129591,9 +129569,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820033206264]]></param>
 </offer>
-<offer id="ZBxo4820033206271c1" available="false">
-<price>883.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZBxo4820033206271c1" available="true">
+<price>982.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
 <name lang="ua">Дощовик ЗооБаза №5 58х86 синьо-сірий</name>
@@ -129618,9 +129596,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820033206271]]></param>
 </offer>
-<offer id="ZBxo4820033206271c2" available="false">
-<price>883.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZBxo4820033206271c2" available="true">
+<price>982.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
 <name lang="ua">Дощовик ЗооБаза №5 58х86 коричнево-сірий</name>
@@ -129644,9 +129622,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820033206271]]></param>
 </offer>
-<offer id="ZBxo4820033206271c3" available="false">
-<price>883.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZBxo4820033206271c3" available="true">
+<price>982.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
 <name lang="ua">Дощовик ЗооБаза №5 58х86 червоно-сірий</name>
@@ -129671,9 +129649,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820033206271]]></param>
 </offer>
-<offer id="ZBxo4820177256088c1" available="false">
+<offer id="ZBxo4820177256088c1" available="true">
 <price>537.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
 <name lang="ua">Дощовик ЗооБаза міні 21х32 синьо-сірий</name>
@@ -129698,9 +129676,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820177256088]]></param>
 </offer>
-<offer id="ZBxo4820177256088c2" available="false">
+<offer id="ZBxo4820177256088c2" available="true">
 <price>537.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
 <name lang="ua">Дощовик ЗооБаза міні 21х32 коричнево-сірий</name>
@@ -129724,9 +129702,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820177256088]]></param>
 </offer>
-<offer id="ZBxo4820177256088c3" available="false">
+<offer id="ZBxo4820177256088c3" available="true">
 <price>537.00</price>
-<availability>out_of_stock</availability>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
 <name lang="ua">Дощовик ЗооБаза міні 21х32 червоно-сірий</name>
@@ -129751,9 +129729,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820177256088]]></param>
 </offer>
-<offer id="ZBxo4820177256101c1" available="false">
-<price>957.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZBxo4820177256101c1" available="true">
+<price>1073.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
 <name lang="ua">Дощовик ЗооБаза №6 66х98 синьо-сірий</name>
@@ -129778,9 +129756,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820177256101]]></param>
 </offer>
-<offer id="ZBxo4820177256101c2" available="false">
-<price>957.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZBxo4820177256101c2" available="true">
+<price>1073.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
 <name lang="ua">Дощовик ЗооБаза №6 66х98 коричнево-сірий</name>
@@ -129804,9 +129782,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820177256101]]></param>
 </offer>
-<offer id="ZBxo4820177256101c3" available="false">
-<price>957.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZBxo4820177256101c3" available="true">
+<price>1073.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
 <name lang="ua">Дощовик ЗооБаза №6 66х98 червоно-сірий</name>
@@ -129831,9 +129809,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820177256101]]></param>
 </offer>
-<offer id="ZBxo4820177256118c1" available="false">
-<price>1026.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZBxo4820177256118c1" available="true">
+<price>1155.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
 <name lang="ua">Дощовик ЗооБаза №7 72х116 синьо-сірий</name>
@@ -129858,9 +129836,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820177256118]]></param>
 </offer>
-<offer id="ZBxo4820177256118c2" available="false">
-<price>1026.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZBxo4820177256118c2" available="true">
+<price>1155.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
 <name lang="ua">Дощовик ЗооБаза №7 72х116 коричнево-сірий</name>
@@ -129884,9 +129862,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820177256118]]></param>
 </offer>
-<offer id="ZBxo4820177256118c3" available="false">
-<price>1026.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZBxo4820177256118c3" available="true">
+<price>1155.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
 <name lang="ua">Дощовик ЗооБаза №7 72х116 червоно-сірий</name>
@@ -129911,9 +129889,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820177256118]]></param>
 </offer>
-<offer id="ZBxo4820177256125c1" available="false">
-<price>669.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZBxo4820177256125c1" available="true">
+<price>736.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
 <name lang="ua">Дощовик ЗооБаза такса мала 36х47 синьо-сірий</name>
@@ -129939,7 +129917,7 @@
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820177256125]]></param>
 </offer>
 <offer id="ZBxo4820177256125c2" available="false">
-<price>669.00</price>
+<price>736.00</price>
 <availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
@@ -129964,9 +129942,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820177256125]]></param>
 </offer>
-<offer id="ZBxo4820177256125c3" available="false">
-<price>669.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZBxo4820177256125c3" available="true">
+<price>736.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
 <name lang="ua">Дощовик ЗооБаза такса мала 36х47 червоно-сірий</name>
@@ -129991,9 +129969,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820177256125]]></param>
 </offer>
-<offer id="ZBxo4820177256132c1" available="false">
-<price>710.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZBxo4820177256132c1" available="true">
+<price>776.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
 <name lang="ua">Дощовик ЗооБаза такса середня 41х50 синьо-сірий</name>
@@ -130018,9 +129996,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820177256132]]></param>
 </offer>
-<offer id="ZBxo4820177256132c2" available="false">
-<price>710.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZBxo4820177256132c2" available="true">
+<price>776.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
 <name lang="ua">Дощовик ЗооБаза такса середня 41х50 коричнево-сірий</name>
@@ -130044,9 +130022,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820177256132]]></param>
 </offer>
-<offer id="ZBxo4820177256132c3" available="false">
-<price>710.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZBxo4820177256132c3" available="true">
+<price>776.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
 <name lang="ua">Дощовик ЗооБаза такса середня 41х50 червоно-сірий</name>
@@ -130071,9 +130049,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820177256132]]></param>
 </offer>
-<offer id="ZBxo4820177256149c1" available="false">
-<price>743.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZBxo4820177256149c1" available="true">
+<price>813.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
 <name lang="ua">Дощовик ЗооБаза такса 47х56 синьо-сірий</name>
@@ -130098,9 +130076,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820177256149]]></param>
 </offer>
-<offer id="ZBxo4820177256149c2" available="false">
-<price>743.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZBxo4820177256149c2" available="true">
+<price>813.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
 <name lang="ua">Дощовик ЗооБаза такса 47х56 коричнево-сірий</name>
@@ -130124,9 +130102,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820177256149]]></param>
 </offer>
-<offer id="ZBxo4820177256149c3" available="false">
-<price>743.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZBxo4820177256149c3" available="true">
+<price>813.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
 <name lang="ua">Дощовик ЗооБаза такса 47х56 червоно-сірий</name>
@@ -130151,9 +130129,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820177256149]]></param>
 </offer>
-<offer id="ZBxo4820177256156c1" available="false">
-<price>780.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZBxo4820177256156c1" available="true">
+<price>858.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
 <name lang="ua">Дощовик ЗооБаза такса велика 47х60 синьо-сірий</name>
@@ -130179,7 +130157,7 @@
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820177256156]]></param>
 </offer>
 <offer id="ZBxo4820177256156c2" available="false">
-<price>780.00</price>
+<price>858.00</price>
 <availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
@@ -130204,9 +130182,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820177256156]]></param>
 </offer>
-<offer id="ZBxo4820177256156c3" available="false">
-<price>780.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZBxo4820177256156c3" available="true">
+<price>858.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
 <name lang="ua">Дощовик ЗооБаза такса велика 47х60 червоно-сірий</name>
@@ -130231,9 +130209,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820177256156]]></param>
 </offer>
-<offer id="ZBxo4820177256163c1" available="false">
-<price>780.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZBxo4820177256163c1" available="true">
+<price>858.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
 <name lang="ua">Дощовик ЗооБаза мопс 28х60 синьо-сірий</name>
@@ -130259,7 +130237,7 @@
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820177256163]]></param>
 </offer>
 <offer id="ZBxo4820177256163c2" available="false">
-<price>780.00</price>
+<price>858.00</price>
 <availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
@@ -130284,9 +130262,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820177256163]]></param>
 </offer>
-<offer id="ZBxo4820177256163c3" available="false">
-<price>780.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZBxo4820177256163c3" available="true">
+<price>858.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
 <name lang="ua">Дощовик ЗооБаза мопс 28х60 червоно-сірий</name>
@@ -130338,9 +130316,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4820177259102]]></param>
 </offer>
-<offer id="ZBxo4823094300209c1" available="false">
-<price>607.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZBxo4823094300209c1" available="true">
+<price>632.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
 <name lang="ua">Дощовик ЗооБаза йорк №1 28х40 синьо-сірий</name>
@@ -130365,9 +130343,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823094300209]]></param>
 </offer>
-<offer id="ZBxo4823094300209c2" available="false">
-<price>607.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZBxo4823094300209c2" available="true">
+<price>632.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
 <name lang="ua">Дощовик ЗооБаза йорк №1 28х40 коричнево-сірий</name>
@@ -130391,9 +130369,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823094300209]]></param>
 </offer>
-<offer id="ZBxo4823094300209c3" available="false">
-<price>607.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZBxo4823094300209c3" available="true">
+<price>632.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
 <name lang="ua">Дощовик ЗооБаза йорк №1 28х40 червоно-сірий</name>
@@ -130418,9 +130396,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823094300209]]></param>
 </offer>
-<offer id="ZBxo4823094300216c1" available="false">
-<price>673.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZBxo4823094300216c1" available="true">
+<price>718.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
 <name lang="ua">Дощовик ЗооБаза йорк №2 34х46 синьо-сірий</name>
@@ -130446,7 +130424,7 @@
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823094300216]]></param>
 </offer>
 <offer id="ZBxo4823094300216c2" available="false">
-<price>673.00</price>
+<price>718.00</price>
 <availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
@@ -130471,9 +130449,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823094300216]]></param>
 </offer>
-<offer id="ZBxo4823094300216c3" available="false">
-<price>673.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZBxo4823094300216c3" available="true">
+<price>718.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
 <name lang="ua">Дощовик ЗооБаза йорк №2 34х46 червоно-сірий</name>
@@ -130498,9 +130476,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823094300216]]></param>
 </offer>
-<offer id="ZBxo4823094308540c1" available="false">
-<price>660.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZBxo4823094308540c1" available="true">
+<price>681.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
 <name lang="ua">Дощовик ЗооБаза №1,5 29х52 синьо-сірий</name>
@@ -130526,7 +130504,7 @@
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823094308540]]></param>
 </offer>
 <offer id="ZBxo4823094308540c2" available="false">
-<price>660.00</price>
+<price>681.00</price>
 <availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
@@ -130551,9 +130529,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823094308540]]></param>
 </offer>
-<offer id="ZBxo4823094308540c3" available="false">
-<price>660.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZBxo4823094308540c3" available="true">
+<price>681.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
 <name lang="ua">Дощовик ЗооБаза №1,5 29х52 червоно-сірий</name>
@@ -130578,9 +130556,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823094308540]]></param>
 </offer>
-<offer id="ZBxo4823094308557c1" available="false">
-<price>722.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZBxo4823094308557c1" available="true">
+<price>759.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
 <name lang="ua">Дощовик ЗооБаза №2,5 35х60 синьо-сірий</name>
@@ -130606,7 +130584,7 @@
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823094308557]]></param>
 </offer>
 <offer id="ZBxo4823094308557c2" available="false">
-<price>722.00</price>
+<price>759.00</price>
 <availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
@@ -130632,7 +130610,7 @@
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823094308557]]></param>
 </offer>
 <offer id="ZBxo4823094308557c3" available="false">
-<price>722.00</price>
+<price>759.00</price>
 <availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
@@ -130658,9 +130636,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823094308557]]></param>
 </offer>
-<offer id="ZBxo4823094308564c1" available="false">
-<price>792.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZBxo4823094308564c1" available="true">
+<price>842.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
 <name lang="ua">Дощовик ЗооБаза №3,5 43х70 синьо-сірий</name>
@@ -130685,9 +130663,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823094308564]]></param>
 </offer>
-<offer id="ZBxo4823094308564c2" available="false">
-<price>792.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZBxo4823094308564c2" available="true">
+<price>842.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
 <name lang="ua">Дощовик ЗооБаза №3,5 43х70 коричнево-сірий</name>
@@ -130712,7 +130690,7 @@
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823094308564]]></param>
 </offer>
 <offer id="ZBxo4823094308564c3" available="false">
-<price>792.00</price>
+<price>842.00</price>
 <availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
@@ -130738,9 +130716,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823094308564]]></param>
 </offer>
-<offer id="ZBxo4823094308571c1" available="false">
-<price>858.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZBxo4823094308571c1" available="true">
+<price>929.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
 <name lang="ua">Дощовик ЗооБаза №4,5 51х84 синьо-сірий</name>
@@ -130765,9 +130743,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823094308571]]></param>
 </offer>
-<offer id="ZBxo4823094308571c2" available="false">
-<price>858.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZBxo4823094308571c2" available="true">
+<price>929.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
 <name lang="ua">Дощовик ЗооБаза №4,5 51х84 коричнево-сірий</name>
@@ -130791,9 +130769,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823094308571]]></param>
 </offer>
-<offer id="ZBxo4823094308571c3" available="false">
-<price>858.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZBxo4823094308571c3" available="true">
+<price>929.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
 <name lang="ua">Дощовик ЗооБаза №4,5 51х84 червоно-сірий</name>
@@ -130818,9 +130796,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823094308571]]></param>
 </offer>
-<offer id="ZBxo4823094308588c1" available="false">
-<price>933.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZBxo4823094308588c1" available="true">
+<price>1014.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
 <name lang="ua">Дощовик ЗооБаза №5,5 58х92 синьо-сірий</name>
@@ -130846,7 +130824,7 @@
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823094308588]]></param>
 </offer>
 <offer id="ZBxo4823094308588c2" available="false">
-<price>933.00</price>
+<price>1014.00</price>
 <availability>out_of_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
@@ -130871,9 +130849,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823094308588]]></param>
 </offer>
-<offer id="ZBxo4823094308588c3" available="false">
-<price>933.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZBxo4823094308588c3" available="true">
+<price>1014.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
 <name lang="ua">Дощовик ЗооБаза №5,5 58х92 червоно-сірий</name>
@@ -130898,9 +130876,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823094308588]]></param>
 </offer>
-<offer id="ZBxo4823094308595c1" available="false">
-<price>982.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZBxo4823094308595c1" available="true">
+<price>1102.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
 <name lang="ua">Дощовик ЗооБаза №6,5 66х104 синьо-сірий</name>
@@ -130925,9 +130903,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823094308595]]></param>
 </offer>
-<offer id="ZBxo4823094308595c2" available="false">
-<price>982.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZBxo4823094308595c2" available="true">
+<price>1102.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
 <name lang="ua">Дощовик ЗооБаза №6,5 66х104 коричнево-сірий</name>
@@ -130951,9 +130929,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823094308595]]></param>
 </offer>
-<offer id="ZBxo4823094308595c3" available="false">
-<price>982.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZBxo4823094308595c3" available="true">
+<price>1102.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/8891ec62f45c4f.jpg</picture>
 <name lang="ua">Дощовик ЗооБаза №6,5 66х104 червоно-сірий</name>
@@ -130978,9 +130956,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823094308595]]></param>
 </offer>
-<offer id="ZBxo4823094308625c1" available="false">
-<price>656.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZBxo4823094308625c1" available="true">
+<price>739.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/a7bd3fad09b6d4.jpg</picture>
 <name lang="ua">Вітровка ЗооБаза прозора №3 43х64 чорний</name>
@@ -131005,9 +130983,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823094308625]]></param>
 </offer>
-<offer id="ZBxo4823094308625c2" available="false">
-<price>656.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZBxo4823094308625c2" available="true">
+<price>739.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/a7bd3fad09b6d4.jpg</picture>
 <name lang="ua">Вітровка ЗооБаза прозора №3 43х64 жовтий</name>
@@ -131248,9 +131226,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823094310826]]></param>
 </offer>
-<offer id="ZBxo4823094313810c1" available="false">
-<price>528.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZBxo4823094313810c1" available="true">
+<price>545.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/a7bd3fad09b6d4.jpg</picture>
 <name lang="ua">Вітровка ЗооБаза прозора міні 21х27 чорний</name>
@@ -131275,9 +131253,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823094313810]]></param>
 </offer>
-<offer id="ZBxo4823094313810c2" available="false">
-<price>528.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZBxo4823094313810c2" available="true">
+<price>545.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/a7bd3fad09b6d4.jpg</picture>
 <name lang="ua">Вітровка ЗооБаза прозора міні 21х27 жовтий</name>
@@ -131302,9 +131280,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823094313810]]></param>
 </offer>
-<offer id="ZBxo4823094313827c1" available="false">
-<price>557.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZBxo4823094313827c1" available="true">
+<price>590.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/a7bd3fad09b6d4.jpg</picture>
 <name lang="ua">Вітровка ЗооБаза прозора Йорк №1 28х40 чорний</name>
@@ -131329,9 +131307,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823094313827]]></param>
 </offer>
-<offer id="ZBxo4823094313827c2" available="false">
-<price>557.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZBxo4823094313827c2" available="true">
+<price>590.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/a7bd3fad09b6d4.jpg</picture>
 <name lang="ua">Вітровка ЗооБаза прозора Йорк №1 28х40 жовтий</name>
@@ -131356,9 +131334,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823094313827]]></param>
 </offer>
-<offer id="ZBxo4823094313834c1" available="false">
-<price>528.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZBxo4823094313834c1" available="true">
+<price>561.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/a7bd3fad09b6d4.jpg</picture>
 <name lang="ua">Вітровка ЗооБаза прозора №0 25х40 чорний</name>
@@ -131383,9 +131361,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823094313834]]></param>
 </offer>
-<offer id="ZBxo4823094313834c2" available="false">
-<price>528.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZBxo4823094313834c2" available="true">
+<price>561.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/a7bd3fad09b6d4.jpg</picture>
 <name lang="ua">Вітровка ЗооБаза прозора №0 25х40 жовтий</name>
@@ -131410,9 +131388,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823094313834]]></param>
 </offer>
-<offer id="ZBxo4823094313841c1" available="false">
-<price>582.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZBxo4823094313841c1" available="true">
+<price>578.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/a7bd3fad09b6d4.jpg</picture>
 <name lang="ua">Вітровка ЗооБаза прозора Йорк №2 33х46 чорний</name>
@@ -131437,9 +131415,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823094313841]]></param>
 </offer>
-<offer id="ZBxo4823094313841c2" available="false">
-<price>582.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZBxo4823094313841c2" available="true">
+<price>578.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/a7bd3fad09b6d4.jpg</picture>
 <name lang="ua">Вітровка ЗооБаза прозора Йорк №2 33х46 жовтий</name>
@@ -131464,9 +131442,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823094313841]]></param>
 </offer>
-<offer id="ZBxo4823094313858c1" available="false">
-<price>557.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZBxo4823094313858c1" available="true">
+<price>593.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/a7bd3fad09b6d4.jpg</picture>
 <name lang="ua">Вітровка ЗооБаза прозора №1 29х46 чорний</name>
@@ -131491,9 +131469,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823094313858]]></param>
 </offer>
-<offer id="ZBxo4823094313858c2" available="false">
-<price>557.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZBxo4823094313858c2" available="true">
+<price>593.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/a7bd3fad09b6d4.jpg</picture>
 <name lang="ua">Вітровка ЗооБаза прозора №1 29х46 жовтий</name>
@@ -131518,9 +131496,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823094313858]]></param>
 </offer>
-<offer id="ZBxo4823094313872c1" available="false">
-<price>582.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZBxo4823094313872c1" available="true">
+<price>623.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/a7bd3fad09b6d4.jpg</picture>
 <name lang="ua">Вітровка ЗооБаза прозора №2 35х54 чорний</name>
@@ -131545,9 +131523,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4823094313872]]></param>
 </offer>
-<offer id="ZBxo4823094313872c2" available="false">
-<price>582.00</price>
-<availability>out_of_stock</availability>
+<offer id="ZBxo4823094313872c2" available="true">
+<price>623.00</price>
+<availability>in_stock</availability>
 <category code="7366">Одяг для собак</category>
 <picture>https://basmati.com.ua/extra/a7bd3fad09b6d4.jpg</picture>
 <name lang="ua">Вітровка ЗооБаза прозора №2 35х54 жовтий</name>
