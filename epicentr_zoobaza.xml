@@ -65745,9 +65745,9 @@
 <param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
 <param paramcode="barcodes" name="Штрих код"><![CDATA[4066239140838]]></param>
 </offer>
-<offer id="TX40180" available="true">
+<offer id="TX40180" available="false">
 <price>2799.00</price>
-<availability>in_stock</availability>
+<availability>out_of_stock</availability>
 <category code="5384">Поясні сумки</category>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/upscaled_epicentr/todli/416fb2f7b0c41782-crop.jpg</picture>
 <picture>https://raw.githubusercontent.com/hryhoriizholnacz13/media/main/todli/TX40180-2.jpg</picture>
